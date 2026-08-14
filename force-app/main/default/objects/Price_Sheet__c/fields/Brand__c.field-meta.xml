@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Brand__c</fullName>
+    <label>Brand</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>AMERICAN STANDARD</fullName>
+                <default>false</default>
+                <label>AMERICAN STANDARD</label>
+            </value>
+            <value>
+                <fullName>AQUARIUS</fullName>
+                <default>false</default>
+                <label>AQUARIUS</label>
+            </value>
+            <value>
+                <fullName>AQUATIC</fullName>
+                <default>false</default>
+                <label>AQUATIC</label>
+            </value>
+            <value>
+                <fullName>BOOTZ</fullName>
+                <default>false</default>
+                <label>BOOTZ</label>
+            </value>
+            <value>
+                <fullName>CLARION</fullName>
+                <default>false</default>
+                <label>CLARION</label>
+            </value>
+            <value>
+                <fullName>ELLAS BUBBLES</fullName>
+                <default>false</default>
+                <label>ELLAS BUBBLES</label>
+            </value>
+            <value>
+                <fullName>EZABLE</fullName>
+                <default>false</default>
+                <label>EZABLE</label>
+            </value>
+            <value>
+                <fullName>FLORESTONE</fullName>
+                <default>false</default>
+                <label>FLORESTONE</label>
+            </value>
+            <value>
+                <fullName>FREEDOM</fullName>
+                <default>false</default>
+                <label>FREEDOM</label>
+            </value>
+            <value>
+                <fullName>HAMILTON</fullName>
+                <default>false</default>
+                <label>HAMILTON</label>
+            </value>
+            <value>
+                <fullName>LAUREL MOUNTAIN</fullName>
+                <default>false</default>
+                <label>LAUREL MOUNTAIN</label>
+            </value>
+            <value>
+                <fullName>MAAX</fullName>
+                <default>false</default>
+                <label>MAAX</label>
+            </value>
+            <value>
+                <fullName>MAAX AKER</fullName>
+                <default>false</default>
+                <label>MAAX AKER</label>
+            </value>
+            <value>
+                <fullName>MAAX PROFESSIONAL</fullName>
+                <default>false</default>
+                <label>MAAX PROFESSIONAL</label>
+            </value>
+            <value>
+                <fullName>PRAXIS</fullName>
+                <default>false</default>
+                <label>PRAXIS</label>
+            </value>
+            <value>
+                <fullName>RBS</fullName>
+                <default>false</default>
+                <label>RBS</label>
+            </value>
+            <value>
+                <fullName>RENOVATIVE BATH</fullName>
+                <default>false</default>
+                <label>RENOVATIVE BATH</label>
+            </value>
+            <value>
+                <fullName>SALO</fullName>
+                <default>false</default>
+                <label>SALO</label>
+            </value>
+            <value>
+                <fullName>SWAN</fullName>
+                <default>false</default>
+                <label>SWAN</label>
+            </value>
+            <value>
+                <fullName>ABG BUILDER GROUP</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>ABG BUILDER GROUP</label>
+            </value>
+            <value>
+                <fullName>BATHCRAFT</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>BATHCRAFT</label>
+            </value>
+            <value>
+                <fullName>OPEN</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>OPEN</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

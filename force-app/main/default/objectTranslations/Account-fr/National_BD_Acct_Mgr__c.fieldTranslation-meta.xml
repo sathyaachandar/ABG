@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- National BD Acct Mgr --></label>
+    <name>National_BD_Acct_Mgr__c</name>
+    <picklistValues>
+        <masterLabel>Michael Payne</masterLabel>
+        <translation><!-- Michael Payne --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mike Brisky</masterLabel>
+        <translation><!-- Mike Brisky --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Millie Scott</masterLabel>
+        <translation><!-- Millie Scott --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

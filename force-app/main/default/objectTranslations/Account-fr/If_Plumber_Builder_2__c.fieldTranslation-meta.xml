@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Si Plombier - Contracteur 2</label>
+    <name>If_Plumber_Builder_2__c</name>
+    <relationshipLabel><!-- Accounts (If Plumber - Secondary Builder) --></relationshipLabel>
+</CustomFieldTranslation>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- AcrylX Product --></label>
+    <name>AcrylX_Product__c</name>
+    <picklistValues>
+        <masterLabel>ADA Conversion</masterLabel>
+        <translation><!-- ADA Conversion --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AcrylX-Any</masterLabel>
+        <translation><!-- AcrylX-Any --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ansi_B Series</masterLabel>
+        <translation><!-- Ansi_B Series --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Competitive Conversion</masterLabel>
+        <translation><!-- Competitive Conversion --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FHA Smooth Wall Series</masterLabel>
+        <translation><!-- FHA Smooth Wall Series --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Icon Bases</masterLabel>
+        <translation><!-- Icon Bases --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Smin/Dmin</masterLabel>
+        <translation><!-- Smin/Dmin --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Subway Tile Series</masterLabel>
+        <translation><!-- Subway Tile Series --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Two Piece Freestanding</masterLabel>
+        <translation><!-- Two Piece Freestanding --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

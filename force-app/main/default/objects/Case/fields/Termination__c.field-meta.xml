@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Termination__c</fullName>
+    <label>Termination Point</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Customer Kept</fullName>
+                <default>false</default>
+                <label>Customer Kept</label>
+            </value>
+            <value>
+                <fullName>Displays</fullName>
+                <default>false</default>
+                <label>Displays</label>
+            </value>
+            <value>
+                <fullName>Donate</fullName>
+                <default>false</default>
+                <label>Donate</label>
+            </value>
+            <value>
+                <fullName>Field destroy</fullName>
+                <default>false</default>
+                <label>Field destroy</label>
+            </value>
+            <value>
+                <fullName>Return to Plant</fullName>
+                <default>false</default>
+                <label>Return to Plant</label>
+            </value>
+            <value>
+                <fullName>RGA denied</fullName>
+                <default>false</default>
+                <label>RGA denied</label>
+            </value>
+            <value>
+                <fullName>Shortage</fullName>
+                <default>false</default>
+                <label>Shortage</label>
+            </value>
+            <value>
+                <fullName>Invalid Case</fullName>
+                <default>false</default>
+                <label>Invalid Case</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

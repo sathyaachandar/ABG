@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Plant__c</fullName>
+    <label>Plant/Site</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Armstrong (MX)</fullName>
+                <default>false</default>
+                <label>Armstrong (MX)</label>
+            </value>
+            <value>
+                <fullName>Bellingham (MX)</fullName>
+                <default>false</default>
+                <label>Bellingham (MX)</label>
+            </value>
+            <value>
+                <fullName>Bootz</fullName>
+                <default>false</default>
+                <label>Bootz</label>
+            </value>
+            <value>
+                <fullName>California (Mr Steam)</fullName>
+                <default>false</default>
+                <label>California (Mr Steam)</label>
+            </value>
+            <value>
+                <fullName>Centralia</fullName>
+                <default>false</default>
+                <label>Centralia</label>
+            </value>
+            <value>
+                <fullName>Clarion</fullName>
+                <default>false</default>
+                <label>Clarion</label>
+            </value>
+            <value>
+                <fullName>Clifton</fullName>
+                <default>false</default>
+                <label>Clifton</label>
+            </value>
+            <value>
+                <fullName>Corona</fullName>
+                <default>false</default>
+                <label>Corona</label>
+            </value>
+            <value>
+                <fullName>Denison</fullName>
+                <default>false</default>
+                <label>Denison</label>
+            </value>
+            <value>
+                <fullName>Edmonton (MX)</fullName>
+                <default>false</default>
+                <label>Edmonton (MX)</label>
+            </value>
+            <value>
+                <fullName>Elizabethtown</fullName>
+                <default>false</default>
+                <label>Elizabethtown</label>
+            </value>
+            <value>
+                <fullName>Ennis</fullName>
+                <default>false</default>
+                <label>Ennis</label>
+            </value>
+            <value>
+                <fullName>Evansville (BZ)</fullName>
+                <default>false</default>
+                <label>Evansville (BZ)</label>
+            </value>
+            <value>
+                <fullName>Grabill</fullName>
+                <default>false</default>
+                <label>Grabill</label>
+            </value>
+            <value>
+                <fullName>Hamilton</fullName>
+                <default>false</default>
+                <label>Hamilton</label>
+            </value>
+            <value>
+                <fullName>Houston_(Coastal)</fullName>
+                <default>false</default>
+                <label>Houston (Coastal)</label>
+            </value>
+            <value>
+                <fullName>Jacksonville_(Coastal)</fullName>
+                <default>false</default>
+                <label>Jacksonville (Coastal)</label>
+            </value>
+            <value>
+                <fullName>Lachine (MX)</fullName>
+                <default>false</default>
+                <label>Lachine (MX)</label>
+            </value>
+            <value>
+                <fullName>Lancaster</fullName>
+                <default>false</default>
+                <label>Lancaster</label>
+            </value>
+            <value>
+                <fullName>Madera</fullName>
+                <default>false</default>
+                <label>Madera</label>
+            </value>
+            <value>
+                <fullName>Martinsburg (MX)</fullName>
+                <default>false</default>
+                <label>Martinsburg (MX)</label>
+            </value>
+            <value>
+                <fullName>Moapa</fullName>
+                <default>false</default>
+                <label>Moapa</label>
+            </value>
+            <value>
+                <fullName>Neptune</fullName>
+                <default>false</default>
+                <label>Neptune</label>
+            </value>
+            <value>
+                <fullName>New York (Mr Steam)</fullName>
+                <default>false</default>
+                <label>New York (Mr Steam)</label>
+            </value>
+            <value>
+                <fullName>Norcross_(Coastal)</fullName>
+                <default>false</default>
+                <label>Norcross (Coastal)</label>
+            </value>
+            <value>
+                <fullName>Okotoks_MX</fullName>
+                <default>false</default>
+                <label>Okotoks (MX)</label>
+            </value>
+            <value>
+                <fullName>Plymouth (MX)</fullName>
+                <default>false</default>
+                <label>Plymouth (MX)</label>
+            </value>
+            <value>
+                <fullName>Rockwell_(Coastal)</fullName>
+                <default>false</default>
+                <label>Rockwell (Coastal)</label>
+            </value>
+            <value>
+                <fullName>Salo</fullName>
+                <default>false</default>
+                <label>Salo</label>
+            </value>
+            <value>
+                <fullName>Savannah</fullName>
+                <default>false</default>
+                <label>Savannah</label>
+            </value>
+            <value>
+                <fullName>South Boston</fullName>
+                <default>false</default>
+                <label>South Boston</label>
+            </value>
+            <value>
+                <fullName>St-Bruno</fullName>
+                <default>false</default>
+                <label>St-Bruno</label>
+            </value>
+            <value>
+                <fullName>Ste-Marie (MX)</fullName>
+                <default>false</default>
+                <label>Ste-Marie (MX)</label>
+            </value>
+            <value>
+                <fullName>St-Hyacinthe</fullName>
+                <default>false</default>
+                <label>St-Hyacinthe</label>
+            </value>
+            <value>
+                <fullName>Three Rivers</fullName>
+                <default>false</default>
+                <label>Three Rivers</label>
+            </value>
+            <value>
+                <fullName>Tring (MX)</fullName>
+                <default>false</default>
+                <label>Tring (MX)</label>
+            </value>
+            <value>
+                <fullName>Valdosta (AQ)</fullName>
+                <default>false</default>
+                <label>Valdosta (AQ)</label>
+            </value>
+            <value>
+                <fullName>Valdosta (MX)</fullName>
+                <default>false</default>
+                <label>Valdosta (MX)</label>
+            </value>
+            <value>
+                <fullName>Yelm</fullName>
+                <default>false</default>
+                <label>Yelm</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

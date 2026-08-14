@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PresenceUserConfig xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assignments>
+        <profiles>
+            <profile>Admin</profile>
+            <profile>Standard</profile>
+            <profile>3rd party service providers</profile>
+            <profile>ABG Technician</profile>
+            <profile>ABG Warranty</profile>
+            <profile>Analytics Cloud Integration User</profile>
+            <profile>Analytics Cloud Security User</profile>
+            <profile>Anypoint Integration</profile>
+            <profile>CPQ Integration User</profile>
+            <profile>Customer Care</profile>
+            <profile>Einstein Agent User</profile>
+            <profile>End User</profile>
+            <profile>Field Service Optimization</profile>
+            <profile>Field Service Support Team</profile>
+            <profile>Identity User</profile>
+            <profile>Internal Service Resources</profile>
+            <profile>Minimum Access - API Only Integrations</profile>
+            <profile>Minimum Access - Salesforce</profile>
+            <profile>ContractManager</profile>
+            <profile>Sales Insights Integration User</profile>
+            <profile>Salesforce API Only System Integrations</profile>
+            <profile>SalesforceIQ Integration User</profile>
+        </profiles>
+        <users>
+            <user>rshiver@americanbathgroup.com</user>
+        </users>
+    </assignments>
+    <capacity>15</capacity>
+    <enableAutoAccept>true</enableAutoAccept>
+    <enableDecline>false</enableDecline>
+    <enableDeclineReason>false</enableDeclineReason>
+    <enableDisconnectSound>true</enableDisconnectSound>
+    <enableRequestSound>true</enableRequestSound>
+    <hasAfterConvoWorkTimer>false</hasAfterConvoWorkTimer>
+    <label>Email Case Presence config</label>
+</PresenceUserConfig>

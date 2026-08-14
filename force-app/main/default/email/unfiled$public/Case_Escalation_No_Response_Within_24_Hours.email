@@ -1,0 +1,21 @@
+Dear Supervisor,
+
+This is an automated escalation notification for the case listed below.
+
+As per the defined entitlement process, the assigned agent has not responded to the customer and/or the case has not been closed within the required 24-hour service window.
+
+Case Details:
+
+Case Number: {!Case.CaseNumber}
+Customer Name: {!Case.Account}
+Subject: {!Case.Subject}
+Assigned Agent: {!Case.OwnerFullName}
+
+Please review this case and take the necessary action to ensure timely resolution.
+
+Thank you.
+
+Best regards,
+ABG Support Team
+
+This is an automated email. Please do not reply directly to this message.

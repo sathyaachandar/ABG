@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Hospitality_Rep_Agency__c</fullName>
+    <inlineHelpText>Lists the available Hospitality Rep Agencies that we work with. For our bounty program, we also left those rep agencies in here in an effort to track success of the bounty program.</inlineHelpText>
+    <label>Hospitality Rep Agency</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>BOBIER SALES</fullName>
+                <default>false</default>
+                <label>BOBIER SALES</label>
+            </value>
+            <value>
+                <fullName>CAROLINA SALES ASSOCIATES</fullName>
+                <default>false</default>
+                <label>CAROLINA SALES ASSOCIATES</label>
+            </value>
+            <value>
+                <fullName>CARR COMPANY</fullName>
+                <default>false</default>
+                <label>CARR COMPANY</label>
+            </value>
+            <value>
+                <fullName>ED*OS MANUFACTURING REPS</fullName>
+                <default>false</default>
+                <label>ED*OS MANUFACTURING REPS</label>
+            </value>
+            <value>
+                <fullName>GRABINSKI GROUP</fullName>
+                <default>false</default>
+                <label>GRABINSKI GROUP</label>
+            </value>
+            <value>
+                <fullName>HAHN HOPS</fullName>
+                <default>false</default>
+                <label>HAHN HOPS</label>
+            </value>
+            <value>
+                <fullName>HR INTERIORS</fullName>
+                <default>false</default>
+                <label>HR INTERIORS</label>
+            </value>
+            <value>
+                <fullName>K ROSS</fullName>
+                <default>false</default>
+                <label>K ROSS</label>
+            </value>
+            <value>
+                <fullName>MARGRABE</fullName>
+                <default>false</default>
+                <label>MARGRABE</label>
+            </value>
+            <value>
+                <fullName>MUSILLO SALES</fullName>
+                <default>false</default>
+                <label>MUSILLO SALES</label>
+            </value>
+            <value>
+                <fullName>NSC MARKETING GROUP</fullName>
+                <default>false</default>
+                <label>NSC MARKETING GROUP</label>
+            </value>
+            <value>
+                <fullName>PARAMOUNT SALES</fullName>
+                <default>false</default>
+                <label>PARAMOUNT SALES</label>
+            </value>
+            <value>
+                <fullName>RMI SALES</fullName>
+                <default>false</default>
+                <label>RMI SALES</label>
+            </value>
+            <value>
+                <fullName>SIGNATURE SALES</fullName>
+                <default>false</default>
+                <label>SIGNATURE SALES</label>
+            </value>
+            <value>
+                <fullName>SYNERGY SALES</fullName>
+                <default>false</default>
+                <label>SYNERGY SALES</label>
+            </value>
+            <value>
+                <fullName>TABONO GROUP</fullName>
+                <default>false</default>
+                <label>TABONO GROUP</label>
+            </value>
+            <value>
+                <fullName>WRIGHT SALES</fullName>
+                <default>false</default>
+                <label>WRIGHT SALES</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

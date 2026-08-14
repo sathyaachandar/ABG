@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Hospitality_Lead_Source__c</fullName>
+    <label>Hospitality Lead Source</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>AAHOA – Local Show</fullName>
+                <default>false</default>
+                <label>AAHOA – Local Show</label>
+            </value>
+            <value>
+                <fullName>AAHOA – National</fullName>
+                <default>false</default>
+                <label>AAHOA – National</label>
+            </value>
+            <value>
+                <fullName>BDNY 2018</fullName>
+                <default>false</default>
+                <label>BDNY 2018</label>
+            </value>
+            <value>
+                <fullName>BDNY 2019</fullName>
+                <default>false</default>
+                <label>BDNY 2019</label>
+            </value>
+            <value>
+                <fullName>Construct Connect</fullName>
+                <default>false</default>
+                <label>Construct Connect</label>
+            </value>
+            <value>
+                <fullName>Ferguson Hospitality</fullName>
+                <default>false</default>
+                <label>Ferguson Hospitality</label>
+            </value>
+            <value>
+                <fullName>FW Webb Hospitality</fullName>
+                <default>false</default>
+                <label>FW Webb Hospitality</label>
+            </value>
+            <value>
+                <fullName>G6 Show</fullName>
+                <default>false</default>
+                <label>G6 Show</label>
+            </value>
+            <value>
+                <fullName>Hajoca</fullName>
+                <default>false</default>
+                <label>Hajoca</label>
+            </value>
+            <value>
+                <fullName>HD Expo 2019</fullName>
+                <default>false</default>
+                <label>HD Expo 2019</label>
+            </value>
+            <value>
+                <fullName>HD Supply</fullName>
+                <default>false</default>
+                <label>HD Supply</label>
+            </value>
+            <value>
+                <fullName>Home Depot Pro</fullName>
+                <default>false</default>
+                <label>Home Depot Pro</label>
+            </value>
+            <value>
+                <fullName>IMI</fullName>
+                <default>false</default>
+                <label>IMI</label>
+            </value>
+            <value>
+                <fullName>Morsco</fullName>
+                <default>false</default>
+                <label>Morsco</label>
+            </value>
+            <value>
+                <fullName>Referral</fullName>
+                <default>false</default>
+                <label>Referral</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

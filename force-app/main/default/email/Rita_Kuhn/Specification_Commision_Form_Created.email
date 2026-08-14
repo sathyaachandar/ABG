@@ -1,0 +1,9 @@
+Hello,
+
+A new specification commission form for {!Spec_Comm_Credit_Form__c.Project_Name__c} has been created by {!Spec_Comm_Credit_Form__c.CreatedBy} on {!Spec_Comm_Credit_Form__c.CreatedDate}.
+
+Project Name: {!Spec_Comm_Credit_Form__c.Project_Name__c}
+Project City: {!Spec_Comm_Credit_Form__c.Project_City__c}
+Project State: {!Spec_Comm_Credit_Form__c.Project_State__c}
+
+Please click on the following link to obtain additional information {!Spec_Comm_Credit_Form__c.Link}

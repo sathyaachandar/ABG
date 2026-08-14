@@ -1,0 +1,4 @@
+<aura:component implements="lightning:availableForFlowScreens" >
+    <aura:attribute name="recordId" type="String"/>
+    <lightning:button label="Close" title="Close" onclick="{!c.goBack}"></lightning:button>
+</aura:component>

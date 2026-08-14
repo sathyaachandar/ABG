@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Director Owner --></label>
+    <name>Director_Owner__c</name>
+    <picklistValues>
+        <masterLabel>Adam Becks</masterLabel>
+        <translation><!-- Adam Becks --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Al Mazzocchi</masterLabel>
+        <translation><!-- Al Mazzocchi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Braden Barcellos</masterLabel>
+        <translation><!-- Braden Barcellos --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Brian Reel</masterLabel>
+        <translation><!-- Brian Reel --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dean Hale</masterLabel>
+        <translation><!-- Dean Hale --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>George Stewart</masterLabel>
+        <translation><!-- George Stewart --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Heath Archer</masterLabel>
+        <translation><!-- Heath Archer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>James Way</masterLabel>
+        <translation><!-- James Way --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jason Nelson</masterLabel>
+        <translation><!-- Jason Nelson --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jeff Strabala</masterLabel>
+        <translation><!-- Jeff Strabala --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jimmy Profita</masterLabel>
+        <translation><!-- Jimmy Profita --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>John Elkas</masterLabel>
+        <translation><!-- John Elkas --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kate Emery</masterLabel>
+        <translation><!-- Kate Emery --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lenny Davis</masterLabel>
+        <translation><!-- Lenny Davis --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Martin Joines</masterLabel>
+        <translation><!-- Martin Joines --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Merv Barcellos</masterLabel>
+        <translation><!-- Merv Barcellos --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Michael Payne</masterLabel>
+        <translation><!-- Michael Payne --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mike Brisky</masterLabel>
+        <translation><!-- Mike Brisky --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mike Pugh</masterLabel>
+        <translation><!-- Mike Pugh --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Millie Scott</masterLabel>
+        <translation><!-- Millie Scott --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rob Jones</masterLabel>
+        <translation><!-- Rob Jones --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sasha Brosius</masterLabel>
+        <translation><!-- Sasha Brosius --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Scott Peterson</masterLabel>
+        <translation><!-- Scott Peterson --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sean Abney</masterLabel>
+        <translation><!-- Sean Abney --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Steve Anderson</masterLabel>
+        <translation><!-- Steve Anderson --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Steve Milosev</masterLabel>
+        <translation><!-- Steve Milosev --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Steve Simon</masterLabel>
+        <translation><!-- Steve Simon --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tara Voss</masterLabel>
+        <translation><!-- Tara Voss --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tim McKey</masterLabel>
+        <translation><!-- Tim McKey --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tom Schlegel</masterLabel>
+        <translation><!-- Tom Schlegel --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tom Smith</masterLabel>
+        <translation><!-- Tom Smith --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Wendy Toth</masterLabel>
+        <translation><!-- Wendy Toth --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

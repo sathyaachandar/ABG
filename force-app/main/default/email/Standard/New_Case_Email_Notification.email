@@ -1,0 +1,3 @@
+A new email has been received regarding {!Case.Account} for {!Case.CaseNumber}. 
+
+Click on the following link to view Case Details {!Case.Link}

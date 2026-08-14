@@ -1,0 +1,5 @@
+The customer account on  {!Group_Price_Sheets__c.Name} has been changed from {!Group_Price_Sheets__c.Former_Customer_Account__c} to {!Group_Price_Sheets__c.Account__c}. This change was made by {!Group_Price_Sheets__c.LastModifiedBy} on {!Group_Price_Sheets__c.LastModifiedDate}.
+
+Brand: {!Group_Price_Sheets__c.Brand__c}
+
+The record can be accessed here: {!Group_Price_Sheets__c.Link}.

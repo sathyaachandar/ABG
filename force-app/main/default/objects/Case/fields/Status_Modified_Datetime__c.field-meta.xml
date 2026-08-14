@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Status_Modified_Datetime__c</fullName>
+    <description>The date and time when the Status for the Case was modified. Used to determine if the Case has been worked on or not.</description>
+    <encryptionScheme>None</encryptionScheme>
+    <inlineHelpText>The date and time when the Status for the Case was modified. Used to determine if the Case has been worked on or not.</inlineHelpText>
+    <label>Status Modified Datetime</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>DateTime</type>
+</CustomField>

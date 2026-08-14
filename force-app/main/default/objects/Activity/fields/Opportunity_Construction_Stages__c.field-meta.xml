@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Opportunity_Construction_Stages__c</fullName>
+    <label>Opportunity Construction Stages</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Design Stage</fullName>
+                <default>false</default>
+                <label>Design Stage</label>
+            </value>
+            <value>
+                <fullName>Pre-Construction/Bidding</fullName>
+                <default>false</default>
+                <label>Pre-Construction/Bidding</label>
+            </value>
+            <value>
+                <fullName>Procurement/Negotiation or VE</fullName>
+                <default>false</default>
+                <label>Procurement/Negotiation or VE</label>
+            </value>
+            <value>
+                <fullName>Construction Stage/Building</fullName>
+                <default>false</default>
+                <label>Construction Stage/Building</label>
+            </value>
+            <value>
+                <fullName>Owner Occupancy</fullName>
+                <default>false</default>
+                <label>Owner Occupancy</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

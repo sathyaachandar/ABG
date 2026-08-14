@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Quotes__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>will update to True if the quoting dept is included on the email communication of a non-quote case type. applies to Aquatic quotes</description>
+    <label>Quotes</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

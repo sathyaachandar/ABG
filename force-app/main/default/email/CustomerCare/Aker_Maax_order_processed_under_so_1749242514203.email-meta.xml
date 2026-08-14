@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <description>order processed under so#</description>
+    <encodingKey>ISO-8859-1</encodingKey>
+    <name>Aker/Maax order processed under so#</name>
+    <relatedEntityType>Case</relatedEntityType>
+    <style>none</style>
+    <type>custom</type>
+    <uiType>SFX</uiType>
+</EmailTemplate>

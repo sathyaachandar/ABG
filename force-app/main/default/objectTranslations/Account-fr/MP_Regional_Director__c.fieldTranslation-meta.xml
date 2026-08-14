@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- MP Regional Director --></label>
+    <name>MP_Regional_Director__c</name>
+    <picklistValues>
+        <masterLabel>Adam Becks</masterLabel>
+        <translation><!-- Adam Becks --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>House Account</masterLabel>
+        <translation><!-- House Account --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>John Elkas</masterLabel>
+        <translation><!-- John Elkas --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Merv Barcellos</masterLabel>
+        <translation><!-- Merv Barcellos --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sean Abney</masterLabel>
+        <translation><!-- Sean Abney --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Steve Milosev</masterLabel>
+        <translation><!-- Steve Milosev --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Steve Simon</masterLabel>
+        <translation><!-- Steve Simon --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tom Smith</masterLabel>
+        <translation><!-- Tom Smith --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

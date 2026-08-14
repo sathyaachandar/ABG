@@ -1,0 +1,5 @@
+Hello,
+
+ A New Sales Team Warranty Case relating to {!Case.Account} has been created by {!Case.CreatedBy}.
+
+You may view the full details by clicking on the following link {!Case.Link}.

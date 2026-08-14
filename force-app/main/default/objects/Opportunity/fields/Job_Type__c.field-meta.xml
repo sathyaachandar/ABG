@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Job_Type__c</fullName>
+    <description>These are the potential job categories</description>
+    <inlineHelpText>Select which job type or category applies to this opportunity</inlineHelpText>
+    <label>Project/Job Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>true</sorted>
+            <value>
+                <fullName>EDUCATION</fullName>
+                <default>false</default>
+                <label>EDUCATION</label>
+            </value>
+            <value>
+                <fullName>EMPLOYEE HOUSING</fullName>
+                <default>false</default>
+                <label>EMPLOYEE HOUSING</label>
+            </value>
+            <value>
+                <fullName>GAS STATION/TRUCK STOP</fullName>
+                <default>false</default>
+                <label>GAS STATION/TRUCK STOP</label>
+            </value>
+            <value>
+                <fullName>HEALTHCARE</fullName>
+                <default>false</default>
+                <label>HEALTHCARE</label>
+            </value>
+            <value>
+                <fullName>HIGH TRAFFIC</fullName>
+                <default>false</default>
+                <label>HIGH TRAFFIC</label>
+            </value>
+            <value>
+                <fullName>HOSPITALITY</fullName>
+                <default>false</default>
+                <label>HOSPITALITY</label>
+            </value>
+            <value>
+                <fullName>MANUFACTURED STRUCTURES</fullName>
+                <default>false</default>
+                <label>MANUFACTURED STRUCTURES</label>
+            </value>
+            <value>
+                <fullName>MEGA HEALTHCARE</fullName>
+                <default>false</default>
+                <label>MEGA HEALTHCARE</label>
+            </value>
+            <value>
+                <fullName>MILITARY HOUSING</fullName>
+                <default>false</default>
+                <label>MILITARY HOUSING</label>
+            </value>
+            <value>
+                <fullName>MULTI FAMILY</fullName>
+                <default>false</default>
+                <label>MULTI-FAMILY</label>
+            </value>
+            <value>
+                <fullName>MULTIFAMILY - 4 FLOORS</fullName>
+                <default>false</default>
+                <label>MULTIFAMILY - 4 FLOORS</label>
+            </value>
+            <value>
+                <fullName>MULTIFAMILY - LESS THAN 10 UNITS</fullName>
+                <default>false</default>
+                <label>MULTIFAMILY - LESS THAN 10 UNITS</label>
+            </value>
+            <value>
+                <fullName>MUNICIPAL</fullName>
+                <default>false</default>
+                <label>MUNICIPAL</label>
+            </value>
+            <value>
+                <fullName>QUICK SERVE</fullName>
+                <default>false</default>
+                <label>QUICK SERVE</label>
+            </value>
+            <value>
+                <fullName>RESTAURANT</fullName>
+                <default>false</default>
+                <label>RESTAURANT</label>
+            </value>
+            <value>
+                <fullName>SENIOR CARE</fullName>
+                <default>false</default>
+                <label>SENIOR CARE</label>
+            </value>
+            <value>
+                <fullName>SINGLE-FAMILY</fullName>
+                <default>false</default>
+                <label>SINGLE-FAMILY</label>
+            </value>
+            <value>
+                <fullName>STUDENT HOUSING</fullName>
+                <default>false</default>
+                <label>STUDENT HOUSING</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

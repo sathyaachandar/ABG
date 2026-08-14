@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Shodo_Series__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Colored Cultured Marble</description>
+    <inlineHelpText>Colored Cultured Marble</inlineHelpText>
+    <label>Shodo Series</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

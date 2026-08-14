@@ -1,0 +1,444 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<StandardValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sorted>false</sorted>
+    <standardValue>
+        <fullName>AAHOA</fullName>
+        <default>false</default>
+        <label>AAHOA</label>
+    </standardValue>
+    <standardValue>
+        <fullName>ABGH Website – Contact Us Form</fullName>
+        <default>false</default>
+        <label>ABGH Website – Contact Us Form</label>
+    </standardValue>
+    <standardValue>
+        <fullName>ABGH Website – Get a Quote Form</fullName>
+        <default>false</default>
+        <label>ABGH Website – Get a Quote Form</label>
+    </standardValue>
+    <standardValue>
+        <fullName>ABG Trailer</fullName>
+        <default>false</default>
+        <label>ABG Trailer</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Advertisement</fullName>
+        <default>false</default>
+        <label>Advertisement</label>
+    </standardValue>
+    <standardValue>
+        <fullName>American Bath Group - Global</fullName>
+        <default>false</default>
+        <label>American Bath Group - Global</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Architect</fullName>
+        <default>false</default>
+        <label>Architect</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Arc Interiors</fullName>
+        <default>false</default>
+        <label>Arc Interiors</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Balfour Beatty</fullName>
+        <default>false</default>
+        <label>Balfour Beatty</label>
+    </standardValue>
+    <standardValue>
+        <fullName>BDNY</fullName>
+        <default>false</default>
+        <label>BDNY</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Best Western Annual Convention</fullName>
+        <default>false</default>
+        <label>Best Western Annual Convention</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Best Western Pipeline Report</fullName>
+        <default>false</default>
+        <label>Best Western Pipeline Report</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Best Western Renovation Spec</fullName>
+        <default>false</default>
+        <label>Best Western Renovation Spec</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Bid/Spec/Lead Program</fullName>
+        <default>false</default>
+        <label>Bid/Spec/Lead Program</label>
+    </standardValue>
+    <standardValue>
+        <fullName>BIMobject</fullName>
+        <default>false</default>
+        <label>BIMobject</label>
+    </standardValue>
+    <standardValue>
+        <fullName>BuildCentral</fullName>
+        <default>false</default>
+        <label>BuildCentral</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Building Connected</fullName>
+        <default>false</default>
+        <label>Building Connected</label>
+    </standardValue>
+    <standardValue>
+        <fullName>CADdetails</fullName>
+        <default>false</default>
+        <label>CADdetails</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Choice Hotel Annual Convention</fullName>
+        <default>false</default>
+        <label>Choice Hotel Annual Convention</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Choice Hotels</fullName>
+        <default>false</default>
+        <label>Choice Hotels</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Choice Pipeline Report</fullName>
+        <default>false</default>
+        <label>Choice Pipeline Report</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Construct Connect</fullName>
+        <default>false</default>
+        <label>Construct Connect</label>
+    </standardValue>
+    <standardValue>
+        <fullName>CPM</fullName>
+        <default>false</default>
+        <label>CPM</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Customer/Influencer</fullName>
+        <default>false</default>
+        <label>Customer/Influencer</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Dashboard Pipeline Report</fullName>
+        <default>false</default>
+        <label>Dashboard Pipeline Report</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Dodge</fullName>
+        <default>false</default>
+        <label>Dodge</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Email</fullName>
+        <default>false</default>
+        <label>Email</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Employee Referral</fullName>
+        <default>false</default>
+        <label>Employee Referral</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Event/Trade Show</fullName>
+        <default>false</default>
+        <label>Event/Trade Show</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Existing Account</fullName>
+        <default>false</default>
+        <label>Existing Account</label>
+    </standardValue>
+    <standardValue>
+        <fullName>HD Expo</fullName>
+        <default>false</default>
+        <label>HD Expo</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Hilton Pipeline Report</fullName>
+        <default>false</default>
+        <label>Hilton Pipeline Report</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Hospitality Spec Team</fullName>
+        <default>false</default>
+        <label>Hospitality Spec Team</label>
+    </standardValue>
+    <standardValue>
+        <fullName>HOTEC Design</fullName>
+        <default>false</default>
+        <label>HOTEC Design</label>
+    </standardValue>
+    <standardValue>
+        <fullName>HotelPoint</fullName>
+        <default>false</default>
+        <label>HotelPoint</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Hotel Project Leads</fullName>
+        <default>false</default>
+        <label>Hotel Project Leads</label>
+    </standardValue>
+    <standardValue>
+        <fullName>HotelSpaces</fullName>
+        <default>false</default>
+        <label>HotelSpaces</label>
+    </standardValue>
+    <standardValue>
+        <fullName>IMI Quote</fullName>
+        <default>false</default>
+        <label>IMI Quote</label>
+    </standardValue>
+    <standardValue>
+        <fullName>IMI Self Generated</fullName>
+        <default>false</default>
+        <label>IMI Self Generated</label>
+    </standardValue>
+    <standardValue>
+        <fullName>IMI Website - Contact Us Form</fullName>
+        <default>false</default>
+        <label>IMI Website - Contact Us Form</label>
+    </standardValue>
+    <standardValue>
+        <fullName>IMI Website – Get a Quote Form</fullName>
+        <default>false</default>
+        <label>IMI Website – Get a Quote Form</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Installer</fullName>
+        <default>false</default>
+        <label>Installer</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Internal</fullName>
+        <default>false</default>
+        <label>Internal</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Internal ABG Team</fullName>
+        <default>false</default>
+        <label>Internal ABG Team</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Inter-webs</fullName>
+        <default>false</default>
+        <label>Inter-webs</label>
+    </standardValue>
+    <standardValue>
+        <fullName>ITB</fullName>
+        <default>false</default>
+        <label>ITB</label>
+    </standardValue>
+    <standardValue>
+        <fullName>LM Advertisement</fullName>
+        <default>false</default>
+        <label>LM Advertisement</label>
+    </standardValue>
+    <standardValue>
+        <fullName>LM Get a quote</fullName>
+        <default>false</default>
+        <label>LM Get a quote</label>
+    </standardValue>
+    <standardValue>
+        <fullName>LM self gen</fullName>
+        <default>false</default>
+        <label>LM self gen</label>
+    </standardValue>
+    <standardValue>
+        <fullName>LM Warm Lead</fullName>
+        <default>false</default>
+        <label>LM Warm Lead</label>
+    </standardValue>
+    <standardValue>
+        <fullName>LM Warm Lead Qualified</fullName>
+        <default>false</default>
+        <label>LM Warm Lead Qualified</label>
+    </standardValue>
+    <standardValue>
+        <fullName>LM Website Contact us</fullName>
+        <default>false</default>
+        <label>LM Website Contact us</label>
+    </standardValue>
+    <standardValue>
+        <fullName>LM Website lead</fullName>
+        <default>false</default>
+        <label>LM Website lead</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Louis Generated</fullName>
+        <default>false</default>
+        <label>Louis Generated</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Mailer</fullName>
+        <default>false</default>
+        <label>Mailer</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Major Hotel Brands</fullName>
+        <default>false</default>
+        <label>Major Hotel Brands</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Manufacturer Rep ABG</fullName>
+        <default>false</default>
+        <label>Manufacturer Rep ABG</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Manufacturer Rep IMI</fullName>
+        <default>false</default>
+        <label>Manufacturer Rep IMI</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Marriott Pipeline</fullName>
+        <default>false</default>
+        <label>Marriott Pipeline</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Marriott Pipeline Report</fullName>
+        <default>false</default>
+        <label>Marriott Pipeline Report</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Material Bank</fullName>
+        <default>false</default>
+        <label>Material Bank</label>
+    </standardValue>
+    <standardValue>
+        <fullName>MFPM</fullName>
+        <default>false</default>
+        <label>MFPM</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Multi Family Exchange</fullName>
+        <default>false</default>
+        <label>Multi Family Exchange</label>
+    </standardValue>
+    <standardValue>
+        <fullName>NEWH</fullName>
+        <default>false</default>
+        <label>NEWH</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Other</fullName>
+        <default>false</default>
+        <label>Other</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Phone</fullName>
+        <default>false</default>
+        <label>Phone</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Popl</fullName>
+        <default>false</default>
+        <label>Popl</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Procore</fullName>
+        <default>false</default>
+        <label>Procore</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Publication</fullName>
+        <default>false</default>
+        <label>Publication</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Qualified Warm Lead</fullName>
+        <default>false</default>
+        <label>Qualified Warm Lead</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Quote</fullName>
+        <default>false</default>
+        <label>Quote</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Referral</fullName>
+        <default>false</default>
+        <label>Referral</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Rep Agency</fullName>
+        <default>false</default>
+        <label>Rep Agency</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Self Generated</fullName>
+        <default>false</default>
+        <label>Self Generated</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Top Hospitality A&amp;D Firms</fullName>
+        <default>false</default>
+        <label>Top Hospitality A&amp;D Firms</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Top Hospitality GC&apos;s</fullName>
+        <default>false</default>
+        <label>Top Hospitality GC&apos;s</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Top Owners</fullName>
+        <default>false</default>
+        <label>Top Owners</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Top Purchasing Companies</fullName>
+        <default>false</default>
+        <label>Top Purchasing Companies</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Top REITs</fullName>
+        <default>false</default>
+        <label>Top REITs</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Trade Association</fullName>
+        <default>false</default>
+        <label>Trade Association</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Trade Partner</fullName>
+        <default>false</default>
+        <label>Trade Partner</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Tradetapp</fullName>
+        <default>false</default>
+        <label>Tradetapp</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Visit</fullName>
+        <default>false</default>
+        <label>Visit</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Warm Lead</fullName>
+        <default>false</default>
+        <label>Warm Lead</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Website</fullName>
+        <default>false</default>
+        <label>Website</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Word of Mouth</fullName>
+        <default>false</default>
+        <label>Word of Mouth</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Internal Team</fullName>
+        <default>false</default>
+        <label>Internal Team</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Hubspot Campaign</fullName>
+        <default>false</default>
+        <label>Hubspot Campaign</label>
+    </standardValue>
+</StandardValueSet>

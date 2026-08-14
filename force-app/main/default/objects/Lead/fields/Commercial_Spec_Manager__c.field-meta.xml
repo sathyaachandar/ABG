@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Commercial_Spec_Manager__c</fullName>
+    <label>Commercial Spec Manager</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Christina Kirby</fullName>
+                <default>false</default>
+                <label>Christina Kirby</label>
+            </value>
+            <value>
+                <fullName>Dan Ford</fullName>
+                <default>false</default>
+                <label>Dan Ford</label>
+            </value>
+            <value>
+                <fullName>Jourdan Merritt</fullName>
+                <default>false</default>
+                <label>Jourdan Merritt</label>
+            </value>
+            <value>
+                <fullName>Ray Ferri</fullName>
+                <default>false</default>
+                <label>Ray Ferri</label>
+            </value>
+            <value>
+                <fullName>Rita Kuhn</fullName>
+                <default>false</default>
+                <label>Rita Kuhn</label>
+            </value>
+            <value>
+                <fullName>Open</fullName>
+                <default>false</default>
+                <label>Open</label>
+            </value>
+            <value>
+                <fullName>Andrew Sharpe</fullName>
+                <default>false</default>
+                <label>Andrew Sharpe</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

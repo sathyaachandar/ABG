@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Cannot Complete Reason --></label>
+    <name>Cannot_Complete_Reason__c</name>
+    <picklistValues>
+        <masterLabel>Client Not There</masterLabel>
+        <translation><!-- Client Not There --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Customer Refused Repair</masterLabel>
+        <translation><!-- Customer Refused Repair --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Personal Issue</masterLabel>
+        <translation><!-- Personal Issue --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Product Not Found</masterLabel>
+        <translation><!-- Product Not Found --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

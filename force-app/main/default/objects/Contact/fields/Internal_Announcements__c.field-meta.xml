@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Internal_Announcements__c</fullName>
+    <defaultValue>false</defaultValue>
+    <inlineHelpText>Add a checkmark if this contact is to receive any type of marketing communications via email</inlineHelpText>
+    <label>Internal Announcements</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

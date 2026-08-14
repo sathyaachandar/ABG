@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Retail_Activity__c</fullName>
+    <label>Retail Activity</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>STORE WALK RECAP</fullName>
+                <default>false</default>
+                <label>STORE WALK RECAP</label>
+            </value>
+            <value>
+                <fullName>LUNCH &amp; LEARN</fullName>
+                <default>false</default>
+                <label>LUNCH &amp; LEARN</label>
+            </value>
+            <value>
+                <fullName>TEAMS TRAINING</fullName>
+                <default>false</default>
+                <label>TEAMS TRAINING</label>
+            </value>
+            <value>
+                <fullName>JOBSITE VISIT</fullName>
+                <default>false</default>
+                <label>JOBSITE VISIT</label>
+            </value>
+            <value>
+                <fullName>BUILDER SHOW</fullName>
+                <default>false</default>
+                <label>BUILDER SHOW</label>
+            </value>
+            <value>
+                <fullName>REG. TRAINING EVENT</fullName>
+                <default>false</default>
+                <label>REG. TRAINING EVENT</label>
+            </value>
+            <value>
+                <fullName>PSM / TSM MONTHLY NEWSLETTER</fullName>
+                <default>false</default>
+                <label>PSM / TSM MONTHLY NEWSLETTER</label>
+            </value>
+            <value>
+                <fullName>TOP 10 PSM / TSM CALL</fullName>
+                <default>false</default>
+                <label>TOP 10 PSM / TSM CALL</label>
+            </value>
+            <value>
+                <fullName>CUSTOMER ACCT ENGAGE</fullName>
+                <default>false</default>
+                <label>CUSTOMER ACCT ENGAGE</label>
+            </value>
+            <value>
+                <fullName>PLANT TOUR</fullName>
+                <default>false</default>
+                <label>PLANT TOUR</label>
+            </value>
+            <value>
+                <fullName>MVP WALK</fullName>
+                <default>false</default>
+                <label>MVP WALK</label>
+            </value>
+            <value>
+                <fullName>RVP WALK</fullName>
+                <default>false</default>
+                <label>RVP WALK</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

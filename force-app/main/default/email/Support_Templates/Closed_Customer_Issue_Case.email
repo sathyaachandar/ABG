@@ -1,0 +1,14 @@
+The case for {!Case.Account} - located in {!Account.ShippingCity}, {!Account.ShippingState} that was created by {!Case.CreatedBy}, on {!Case.CreatedDate} has just been closed on {!Case.ClosedDate}.
+
+Please see additional information relating to this case below:
+
+Brand: {!Case.Division_Brand__c}
+Case Subject: {!Case.Case_Subject__c}
+Plant: {!Case.Plant__c}
+PO Number: {!Case.PO_Number__c}
+Order Number: {!Case.Order_Number__c}
+Focus Account (0 = NO; 1 = YES): {!Account.At_Risk__c}
+Description: {!Case.Description}
+
+
+The case may also be viewed in Salesforce via the following link {!Case.Link}

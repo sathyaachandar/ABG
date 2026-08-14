@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Porcelain_Director__c</fullName>
+    <label>Porcelain Director</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>true</sorted>
+            <value>
+                <fullName>Al Mazzocchi</fullName>
+                <default>false</default>
+                <label>Al Mazzocchi</label>
+            </value>
+            <value>
+                <fullName>Chris Davis</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Chris Davis</label>
+            </value>
+            <value>
+                <fullName>Jason Nelson</fullName>
+                <default>false</default>
+                <label>Jason Nelson</label>
+            </value>
+            <value>
+                <fullName>Raeann Krutsinger</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Raeann Krutsinger</label>
+            </value>
+            <value>
+                <fullName>Steve Anderson</fullName>
+                <default>false</default>
+                <label>Steve Anderson</label>
+            </value>
+            <value>
+                <fullName>Tom Schlegel</fullName>
+                <default>false</default>
+                <label>Tom Schlegel</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

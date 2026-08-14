@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>If_Nextile__c</fullName>
+    <label>If Nextile</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Already Had tub</fullName>
+                <default>false</default>
+                <label>Already Had tub</label>
+            </value>
+            <value>
+                <fullName>Already Had base</fullName>
+                <default>false</default>
+                <label>Already Had base</label>
+            </value>
+            <value>
+                <fullName>Tub new w/ NexTile</fullName>
+                <default>false</default>
+                <label>Tub new w/ NexTile</label>
+            </value>
+            <value>
+                <fullName>Base new w/ NexTile</fullName>
+                <default>false</default>
+                <label>Base new w/ NexTile</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

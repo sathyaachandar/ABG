@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Please select Plant that applies to the Focus Account --></help>
+    <label><!-- Focus Plant --></label>
+    <name>Focus_Plant__c</name>
+    <picklistValues>
+        <masterLabel>ARMSTRONG (MX)</masterLabel>
+        <translation><!-- ARMSTRONG (MX) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BELLINGHAM (MX)</masterLabel>
+        <translation><!-- BELLINGHAM (MX) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BOOTZ</masterLabel>
+        <translation><!-- BOOTZ --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CENTRALIA (SW)</masterLabel>
+        <translation><!-- CENTRALIA (SW) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CLARION</masterLabel>
+        <translation><!-- CLARION --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CLIFTON (PR)</masterLabel>
+        <translation><!-- CLIFTON (PR) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CORONA (AQ)</masterLabel>
+        <translation><!-- CORONA (AQ) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>E-TOWN (AQ)</masterLabel>
+        <translation><!-- E-TOWN (AQ) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ENNIS (PR)</masterLabel>
+        <translation><!-- ENNIS (PR) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HAMILTON (PR)</masterLabel>
+        <translation><!-- HAMILTON (PR) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>LACHINE (MX)</masterLabel>
+        <translation><!-- LACHINE (MX) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>LANCASTER (AQ)</masterLabel>
+        <translation><!-- LANCASTER (AQ) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MARTINSBURG (MX)</masterLabel>
+        <translation><!-- MARTINSBURG (MX) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MOAPA (AQ)</masterLabel>
+        <translation><!-- MOAPA (AQ) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PLYMOUTH (MX)</masterLabel>
+        <translation><!-- PLYMOUTH (MX) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SAINT-MARIE (MX)</masterLabel>
+        <translation><!-- SAINT-MARIE (MX) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SALO</masterLabel>
+        <translation><!-- SALO --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SAVANNAH (PR)</masterLabel>
+        <translation><!-- SAVANNAH (PR) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SOBO (AQ)</masterLabel>
+        <translation><!-- SOBO (AQ) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>THREE RIVERS (AQ)</masterLabel>
+        <translation><!-- THREE RIVERS (AQ) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TRING (MX)</masterLabel>
+        <translation><!-- TRING (MX) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>VALDOSTA (AQ)</masterLabel>
+        <translation><!-- VALDOSTA (AQ) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>VALDOSTA (MX)</masterLabel>
+        <translation><!-- VALDOSTA (MX) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>YELM (AQ)</masterLabel>
+        <translation><!-- YELM (AQ) --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

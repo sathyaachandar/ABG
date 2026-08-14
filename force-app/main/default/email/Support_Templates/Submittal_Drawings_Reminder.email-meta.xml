@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <encodingKey>ISO-8859-1</encodingKey>
+    <letterhead>Praxis_Companies</letterhead>
+    <name>Submittal Drawings Reminder</name>
+    <style>freeForm</style>
+    <subject>Submittal Followup: {!Contact.00NHp00000gTn54}</subject>
+    <textOnly>This is a courtesy reminder that the submittal drawings for your purchase order have not yet been received by us.  We cannot begin producing your units until the signed drawings have been returned to us.
+
+
+If you have any questions or need the drawings resent to you, please give your customer account manager a call at 800-443-7269.
+
+
+Thank you,
+
+
+
+{!Contact.OwnerFullName}</textOnly>
+    <type>html</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

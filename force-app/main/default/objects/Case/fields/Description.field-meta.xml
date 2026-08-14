@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Description</fullName>
+    <encryptionScheme>None</encryptionScheme>
+    <inlineHelpText>Enter a brief description of the customer complaint and/or service failure.  
+Example: &quot;Customer called to complain about the lack of communication on a late delivery.&quot;</inlineHelpText>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+</CustomField>

@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Branding__c</fullName>
+    <description>List Brand(S) related to this account.</description>
+    <label>Primary Stocking Brand</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>AKER</fullName>
+                <default>false</default>
+                <label>AKER</label>
+            </value>
+            <value>
+                <fullName>AMERICAN STANDARD</fullName>
+                <default>false</default>
+                <label>AMERICAN STANDARD</label>
+            </value>
+            <value>
+                <fullName>AMERICAN STANDARD CAN</fullName>
+                <default>false</default>
+                <label>AMERICAN STANDARD CAN</label>
+            </value>
+            <value>
+                <fullName>AQUARIUS</fullName>
+                <default>false</default>
+                <label>AQUARIUS</label>
+            </value>
+            <value>
+                <fullName>AQUATIC</fullName>
+                <default>false</default>
+                <label>AQUATIC</label>
+            </value>
+            <value>
+                <fullName>BOOTZ</fullName>
+                <default>false</default>
+                <label>BOOTZ</label>
+            </value>
+            <value>
+                <fullName>BRIGGS</fullName>
+                <default>false</default>
+                <label>BRIGGS</label>
+            </value>
+            <value>
+                <fullName>CALIFORNIA FAUCETS</fullName>
+                <default>false</default>
+                <label>CALIFORNIA FAUCETS</label>
+            </value>
+            <value>
+                <fullName>CLARION</fullName>
+                <default>false</default>
+                <label>CLARION</label>
+            </value>
+            <value>
+                <fullName>COASTAL</fullName>
+                <default>false</default>
+                <label>COASTAL</label>
+            </value>
+            <value>
+                <fullName>COMFORT DESIGNS</fullName>
+                <default>false</default>
+                <label>COMFORT DESIGNS</label>
+            </value>
+            <value>
+                <fullName>DREAMLINE CAN</fullName>
+                <default>false</default>
+                <label>DREAMLINE CAN</label>
+            </value>
+            <value>
+                <fullName>FLORESTONE</fullName>
+                <default>false</default>
+                <label>FLORESTONE</label>
+            </value>
+            <value>
+                <fullName>HAMILTON</fullName>
+                <default>false</default>
+                <label>HAMILTON</label>
+            </value>
+            <value>
+                <fullName>IMI</fullName>
+                <default>false</default>
+                <label>IMI</label>
+            </value>
+            <value>
+                <fullName>MAAX</fullName>
+                <default>false</default>
+                <label>MAAX</label>
+            </value>
+            <value>
+                <fullName>MAIDSTONE</fullName>
+                <default>false</default>
+                <label>MAIDSTONE</label>
+            </value>
+            <value>
+                <fullName>MR STEAM</fullName>
+                <default>false</default>
+                <label>MR STEAM</label>
+            </value>
+            <value>
+                <fullName>N/A</fullName>
+                <default>false</default>
+                <label>N/A</label>
+            </value>
+            <value>
+                <fullName>NEPTUNE</fullName>
+                <default>false</default>
+                <label>NEPTUNE</label>
+            </value>
+            <value>
+                <fullName>PRIVATE LABEL</fullName>
+                <default>false</default>
+                <label>PRIVATE LABEL</label>
+            </value>
+            <value>
+                <fullName>PRODUITS NEPTUNE</fullName>
+                <default>false</default>
+                <label>PRODUITS NEPTUNE</label>
+            </value>
+            <value>
+                <fullName>RBS</fullName>
+                <default>false</default>
+                <label>RBS</label>
+            </value>
+            <value>
+                <fullName>SALO</fullName>
+                <default>false</default>
+                <label>SALO</label>
+            </value>
+            <value>
+                <fullName>SWAN</fullName>
+                <default>false</default>
+                <label>SWAN</label>
+            </value>
+            <value>
+                <fullName>VINTAGE</fullName>
+                <default>false</default>
+                <label>VINTAGE</label>
+            </value>
+            <value>
+                <fullName>VINTAGE CAN</fullName>
+                <default>false</default>
+                <label>VINTAGE CAN</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>3</visibleLines>
+</CustomField>

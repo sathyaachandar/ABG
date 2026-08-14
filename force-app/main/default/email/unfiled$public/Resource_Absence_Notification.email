@@ -1,0 +1,4 @@
+There is a new Resource Absence approval request in the system for {!ServiceResource.Name} :
+Number : {!ResourceAbsence.AbsenceNumber}
+Type : {!ResourceAbsence.Type}
+From {!ResourceAbsence.Start} to {!ResourceAbsence.End}

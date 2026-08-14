@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Legacy_Owner__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>The original Owner from the the previous org.</description>
+    <inlineHelpText>The User who owned this Task on the previous Org.</inlineHelpText>
+    <label>Legacy Owner</label>
+    <referenceTo>User</referenceTo>
+    <relationshipName>LegacyActivities</relationshipName>
+    <required>false</required>
+    <type>Lookup</type>
+</CustomField>

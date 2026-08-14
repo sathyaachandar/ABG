@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Brand --></label>
+    <name>Brand__c</name>
+    <picklistValues>
+        <masterLabel>ABG</masterLabel>
+        <translation><!-- ABG --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AKER</masterLabel>
+        <translation><!-- AKER --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AMERICAN STANDARD</masterLabel>
+        <translation><!-- AMERICAN STANDARD --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AQUARIUS</masterLabel>
+        <translation><!-- AQUARIUS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AQUATIC</masterLabel>
+        <translation><!-- AQUATIC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AZ SHOWER</masterLabel>
+        <translation><!-- AZ SHOWER --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BOOTZ</masterLabel>
+        <translation><!-- BOOTZ --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CD</masterLabel>
+        <translation><!-- CD --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CLARION</masterLabel>
+        <translation><!-- CLARION --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>COASTAL</masterLabel>
+        <translation><!-- COASTAL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DREAMLINE</masterLabel>
+        <translation><!-- DREAMLINE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FLORESTONE</masterLabel>
+        <translation><!-- FLORESTONE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HAMILTON</masterLabel>
+        <translation><!-- HAMILTON --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>IMI</masterLabel>
+        <translation><!-- IMI --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MAAX</masterLabel>
+        <translation><!-- MAAX --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MR STEAM</masterLabel>
+        <translation><!-- MR STEAM --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SALO</masterLabel>
+        <translation><!-- SALO --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SWAN</masterLabel>
+        <translation><!-- SWAN --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

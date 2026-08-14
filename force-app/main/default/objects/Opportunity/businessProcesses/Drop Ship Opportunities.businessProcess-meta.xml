@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BusinessProcess xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Drop Ship Opportunities</fullName>
+    <isActive>false</isActive>
+    <values>
+        <fullName>Awarded - Waiting on Docs%2C %24</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Bid Into IMI Estimator</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Closed LOST to other GC</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Closed Lost</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>DELAYED</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Duplicate</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Hospitality Pipeline Opp</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>NOT IMI SCOPE - PURSUE OPP</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>NOT OUR SCOPE 2</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Negotiation%2FReview</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Open</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>QuickStart</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Quote READY</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Specification Won</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Submitted to SC</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>WON - Waiting for Docs</fullName>
+        <default>false</default>
+    </values>
+</BusinessProcess>

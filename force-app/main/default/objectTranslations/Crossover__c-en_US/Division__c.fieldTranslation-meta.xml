@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Division --></label>
+    <name>Division__c</name>
+    <picklistValues>
+        <masterLabel>Aquarius</masterLabel>
+        <translation><!-- Aquarius --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Aquatic</masterLabel>
+        <translation><!-- Aquatic --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BathCraft</masterLabel>
+        <translation><!-- BathCraft --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Praxis</masterLabel>
+        <translation><!-- Praxis --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

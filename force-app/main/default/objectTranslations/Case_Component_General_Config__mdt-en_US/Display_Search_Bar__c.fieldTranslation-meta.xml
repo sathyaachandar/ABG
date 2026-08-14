@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- When checked, the component will also have a search bar that can be used to search for specific Cases. --></help>
+    <label><!-- Display Search Bar --></label>
+    <name>Display_Search_Bar__c</name>
+</CustomFieldTranslation>

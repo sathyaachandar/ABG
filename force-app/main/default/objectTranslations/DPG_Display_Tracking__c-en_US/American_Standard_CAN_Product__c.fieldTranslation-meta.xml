@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- American Standard CAN - Product --></label>
+    <name>American_Standard_CAN_Product__c</name>
+    <picklistValues>
+        <masterLabel>Bathtub</masterLabel>
+        <translation><!-- Bathtub --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shower Base</masterLabel>
+        <translation><!-- Shower Base --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shower Door</masterLabel>
+        <translation><!-- Shower Door --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Walls</masterLabel>
+        <translation><!-- Walls --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

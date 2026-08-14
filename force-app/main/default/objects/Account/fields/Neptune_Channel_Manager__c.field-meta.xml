@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Neptune_Channel_Manager__c</fullName>
+    <label>Neptune - Channel Manager</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Judy Leboeuf</fullName>
+                <default>false</default>
+                <label>Judy Leboeuf</label>
+            </value>
+            <value>
+                <fullName>Sarah Bernard</fullName>
+                <default>false</default>
+                <label>Sarah Bernard</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

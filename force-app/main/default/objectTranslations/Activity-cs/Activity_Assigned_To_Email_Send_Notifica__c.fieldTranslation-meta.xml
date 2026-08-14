@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- When this email is populated with a workflow rule, a second workflow rule will send an email notification to the User that was assigned the Task. --></help>
+    <label><!-- Activity Assigned To Email - Send Notifi --></label>
+    <name>Activity_Assigned_To_Email_Send_Notifica__c</name>
+</CustomFieldTranslation>

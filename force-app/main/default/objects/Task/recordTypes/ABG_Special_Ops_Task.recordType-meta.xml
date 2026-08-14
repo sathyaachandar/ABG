@@ -1,0 +1,3229 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ABG_Special_Ops_Task</fullName>
+    <active>false</active>
+    <description>To be used by the ABG Special Ops Team</description>
+    <label>ABG Special Ops Task</label>
+    <picklistValues>
+        <picklist>Activity_Subject__c</picklist>
+        <values>
+            <fullName>Agency Leadership</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Relationship Development</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Activity__c</picklist>
+        <values>
+            <fullName>Completing the Circle</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Confirmed Closed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Follow Up</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Make Contact NEW</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Prepare</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Research</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Selling Activities</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Activity_in_Last_12_Months__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Big_Rock__c</picklist>
+        <values>
+            <fullName>ACCOUNT EFFORT</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>AGENCY LEADERSHIP</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RELATIONSHIP DEVELOPMENT</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Big_Rocks__c</picklist>
+        <values>
+            <fullName>CLOSE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CONSULT</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>GROW</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PROSPECT</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Brand__c</picklist>
+        <values>
+            <fullName>Aquatic</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bootz</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Clarion</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Coastal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Maax</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Praxis</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Swan</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Brand_s__c</picklist>
+        <values>
+            <fullName>Aquatic</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bootz</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Clarion</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Maax</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Praxis</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Swan</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>CPM_Type__c</picklist>
+        <values>
+            <fullName>Appreciation Cards %2F Gifts</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Attend L%26Ls</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Best Practices Calls</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Competition</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Construct Connect</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customer Care Processes</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ERP Systems</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Escalated Warranty Assistance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Installation Info</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Installation Instructions%2FWarranty Procedures</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>JSC Processes</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Jobsite Contact</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Meetings%2FCalls</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mock Up Unit Coordination</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Non-CPM Activity</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Onsite%2FVirtual Installation Training</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PM Workstation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Plant Personnel</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Plant Tours</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Proactive Communication</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Product Knowledge</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Project Schedule%2FTimeframe</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Quote Tracker Calls</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rep Trainings</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rep%2FCustomer%2FJobsite Visits</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Review Orders</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sample Coordination</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Spec Manager</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Training Others on SF</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Vacation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Warranty Processes</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wolf Pack Interactions</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>CXR_Activity__c</picklist>
+        <values>
+            <fullName>After sale Communication</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Best Practices%2FPro-Active Activities</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Collaboration with In-House Repair Team</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Collaboration with Production</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Collaboration with Quality Team</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Collaboration with Warranty</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customer Consulting-The Process</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>External Customer Resolution</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Focus Account Visits</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Internal Communication-Wolf packing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Internal Team Resolution</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Investigation Materials</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pre-Plan Activities</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Quarterly CXR Plant Scorecard</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Service Agent Touch Point</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wholesaler %28WTY%29</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>CXR_Big_Rocks__c</picklist>
+        <values>
+            <fullName>Consulting</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Discovery</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Prevention</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Resolution</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Call_Reason__c</picklist>
+        <values>
+            <fullName>Billing questions</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Consumers</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Expedite request</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Modify an Order</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pricing_Product_Info_Price_List</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Request for contact info</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Returns%2FCredits</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Status of Order</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tech support</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Transferred Calls</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Calligraphy_Estimate__c</picklist>
+        <values>
+            <fullName>10%2C000%2B</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>100%2B</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>100%2C000%2B</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>1000%2B</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>300%2B</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>300%2C000%2B</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>50%2C000%2B</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>500%2B</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>5000%2B</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>N%2FA</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Calligraphy_Forecast__c</picklist>
+        <values>
+            <fullName>100%2B</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>1000%2B</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>10000%2B</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>100000%2B</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>300%2B</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>500%2B</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>5000%2B</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>50000%2B</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Channel_Focus__c</picklist>
+        <values>
+            <fullName>Healthcare</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>High Traffic</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hospitality</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Military Housing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Modular</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Multi-Family Housing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Senior Living</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Student Housing</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Cubed_Activity__c</picklist>
+        <values>
+            <fullName>Strategic - Planning  Target Tracking</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Strategic Planning - BI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Top MF Builder</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Top SF Builder</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Cubed_or_Big_Rocks__c</picklist>
+        <values>
+            <fullName>5 Cubed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Big Rocks</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Customer_Type__c</picklist>
+        <values>
+            <fullName>A%26D</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Builder%2FDeveloper</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Building Product Distributor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fabricator</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Showroom</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Design_Team_Type__c</picklist>
+        <values>
+            <fullName>Cold Call</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Entertainment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Quarterly Follow Up</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Referrals%2FWarm Calls</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Specification Consultation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Specification Won</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>FSL__Event_Type__c</picklist>
+        <values>
+            <fullName>Resource Absence</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Service Appointment</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Finish__c</picklist>
+        <values>
+            <fullName>AcrylX</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Molded</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Porcelain</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Focus_Product__c</picklist>
+        <values>
+            <fullName>Glass Shield</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Swan</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Four_Rocks__c</picklist>
+        <values>
+            <fullName>Close</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Consult</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Grow</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Prospect</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Frequency__c</picklist>
+        <values>
+            <fullName>1</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>10</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>11</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>12</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>13</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>14</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>15</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>16</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>17</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>18</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>19</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>2</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>20</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>3</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>4</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>5</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>6</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>7</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>8</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>9</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Grow__c</picklist>
+        <values>
+            <fullName>CX %E2%80%93 Growing Trust</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CX %E2%80%93 Relationship Building</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Corrective Communication and Actions</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Internal Teamwork</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Prevent Installation Errors</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Project Management</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Resolving Issues</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sales Support</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wolf Pack Consulting</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wolf Pack Relationship</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Hospitality_Activity_Type__c</picklist>
+        <values>
+            <fullName>Office Work</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Hospitality_Sub_Activity__c</picklist>
+        <values>
+            <fullName>Adding New Brands</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Adding New Product</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Additional Meeting</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Capture Close%2FWin in SF</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Chasing Pricing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Chasing Sample</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Competitor News</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Confirm Installs</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customer Entertainment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customer Plant Thank Yous</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Developer Confirmed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ECO Calls%2C Job Tracking Calls</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Existing GC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Existing Owner</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Finalizing Product Selections</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>GC Confirmed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>General Customer Touchpoint</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>General Industry News</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Installation Trainings</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Metro Study in your territory</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Negotiating Details</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Networking Events</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Product Blasts %28your customers%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Overcoming Objections</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Owner Confirmed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Plant Tour</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Post Meeting - What%27s next</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Post Meeting IOU info</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Presentation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pulling in help - VP%2FDoor prod spec%2Fetc</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Receiving Commitment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sales Call %28Individual Product%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sales Call %28Trailer Review%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Search Internet or Publications</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Solution Development</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sticky Contact</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Territory Job Tracking</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Trade Referrals</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Updates%2C Scheduling%2C etc</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wolf Pack Targeting</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Issue__c</picklist>
+        <values>
+            <fullName>Bottom</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Delamination</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Delayed Repair</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Feet%2FLevel</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Flange</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Late Truck</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Multiplier Confusion</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Net Sheet Item Missing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No Notice</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No Show</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Poor Repair</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Print Through</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Skirt</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>LM_Activity__c</picklist>
+        <values>
+            <fullName>Account Development</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bounty Opportunity</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bounty Won</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cold Call</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Completing the Circle</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Confirmed Appt%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Confirmed Close</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customer Quote Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Deposit Received</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Follow-up</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Grow Relationships</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Grow Wallet Share</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Industry Event</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Industry News</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Job Tracking</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Job%2FSpec Tracking</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Make New Contacts</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Meeting %2F Preso %2F CEU %2F Trailer Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Miscellaneous</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>National Sales Support</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Account</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Product Launch Training</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Office Work</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Post Closing Follow-Through</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Prepare</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Quarterly Follow Up</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Referrals%2FWarm Calls</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Research</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Selling Activities</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Spec Consult</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Team Communications</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>LM_Presentation_Given__c</picklist>
+        <values>
+            <fullName>Code</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Healthcare</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hospitality Trends</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Product Launch</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Senior Care</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Student Housing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Swan Surfaces</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Trailer Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Why ABG</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>LM_Specification_Forecast__c</picklist>
+        <values>
+            <fullName>10</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>100</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>100%2B</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>20</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>40</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>60</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>80</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Less than 5</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>LM_Sub_Activity__c</picklist>
+        <values>
+            <fullName>A%26D</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Adding New Brands</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Adding New Product</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Additional Meeting</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Brand</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Build our brand</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Capture Close%2FWin in SF</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Chasing Pricing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Chasing Sample</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Codes</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Competitor News</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Completing the Circle</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Confirm Installs</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customer Entertainment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customer Plant Thank Yous</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Design Intent</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Developer Confirmed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ECO Calls%2C Job Tracking Calls</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Existing GC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Existing Owner</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Finalizing Product Selections</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>GC Confirmed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>General</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>General Customer Touchpoint</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>General Industry News</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Grow Wallet Share</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hosp CEU</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Installation Trainings</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Issue Resolution</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Job Update</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LnL</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Make New contact</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Metro Study in your territory</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Negotiating Details</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Networking Event</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Networking Events</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Opportunity</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Product Blasts %28your customers%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Overcoming Objections</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Owner Confirmed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ownership</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Plant Tour</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Post Meeting - What%27s next</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Post Meeting IOU info</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Presentation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pricing Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pulling in help - VP%2FDoor prod spec%2Fetc</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Receiving Commitment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Research</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sales Call %28Individual Product%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sales Call %28Trailer Review%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sample %2F Model Room Tracking</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Search Internet or Publications</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Solution Development</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sticky Contact</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Target contact</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Target spec</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Territory Job Tracking</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Trade Referrals</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tradeshow Follow-ups</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Updates%2C Scheduling%2C etc</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Vacation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Why ABG H</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wolf Pack Targeting</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>LM_Type__c</picklist>
+        <values>
+            <fullName>Cold Call</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customer Quote Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Entertainment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Gift %2F Gift Basket</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Job Completion Follow Up</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Material Bank Lead</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Product Launch Training</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Product Specification</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Office Work</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Order in House%2FDeposit Received</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Quarterly Follow Up</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Referrals%2FWarm Calls</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Research</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Specification Consultation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Specification Won</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Touch Point</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Letter_Type__c</picklist>
+        <values>
+            <fullName>Apology</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Special Occasion</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TY Note</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MS_Activity__c</picklist>
+        <values>
+            <fullName>Customer Commitment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customer Onboarding Training</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Follow Up</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Grow Awareness</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Grow Relationships</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Grow Wallet Share</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Industry%2FCompetitor New</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Make Contact</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Office Work</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Prepare</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Research %26 Investigate</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Selling Activities</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Service%2FQuality%2FWarranty</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Training</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Vacation</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MS_Big_Rocks__c</picklist>
+        <values>
+            <fullName>CLOSE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CONSULT</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>GROW</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MISCELLANEOUS</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PROSPECT</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MS_Sub_Activity__c</picklist>
+        <values>
+            <fullName>ABG Plant%2FProcess Visit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Association Members</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Channel</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Competitor News%2FPricing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Contract Initiation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customer Blitz %28email%2Fphone%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customer Entertainment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Email</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Email Blasts</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>First PO Received</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>General Customer Touchpoint</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>General Industry or Association</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Industry</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Leadership</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Net Sheet Additions</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Networking Event %28Trade show%2C Industry association%2C etc%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Product%2FBrand</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Project</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Onboarding</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Onboarding Mtg Held</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Phone Contact</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Planning</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Plant Tour %28customer or ABG%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Post Mtg Info Supplied</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pricing Accepted</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Process Related</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Product Related</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Quotation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sales%2FMarketing Material</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sample Feedback</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sample Submittal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Site Sales Call</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Social Media</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Spec Recommendation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sticky Contact</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Supplier Agreement%2FContract</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Trade Shows</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Updates%2FReporting</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Vacation Days</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Virtual Meeting</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Number_of_customers_that_participated__c</picklist>
+        <values>
+            <fullName>1</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>10</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>11</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>12</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>13</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>14</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>15</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>16</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>17</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>18</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>19</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>2</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>20</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>21</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>22</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>23</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>24</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>25</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>26</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>27</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>28</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>3</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>30</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>31</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>32</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>33</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>34</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>35</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>36</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>37</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>38</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>39</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>4</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>40</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>41</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>42</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>43</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>44</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>45</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>46</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>47</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>48</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>49</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>5</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>50</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>6</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>7</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>8</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>9</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Opportunity_Construction_Stages__c</picklist>
+        <values>
+            <fullName>Construction Stage%2FBuilding</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Design Stage</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Owner Occupancy</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pre-Construction%2FBidding</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Procurement%2FNegotiation or VE</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Other_customer_concerns_to_note__c</picklist>
+        <values>
+            <fullName>A%2E%09Damaged units appeared after unbanding%2Funnesting</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>B%2E%09Awaiting follow-up from Warranty on in-progress repairs</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>C%2E%09Awaiting from Customer Care on previous questions</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Outcome__c</picklist>
+        <values>
+            <fullName>Needs Follow-Up</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No Response</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Successful</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Overall_Delivery_Satisfaction__c</picklist>
+        <values>
+            <fullName>1</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>10 - Very Satisfied</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>2</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>3</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>4</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>5</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>6</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>7</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>8</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>9</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Plant__c</picklist>
+        <values>
+            <fullName>Armstrong</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bellingham</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bootz</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Clarion</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Clifton</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Coastal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Corona</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Elizabethtown</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ennis</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hamilton</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lachine</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lancaster</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Madera</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Martinsburg</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Moapa</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Plymouth</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>R3%2FGrabill</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Savannah</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>South Boston</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ste-Marie QC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Three Rivers</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tring-Jonction QC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Valdosta AQ</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Valdosta MX</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yelm</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Presentation_Given__c</picklist>
+        <values>
+            <fullName>Code</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Healthcare</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hospitality Trends</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Senior Care</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Student Housing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Swan Surfaces</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Priority</picklist>
+        <values>
+            <fullName>High</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Low</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Normal</fullName>
+            <default>true</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Related_Activity__c</picklist>
+        <values>
+            <fullName>%22Why%22 Presentation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ABG Configurator</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>After Hours%2FSocial</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Agency Event</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bi-weekly</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Brand Pipeline Discussion</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Buying Group Show</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CEU</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Camp Feel Good</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Co-Op Opportunity</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Communication</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Competitor Displacement</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Competitor News</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Current Week</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Display %2F Training %2F Stocking Opportunity</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Display Opportunity</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Eco</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Existing Account %2F Opened with New Brand</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Existing Products %2F Features %26 Benefits</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Features %26 Benefits</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Follow-up Emails %2F Phone Calls%2F Planning</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>General ABG Consultation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>General Industry News</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Gift Basket</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Goals%2FObjectives%2FSales Reviews</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Growing Relationship</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Industry Event</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Installation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Job Quote Opportunity</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Job Tracking</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Leadership Modules</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lunch %26 Learn</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Maax OPP FS Tubs</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Maax Xpress</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Maidstone OPP FS Tubs</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Miscellaneous</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Monthly Financials</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Buy-Sell Rep</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Display Placement</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Job Order</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Opening Order</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Product R%2EO%2E Display</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Product R%2EO%2E Forecasting</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Product R%2EO%2E Stocking Order</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Product R%2EO%2E Tracking</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Product Rollout</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Product Trend</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Products</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Promo Order</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Rebate Program</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Rep Onboarding</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Stocking Order</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not reflected on weekly report</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Opened New Account</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Organizing CEU</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Organizing Camp Feel Good</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Partner Portal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Phone%2FEmail%2FText</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Plant Tour</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Prior Week</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Promo Opportunity</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rebate Program</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rep Agency New Product R%2EO Training</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rep Strategic Planning</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rep%2FRSM to Customer New Product R%2EO%2E Training</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rewards Program</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Roundtable</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Scheduling Travel</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Spiff Opportunity</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sticky Contact</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Stock Replenishment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Stocking Opportunity</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Swan Premier Showroom Program</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Swan Xpress</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Thank You Note</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Trade Show</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Updates</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Warranty</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wolf Pack</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wolf Pack Opportunity</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Resolution_Phase__c</picklist>
+        <values>
+            <fullName>Complete</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Negotiation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Stall</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Retail_Activity__c</picklist>
+        <values>
+            <fullName>BUILDER SHOW</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CUSTOMER ACCT ENGAGE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>JOBSITE VISIT</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LUNCH %26 LEARN</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MVP WALK</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PLANT TOUR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PSM %2F TSM MONTHLY NEWSLETTER</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>REG%2E TRAINING EVENT</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RVP WALK</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>STORE WALK RECAP</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TEAMS TRAINING</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TOP 10 PSM %2F TSM CALL</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Segment_Activity__c</picklist>
+        <values>
+            <fullName>After Market</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Commercial</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hospitality</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Manuf%2E Housing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Modular</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Multi Family</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Single Family</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tiny Home</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Segment__c</picklist>
+        <values>
+            <fullName>Close%2FNew Orders</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Close-New Orders</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Documentation Only</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Events Attended</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Industry News</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Account</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Product Training</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Office work</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pioneer One Installation Program</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pre-Planning Activities</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rep Agency Management</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rep Onboarding</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rep Relationship Development</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rep Training</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Scheduled Calls</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sticky Contact</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Strategic Planning</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Strategy Planning</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Territory Wins</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Top Account Touchpoint</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Training</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Vacation</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Service_Team_Member__c</picklist>
+        <values>
+            <fullName>Leydon Young</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ralph Mancero</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Scott McCann</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Specification_Forecast__c</picklist>
+        <values>
+            <fullName>10</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>100</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>20</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>40</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>60</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>80</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Spreader_Board__c</picklist>
+        <values>
+            <fullName>N%2FA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Status</picklist>
+        <values>
+            <fullName>Cancelled</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Completed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Deferred</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hold for revisons</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>In Progress</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not Started</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Price%2Fquote issues</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Waiting on someone else</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>SubActivity__c</picklist>
+        <values>
+            <fullName>Customer Care Related</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Finance Related</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Logistics Related</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Quality Related</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Warranty Related Recurring</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Sub_Activity__c</picklist>
+        <values>
+            <fullName>Additional Meeting</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ask for Appt</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ask next Steps</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Builder Confirmed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Captured%2FClosed Win in SF</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Chasing Pricing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Chasing Sample</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Distributor Confirmed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Email</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Grow New Product</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Grow Relationship</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Grow Wallet Share</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Handwritten Note</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Investigating</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Negotiating Details</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Networking</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Builder</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Developer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New General Contractor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Plumber</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>None</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Overcoming Objections</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Phone Call</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Plumber Confirmed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Post Meeting IOU info</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Presentation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pulling in help - Director%2FRep%2FDistr</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sales Call %28No Trailer%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sales Call Solo %28Individual Product%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sales Call Solo %28Trailer Review%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Spec Book Recommendations</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sticky Contact</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Thank You Email</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Thank You Hand Written Note</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Trade Referrals</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Uncovering Obstacles</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Uploaded to Salesforce</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Subject</picklist>
+        <values>
+            <fullName>Call</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Follow Up</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Service%2FQuality Issue</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Type</picklist>
+        <values>
+            <fullName>Architect Presentation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Conference Call</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>DOCUMENTATION ONLY</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Developer Presentation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Email</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Engineer Presentation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>General Meeting</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Health Care</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Job Tracking</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lunch %26 Learn</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Multi-Family</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Phone Call</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Plant Tour</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Preparation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RSM Builder%2FPlumber Weeds</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RSM Wholesale Weeds</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sales Call</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Senior Care</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Senior Care Developer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Status Update</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Stickiness Activity</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Trailer Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Training</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Warranty Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Why ABG Presentation</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Type_of_Activity__c</picklist>
+        <values>
+            <fullName>Email</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Meeting</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Un_Nest__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Unloading__c</picklist>
+        <values>
+            <fullName>Dock</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Forklift</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Video__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>X4Rock__c</picklist>
+        <values>
+            <fullName>Office%2FGeneral</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>People</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Prevention</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Process</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

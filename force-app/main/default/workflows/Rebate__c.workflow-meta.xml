@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workflow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <alerts>
+        <fullName>Email_alert_when_a_Rebate_has_been_deleted</fullName>
+        <ccEmails>moscott@americanbathgroup.com</ccEmails>
+        <description>Email alert when a Rebate has been deleted</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Rebate_has_been_deleted</template>
+    </alerts>
+    <alerts>
+        <fullName>Rebate_Approved</fullName>
+        <description>Rebate Approved</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Rebate_Approved</template>
+    </alerts>
+    <alerts>
+        <fullName>Rebate_Deleted</fullName>
+        <ccEmails>moscott@americanbathgroup.com</ccEmails>
+        <description>Rebate Deleted</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Rebate_has_been_deleted</template>
+    </alerts>
+    <alerts>
+        <fullName>Rebate_Rejected</fullName>
+        <description>Rebate Rejected</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Rebate_Rejected</template>
+    </alerts>
+    <alerts>
+        <fullName>Rebate_Rejected_Before_Approval_Process</fullName>
+        <description>Rebate Rejected Before Approval Process</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Rebate_Rejected_Before_Approval_Process</template>
+    </alerts>
+    <fieldUpdates>
+        <fullName>Rebate_Approval_Process_Status_Step_0</fullName>
+        <field>Approval_Process_Status__c</field>
+        <literalValue>Step 0 (Submitted)</literalValue>
+        <name>Rebate Approval Process Status Step 0</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Rebate_Approval_Process_Status_Step_1</fullName>
+        <field>Approval_Process_Status__c</field>
+        <literalValue>Step 1 (VP of Sales Approved)</literalValue>
+        <name>Rebate Approval Process Status Step 1</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Rebate_Approval_Process_Status_Step_2</fullName>
+        <field>Approval_Process_Status__c</field>
+        <literalValue>Step 2 (Millie Approved)</literalValue>
+        <name>Rebate Approval Process Status Step 2</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Rebate_Approval_Process_Status_Step_3</fullName>
+        <field>Approval_Process_Status__c</field>
+        <literalValue>Step 3 (Ross/AP Approved)</literalValue>
+        <name>Rebate Approval Process Status Step 3</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Rebate_Rejection_Process_Status_Step_0</fullName>
+        <field>Approval_Process_Status__c</field>
+        <literalValue>Step 0 (Rejected)</literalValue>
+        <name>Rebate Rejection Process Status Step 0</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <rules>
+        <fullName>Update Rebate Owner per linked Acct</fullName>
+        <active>false</active>
+        <criteriaItems>
+            <field>Rebate__c.OwnerId</field>
+            <operation>equals</operation>
+            <value>Tim Muilenburg</value>
+        </criteriaItems>
+        <triggerType>onCreateOnly</triggerType>
+    </rules>
+    <rules>
+        <fullName>Update owner on Rebate</fullName>
+        <active>false</active>
+        <criteriaItems>
+            <field>Rebate__c.OwnerId</field>
+            <operation>equals</operation>
+            <value>Tim Muilenburg</value>
+        </criteriaItems>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+</Workflow>

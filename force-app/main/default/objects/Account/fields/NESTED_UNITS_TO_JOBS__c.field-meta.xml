@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>NESTED_UNITS_TO_JOBS__c</fullName>
+    <description>DOES THIS CUSTOMER GET NESTED UNITS ON JOBS?</description>
+    <inlineHelpText>DOES THIS CUSTOMER GET NESTED UNITS ON JOBS?  IF THEY DO SELECT &quot;YES&quot;, IF THEY DO NOT SELECT &quot;NO&quot;.</inlineHelpText>
+    <label>Nested Units to Jobs?</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>YES</fullName>
+                <default>false</default>
+                <label>YES</label>
+            </value>
+            <value>
+                <fullName>NO</fullName>
+                <default>false</default>
+                <label>NO</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

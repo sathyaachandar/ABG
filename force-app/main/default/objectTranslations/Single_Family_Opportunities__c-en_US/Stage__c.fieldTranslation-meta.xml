@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Stage --></label>
+    <name>Stage__c</name>
+    <picklistValues>
+        <masterLabel>ABG already owns Division</masterLabel>
+        <translation><!-- ABG already owns Division --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Abandoned</masterLabel>
+        <translation><!-- Abandoned --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Discovery</masterLabel>
+        <translation><!-- Discovery --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Local meeting complete</masterLabel>
+        <translation><!-- Local meeting complete --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Local meeting set</masterLabel>
+        <translation><!-- Local meeting set --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Negotiation</masterLabel>
+        <translation><!-- Negotiation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Optima Revisit w/ Showers</masterLabel>
+        <translation><!-- Optima Revisit w/ Showers --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pricing Exercise Initiated</masterLabel>
+        <translation><!-- Pricing Exercise Initiated --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pricing delivered</masterLabel>
+        <translation><!-- Pricing delivered --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Stalled</masterLabel>
+        <translation><!-- Stalled --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Strategic Target Handoff</masterLabel>
+        <translation><!-- Strategic Target Handoff --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Won - Ordered</masterLabel>
+        <translation><!-- Won - Ordered --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

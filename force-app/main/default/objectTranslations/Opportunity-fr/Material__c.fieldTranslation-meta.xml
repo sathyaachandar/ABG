@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Material --></label>
+    <name>Material__c</name>
+    <picklistValues>
+        <masterLabel>ACRYLX</masterLabel>
+        <translation><!-- ACRYLX --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ALL</masterLabel>
+        <translation><!-- ALL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BMC</masterLabel>
+        <translation><!-- BMC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CALLIGRAPHY WALLS</masterLabel>
+        <translation><!-- CALLIGRAPHY WALLS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CAST ACRYLIC</masterLabel>
+        <translation><!-- CAST ACRYLIC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CAST MARBLE</masterLabel>
+        <translation><!-- CAST MARBLE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CAST MARBLE BASES</masterLabel>
+        <translation><!-- CAST MARBLE BASES --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CAST MARBLE WALLS</masterLabel>
+        <translation><!-- CAST MARBLE WALLS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>GLASS</masterLabel>
+        <translation><!-- GLASS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>IMI ACCESSORIES</masterLabel>
+        <translation><!-- IMI ACCESSORIES --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>LRTM</masterLabel>
+        <translation><!-- LRTM --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PORCELAIN / SMC</masterLabel>
+        <translation><!-- PORCELAIN / SMC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SMC</masterLabel>
+        <translation><!-- SMC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SOLID SURFACE (APPLIED,SMC,BMC)</masterLabel>
+        <translation><!-- SOLID SURFACE (APPLIED,SMC,BMC) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SOLID SURFACE BASES</masterLabel>
+        <translation><!-- SOLID SURFACE BASES --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>STEAM</masterLabel>
+        <translation><!-- STEAM --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>WOOD</masterLabel>
+        <translation><!-- WOOD --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,564 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<StandardValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sorted>true</sorted>
+    <standardValue>
+        <fullName>ANALYST</fullName>
+        <default>false</default>
+        <label>ANALYST</label>
+    </standardValue>
+    <standardValue>
+        <fullName>ARCH &amp; ENG</fullName>
+        <default>false</default>
+        <label>ARCH &amp; ENG</label>
+    </standardValue>
+    <standardValue>
+        <fullName>ARCHITECT</fullName>
+        <default>false</default>
+        <label>ARCHITECT</label>
+    </standardValue>
+    <standardValue>
+        <fullName>ARCHITECT/DESIGNER</fullName>
+        <default>false</default>
+        <label>ARCHITECT/DESIGNER</label>
+    </standardValue>
+    <standardValue>
+        <fullName>ASSET MANAGEMENT</fullName>
+        <default>false</default>
+        <label>ASSET MANAGEMENT</label>
+    </standardValue>
+    <standardValue>
+        <fullName>ASSISTED LIVING</fullName>
+        <default>false</default>
+        <label>ASSISTED LIVING</label>
+    </standardValue>
+    <standardValue>
+        <fullName>ASURA</fullName>
+        <default>false</default>
+        <label>ASURA</label>
+    </standardValue>
+    <standardValue>
+        <fullName>BOAT BUILDER</fullName>
+        <default>false</default>
+        <label>BOAT BUILDER</label>
+    </standardValue>
+    <standardValue>
+        <fullName>BRAND</fullName>
+        <default>false</default>
+        <label>BRAND</label>
+    </standardValue>
+    <standardValue>
+        <fullName>BUILDER</fullName>
+        <default>false</default>
+        <label>BUILDER</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Builder Next 50</fullName>
+        <default>false</default>
+        <label>Builder Next 50</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Builder Top 10</fullName>
+        <default>false</default>
+        <label>Builder Top 10</label>
+    </standardValue>
+    <standardValue>
+        <fullName>BUILDING MANAGER</fullName>
+        <default>false</default>
+        <label>BUILDING MANAGER</label>
+    </standardValue>
+    <standardValue>
+        <fullName>BUILDING MATERIALS</fullName>
+        <default>false</default>
+        <label>BUILDING MATERIALS</label>
+    </standardValue>
+    <standardValue>
+        <fullName>BUILDING SPECIALTY</fullName>
+        <default>false</default>
+        <label>BUILDING SPECIALTY</label>
+    </standardValue>
+    <standardValue>
+        <fullName>CD REP</fullName>
+        <default>false</default>
+        <label>CD REP</label>
+    </standardValue>
+    <standardValue>
+        <fullName>CDX</fullName>
+        <default>false</default>
+        <label>CDX</label>
+    </standardValue>
+    <standardValue>
+        <fullName>CODE CONSULTANTS</fullName>
+        <default>false</default>
+        <label>CODE CONSULTANTS</label>
+    </standardValue>
+    <standardValue>
+        <fullName>CODE OFFICIALS</fullName>
+        <default>false</default>
+        <label>CODE OFFICIALS</label>
+    </standardValue>
+    <standardValue>
+        <fullName>COMPETITOR</fullName>
+        <default>false</default>
+        <label>COMPETITOR</label>
+    </standardValue>
+    <standardValue>
+        <fullName>CONSTRUCTION MANAGEMENT</fullName>
+        <default>false</default>
+        <label>CONSTRUCTION MANAGEMENT</label>
+    </standardValue>
+    <standardValue>
+        <fullName>CONSULTANT</fullName>
+        <default>false</default>
+        <label>CONSULTANT</label>
+    </standardValue>
+    <standardValue>
+        <fullName>CONTRACTOR</fullName>
+        <default>false</default>
+        <label>CONTRACTOR</label>
+    </standardValue>
+    <standardValue>
+        <fullName>CORPORATE/REGIONAL OFFICE</fullName>
+        <default>false</default>
+        <label>CORPORATE/REGIONAL OFFICE</label>
+    </standardValue>
+    <standardValue>
+        <fullName>CUSTOMER</fullName>
+        <default>false</default>
+        <label>CUSTOMER</label>
+    </standardValue>
+    <standardValue>
+        <fullName>DESIGN/BUILD</fullName>
+        <default>false</default>
+        <label>DESIGN/BUILD</label>
+    </standardValue>
+    <standardValue>
+        <fullName>DESIGNER</fullName>
+        <default>false</default>
+        <label>DESIGNER</label>
+    </standardValue>
+    <standardValue>
+        <fullName>DEVELOPER</fullName>
+        <default>false</default>
+        <label>DEVELOPER</label>
+    </standardValue>
+    <standardValue>
+        <fullName>DIGITAL</fullName>
+        <default>false</default>
+        <label>DIGITAL</label>
+    </standardValue>
+    <standardValue>
+        <fullName>DIRECT BUILDER</fullName>
+        <default>false</default>
+        <label>DIRECT BUILDER</label>
+    </standardValue>
+    <standardValue>
+        <fullName>DIRECT PLUMBER</fullName>
+        <default>false</default>
+        <label>DIRECT PLUMBER</label>
+    </standardValue>
+    <standardValue>
+        <fullName>DISTRIBUTION CENTER</fullName>
+        <default>false</default>
+        <label>DISTRIBUTION CENTER</label>
+    </standardValue>
+    <standardValue>
+        <fullName>DME</fullName>
+        <default>false</default>
+        <label>DME</label>
+    </standardValue>
+    <standardValue>
+        <fullName>E-COMMERCE</fullName>
+        <default>false</default>
+        <label>E-COMMERCE</label>
+    </standardValue>
+    <standardValue>
+        <fullName>ELC</fullName>
+        <default>false</default>
+        <label>ELC</label>
+    </standardValue>
+    <standardValue>
+        <fullName>ENGINEER</fullName>
+        <default>false</default>
+        <label>ENGINEER</label>
+    </standardValue>
+    <standardValue>
+        <fullName>ENGINEERING/MECHANICAL FIRMS</fullName>
+        <default>false</default>
+        <label>ENGINEERING/MECHANICAL FIRMS</label>
+    </standardValue>
+    <standardValue>
+        <fullName>EXPORTER</fullName>
+        <default>false</default>
+        <label>EXPORTER</label>
+    </standardValue>
+    <standardValue>
+        <fullName>FABRICATOR</fullName>
+        <default>false</default>
+        <label>FABRICATOR</label>
+    </standardValue>
+    <standardValue>
+        <fullName>FABRICATOR/INSTALLER</fullName>
+        <default>false</default>
+        <label>FABRICATOR/INSTALLER</label>
+    </standardValue>
+    <standardValue>
+        <fullName>FF&amp;E</fullName>
+        <default>false</default>
+        <label>FF&amp;E</label>
+    </standardValue>
+    <standardValue>
+        <fullName>FIXTURE MANUFACTURER</fullName>
+        <default>false</default>
+        <label>FIXTURE MANUFACTURER</label>
+    </standardValue>
+    <standardValue>
+        <fullName>GENERAL ARCHITECT</fullName>
+        <default>false</default>
+        <label>GENERAL ARCHITECT</label>
+    </standardValue>
+    <standardValue>
+        <fullName>GENERAL CONTRACTOR</fullName>
+        <default>false</default>
+        <label>GENERAL CONTRACTOR</label>
+    </standardValue>
+    <standardValue>
+        <fullName>GLASS</fullName>
+        <default>false</default>
+        <label>GLASS</label>
+    </standardValue>
+    <standardValue>
+        <fullName>GLASS CONTRACTORS/INSTALLERS</fullName>
+        <default>false</default>
+        <label>GLASS CONTRACTORS/INSTALLERS</label>
+    </standardValue>
+    <standardValue>
+        <fullName>GLASS WHOLESALE</fullName>
+        <default>false</default>
+        <label>GLASS WHOLESALE</label>
+    </standardValue>
+    <standardValue>
+        <fullName>HOME CENTER</fullName>
+        <default>false</default>
+        <label>HOME CENTER</label>
+    </standardValue>
+    <standardValue>
+        <fullName>HOME MOD</fullName>
+        <default>false</default>
+        <label>HOME MOD</label>
+    </standardValue>
+    <standardValue>
+        <fullName>HOSPITALITY</fullName>
+        <default>false</default>
+        <label>HOSPITALITY</label>
+    </standardValue>
+    <standardValue>
+        <fullName>HOTEL</fullName>
+        <default>false</default>
+        <label>HOTEL</label>
+    </standardValue>
+    <standardValue>
+        <fullName>INTEGRATOR</fullName>
+        <default>false</default>
+        <label>INTEGRATOR</label>
+    </standardValue>
+    <standardValue>
+        <fullName>INTERIOR DESIGNER</fullName>
+        <default>false</default>
+        <label>INTERIOR DESIGNER</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Interior Design Firm</fullName>
+        <default>false</default>
+        <label>Interior Design Firm</label>
+    </standardValue>
+    <standardValue>
+        <fullName>INVESTOR</fullName>
+        <default>false</default>
+        <label>INVESTOR</label>
+    </standardValue>
+    <standardValue>
+        <fullName>KITCHEN / BATH SPECIALTY</fullName>
+        <default>false</default>
+        <label>KITCHEN / BATH SPECIALTY</label>
+    </standardValue>
+    <standardValue>
+        <fullName>MANAGEMENT COMPANIES</fullName>
+        <default>false</default>
+        <label>MANAGEMENT COMPANIES</label>
+    </standardValue>
+    <standardValue>
+        <fullName>MANUFACTURED HOUSING DISTRIBUTOR</fullName>
+        <default>false</default>
+        <label>MANUFACTURED HOUSING DISTRIBUTOR</label>
+    </standardValue>
+    <standardValue>
+        <fullName>MANUFACTURED STRUCTURES</fullName>
+        <default>false</default>
+        <label>MANUFACTURED STRUCTURES</label>
+    </standardValue>
+    <standardValue>
+        <fullName>MANUFACTURED STRUCTURES REP</fullName>
+        <default>false</default>
+        <label>MANUFACTURED STRUCTURES REP</label>
+    </standardValue>
+    <standardValue>
+        <fullName>MANUFACTURER</fullName>
+        <default>false</default>
+        <label>MANUFACTURER</label>
+    </standardValue>
+    <standardValue>
+        <fullName>MECHANICAL CONTRACTOR</fullName>
+        <default>false</default>
+        <label>MECHANICAL CONTRACTOR</label>
+    </standardValue>
+    <standardValue>
+        <fullName>MF ARCHITECT</fullName>
+        <default>false</default>
+        <label>MF ARCHITECT</label>
+    </standardValue>
+    <standardValue>
+        <fullName>MH AFTERMARKET</fullName>
+        <default>false</default>
+        <label>MH AFTERMARKET</label>
+    </standardValue>
+    <standardValue>
+        <fullName>MISCELLANEOUS</fullName>
+        <default>false</default>
+        <label>MISCELLANEOUS</label>
+    </standardValue>
+    <standardValue>
+        <fullName>MOBILITY DEALER</fullName>
+        <default>false</default>
+        <label>MOBILITY DEALER</label>
+    </standardValue>
+    <standardValue>
+        <fullName>MODULAR</fullName>
+        <default>false</default>
+        <label>MODULAR</label>
+    </standardValue>
+    <standardValue>
+        <fullName>MRO</fullName>
+        <default>false</default>
+        <label>MRO</label>
+    </standardValue>
+    <standardValue>
+        <fullName>MULTI-FAMILY DEVELOPER</fullName>
+        <default>false</default>
+        <label>MULTI-FAMILY DEVELOPER</label>
+    </standardValue>
+    <standardValue>
+        <fullName>MULTI-FAMILY MECHANICAL/PLUMBER</fullName>
+        <default>false</default>
+        <label>MULTI-FAMILY MECHANICAL/PLUMBER</label>
+    </standardValue>
+    <standardValue>
+        <fullName>MULTI-FAMILY OWNER</fullName>
+        <default>false</default>
+        <label>MULTI-FAMILY OWNER</label>
+    </standardValue>
+    <standardValue>
+        <fullName>OEM</fullName>
+        <default>false</default>
+        <label>OEM</label>
+    </standardValue>
+    <standardValue>
+        <fullName>OEM MANUFACTURER</fullName>
+        <default>false</default>
+        <label>OEM MANUFACTURER</label>
+    </standardValue>
+    <standardValue>
+        <fullName>ONLINE RETAIL</fullName>
+        <default>false</default>
+        <label>ONLINE RETAIL</label>
+    </standardValue>
+    <standardValue>
+        <fullName>OTHER</fullName>
+        <default>false</default>
+        <label>OTHER</label>
+    </standardValue>
+    <standardValue>
+        <fullName>OWNER</fullName>
+        <default>false</default>
+        <label>OWNER</label>
+    </standardValue>
+    <standardValue>
+        <fullName>OWNERSHIP</fullName>
+        <default>false</default>
+        <label>OWNERSHIP</label>
+    </standardValue>
+    <standardValue>
+        <fullName>PARTNER</fullName>
+        <default>false</default>
+        <label>PARTNER</label>
+    </standardValue>
+    <standardValue>
+        <fullName>PLUMBER</fullName>
+        <default>false</default>
+        <label>PLUMBER</label>
+    </standardValue>
+    <standardValue>
+        <fullName>PLUMBING</fullName>
+        <default>false</default>
+        <label>PLUMBING</label>
+    </standardValue>
+    <standardValue>
+        <fullName>PLUMBING CONTRACTORS</fullName>
+        <default>false</default>
+        <label>PLUMBING CONTRACTORS</label>
+    </standardValue>
+    <standardValue>
+        <fullName>PLUMBING ENGINEER</fullName>
+        <default>false</default>
+        <label>PLUMBING ENGINEER</label>
+    </standardValue>
+    <standardValue>
+        <fullName>POD BUILDER</fullName>
+        <default>false</default>
+        <label>POD BUILDER</label>
+    </standardValue>
+    <standardValue>
+        <fullName>PRESS</fullName>
+        <default>false</default>
+        <label>PRESS</label>
+    </standardValue>
+    <standardValue>
+        <fullName>PRIVATE LABEL</fullName>
+        <default>false</default>
+        <label>PRIVATE LABEL</label>
+    </standardValue>
+    <standardValue>
+        <fullName>PROCUREMENT</fullName>
+        <default>false</default>
+        <label>PROCUREMENT</label>
+    </standardValue>
+    <standardValue>
+        <fullName>PROJECT MANAGEMENT FIRM</fullName>
+        <default>false</default>
+        <label>PROJECT MANAGEMENT FIRM</label>
+    </standardValue>
+    <standardValue>
+        <fullName>PROSPECT</fullName>
+        <default>false</default>
+        <label>PROSPECT</label>
+    </standardValue>
+    <standardValue>
+        <fullName>QUOTE SPECIFIER</fullName>
+        <default>false</default>
+        <label>QUOTE SPECIFIER</label>
+    </standardValue>
+    <standardValue>
+        <fullName>RECREATIONAL VEHICLE</fullName>
+        <default>false</default>
+        <label>RECREATIONAL VEHICLE</label>
+    </standardValue>
+    <standardValue>
+        <fullName>REIT</fullName>
+        <default>false</default>
+        <label>REIT</label>
+    </standardValue>
+    <standardValue>
+        <fullName>REMODELER</fullName>
+        <default>false</default>
+        <label>REMODELER</label>
+    </standardValue>
+    <standardValue>
+        <fullName>REP</fullName>
+        <default>false</default>
+        <label>REP</label>
+    </standardValue>
+    <standardValue>
+        <fullName>REPAIR AGENCY</fullName>
+        <default>false</default>
+        <label>REPAIR AGENCY</label>
+    </standardValue>
+    <standardValue>
+        <fullName>RESELLER</fullName>
+        <default>false</default>
+        <label>RESELLER</label>
+    </standardValue>
+    <standardValue>
+        <fullName>RESIDENTIAL</fullName>
+        <default>false</default>
+        <label>RESIDENTIAL</label>
+    </standardValue>
+    <standardValue>
+        <fullName>RETAIL</fullName>
+        <default>false</default>
+        <label>RETAIL</label>
+    </standardValue>
+    <standardValue>
+        <fullName>RETAIL REP</fullName>
+        <default>false</default>
+        <label>RETAIL REP</label>
+    </standardValue>
+    <standardValue>
+        <fullName>SENIOR LIVING</fullName>
+        <default>false</default>
+        <label>SENIOR LIVING</label>
+    </standardValue>
+    <standardValue>
+        <fullName>SF ARCHITECT</fullName>
+        <default>false</default>
+        <label>SF ARCHITECT</label>
+    </standardValue>
+    <standardValue>
+        <fullName>SHOWER DOOR SPECIALTY</fullName>
+        <default>false</default>
+        <label>SHOWER DOOR SPECIALTY</label>
+    </standardValue>
+    <standardValue>
+        <fullName>SHOWROOM (INDEPENDENT)</fullName>
+        <default>false</default>
+        <label>SHOWROOM (INDEPENDENT)</label>
+    </standardValue>
+    <standardValue>
+        <fullName>SHOWROOM (K&amp;B)</fullName>
+        <default>false</default>
+        <label>SHOWROOM (K&amp;B)</label>
+    </standardValue>
+    <standardValue>
+        <fullName>SHOWROOM (WHOLESALE)</fullName>
+        <default>false</default>
+        <label>SHOWROOM (WHOLESALE)</label>
+    </standardValue>
+    <standardValue>
+        <fullName>SPEC WRITER</fullName>
+        <default>false</default>
+        <label>SPEC WRITER</label>
+    </standardValue>
+    <standardValue>
+        <fullName>STALL MANUFACTURER</fullName>
+        <default>false</default>
+        <label>STALL MANUFACTURER</label>
+    </standardValue>
+    <standardValue>
+        <fullName>TILE / MARBLE</fullName>
+        <default>false</default>
+        <label>TILE / MARBLE</label>
+    </standardValue>
+    <standardValue>
+        <fullName>UNDEFINED</fullName>
+        <default>false</default>
+        <label>UNDEFINED</label>
+    </standardValue>
+    <standardValue>
+        <fullName>UNIVERSITY</fullName>
+        <default>false</default>
+        <label>UNIVERSITY</label>
+    </standardValue>
+    <standardValue>
+        <fullName>WALK IN TUB DEALER</fullName>
+        <default>false</default>
+        <label>WALK IN TUB DEALER</label>
+    </standardValue>
+    <standardValue>
+        <fullName>WHOLESALER</fullName>
+        <default>true</default>
+        <label>WHOLESALER</label>
+    </standardValue>
+    <standardValue>
+        <fullName>WINDOW / DOOR COMPANY</fullName>
+        <default>false</default>
+        <label>WINDOW / DOOR COMPANY</label>
+    </standardValue>
+</StandardValueSet>

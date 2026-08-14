@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Acct#: Aquatic: 01-00-1250-00: Product --></label>
+    <name>Acct_Aquatic_0100125000_Product__c</name>
+</CustomFieldTranslation>

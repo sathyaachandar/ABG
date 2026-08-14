@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Used to configure the different List Views for the Case Component. Each record represents a configuration and this can be used to specify the default List View for specific profiles and the default one for all other profiles.</description>
+    <label>Case Component List View Config</label>
+    <pluralLabel>Case Component List View Config</pluralLabel>
+    <visibility>Public</visibility>
+</CustomObject>

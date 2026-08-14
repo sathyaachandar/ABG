@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Require_Account_to_Close_Case</fullName>
+    <active>true</active>
+    <description>Prevents User from closing a Case without entering Account.</description>
+    <errorConditionFormula>AND(
+RecordType.Name = &apos;Praxis Purchase Order&apos;,
+ISPICKVAL( Status , &apos;Processed&apos;) ,
+ISBLANK( Account.Id ),
+ISBLANK ( Contact.Id ))</errorConditionFormula>
+    <errorMessage>Account is required before Closing this Case.</errorMessage>
+</ValidationRule>

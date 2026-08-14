@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Agreement Type --></label>
+    <name>Agreement_Type__c</name>
+    <picklistValues>
+        <masterLabel>ABG</masterLabel>
+        <translation><!-- ABG --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ABG Tech</masterLabel>
+        <translation><!-- ABG Tech --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ALC</masterLabel>
+        <translation><!-- ALC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Custom</masterLabel>
+        <translation><!-- Custom --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>No Agreement</masterLabel>
+        <translation><!-- No Agreement --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Plant</masterLabel>
+        <translation><!-- Plant --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

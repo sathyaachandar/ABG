@@ -1,0 +1,8 @@
+Dear Customer Care Manager,
+,
+An RGA case has been created for {!Case.Division_Brand__c},  {!Case.Account} with reason code “ORDER ENTRY ERROR”.  Please review the case notes and investigate the issue.  Please add any findings to a case comment which will help in the review process.  If this IS NOT an Order entry error please state why not in a case comment.  If this IS an order entry error please provide the planned steps to prevent recurrence.
+
+Case# {!Case.CaseNumber}
+{!Case.Link}
+
+NOTE: This case will be sent for review by an Executive Committee after 4 business hrs. of receiving this notification.   If extensive investigation is needed please be sure to create a comment requesting additional investigation time.

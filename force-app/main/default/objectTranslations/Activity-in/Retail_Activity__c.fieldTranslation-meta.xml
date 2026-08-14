@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Retail Activity --></label>
+    <name>Retail_Activity__c</name>
+    <picklistValues>
+        <masterLabel>BUILDER SHOW</masterLabel>
+        <translation><!-- BUILDER SHOW --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CUSTOMER ACCT ENGAGE</masterLabel>
+        <translation><!-- CUSTOMER ACCT ENGAGE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>JOBSITE VISIT</masterLabel>
+        <translation><!-- JOBSITE VISIT --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>LUNCH &amp; LEARN</masterLabel>
+        <translation><!-- LUNCH &amp; LEARN --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MVP WALK</masterLabel>
+        <translation><!-- MVP WALK --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PLANT TOUR</masterLabel>
+        <translation><!-- PLANT TOUR --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PSM / TSM MONTHLY NEWSLETTER</masterLabel>
+        <translation><!-- PSM / TSM MONTHLY NEWSLETTER --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>REG. TRAINING EVENT</masterLabel>
+        <translation><!-- REG. TRAINING EVENT --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RVP WALK</masterLabel>
+        <translation><!-- RVP WALK --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>STORE WALK RECAP</masterLabel>
+        <translation><!-- STORE WALK RECAP --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TEAMS TRAINING</masterLabel>
+        <translation><!-- TEAMS TRAINING --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TOP 10 PSM / TSM CALL</masterLabel>
+        <translation><!-- TOP 10 PSM / TSM CALL --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

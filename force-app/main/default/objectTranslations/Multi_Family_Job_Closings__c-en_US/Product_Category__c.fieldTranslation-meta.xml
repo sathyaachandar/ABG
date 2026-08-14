@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Product Category --></label>
+    <name>Product_Category__c</name>
+    <picklistValues>
+        <masterLabel>Commercial</masterLabel>
+        <translation><!-- Commercial --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Freestanding</masterLabel>
+        <translation><!-- Freestanding --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ICON</masterLabel>
+        <translation><!-- ICON --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NexTile</masterLabel>
+        <translation><!-- NexTile --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SMIN</masterLabel>
+        <translation><!-- SMIN --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shower Doors</masterLabel>
+        <translation><!-- Shower Doors --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Subway Tile</masterLabel>
+        <translation><!-- Subway Tile --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Swan</masterLabel>
+        <translation><!-- Swan --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Utile</masterLabel>
+        <translation><!-- Utile --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

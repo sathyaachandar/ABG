@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Brand --></label>
+    <name>Brand__c</name>
+    <picklistValues>
+        <masterLabel>American Standard</masterLabel>
+        <translation><!-- American Standard --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>American Standard CAN</masterLabel>
+        <translation><!-- American Standard CAN --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Briggs</masterLabel>
+        <translation><!-- Briggs --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>California Faucets</masterLabel>
+        <translation><!-- California Faucets --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dreamline CAN</masterLabel>
+        <translation><!-- Dreamline CAN --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MAAX</masterLabel>
+        <translation><!-- MAAX --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Maidstone/DXV</masterLabel>
+        <translation><!-- Maidstone/DXV --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mr. Steam</masterLabel>
+        <translation><!-- Mr. Steam --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Produits Neptune</masterLabel>
+        <translation><!-- Produits Neptune --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Swan</masterLabel>
+        <translation><!-- Swan --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Vintage CAN</masterLabel>
+        <translation><!-- Vintage CAN --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Swan Target Status --></label>
+    <name>Swan_Target_Status__c</name>
+    <picklistValues>
+        <masterLabel>In Progress</masterLabel>
+        <translation><!-- In Progress --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lost</masterLabel>
+        <translation><!-- Lost --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Offer Made</masterLabel>
+        <translation><!-- Offer Made --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Stalled</masterLabel>
+        <translation><!-- Stalled --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Won Job Work</masterLabel>
+        <translation><!-- Won Job Work --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Won Stocking Location</masterLabel>
+        <translation><!-- Won Stocking Location --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

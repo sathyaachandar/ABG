@@ -1,0 +1,3 @@
+A new account {!Account.Name} was created by {!Account.CreatedBy} on {!Account.CreatedDate} with no account number. {!Account.Link}
+
+Please obtain account number from customer service.

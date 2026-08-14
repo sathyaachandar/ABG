@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BusinessProcess xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Commercial Leads</fullName>
+    <isActive>true</isActive>
+    <values>
+        <fullName>Dead%2FLost</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Disqualified</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>In Progress</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Lead Quoted</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Lost</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Open</fullName>
+        <default>true</default>
+    </values>
+    <values>
+        <fullName>Pending</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Qualified</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Won</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Won%2FClosed</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Won%2FOpen</fullName>
+        <default>false</default>
+    </values>
+</BusinessProcess>

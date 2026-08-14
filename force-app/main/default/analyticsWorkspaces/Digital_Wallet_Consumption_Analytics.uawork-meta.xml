@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AnalyticsWorkspace xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>A workspace for Digital Wallet Consumption Analytics</description>
+    <masterLabel>Digital Wallet Consumption Analytics</masterLabel>
+    <workspaceAssetRelationships>
+        <asset>ConsumptionInsightsSDM_sfdw</asset>
+        <assetType>SemanticModel</assetType>
+        <assetUsageType>Referenced</assetUsageType>
+        <workspace>Digital_Wallet_Consumption_Analytics</workspace>
+    </workspaceAssetRelationships>
+</AnalyticsWorkspace>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Product Specified SW --></label>
+    <name>Product_Specified_SW__c</name>
+    <picklistValues>
+        <masterLabel>Acrylic</masterLabel>
+        <translation><!-- Acrylic --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Americast</masterLabel>
+        <translation><!-- Americast --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Aquatic</masterLabel>
+        <translation><!-- Aquatic --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Best Bath</masterLabel>
+        <translation><!-- Best Bath --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bootz - Aloha</masterLabel>
+        <translation><!-- Bootz - Aloha --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bootz - Maui</masterLabel>
+        <translation><!-- Bootz - Maui --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Clarion</masterLabel>
+        <translation><!-- Clarion --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cultured marble</masterLabel>
+        <translation><!-- Cultured marble --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Daltile</masterLabel>
+        <translation><!-- Daltile --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Solid surface</masterLabel>
+        <translation><!-- Solid surface --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sterling</masterLabel>
+        <translation><!-- Sterling --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tile</masterLabel>
+        <translation><!-- Tile --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Vikrell</masterLabel>
+        <translation><!-- Vikrell --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

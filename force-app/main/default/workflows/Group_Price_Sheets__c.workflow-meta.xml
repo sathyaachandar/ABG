@@ -1,0 +1,552 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workflow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <alerts>
+        <fullName>A_New_Bootz_Group_Price_sheet_created</fullName>
+        <ccEmails>kvogel@bootz.com</ccEmails>
+        <description>A New Bootz Group Price sheet created</description>
+        <protected>false</protected>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Group_Price_Sheet_created</template>
+    </alerts>
+    <alerts>
+        <fullName>Aquatic_Group_Price_Sheet_added_to_Account</fullName>
+        <description>Aquatic Group Price Sheet added to Account</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>athompson@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <recipients>
+            <recipient>tshoate@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Group_Sheet_added_to_account</template>
+    </alerts>
+    <alerts>
+        <fullName>Aquatic_Group_Price_customer_account_was_changed</fullName>
+        <ccEmails>jwilson@americanbathgroup.com</ccEmails>
+        <description>Aquatic Group Price customer account was changed</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Group_Price_customer_account_was_changed</template>
+    </alerts>
+    <alerts>
+        <fullName>Bootz_Group_Price_Sheet_added_to_Account</fullName>
+        <ccEmails>kvogel@bootz.com</ccEmails>
+        <description>Bootz Group Price Sheet added to Account</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Group_Sheet_added_to_account</template>
+    </alerts>
+    <alerts>
+        <fullName>Bootz_Group_Price_customer_account_was_changed</fullName>
+        <ccEmails>jwilson@americanbathgroup.com</ccEmails>
+        <description>Bootz Group Price customer account was changed</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Group_Price_customer_account_was_changed</template>
+    </alerts>
+    <alerts>
+        <fullName>Clarion_Group_Price_Sheet_Added_to_Account</fullName>
+        <ccEmails>pmchenry@clarionbathware.com</ccEmails>
+        <description>Clarion Group Price Sheet Added to Account</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Group_Sheet_added_to_account</template>
+    </alerts>
+    <alerts>
+        <fullName>Email_alert_sent_when_a_new_Aquatic_Group_Price_Sheet_is_created</fullName>
+        <ccEmails>tshoate@americanbathgroup.com,jwilson@americanbathgroup.com,jbrasher@americanbathgroup.com</ccEmails>
+        <description>Email alert sent when a new Aquatic Group Price Sheet is created</description>
+        <protected>false</protected>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Group_Price_Sheet_created</template>
+    </alerts>
+    <alerts>
+        <fullName>Email_alert_sent_when_a_new_CLARION_Group_Price_Sheet_is_created</fullName>
+        <ccEmails>pmchenry@clarionbathware.com</ccEmails>
+        <description>Email alert sent when a new CLARION Group Price Sheet is created</description>
+        <protected>false</protected>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Group_Price_Sheet_created</template>
+    </alerts>
+    <alerts>
+        <fullName>Email_alert_sent_when_a_new_Maax_Group_Price_Sheet_is_created</fullName>
+        <ccEmails>charles.plaziak@maax.com</ccEmails>
+        <description>Email alert sent when a new Maax Group Price Sheet is created</description>
+        <protected>false</protected>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Group_Price_Sheet_created</template>
+    </alerts>
+    <alerts>
+        <fullName>Florestone_Group_Price_Sheet_Customer_Account_Changed</fullName>
+        <ccEmails>jwilson@americanbathgroup.com</ccEmails>
+        <description>Florestone Group Price Sheet Customer Account Changed</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Group_Price_customer_account_was_changed</template>
+    </alerts>
+    <alerts>
+        <fullName>Florestone_Group_Sheet_added_to_account</fullName>
+        <ccEmails>athompson@americanbathgroup.com,efranks@americanbathgroup.com</ccEmails>
+        <description>Florestone Group Sheet added to account</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Group_Sheet_added_to_account</template>
+    </alerts>
+    <alerts>
+        <fullName>Florestone_New_Group_Sheet_was_created</fullName>
+        <ccEmails>athompson@americanbathgroup.com,efranks@americanbathgroup.com</ccEmails>
+        <description>Florestone New Group Sheet was created</description>
+        <protected>false</protected>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Group_Price_Sheet_created</template>
+    </alerts>
+    <alerts>
+        <fullName>Group_Sheet_has_been_added_to_an_Account</fullName>
+        <ccEmails>athompson@americanbathgroup.com,efranks@americanbathgroup.com,jbrasher@americanbathgroup.com</ccEmails>
+        <description>Group Sheet has been added to an Account</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Group_Sheet_added_to_account</template>
+    </alerts>
+    <alerts>
+        <fullName>Group_Sheet_has_been_changed</fullName>
+        <ccEmails>jbrasher@americanbathgroup.com</ccEmails>
+        <description>Group Sheet has been changed</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Group_Sheet_Changed</template>
+    </alerts>
+    <alerts>
+        <fullName>Maax_Group_Price_Sheet_added_to_Account</fullName>
+        <ccEmails>charles.plaziak@maax.com</ccEmails>
+        <description>Maax Group Price Sheet added to Account</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Group_Sheet_added_to_account</template>
+    </alerts>
+    <alerts>
+        <fullName>Maax_Group_Price_customer_account_was_changed</fullName>
+        <ccEmails>charles.plaziak@maax.com</ccEmails>
+        <description>Maax Group Price customer account was changed</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Group_Price_customer_account_was_changed</template>
+    </alerts>
+    <alerts>
+        <fullName>Praxis_Group_Price_customer_account_was_changed</fullName>
+        <ccEmails>jwilson@americanbathgroup.com</ccEmails>
+        <description>Praxis Group Price customer account was changed</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Group_Price_customer_account_was_changed</template>
+    </alerts>
+    <alerts>
+        <fullName>Sends_an_email_when_a_customer_account_is_changed_on_an_Clarion_Group_Price_Shee</fullName>
+        <ccEmails>pmchenry@clarionbathware.com</ccEmails>
+        <description>Sends an email when a customer account is changed on an Clarion Group Price Sheet</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Group_Price_customer_account_was_changed</template>
+    </alerts>
+    <alerts>
+        <fullName>Sends_and_email_when_a_new_Group_Sheet_is_created</fullName>
+        <ccEmails>athompson@americanbathgroup.com,efranks@americanbathgroup.com,jbrasher@americanbathgroup.com</ccEmails>
+        <description>Sends and email when a new Group Sheet is created</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Group_Sheet_Changed</template>
+    </alerts>
+    <alerts>
+        <fullName>Sends_and_email_when_a_new_Swan_Group_Sheet_is_created</fullName>
+        <ccEmails>athompson@americanbathgroup.com,efranks@americanbathgroup.com</ccEmails>
+        <description>Sends and email when a new Swan Group Sheet is created</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Group_Price_Sheet_created</template>
+    </alerts>
+    <alerts>
+        <fullName>Swan_Group_Price_Sheet_added_to_Account</fullName>
+        <ccEmails>athompson@americanbathgroup.com,efranks@americanbathgroup.com</ccEmails>
+        <description>Swan Group Price Sheet added to Account</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Group_Sheet_added_to_account</template>
+    </alerts>
+    <alerts>
+        <fullName>Swan_Group_Price_Sheet_customer_account_was_changed</fullName>
+        <ccEmails>jwilson@americanbathgroup.com</ccEmails>
+        <description>Swan Group Price Sheet customer account was changed</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Group_Price_customer_account_was_changed</template>
+    </alerts>
+    <fieldUpdates>
+        <fullName>Update_Former_Customer_Acct_when_changed</fullName>
+        <field>Former_Customer_Account__c</field>
+        <formula>PRIORVALUE(New_Customer_Account__c)</formula>
+        <name>Update Former Customer Acct when changed</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>true</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Former_Customer_Acct_when_created</fullName>
+        <field>Former_Customer_Account__c</field>
+        <formula>Account__r.Name</formula>
+        <name>Update Former Customer Acct when created</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>true</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_New_Customer_Account</fullName>
+        <field>New_Customer_Account__c</field>
+        <formula>Account__r.Name</formula>
+        <name>Update New Customer Account</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>true</reevaluateOnChange>
+    </fieldUpdates>
+    <rules>
+        <fullName>Aquatic Group Price Sheet added to Account</fullName>
+        <actions>
+            <name>Aquatic_Group_Price_Sheet_added_to_Account</name>
+            <type>Alert</type>
+        </actions>
+        <active>true</active>
+        <description>A new Group Price Sheet has been added to an account</description>
+        <formula>AND(  ISPICKVAL(Brand__c , &apos;AQUATIC&apos;),   NOT( ISNEW()),  ISCHANGED( Account__c ) )</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Aquatic Group Price customer account was changed</fullName>
+        <actions>
+            <name>Aquatic_Group_Price_customer_account_was_changed</name>
+            <type>Alert</type>
+        </actions>
+        <active>true</active>
+        <description>Sends an email when a customer account is changed on an Aquatic Group Price Sheet</description>
+        <formula>AND(  ISPICKVAL(Brand__c ,&apos;AQUATIC&apos;),   ISCHANGED( Account__c ))</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Aquatic New Group Price Sheet created</fullName>
+        <actions>
+            <name>Email_alert_sent_when_a_new_Aquatic_Group_Price_Sheet_is_created</name>
+            <type>Alert</type>
+        </actions>
+        <active>true</active>
+        <description>Sends an email when a new Aquatic Group Sheet is created</description>
+        <formula>AND(  ISPICKVAL(Brand__c,&apos;AQUATIC&apos;),   ISNEW() )</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Bootz Group Price Sheet added to Account</fullName>
+        <actions>
+            <name>Bootz_Group_Price_Sheet_added_to_Account</name>
+            <type>Alert</type>
+        </actions>
+        <active>true</active>
+        <description>A new Group Price Sheet has been added to an account</description>
+        <formula>AND(  ISPICKVAL(Brand__c , &apos;BOOTZ&apos;),   NOT( ISNEW()),  ISCHANGED( Account__c ) )</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Bootz Group Price customer account was changed</fullName>
+        <actions>
+            <name>Bootz_Group_Price_customer_account_was_changed</name>
+            <type>Alert</type>
+        </actions>
+        <active>true</active>
+        <description>Sends an email when a customer account is changed on an Bootz Group Price Sheet</description>
+        <formula>AND(  ISPICKVAL(Brand__c ,&apos;BOOTZ&apos;),   ISCHANGED( Account__c ))</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Bootz New Group Price Sheet created</fullName>
+        <actions>
+            <name>A_New_Bootz_Group_Price_sheet_created</name>
+            <type>Alert</type>
+        </actions>
+        <active>true</active>
+        <description>Sends an email when a new Bootz Group Sheet is created</description>
+        <formula>AND(  ISPICKVAL(Brand__c,&apos;BOOTZ&apos;),   ISNEW() )</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Clarion Group Price Sheet added to Account</fullName>
+        <actions>
+            <name>Clarion_Group_Price_Sheet_Added_to_Account</name>
+            <type>Alert</type>
+        </actions>
+        <active>true</active>
+        <description>A new Group Price Sheet has been added to an account</description>
+        <formula>AND(  ISPICKVAL(Brand__c , &apos;CLARION&apos;),   NOT( ISNEW()),  ISCHANGED( Account__c ) )</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Clarion Group Price customer account was changed</fullName>
+        <actions>
+            <name>Sends_an_email_when_a_customer_account_is_changed_on_an_Clarion_Group_Price_Shee</name>
+            <type>Alert</type>
+        </actions>
+        <active>true</active>
+        <description>Sends an email when a customer account is changed on an Clarion Group Price Sheet</description>
+        <formula>AND(  ISPICKVAL(Brand__c ,&apos;CLARION&apos;),   ISCHANGED( Account__c ))</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Clarion New Group Price Sheet created</fullName>
+        <actions>
+            <name>Email_alert_sent_when_a_new_CLARION_Group_Price_Sheet_is_created</name>
+            <type>Alert</type>
+        </actions>
+        <active>true</active>
+        <description>Sends an email when a new Clarion Group Sheet is created</description>
+        <formula>AND(  ISPICKVAL(Brand__c,&apos;CLARION&apos;),   ISNEW() )</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Florestone Group Price Sheet added to Account</fullName>
+        <actions>
+            <name>Florestone_Group_Sheet_added_to_account</name>
+            <type>Alert</type>
+        </actions>
+        <active>true</active>
+        <description>A new Group Price Sheet has been added to an account</description>
+        <formula>AND( ISPICKVAL(Brand__c , &apos;FLORESTONE&apos;),  NOT( ISNEW()), ISCHANGED(  Account__c )  )</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Florestone Group Price customer account was changed</fullName>
+        <actions>
+            <name>Florestone_Group_Price_Sheet_Customer_Account_Changed</name>
+            <type>Alert</type>
+        </actions>
+        <active>true</active>
+        <description>Sends an email when a customer account is changed on an Florestone Group Price Sheet</description>
+        <formula>AND(  ISPICKVAL(Brand__c ,&apos;FLORESTONE&apos;),   ISCHANGED( Account__c ))</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Florestone New Group Sheet was created</fullName>
+        <actions>
+            <name>Florestone_New_Group_Sheet_was_created</name>
+            <type>Alert</type>
+        </actions>
+        <active>true</active>
+        <description>Sends an email when a new Group Sheet is created</description>
+        <formula>AND(  ISPICKVAL(Brand__c,&apos;FLORESTONE&apos;),   ISNEW() )</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Maax Group Price Sheet added to Account</fullName>
+        <actions>
+            <name>Maax_Group_Price_Sheet_added_to_Account</name>
+            <type>Alert</type>
+        </actions>
+        <active>true</active>
+        <description>A new Group Price Sheet has been added to an account</description>
+        <formula>AND(   OR(     ISPICKVAL(Brand__c, &apos;Maax Aker&apos;),     ISPICKVAL(Brand__c, &apos;Maax Professional&apos;)   ),   NOT(ISNEW()),   ISCHANGED(Account__c) )</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Maax Group Price customer account was changed</fullName>
+        <actions>
+            <name>Maax_Group_Price_customer_account_was_changed</name>
+            <type>Alert</type>
+        </actions>
+        <active>true</active>
+        <description>Sends an email when a customer account is changed on an Maax Group Price Sheet</description>
+        <formula>AND(   OR(     ISPICKVAL(Brand__c, &apos;Maax Aker&apos;),     ISPICKVAL(Brand__c, &apos;Maax Professional&apos;)   ),   ISCHANGED(Account__c) )</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Maax New Group Price Sheet created</fullName>
+        <actions>
+            <name>Email_alert_sent_when_a_new_Maax_Group_Price_Sheet_is_created</name>
+            <type>Alert</type>
+        </actions>
+        <active>true</active>
+        <description>Sends an email when a new Maax Group Sheet is created</description>
+        <formula>AND(   OR(     ISPICKVAL(Brand__c, &apos;Maax Aker&apos;),     ISPICKVAL(Brand__c, &apos;Maax Professional&apos;)   ),   ISNEW() )</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Praxis Group Price Sheet added to Account</fullName>
+        <actions>
+            <name>Group_Sheet_has_been_added_to_an_Account</name>
+            <type>Alert</type>
+        </actions>
+        <active>true</active>
+        <description>A new Group Price Sheet has been added to an account</description>
+        <formula>AND(  ISPICKVAL(Brand__c , &apos;PRAXIS&apos;),   NOT( ISNEW()),  ISCHANGED( Account__c ) )</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Praxis Group Price customer account was changed</fullName>
+        <actions>
+            <name>Praxis_Group_Price_customer_account_was_changed</name>
+            <type>Alert</type>
+        </actions>
+        <active>true</active>
+        <description>Sends an email when a customer account is changed on an Aquatic Group Price Sheet</description>
+        <formula>AND(  ISPICKVAL(Brand__c ,&apos;PRAXIS&apos;),   ISCHANGED( Account__c ))</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Praxis Group Sheet was changed</fullName>
+        <actions>
+            <name>Group_Sheet_has_been_changed</name>
+            <type>Alert</type>
+        </actions>
+        <active>true</active>
+        <description>Sends an email when a Group Sheet is changed</description>
+        <formula>AND( NOT( ISNEW()),  ISCHANGED( LastModifiedDate )  )</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Praxis New Group Sheet was created</fullName>
+        <actions>
+            <name>Sends_and_email_when_a_new_Group_Sheet_is_created</name>
+            <type>Alert</type>
+        </actions>
+        <active>true</active>
+        <description>Sends an email when a new Group Sheet is created</description>
+        <formula>AND(  ISPICKVAL(Brand__c,&apos;PRAXIS&apos;),   ISNEW() )</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Swan Group Price Sheet added to Account</fullName>
+        <actions>
+            <name>Swan_Group_Price_Sheet_added_to_Account</name>
+            <type>Alert</type>
+        </actions>
+        <active>true</active>
+        <description>A new Group Price Sheet has been added to an account</description>
+        <formula>AND( ISPICKVAL(Brand__c , &apos;SWAN&apos;),  NOT( ISNEW()), ISCHANGED(  Account__c )  )</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Swan Group Price customer account was changed</fullName>
+        <actions>
+            <name>Swan_Group_Price_Sheet_customer_account_was_changed</name>
+            <type>Alert</type>
+        </actions>
+        <active>true</active>
+        <description>Sends an email when a customer account is changed on an Swan Group Price Sheet</description>
+        <formula>AND(  ISPICKVAL(Brand__c ,&apos;SWAN&apos;),   ISCHANGED( Account__c ))</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Swan New Group Sheet was created</fullName>
+        <actions>
+            <name>Sends_and_email_when_a_new_Swan_Group_Sheet_is_created</name>
+            <type>Alert</type>
+        </actions>
+        <active>true</active>
+        <description>Sends an email when a new Group Sheet is created</description>
+        <formula>AND(  ISPICKVAL(Brand__c,&apos;SWAN&apos;),   ISNEW() )</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Update Former Customer Acct when changed</fullName>
+        <actions>
+            <name>Update_Former_Customer_Acct_when_changed</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>true</active>
+        <formula>ISCHANGED( Account__c ) &amp;&amp; NOT(ISBLANK(PRIORVALUE( New_Customer_Account__c )))</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Update Former Customer Acct when created</fullName>
+        <actions>
+            <name>Update_Former_Customer_Acct_when_created</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>true</active>
+        <formula>NOT(ISNULL( CreatedDate ))</formula>
+        <triggerType>onCreateOnly</triggerType>
+    </rules>
+    <rules>
+        <fullName>Update New Customer Account upon Change</fullName>
+        <actions>
+            <name>Update_New_Customer_Account</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>true</active>
+        <formula>ISCHANGED(  Account__c )</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+</Workflow>

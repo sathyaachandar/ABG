@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Specified --></label>
+    <name>Specified__c</name>
+    <picklistValues>
+        <masterLabel>ACCESSIBILITY PROFESSIONAL</masterLabel>
+        <translation><!-- ACCESSIBILITY PROFESSIONAL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ACRYLINE</masterLabel>
+        <translation><!-- ACRYLINE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AQUA BATH</masterLabel>
+        <translation><!-- AQUA BATH --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AQUA GLASS</masterLabel>
+        <translation><!-- AQUA GLASS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AQUARIUS</masterLabel>
+        <translation><!-- AQUARIUS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BAYMONT</masterLabel>
+        <translation><!-- BAYMONT --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BEST BATH</masterLabel>
+        <translation><!-- BEST BATH --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BRIGGS</masterLabel>
+        <translation><!-- BRIGGS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CDI</masterLabel>
+        <translation><!-- CDI --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CLARION</masterLabel>
+        <translation><!-- CLARION --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CRANE-FIAT</masterLabel>
+        <translation><!-- CRANE-FIAT --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DREAMLINE</masterLabel>
+        <translation><!-- DREAMLINE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FLORESTONE</masterLabel>
+        <translation><!-- FLORESTONE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>GENERIC</masterLabel>
+        <translation><!-- GENERIC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HAMILTON</masterLabel>
+        <translation><!-- HAMILTON --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>IMI</masterLabel>
+        <translation><!-- IMI --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>KOHLER</masterLabel>
+        <translation><!-- KOHLER --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>LASCO</masterLabel>
+        <translation><!-- LASCO --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>LAUREL MOUNTAIN</masterLabel>
+        <translation><!-- LAUREL MOUNTAIN --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>LAUREL MOUTAIN SMC PRO</masterLabel>
+        <translation><!-- LAUREL MOUTAIN SMC PRO --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MAAX AKER</masterLabel>
+        <translation><!-- MAAX AKER --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MINCEY MARBLE</masterLabel>
+        <translation><!-- MINCEY MARBLE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>OASIS</masterLabel>
+        <translation><!-- OASIS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SPURLIN</masterLabel>
+        <translation><!-- SPURLIN --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>WILLOUGHBY</masterLabel>
+        <translation><!-- WILLOUGHBY --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

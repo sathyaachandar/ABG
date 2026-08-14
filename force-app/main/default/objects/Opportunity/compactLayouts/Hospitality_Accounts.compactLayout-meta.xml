@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Hospitality_Accounts</fullName>
+    <fields>Name</fields>
+    <fields>AccountId</fields>
+    <fields>Opps_City__c</fields>
+    <fields>Opps_State__c</fields>
+    <fields>CloseDate</fields>
+    <fields>Amount</fields>
+    <fields>OwnerId</fields>
+    <label>Hospitality Accounts</label>
+</CompactLayout>

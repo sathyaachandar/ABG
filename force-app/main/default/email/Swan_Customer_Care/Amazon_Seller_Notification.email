@@ -1,0 +1,7 @@
+Congratulations! You just sold an item on Amazon!
+
+Email contents:
+{!EmailMessage.HtmlBody}
+
+
+The case detail can be viewed by clicking on the following link {!Case.Link}

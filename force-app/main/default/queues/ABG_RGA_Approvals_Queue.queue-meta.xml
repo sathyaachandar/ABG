@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Queue xmlns="http://soap.sforce.com/2006/04/metadata">
+    <doesIncludeBosses>true</doesIncludeBosses>
+    <doesSendEmailToMembers>false</doesSendEmailToMembers>
+    <email>rgaapprovals@americanbathgroup.com</email>
+    <name>ABG RGA Approvals Queue</name>
+    <queueMembers>
+        <roles>
+            <role>American_Bath_Group_Customer_Care</role>
+            <role>Aquatic_Customer_Care</role>
+            <role>Bootz_Customer_Care</role>
+            <role>Praxis_Customer_Care</role>
+            <role>Swan_Customer_Care</role>
+            <role>System_Administrator</role>
+        </roles>
+        <users>
+            <user>nancy.gagnon@maax.com2</user>
+        </users>
+    </queueMembers>
+    <queueSobject>
+        <sobjectType>Case</sobjectType>
+    </queueSobject>
+</Queue>

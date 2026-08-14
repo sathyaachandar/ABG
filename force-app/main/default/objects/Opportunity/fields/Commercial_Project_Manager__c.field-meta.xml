@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Commercial_Project_Manager__c</fullName>
+    <label>Commercial Project Manager</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Melonie Bullman</fullName>
+                <default>false</default>
+                <label>Melonie Bullman</label>
+            </value>
+            <value>
+                <fullName>Michelle Navarette</fullName>
+                <default>false</default>
+                <label>Michelle Navarette</label>
+            </value>
+            <value>
+                <fullName>Paige Ranson</fullName>
+                <default>false</default>
+                <label>Paige Ranson</label>
+            </value>
+            <value>
+                <fullName>N/A</fullName>
+                <default>false</default>
+                <label>N/A</label>
+            </value>
+            <value>
+                <fullName>Hadley Lindsey</fullName>
+                <default>false</default>
+                <label>Hadley Lindsey</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

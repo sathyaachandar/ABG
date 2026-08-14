@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Property_Type__c</fullName>
+    <label>Property Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Premium</fullName>
+                <default>false</default>
+                <label>Premium</label>
+            </value>
+            <value>
+                <fullName>Hilton</fullName>
+                <default>false</default>
+                <label>Hilton</label>
+            </value>
+            <value>
+                <fullName>Marriott</fullName>
+                <default>false</default>
+                <label>Marriott</label>
+            </value>
+            <value>
+                <fullName>IHG</fullName>
+                <default>false</default>
+                <label>IHG</label>
+            </value>
+            <value>
+                <fullName>Choice</fullName>
+                <default>false</default>
+                <label>Choice</label>
+            </value>
+            <value>
+                <fullName>Hyatt</fullName>
+                <default>false</default>
+                <label>Hyatt</label>
+            </value>
+            <value>
+                <fullName>Best western</fullName>
+                <default>false</default>
+                <label>Best western</label>
+            </value>
+            <value>
+                <fullName>Sonesta</fullName>
+                <default>false</default>
+                <label>Sonesta</label>
+            </value>
+            <value>
+                <fullName>Marriott vacations</fullName>
+                <default>false</default>
+                <label>Marriott vacations</label>
+            </value>
+            <value>
+                <fullName>Hilton Vacations</fullName>
+                <default>false</default>
+                <label>Hilton Vacations</label>
+            </value>
+            <value>
+                <fullName>Wyndham</fullName>
+                <default>false</default>
+                <label>Wyndham</label>
+            </value>
+            <value>
+                <fullName>Omni</fullName>
+                <default>false</default>
+                <label>Omni</label>
+            </value>
+            <value>
+                <fullName>Student housing</fullName>
+                <default>false</default>
+                <label>Student housing</label>
+            </value>
+            <value>
+                <fullName>Multi family</fullName>
+                <default>false</default>
+                <label>Multi family</label>
+            </value>
+            <value>
+                <fullName>Senior living</fullName>
+                <default>false</default>
+                <label>Senior living</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebLink xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Generate_Price_Sheet_PDFs</fullName>
+    <availability>online</availability>
+    <description>ABGMSA-255: This button is used to generate price sheet PDFs in bulk.</description>
+    <displayType>massActionButton</displayType>
+    <height>600</height>
+    <linkType>page</linkType>
+    <masterLabel>Generate Price Sheet PDFs</masterLabel>
+    <openType>noSidebar</openType>
+    <page>InitiatePriceSheetZip</page>
+    <protected>false</protected>
+    <requireRowSelection>false</requireRowSelection>
+</WebLink>

@@ -1,0 +1,589 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Flag Name --></label>
+    <name>Flag_Name__c</name>
+    <picklistValues>
+        <masterLabel>@Home</masterLabel>
+        <translation><!-- @Home --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AC Hotels by Marriott</masterLabel>
+        <translation><!-- AC Hotels by Marriott --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Aiden</masterLabel>
+        <translation><!-- Aiden --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Aloft Hotels</masterLabel>
+        <translation><!-- Aloft Hotels --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AmericInn</masterLabel>
+        <translation><!-- AmericInn --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Americas Best Value Inn</masterLabel>
+        <translation><!-- Americas Best Value Inn --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Andaz</masterLabel>
+        <translation><!-- Andaz --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ascend Hotels</masterLabel>
+        <translation><!-- Ascend Hotels --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Atwell Suites</masterLabel>
+        <translation><!-- Atwell Suites --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Autograph Hotels</masterLabel>
+        <translation><!-- Autograph Hotels --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Avid Hotels</masterLabel>
+        <translation><!-- Avid Hotels --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Baymont Inn &amp; Suites</masterLabel>
+        <translation><!-- Baymont Inn &amp; Suites --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Best Western</masterLabel>
+        <translation><!-- Best Western --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Best Western Plus</masterLabel>
+        <translation><!-- Best Western Plus --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Best Western Premier</masterLabel>
+        <translation><!-- Best Western Premier --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Breathless Resorts &amp; Spas</masterLabel>
+        <translation><!-- Breathless Resorts &amp; Spas --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bunkhouse Hotels</masterLabel>
+        <translation><!-- Bunkhouse Hotels --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CONRAD</masterLabel>
+        <translation><!-- CONRAD --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cambria Hotels</masterLabel>
+        <translation><!-- Cambria Hotels --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Candlewood Suites</masterLabel>
+        <translation><!-- Candlewood Suites --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Canopy by Hilton</masterLabel>
+        <translation><!-- Canopy by Hilton --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Caption by Hyatt</masterLabel>
+        <translation><!-- Caption by Hyatt --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>City Express</masterLabel>
+        <translation><!-- City Express --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Clarion</masterLabel>
+        <translation><!-- Clarion --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Clarion Point</masterLabel>
+        <translation><!-- Clarion Point --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Club Wyndham</masterLabel>
+        <translation><!-- Club Wyndham --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Comfort</masterLabel>
+        <translation><!-- Comfort --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Country Inn and Suites</masterLabel>
+        <translation><!-- Country Inn and Suites --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Courtyard by Marriott</masterLabel>
+        <translation><!-- Courtyard by Marriott --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Crowne Plaza Hotel</masterLabel>
+        <translation><!-- Crowne Plaza Hotel --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Curio</masterLabel>
+        <translation><!-- Curio --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Days Inn</masterLabel>
+        <translation><!-- Days Inn --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Delta Hotels</masterLabel>
+        <translation><!-- Delta Hotels --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Destination by Hyatt</masterLabel>
+        <translation><!-- Destination by Hyatt --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dolce</masterLabel>
+        <translation><!-- Dolce --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Doubletree by Hilton</masterLabel>
+        <translation><!-- Doubletree by Hilton --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dream Hotels</masterLabel>
+        <translation><!-- Dream Hotels --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ES Suites</masterLabel>
+        <translation><!-- ES Suites --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Echo Suites</masterLabel>
+        <translation><!-- Echo Suites --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Econolodge</masterLabel>
+        <translation><!-- Econolodge --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Element Hotel</masterLabel>
+        <translation><!-- Element Hotel --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Embassy Suites by Hilton</masterLabel>
+        <translation><!-- Embassy Suites by Hilton --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Even Hotels</masterLabel>
+        <translation><!-- Even Hotels --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Everhome Suites</masterLabel>
+        <translation><!-- Everhome Suites --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Extended Stay America</masterLabel>
+        <translation><!-- Extended Stay America --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Fairfield Inn &amp; Suites</masterLabel>
+        <translation><!-- Fairfield Inn &amp; Suites --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Fairfield Inn &amp; Towne Place Suites</masterLabel>
+        <translation><!-- Fairfield Inn &amp; Towne Place Suites --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Four Points by Sheraton</masterLabel>
+        <translation><!-- Four Points by Sheraton --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Gaylord Hotels</masterLabel>
+        <translation><!-- Gaylord Hotels --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Glo</masterLabel>
+        <translation><!-- Glo --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Grand Hyatt</masterLabel>
+        <translation><!-- Grand Hyatt --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hampton Inn</masterLabel>
+        <translation><!-- Hampton Inn --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hawthorn</masterLabel>
+        <translation><!-- Hawthorn --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hilton</masterLabel>
+        <translation><!-- Hilton --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hilton Garden Inn</masterLabel>
+        <translation><!-- Hilton Garden Inn --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Holiday Inn</masterLabel>
+        <translation><!-- Holiday Inn --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Holiday Inn Express</masterLabel>
+        <translation><!-- Holiday Inn Express --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Home2 Suites</masterLabel>
+        <translation><!-- Home2 Suites --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Home2 Suites &amp; TRU by Hilton</masterLabel>
+        <translation><!-- Home2 Suites &amp; TRU by Hilton --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Homewood Suites</masterLabel>
+        <translation><!-- Homewood Suites --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Homewood Suites &amp; TRU by Hilton</masterLabel>
+        <translation><!-- Homewood Suites &amp; TRU by Hilton --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hotel Indigo</masterLabel>
+        <translation><!-- Hotel Indigo --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Howard Johnson</masterLabel>
+        <translation><!-- Howard Johnson --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hualuxe</masterLabel>
+        <translation><!-- Hualuxe --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hyatt</masterLabel>
+        <translation><!-- Hyatt --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hyatt Centric</masterLabel>
+        <translation><!-- Hyatt Centric --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hyatt House</masterLabel>
+        <translation><!-- Hyatt House --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hyatt Place</masterLabel>
+        <translation><!-- Hyatt Place --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hyatt Regency</masterLabel>
+        <translation><!-- Hyatt Regency --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hyatt Select</masterLabel>
+        <translation><!-- Hyatt Select --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hyatt Studios</masterLabel>
+        <translation><!-- Hyatt Studios --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hyatt Vacation Club</masterLabel>
+        <translation><!-- Hyatt Vacation Club --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Intercontinental</masterLabel>
+        <translation><!-- Intercontinental --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>JW Marriott</masterLabel>
+        <translation><!-- JW Marriott --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>JdV by Hyatt</masterLabel>
+        <translation><!-- JdV by Hyatt --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kimpton</masterLabel>
+        <translation><!-- Kimpton --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>LXR</masterLabel>
+        <translation><!-- LXR --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>La Quinta Hotel</masterLabel>
+        <translation><!-- La Quinta Hotel --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Le Meridien</masterLabel>
+        <translation><!-- Le Meridien --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Main Stay Suites</masterLabel>
+        <translation><!-- Main Stay Suites --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Margaritaville</masterLabel>
+        <translation><!-- Margaritaville --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Marriott Hotels</masterLabel>
+        <translation><!-- Marriott Hotels --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Microtel</masterLabel>
+        <translation><!-- Microtel --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Motto by Hilton</masterLabel>
+        <translation><!-- Motto by Hilton --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Moxy Hotels</masterLabel>
+        <translation><!-- Moxy Hotels --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other</masterLabel>
+        <translation><!-- Other --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other (Sales team can fill in)</masterLabel>
+        <translation><!-- Other (Sales team can fill in) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Park Inn</masterLabel>
+        <translation><!-- Park Inn --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Park Plaza</masterLabel>
+        <translation><!-- Park Plaza --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Quality Inn</masterLabel>
+        <translation><!-- Quality Inn --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Radisson</masterLabel>
+        <translation><!-- Radisson --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Radisson Blu</masterLabel>
+        <translation><!-- Radisson Blu --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Radisson Collection</masterLabel>
+        <translation><!-- Radisson Collection --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Radisson Red</masterLabel>
+        <translation><!-- Radisson Red --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ramada</masterLabel>
+        <translation><!-- Ramada --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Regent</masterLabel>
+        <translation><!-- Regent --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Registry</masterLabel>
+        <translation><!-- Registry --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Renaissance Hotels</masterLabel>
+        <translation><!-- Renaissance Hotels --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Residence Inn by Marriott</masterLabel>
+        <translation><!-- Residence Inn by Marriott --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ritz Carlton</masterLabel>
+        <translation><!-- Ritz Carlton --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Roadway Inn</masterLabel>
+        <translation><!-- Roadway Inn --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Royal Sonesta</masterLabel>
+        <translation><!-- Royal Sonesta --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sadie</masterLabel>
+        <translation><!-- Sadie --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Select</masterLabel>
+        <translation><!-- Select --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sheraton</masterLabel>
+        <translation><!-- Sheraton --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Signia by Hilton</masterLabel>
+        <translation><!-- Signia by Hilton --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Simply Suites</masterLabel>
+        <translation><!-- Simply Suites --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Six Senses</masterLabel>
+        <translation><!-- Six Senses --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sleep Inn</masterLabel>
+        <translation><!-- Sleep Inn --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sonesta Essential</masterLabel>
+        <translation><!-- Sonesta Essential --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sonesta Hotels &amp; Resorts</masterLabel>
+        <translation><!-- Sonesta Hotels &amp; Resorts --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Spark by Hilton</masterLabel>
+        <translation><!-- Spark by Hilton --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Springhill Suites</masterLabel>
+        <translation><!-- Springhill Suites --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>St. Regis</masterLabel>
+        <translation><!-- St. Regis --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Staybridge Suites</masterLabel>
+        <translation><!-- Staybridge Suites --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>StudioRes by Marriott</masterLabel>
+        <translation><!-- StudioRes by Marriott --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Suburban Studios</masterLabel>
+        <translation><!-- Suburban Studios --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Super 8</masterLabel>
+        <translation><!-- Super 8 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SureStay Suites</masterLabel>
+        <translation><!-- SureStay Suites --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TRU by Hilton</masterLabel>
+        <translation><!-- TRU by Hilton --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tapestry by Hilton</masterLabel>
+        <translation><!-- Tapestry by Hilton --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tempo by Hilton</masterLabel>
+        <translation><!-- Tempo by Hilton --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>The Standard</masterLabel>
+        <translation><!-- The Standard --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Thompson Hotels</masterLabel>
+        <translation><!-- Thompson Hotels --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Towne Place Suites</masterLabel>
+        <translation><!-- Towne Place Suites --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Travelodge</masterLabel>
+        <translation><!-- Travelodge --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tribute Hotels</masterLabel>
+        <translation><!-- Tribute Hotels --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tribute Portfolio</masterLabel>
+        <translation><!-- Tribute Portfolio --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Unscripted by Hyatt</masterLabel>
+        <translation><!-- Unscripted by Hyatt --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>UrCove by Hyatt</masterLabel>
+        <translation><!-- UrCove by Hyatt --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Vib</masterLabel>
+        <translation><!-- Vib --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Vignette Collection</masterLabel>
+        <translation><!-- Vignette Collection --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Virgin Hotels</masterLabel>
+        <translation><!-- Virgin Hotels --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Virgin Limited Edition</masterLabel>
+        <translation><!-- Virgin Limited Edition --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Voco</masterLabel>
+        <translation><!-- Voco --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Waldorf Astoria</masterLabel>
+        <translation><!-- Waldorf Astoria --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Waterwalk</masterLabel>
+        <translation><!-- Waterwalk --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Westin Hotels &amp; Resorts</masterLabel>
+        <translation><!-- Westin Hotels &amp; Resorts --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Wingate</masterLabel>
+        <translation><!-- Wingate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Woodspring Suites</masterLabel>
+        <translation><!-- Woodspring Suites --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>World Resorts</masterLabel>
+        <translation><!-- World Resorts --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Worldmark</masterLabel>
+        <translation><!-- Worldmark --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Wyndham Garden</masterLabel>
+        <translation><!-- Wyndham Garden --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Wyndham Grand</masterLabel>
+        <translation><!-- Wyndham Grand --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Wyndham Hotel</masterLabel>
+        <translation><!-- Wyndham Hotel --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>me and all hotels</masterLabel>
+        <translation><!-- me and all hotels --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

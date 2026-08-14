@@ -1,0 +1,44 @@
+<apex:page standardController="Price_Sheet__c"  
+     extensions="Price_SheetCloneWithItemsController"
+     action="{!cloneWithItems}">
+     <apex:pageMessages />
+     <script>
+         function showToastAndRedirect(recordId) {
+             if (typeof sforce !== 'undefined' && sforce.one) {
+                 sforce.one.showToast({
+                     "title": "Success!",
+                     "message": "The Price Sheet has been successfully cloned.",
+                     "type": "success"
+                 });
+                 sforce.one.navigateToURL('/' + recordId + '/e');
+             } else {
+                 alert('The Price Sheet has been successfully cloned.');
+                 window.location.href = '/' + recordId + '/e';
+             }
+         }
+
+         function handleSave() {
+             if (typeof sforce !== 'undefined' && sforce.one) {
+                 sforce.one.navigateToSObject('{!newRecordId}');
+             } else {
+                 window.location.href = '/' + '{!newRecordId}';
+             }
+         }
+
+         // Call the function with the new record ID
+         window.onload = function() {
+             var newRecordId = '{!newRecordId}';
+             if (newRecordId) {
+                 showToastAndRedirect(newRecordId);
+             }
+         };
+
+         // Add event listener for save button
+         document.addEventListener('click', function(event) {
+             if (event.target && event.target.name === 'save') {
+                 event.preventDefault(); // Prevent the default form submission
+                 handleSave();
+             }
+         });
+     </script>
+</apex:page>

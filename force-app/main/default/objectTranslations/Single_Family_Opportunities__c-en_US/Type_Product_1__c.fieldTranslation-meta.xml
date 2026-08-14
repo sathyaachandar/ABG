@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Type Product 1 --></label>
+    <name>Type_Product_1__c</name>
+    <picklistValues>
+        <masterLabel>Hall Bath</masterLabel>
+        <translation><!-- Hall Bath --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Master Bath</masterLabel>
+        <translation><!-- Master Bath --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Master Shower</masterLabel>
+        <translation><!-- Master Shower --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Whole House Estimate</masterLabel>
+        <translation><!-- Whole House Estimate --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

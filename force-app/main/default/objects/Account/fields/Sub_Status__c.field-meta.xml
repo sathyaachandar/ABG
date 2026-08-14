@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Sub_Status__c</fullName>
+    <description>ABGLLC-710</description>
+    <label>Sub-Status</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Account_Stage__c</controllingField>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Meeting Held</fullName>
+                <default>false</default>
+                <label>Meeting Held</label>
+            </value>
+            <value>
+                <fullName>Crossover Bid Provided</fullName>
+                <default>false</default>
+                <label>Crossover Bid Provided</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>CONSULT</controllingFieldValue>
+            <valueName>Meeting Held</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CONSULT</controllingFieldValue>
+            <valueName>Crossover Bid Provided</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

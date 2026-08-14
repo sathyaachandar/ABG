@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Account_Special_Instructions__c</fullName>
+    <description>List special instructions related to this account.  These wouldn&apos;t fall in to the other 3 alert categories.  They was be general, as well as specific, comments related to how to WOW this account.  We are looking for comments that let us be &quot;Service Specific&quot; to this account.</description>
+    <encryptionScheme>None</encryptionScheme>
+    <inlineHelpText>List special instructions related to this account.  These wouldn&apos;t fall in to the other 3 alert categories.  They was be general, as well as specific, comments related to how to WOW.  We are looking for comments that let us be &quot;Service Specific&quot;</inlineHelpText>
+    <label>Service Alerts!</label>
+    <length>32000</length>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Html</type>
+    <visibleLines>10</visibleLines>
+</CustomField>

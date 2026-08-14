@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Competitor_Lost_To__c</fullName>
+    <label>Competitor Lost To</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Kohler</fullName>
+                <default>false</default>
+                <label>Kohler</label>
+            </value>
+            <value>
+                <fullName>American Standard</fullName>
+                <default>false</default>
+                <label>American Standard</label>
+            </value>
+            <value>
+                <fullName>Oasis</fullName>
+                <default>false</default>
+                <label>Oasis</label>
+            </value>
+            <value>
+                <fullName>Ove</fullName>
+                <default>false</default>
+                <label>Ove</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

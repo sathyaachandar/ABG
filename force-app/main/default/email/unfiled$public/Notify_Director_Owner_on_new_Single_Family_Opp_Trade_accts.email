@@ -1,0 +1,11 @@
+Hi {!Single_Family_Opportunities__c.Director_Owner__c},
+
+A new Single Family Opportunity has been created at the Strategic Target Handoff stage.
+
+Account Name: {!Single_Family_Opportunities__c.Account__c}
+Stage: {!Single_Family_Opportunities__c.Stage__c}
+Created Date: {!Single_Family_Opportunities__c.CreatedDate}
+Created by: {!Single_Family_Opportunities__c.CreatedBy}
+Notes: {!Single_Family_Opportunities__c.Notes__c}
+
+Please click on the following link for more information {!Single_Family_Opportunities__c.Link}

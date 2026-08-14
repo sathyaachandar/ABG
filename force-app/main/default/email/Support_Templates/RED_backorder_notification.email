@@ -1,0 +1,7 @@
+Brand: {!Case.Division_Brand__c}
+Case Subject: {!Case.Case_Subject__c}
+Plant: {!Case.Plant__c}
+Order number: {!Case.Order_Number__c}
+Focus Account: {!Case.Focus_Account__c}
+PO Number: {!Case.PO_Number__c}
+Description: {!Case.Description}

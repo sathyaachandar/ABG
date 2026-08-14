@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataCategoryGroup xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <dataCategory>
+        <dataCategory>
+            <label>Test Category 2</label>
+            <name>Test_Category_2</name>
+        </dataCategory>
+        <dataCategory>
+            <dataCategory>
+                <label>Child Category</label>
+                <name>Child_Category</name>
+            </dataCategory>
+            <label>Test Category</label>
+            <name>Test_Category</name>
+        </dataCategory>
+        <label>All</label>
+        <name>All</name>
+    </dataCategory>
+    <label>General</label>
+    <objectUsage>
+        <object>SvcCatalogItemDef</object>
+        <object>KnowledgeArticleVersion</object>
+    </objectUsage>
+</DataCategoryGroup>

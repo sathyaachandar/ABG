@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Salo_Price_Sheet</fullName>
+    <columns>NAME</columns>
+    <columns>Account__c</columns>
+    <columns>Effective_Date__c</columns>
+    <columns>Brand__c</columns>
+    <columns>Rep_Agency__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Brand__c</field>
+        <operation>contains</operation>
+        <value>SALO</value>
+    </filters>
+    <label>Salo Price Sheet</label>
+    <sharedTo>
+        <group>Quoting_Team</group>
+        <role>Clarion_Customer_Care</role>
+        <role>Clarion_Hierarchy</role>
+    </sharedTo>
+</ListView>

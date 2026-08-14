@@ -1,0 +1,18 @@
+<html>
+<head>
+	<title></title>
+</head>
+<body style="height: auto; min-height: auto;">
+<p><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;">Greeting [Name]<br />
+<br />
+Quote #<strong>[quote #]&nbsp;</strong>expired on&nbsp;<strong>[date]</strong>.&nbsp; To proceed in processing the order please provide a valid quote number.<br />
+<br />
+This order is on hold until pricing is resolved.<br />
+<br />
+Let me know if you have any questions - I am happy to help.<br />
+<br />
+Thank you</span></span></p>
+
+<p>&nbsp;</p>
+</body>
+</html>

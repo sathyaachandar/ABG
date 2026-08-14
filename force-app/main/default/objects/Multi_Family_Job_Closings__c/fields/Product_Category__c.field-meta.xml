@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Product_Category__c</fullName>
+    <label>Product Category</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Commercial</fullName>
+                <default>false</default>
+                <label>Commercial</label>
+            </value>
+            <value>
+                <fullName>Freestanding</fullName>
+                <default>false</default>
+                <label>Freestanding</label>
+            </value>
+            <value>
+                <fullName>ICON</fullName>
+                <default>false</default>
+                <label>ICON</label>
+            </value>
+            <value>
+                <fullName>NexTile</fullName>
+                <default>false</default>
+                <label>NexTile</label>
+            </value>
+            <value>
+                <fullName>SMIN</fullName>
+                <default>false</default>
+                <label>SMIN</label>
+            </value>
+            <value>
+                <fullName>Subway Tile</fullName>
+                <default>false</default>
+                <label>Subway Tile</label>
+            </value>
+            <value>
+                <fullName>Swan</fullName>
+                <default>false</default>
+                <label>Swan</label>
+            </value>
+            <value>
+                <fullName>Utile</fullName>
+                <default>false</default>
+                <label>Utile</label>
+            </value>
+            <value>
+                <fullName>Shower Doors</fullName>
+                <default>false</default>
+                <label>Shower Doors</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

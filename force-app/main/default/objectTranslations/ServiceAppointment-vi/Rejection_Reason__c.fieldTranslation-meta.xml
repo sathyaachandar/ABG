@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Rejection Reason --></label>
+    <name>Rejection_Reason__c</name>
+    <picklistValues>
+        <masterLabel>Already Overloaded with work</masterLabel>
+        <translation><!-- Already Overloaded with work --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Health issues</masterLabel>
+        <translation><!-- Health issues --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Outside of service area</masterLabel>
+        <translation><!-- Outside of service area --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Vacation</masterLabel>
+        <translation><!-- Vacation --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

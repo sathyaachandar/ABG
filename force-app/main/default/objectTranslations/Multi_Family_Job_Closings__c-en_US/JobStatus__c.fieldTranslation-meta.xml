@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Job Status --></label>
+    <name>JobStatus__c</name>
+    <picklistValues>
+        <masterLabel>Job Announced</masterLabel>
+        <translation><!-- Job Announced --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Job Closed</masterLabel>
+        <translation><!-- Job Closed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Job Commited</masterLabel>
+        <translation><!-- Job Commited --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Job Lost</masterLabel>
+        <translation><!-- Job Lost --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Job Quoted</masterLabel>
+        <translation><!-- Job Quoted --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

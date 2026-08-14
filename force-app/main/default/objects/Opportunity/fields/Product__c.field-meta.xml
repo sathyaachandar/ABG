@@ -1,0 +1,298 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Product__c</fullName>
+    <label>Product</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <controllingField>Material__c</controllingField>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>ADA SHOWER/TUB SHOWER</fullName>
+                <default>false</default>
+                <label>ADA SHOWER/TUB SHOWER</label>
+            </value>
+            <value>
+                <fullName>FHA</fullName>
+                <default>false</default>
+                <label>FHA</label>
+            </value>
+            <value>
+                <fullName>FREESTANDING TUB</fullName>
+                <default>false</default>
+                <label>FREESTANDING TUB</label>
+            </value>
+            <value>
+                <fullName>ICON BASE</fullName>
+                <default>false</default>
+                <label>ICON BASE</label>
+            </value>
+            <value>
+                <fullName>MULTI PIECE</fullName>
+                <default>false</default>
+                <label>MULTI PIECE</label>
+            </value>
+            <value>
+                <fullName>NEXTILE</fullName>
+                <default>false</default>
+                <label>NEXTILE</label>
+            </value>
+            <value>
+                <fullName>NEXTILE PRO</fullName>
+                <default>false</default>
+                <label>NEXTILE PRO</label>
+            </value>
+            <value>
+                <fullName>SHOWER BASE</fullName>
+                <default>false</default>
+                <label>SHOWER BASE</label>
+            </value>
+            <value>
+                <fullName>SHOWER DOOR</fullName>
+                <default>false</default>
+                <label>SHOWER DOOR</label>
+            </value>
+            <value>
+                <fullName>SMOOTH WALL - GENERIC</fullName>
+                <default>false</default>
+                <label>SMOOTH WALL - GENERIC</label>
+            </value>
+            <value>
+                <fullName>SMOOTH WALL - ICON</fullName>
+                <default>false</default>
+                <label>SMOOTH WALL - ICON</label>
+            </value>
+            <value>
+                <fullName>STEAM</fullName>
+                <default>false</default>
+                <label>STEAM</label>
+            </value>
+            <value>
+                <fullName>SUBWAY TILE</fullName>
+                <default>false</default>
+                <label>SUBWAY TILE</label>
+            </value>
+            <value>
+                <fullName>TILEPRIME BASE</fullName>
+                <default>false</default>
+                <label>TILEPRIME BASE</label>
+            </value>
+            <value>
+                <fullName>TRENCH</fullName>
+                <default>false</default>
+                <label>TRENCH</label>
+            </value>
+            <value>
+                <fullName>TUB ONLY - GENERIC</fullName>
+                <default>false</default>
+                <label>TUB ONLY - GENERIC</label>
+            </value>
+            <value>
+                <fullName>TUB ONLY - SMIN</fullName>
+                <default>false</default>
+                <label>TUB ONLY - SMIN</label>
+            </value>
+            <value>
+                <fullName>VERITEK</fullName>
+                <default>false</default>
+                <label>VERITEK</label>
+            </value>
+            <value>
+                <fullName>VERITEK PRO</fullName>
+                <default>false</default>
+                <label>VERITEK PRO</label>
+            </value>
+            <value>
+                <fullName>WALLS</fullName>
+                <default>false</default>
+                <label>WALLS</label>
+            </value>
+            <value>
+                <fullName>BASES</fullName>
+                <default>false</default>
+                <label>BASES</label>
+            </value>
+            <value>
+                <fullName>GLASS DOORS</fullName>
+                <default>false</default>
+                <label>GLASS DOORS</label>
+            </value>
+            <value>
+                <fullName>BARN DOORS</fullName>
+                <default>false</default>
+                <label>BARN DOORS</label>
+            </value>
+            <value>
+                <fullName>BASE</fullName>
+                <default>false</default>
+                <label>BASE</label>
+            </value>
+            <value>
+                <fullName>ACCESSORIES</fullName>
+                <default>false</default>
+                <label>ACCESSORIES</label>
+            </value>
+            <value>
+                <fullName>CAST MARBLE</fullName>
+                <default>false</default>
+                <label>CAST MARBLE</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>BMC</controllingFieldValue>
+            <controllingFieldValue>ALL</controllingFieldValue>
+            <controllingFieldValue>ACRYLX</controllingFieldValue>
+            <controllingFieldValue>PORCELAIN / SMC</controllingFieldValue>
+            <controllingFieldValue>SOLID SURFACE (APPLIED,SMC,BMC)</controllingFieldValue>
+            <controllingFieldValue>CAST MARBLE</controllingFieldValue>
+            <controllingFieldValue>SMC</controllingFieldValue>
+            <valueName>WALLS</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>BMC</controllingFieldValue>
+            <controllingFieldValue>ALL</controllingFieldValue>
+            <controllingFieldValue>CAST MARBLE</controllingFieldValue>
+            <controllingFieldValue>SMC</controllingFieldValue>
+            <valueName>BASES</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>BMC</controllingFieldValue>
+            <controllingFieldValue>ALL</controllingFieldValue>
+            <controllingFieldValue>ACRYLX</controllingFieldValue>
+            <controllingFieldValue>CAST ACRYLIC</controllingFieldValue>
+            <controllingFieldValue>SOLID SURFACE (APPLIED,SMC,BMC)</controllingFieldValue>
+            <controllingFieldValue>CAST MARBLE</controllingFieldValue>
+            <controllingFieldValue>SMC</controllingFieldValue>
+            <valueName>ACCESSORIES</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ALL</controllingFieldValue>
+            <controllingFieldValue>ACRYLX</controllingFieldValue>
+            <controllingFieldValue>CAST ACRYLIC</controllingFieldValue>
+            <controllingFieldValue>SOLID SURFACE (APPLIED,SMC,BMC)</controllingFieldValue>
+            <valueName>ADA SHOWER/TUB SHOWER</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ALL</controllingFieldValue>
+            <controllingFieldValue>ACRYLX</controllingFieldValue>
+            <controllingFieldValue>SOLID SURFACE (APPLIED,SMC,BMC)</controllingFieldValue>
+            <valueName>FHA</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ALL</controllingFieldValue>
+            <controllingFieldValue>ACRYLX</controllingFieldValue>
+            <controllingFieldValue>CAST ACRYLIC</controllingFieldValue>
+            <valueName>FREESTANDING TUB</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ALL</controllingFieldValue>
+            <controllingFieldValue>ACRYLX</controllingFieldValue>
+            <valueName>ICON BASE</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ALL</controllingFieldValue>
+            <controllingFieldValue>ACRYLX</controllingFieldValue>
+            <controllingFieldValue>SOLID SURFACE (APPLIED,SMC,BMC)</controllingFieldValue>
+            <valueName>MULTI PIECE</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ALL</controllingFieldValue>
+            <controllingFieldValue>PORCELAIN / SMC</controllingFieldValue>
+            <valueName>NEXTILE</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ALL</controllingFieldValue>
+            <controllingFieldValue>PORCELAIN / SMC</controllingFieldValue>
+            <valueName>NEXTILE PRO</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ALL</controllingFieldValue>
+            <controllingFieldValue>ACRYLX</controllingFieldValue>
+            <controllingFieldValue>CAST ACRYLIC</controllingFieldValue>
+            <controllingFieldValue>PORCELAIN / SMC</controllingFieldValue>
+            <controllingFieldValue>SOLID SURFACE (APPLIED,SMC,BMC)</controllingFieldValue>
+            <controllingFieldValue>LRTM</controllingFieldValue>
+            <valueName>SHOWER BASE</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ALL</controllingFieldValue>
+            <controllingFieldValue>GLASS</controllingFieldValue>
+            <valueName>SHOWER DOOR</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ALL</controllingFieldValue>
+            <controllingFieldValue>ACRYLX</controllingFieldValue>
+            <controllingFieldValue>CAST ACRYLIC</controllingFieldValue>
+            <valueName>SMOOTH WALL - GENERIC</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ALL</controllingFieldValue>
+            <controllingFieldValue>ACRYLX</controllingFieldValue>
+            <valueName>SMOOTH WALL - ICON</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ALL</controllingFieldValue>
+            <controllingFieldValue>STEAM</controllingFieldValue>
+            <valueName>STEAM</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ALL</controllingFieldValue>
+            <controllingFieldValue>ACRYLX</controllingFieldValue>
+            <valueName>SUBWAY TILE</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ALL</controllingFieldValue>
+            <controllingFieldValue>CAST ACRYLIC</controllingFieldValue>
+            <valueName>TILEPRIME BASE</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ALL</controllingFieldValue>
+            <controllingFieldValue>ACRYLX</controllingFieldValue>
+            <controllingFieldValue>SOLID SURFACE (APPLIED,SMC,BMC)</controllingFieldValue>
+            <valueName>TRENCH</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ALL</controllingFieldValue>
+            <controllingFieldValue>ACRYLX</controllingFieldValue>
+            <controllingFieldValue>CAST ACRYLIC</controllingFieldValue>
+            <controllingFieldValue>PORCELAIN / SMC</controllingFieldValue>
+            <valueName>TUB ONLY - GENERIC</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ALL</controllingFieldValue>
+            <controllingFieldValue>ACRYLX</controllingFieldValue>
+            <controllingFieldValue>CAST ACRYLIC</controllingFieldValue>
+            <valueName>TUB ONLY - SMIN</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ALL</controllingFieldValue>
+            <valueName>VERITEK</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ALL</controllingFieldValue>
+            <valueName>VERITEK PRO</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ALL</controllingFieldValue>
+            <controllingFieldValue>GLASS</controllingFieldValue>
+            <valueName>GLASS DOORS</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ALL</controllingFieldValue>
+            <controllingFieldValue>WOOD</controllingFieldValue>
+            <valueName>BARN DOORS</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ALL</controllingFieldValue>
+            <valueName>BASE</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ALL</controllingFieldValue>
+            <valueName>CAST MARBLE</valueName>
+        </valueSettings>
+    </valueSet>
+    <visibleLines>6</visibleLines>
+</CustomField>

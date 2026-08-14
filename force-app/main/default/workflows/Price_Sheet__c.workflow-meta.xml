@@ -1,0 +1,728 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workflow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <alerts>
+        <fullName>Alert_when_a_Clarion_Price_Sheet_Detail_is_deleted</fullName>
+        <ccEmails>pmchenry@clarionbathware.com</ccEmails>
+        <description>Alert when a Clarion Price Sheet Detail is deleted.</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/of_Price_Sheet_Details_has_changed</template>
+    </alerts>
+    <alerts>
+        <fullName>Alert_when_a_Praxis_Price_Sheet_Detail_is_deleted</fullName>
+        <description>Alert when a Praxis Price Sheet Detail is deleted.</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>athompson@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <recipients>
+            <recipient>efranks@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <recipients>
+            <recipient>jwilson@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/of_Price_Sheet_Details_has_changed</template>
+    </alerts>
+    <alerts>
+        <fullName>Alert_when_a_Price_Sheet_Detail_is_deleted</fullName>
+        <ccEmails>tshoate@americanbathgroup.com,jwilson@americanbathgroup.com,jbrasher@americanbathgroup.com</ccEmails>
+        <description>Alert when a Price Sheet Detail is deleted.</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/of_Price_Sheet_Details_has_changed</template>
+    </alerts>
+    <alerts>
+        <fullName>Alert_when_a_Price_Sheet_Detail_is_deleted_Florestone</fullName>
+        <ccEmails>athompson@americanbathgroup.com,efranks@americanbathgroup.com,jwilson@americanbathgroup.com</ccEmails>
+        <description>Alert when a Price Sheet Detail is deleted - Florestone</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/of_Price_Sheet_Details_has_changed</template>
+    </alerts>
+    <alerts>
+        <fullName>Alert_when_a_Swan_Price_Sheet_Detail_is_deleted</fullName>
+        <ccEmails>athompson@americanbathgroup.com,efranks@americanbathgroup.com,jwilson@americanbathgroup.com</ccEmails>
+        <description>Alert when a Swan Price Sheet Detail is deleted.</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/of_Price_Sheet_Details_has_changed</template>
+    </alerts>
+    <alerts>
+        <fullName>Aquatic_Price_Sheet_Pricing_Info_was_changed</fullName>
+        <ccEmails>athompson@americanbathgroup.com,tshoate@americanbathgroup.com</ccEmails>
+        <description>Aquatic Price Sheet Pricing Info was changed</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Price_Sheet_pricing_info_was_changed</template>
+    </alerts>
+    <alerts>
+        <fullName>Aquatic_Price_Sheet_created</fullName>
+        <ccEmails>athompson@americanbathgroup.com,jwilson@americanbathgroup.com,tshoate@americanbathgroup.com</ccEmails>
+        <description>Aquatic Price Sheet created</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Price_Sheet_created</template>
+    </alerts>
+    <alerts>
+        <fullName>Aquatic_Price_Sheet_customer_account_was_changed</fullName>
+        <ccEmails>athompson@americanbathgroup.com,jwilson@americanbathgroup.com,tshoate@americanbathgroup.com</ccEmails>
+        <description>Aquatic Price Sheet customer account was changed</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Price_Sheet_customer_account_was_changed</template>
+    </alerts>
+    <alerts>
+        <fullName>Aquatic_Price_Sheet_has_been_changed</fullName>
+        <description>Aquatic Price Sheet has been changed</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Price_Sheet_Change</template>
+    </alerts>
+    <alerts>
+        <fullName>Aquatic_pricing_info_changed_on_net_sheet</fullName>
+        <ccEmails>tshoate@americanbathgroup.com</ccEmails>
+        <description>Aquatic pricing info changed on net sheet</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Price_Sheet_pricing_info_was_changed</template>
+    </alerts>
+    <alerts>
+        <fullName>Bootz_Price_Sheet_created</fullName>
+        <ccEmails>jwilson@americanbathgroup.com,kvogel@bootz.com</ccEmails>
+        <description>Bootz Price Sheet created</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Price_Sheet_created</template>
+    </alerts>
+    <alerts>
+        <fullName>Bootz_Price_Sheet_customer_account_was_changed</fullName>
+        <ccEmails>jwilson@americanbathgroup.com,kvogel@bootz.com</ccEmails>
+        <description>Bootz Price Sheet customer account was changed</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Price_Sheet_customer_account_was_changed</template>
+    </alerts>
+    <alerts>
+        <fullName>Bootz_Pricing_info_changed_on_net_sheet</fullName>
+        <ccEmails>kvogel@bootz.com</ccEmails>
+        <description>Bootz Pricing info changed on net sheet</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Price_Sheet_pricing_info_was_changed</template>
+    </alerts>
+    <alerts>
+        <fullName>Clarion_Pricing_Info_changed_on_net_sheet</fullName>
+        <ccEmails>pmchenry@clarionbathware.com</ccEmails>
+        <description>Clarion Pricing Info changed on net sheet</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Price_Sheet_pricing_info_was_changed</template>
+    </alerts>
+    <alerts>
+        <fullName>Edit_Rule_Alert_when_an_Bootz_Price_Sheet_Detail_is_Deleted</fullName>
+        <ccEmails>jwilson@americanbathgroup.com,kvogel@bootz.com</ccEmails>
+        <description>Edit Rule Alert when an Bootz Price Sheet Detail is Deleted.</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/of_Price_Sheet_Details_has_changed</template>
+    </alerts>
+    <alerts>
+        <fullName>Florestone_Price_Sheet_Pricing_Info_was_changed</fullName>
+        <ccEmails>athompson@americanbathgroup.com,efranks@americanbathgroup.com</ccEmails>
+        <description>Florestone Price Sheet Pricing Info was changed</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Price_Sheet_pricing_info_was_changed</template>
+    </alerts>
+    <alerts>
+        <fullName>Florestone_Price_Sheet_customer_account_was_changed</fullName>
+        <ccEmails>athompson@americanbathgroup.com,efranks@americanbathgroup.com,jwilson@americanbathgroup.com</ccEmails>
+        <description>Florestone Price Sheet customer account was changed</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Price_Sheet_customer_account_was_changed</template>
+    </alerts>
+    <alerts>
+        <fullName>Florestone_Price_Sheet_was_created</fullName>
+        <ccEmails>athompson@americanbathgroup.com,efranks@americanbathgroup.com,jwilson@americanbathgroup.com</ccEmails>
+        <description>Florestone Price Sheet was created</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Price_Sheet_created</template>
+    </alerts>
+    <alerts>
+        <fullName>Maax_Price_Sheet_Pricing_Info_was_changed</fullName>
+        <ccEmails>charles.plaziak@maax.com</ccEmails>
+        <description>Maax Price Sheet Pricing Info was changed</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Price_Sheet_pricing_info_was_changed</template>
+    </alerts>
+    <alerts>
+        <fullName>Maax_Price_Sheet_created</fullName>
+        <ccEmails>charles.plaziak@maax.com</ccEmails>
+        <description>Maax Price Sheet created</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Price_Sheet_created</template>
+    </alerts>
+    <alerts>
+        <fullName>Maax_Price_Sheet_customer_account_was_changed</fullName>
+        <ccEmails>charles.plaziak@maax.com</ccEmails>
+        <description>Maax Price Sheet customer account was changed</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Price_Sheet_customer_account_was_changed</template>
+    </alerts>
+    <alerts>
+        <fullName>Praxis_Price_Sheet_customer_account_was_changed</fullName>
+        <ccEmails>athompson@americanbathgroup.com,efranks@americanbathgroup.com,jbrasher@americanbathgroup.com,jwilson@americanbathgroup.com</ccEmails>
+        <description>Praxis Price Sheet customer account was changed</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Price_Sheet_customer_account_was_changed</template>
+    </alerts>
+    <alerts>
+        <fullName>Praxis_pricing_info_changed_on_net_sheet</fullName>
+        <ccEmails>athompson@americanbathgroup.com,efranks@americanbathgroup.com,jbrasher@americanbathgroup.com</ccEmails>
+        <description>Praxis pricing info changed on net sheet</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Price_Sheet_pricing_info_was_changed</template>
+    </alerts>
+    <alerts>
+        <fullName>Send_an_email_alert_for_a_new_Price_Sheet</fullName>
+        <ccEmails>athompson@americanbathgroup.com,efranks@americanbathgroup.com,jbrasher@americanbathgroup.com,jwilson@americanbathgroup.com</ccEmails>
+        <description>Send an email alert for a new Price Sheet</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Price_Sheet_created</template>
+    </alerts>
+    <alerts>
+        <fullName>Sends_an_email_when_a_customer_account_is_changed_on_an_Clarion_Price_Sheet</fullName>
+        <ccEmails>pmchenry@clarionbathware.com</ccEmails>
+        <description>Sends an email when a customer account is changed on an Clarion Price Sheet</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Price_Sheet_customer_account_was_changed</template>
+    </alerts>
+    <alerts>
+        <fullName>Sends_an_email_when_a_new_Clarion_Price_Sheet_is_created</fullName>
+        <ccEmails>pmchenry@clarionbathware.com</ccEmails>
+        <description>Sends an email when a new Clarion Price Sheet is created</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Price_Sheet_created</template>
+    </alerts>
+    <alerts>
+        <fullName>Swan_Price_Sheet_created</fullName>
+        <ccEmails>athompson@americanbathgroup.com,efranks@americanbathgroup.com,jwilson@americanbathgroup.com</ccEmails>
+        <description>Swan Price Sheet created</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Price_Sheet_created</template>
+    </alerts>
+    <alerts>
+        <fullName>Swan_Price_Sheet_customer_account_was_changed</fullName>
+        <ccEmails>athompson@americanbathgroup.com,efranks@americanbathgroup.com,jwilson@americanbathgroup.com</ccEmails>
+        <description>Swan Price Sheet customer account was changed</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Price_Sheet_customer_account_was_changed</template>
+    </alerts>
+    <alerts>
+        <fullName>Swan_pricing_info_changed_on_net_sheet</fullName>
+        <ccEmails>athompson@americanbathgroup.com,efranks@americanbathgroup.com</ccEmails>
+        <description>Swan pricing info changed on net sheet</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Price_Sheet_pricing_info_was_changed</template>
+    </alerts>
+    <fieldUpdates>
+        <fullName>Update_Former_Customer_Acct_when_changed</fullName>
+        <field>Former_Customer_Acct__c</field>
+        <formula>PRIORVALUE( New_Customer_Account__c )</formula>
+        <name>Update Former Customer Acct when changed</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>true</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Former_Customer_Acct_when_created</fullName>
+        <field>Former_Customer_Acct__c</field>
+        <formula>Account__r.Name</formula>
+        <name>Update Former Customer Acct when created</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>true</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Former_Pricing_Info_when_changed</fullName>
+        <field>Former_Pricing__c</field>
+        <formula>PRIORVALUE(  New_Pricing_Info__c  )</formula>
+        <name>Update Former Pricing Info when changed</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>true</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Former_Pricing_Info_when_created</fullName>
+        <field>Former_Pricing__c</field>
+        <formula>Pricing__c</formula>
+        <name>Update Former Pricing Info when created</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>true</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_New_Customer_Account_upon_Change</fullName>
+        <field>New_Customer_Account__c</field>
+        <formula>Account__r.Name</formula>
+        <name>Update New Customer Account upon Change</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>true</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_New_Pricing_Info</fullName>
+        <field>New_Pricing_Info__c</field>
+        <formula>Pricing__c</formula>
+        <name>Update New Pricing Info</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>true</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Prior_Value_Details_Trigger</fullName>
+        <field>Prior_Value_Details_Trigger__c</field>
+        <formula>PRIORVALUE( Detail_Trigger__c )</formula>
+        <name>Update Prior Value # Details (Trigger)</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>true</reevaluateOnChange>
+    </fieldUpdates>
+    <rules>
+        <fullName>Aquatic Price Sheet created</fullName>
+        <actions>
+            <name>Aquatic_Price_Sheet_created</name>
+            <type>Alert</type>
+        </actions>
+        <active>true</active>
+        <description>Sends an email when a new Aquatic Price Sheet is created</description>
+        <formula>AND(   ISPICKVAL(Brand__c , &apos;AQUATIC&apos;),   ISNEW())</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Aquatic Price Sheet customer account was changed</fullName>
+        <actions>
+            <name>Aquatic_Price_Sheet_customer_account_was_changed</name>
+            <type>Alert</type>
+        </actions>
+        <active>true</active>
+        <description>Sends an email when a customer account is changed on an Aquatic Price Sheet</description>
+        <formula>AND(  ISPICKVAL(Brand__c , &apos;AQUATIC&apos;),   ISCHANGED( Account__c ) )</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Aquatic Price Sheet pricing info was changed</fullName>
+        <actions>
+            <name>Aquatic_Price_Sheet_Pricing_Info_was_changed</name>
+            <type>Alert</type>
+        </actions>
+        <active>true</active>
+        <description>Sends an email when the pricing info is changed on an Aquatic Price Sheet</description>
+        <formula>AND(  ISPICKVAL(Brand__c , &apos;AQUATIC&apos;),   ISCHANGED(  Pricing__c  ) )</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Bootz Price Sheet created</fullName>
+        <actions>
+            <name>Bootz_Price_Sheet_created</name>
+            <type>Alert</type>
+        </actions>
+        <active>true</active>
+        <description>Sends an email when a new Bootz Price Sheet is created</description>
+        <formula>AND(   ISPICKVAL(Brand__c , &apos;BOOTZ&apos;),   ISNEW())</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Bootz Price Sheet customer account was changed</fullName>
+        <actions>
+            <name>Bootz_Price_Sheet_customer_account_was_changed</name>
+            <type>Alert</type>
+        </actions>
+        <active>true</active>
+        <description>Sends an email when a customer account is changed on an Bootz Price Sheet</description>
+        <formula>AND(  ISPICKVAL(Brand__c , &apos;BOOTZ&apos;),   ISCHANGED( Account__c ) )</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Bootz pricing info was changed on net sheet</fullName>
+        <actions>
+            <name>Bootz_Pricing_info_changed_on_net_sheet</name>
+            <type>Alert</type>
+        </actions>
+        <active>true</active>
+        <description>Sends an email when the pricing info is changed on an Bootz Price Sheet</description>
+        <formula>AND(  ISPICKVAL(Brand__c , &apos;BOOTZ&apos;),   ISCHANGED(  Pricing__c  ) )</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Clarion Price Sheet created</fullName>
+        <actions>
+            <name>Sends_an_email_when_a_new_Clarion_Price_Sheet_is_created</name>
+            <type>Alert</type>
+        </actions>
+        <active>true</active>
+        <description>Sends an email when a new Clarion Price Sheet is created</description>
+        <formula>AND(   ISPICKVAL(Brand__c  , &apos;CLARION&apos;),   ISNEW())</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Clarion Price Sheet customer account was changed</fullName>
+        <actions>
+            <name>Sends_an_email_when_a_customer_account_is_changed_on_an_Clarion_Price_Sheet</name>
+            <type>Alert</type>
+        </actions>
+        <active>true</active>
+        <description>Sends an email when a customer account is changed on an Clarion Price Sheet</description>
+        <formula>AND(  ISPICKVAL(Brand__c , &apos;CLARION&apos;),   ISCHANGED( Account__c ) )</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Clarion pricing info was changed on net sheet</fullName>
+        <actions>
+            <name>Clarion_Pricing_Info_changed_on_net_sheet</name>
+            <type>Alert</type>
+        </actions>
+        <active>true</active>
+        <description>Sends an email when the pricing info is changed on an Clarion Price Sheet</description>
+        <formula>AND(  ISPICKVAL(Brand__c , &apos;CLARION&apos;),   ISCHANGED(  Pricing__c  ) )</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Florestone Price Sheet created</fullName>
+        <actions>
+            <name>Florestone_Price_Sheet_was_created</name>
+            <type>Alert</type>
+        </actions>
+        <active>true</active>
+        <description>Sends an email when a new Florestone Price Sheet is created</description>
+        <formula>AND(   ISPICKVAL(Brand__c , &apos;FLORESTONE&apos;),   ISNEW())</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Florestone Price Sheet customer account was changed</fullName>
+        <actions>
+            <name>Florestone_Price_Sheet_customer_account_was_changed</name>
+            <type>Alert</type>
+        </actions>
+        <active>true</active>
+        <description>Sends an email when a customer account is changed on a Florestone Price Sheet</description>
+        <formula>AND(  ISPICKVAL(Brand__c , &apos;FLORESTONE&apos;),   ISCHANGED( Account__c ) )</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Florstone pricing info was changed on net sheet</fullName>
+        <actions>
+            <name>Florestone_Price_Sheet_Pricing_Info_was_changed</name>
+            <type>Alert</type>
+        </actions>
+        <active>true</active>
+        <description>Sends an email when the pricing info is changed on an Florestone Price Sheet</description>
+        <formula>AND(  ISPICKVAL(Brand__c , &apos;FLROESTONE&apos;),   ISCHANGED(  Pricing__c  ) )</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Maax Price Sheet created</fullName>
+        <actions>
+            <name>Maax_Price_Sheet_created</name>
+            <type>Alert</type>
+        </actions>
+        <active>true</active>
+        <description>Sends an email when a new Maax Price Sheet is created</description>
+        <formula>AND(   OR(     ISPICKVAL(Brand__c, &apos;Maax Aker&apos;),     ISPICKVAL(Brand__c, &apos;Maax Professional&apos;)   ),   ISNEW() )</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Maax Price Sheet customer account was changed</fullName>
+        <actions>
+            <name>Maax_Price_Sheet_customer_account_was_changed</name>
+            <type>Alert</type>
+        </actions>
+        <active>true</active>
+        <description>Sends an email when a customer account is changed on an Maax Price Sheet</description>
+        <formula>AND(   OR(     ISPICKVAL(Brand__c, &apos;Maax Aker&apos;),     ISPICKVAL(Brand__c, &apos;Maax Professional&apos;)   ),   ISCHANGED(Account__c) )</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Maax Price Sheet pricing info was changed</fullName>
+        <actions>
+            <name>Maax_Price_Sheet_Pricing_Info_was_changed</name>
+            <type>Alert</type>
+        </actions>
+        <active>true</active>
+        <description>Sends an email when the pricing info is changed on an Maax Price Sheet</description>
+        <formula>AND(   OR(     ISPICKVAL(Brand__c, &apos;Maax Aker&apos;),     ISPICKVAL(Brand__c, &apos;Maax Professional&apos;)   ),   ISCHANGED(Pricing__c) )</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Praxis New Price Sheet Created</fullName>
+        <actions>
+            <name>Send_an_email_alert_for_a_new_Price_Sheet</name>
+            <type>Alert</type>
+        </actions>
+        <active>true</active>
+        <description>Fires an email alert when a new Price Sheet is created</description>
+        <formula>AND(   ISPICKVAL(Brand__c , &apos;PRAXIS&apos;),   ISNEW())</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Praxis Price Sheet customer account was changed</fullName>
+        <actions>
+            <name>Praxis_Price_Sheet_customer_account_was_changed</name>
+            <type>Alert</type>
+        </actions>
+        <active>true</active>
+        <description>Sends an email when a customer account is changed on an Praxis Price Sheet</description>
+        <formula>AND(  ISPICKVAL(Brand__c , &apos;PRAXIS&apos;),   ISCHANGED( Account__c ) )</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Praxis pricing info was changed on net sheet</fullName>
+        <actions>
+            <name>Praxis_pricing_info_changed_on_net_sheet</name>
+            <type>Alert</type>
+        </actions>
+        <active>true</active>
+        <description>Sends an email when the pricing info is changed on an Praxis Price Sheet</description>
+        <formula>AND(  ISPICKVAL(Brand__c , &apos;PRAXIS&apos;),   ISCHANGED(  Pricing__c  ) )</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Swan Price Sheet created</fullName>
+        <actions>
+            <name>Swan_Price_Sheet_created</name>
+            <type>Alert</type>
+        </actions>
+        <active>true</active>
+        <description>Sends an email when a new Swan Price Sheet is created</description>
+        <formula>AND(   ISPICKVAL(Brand__c , &apos;SWAN&apos;),   ISNEW())</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Swan Price Sheet customer account was changed</fullName>
+        <actions>
+            <name>Swan_Price_Sheet_customer_account_was_changed</name>
+            <type>Alert</type>
+        </actions>
+        <active>true</active>
+        <description>Sends an email when a customer account is changed on a Swan Price Sheet</description>
+        <formula>AND(  ISPICKVAL(Brand__c , &apos;SWAN&apos;),   ISCHANGED( Account__c ) )</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Swan pricing info was changed on net sheet</fullName>
+        <actions>
+            <name>Swan_pricing_info_changed_on_net_sheet</name>
+            <type>Alert</type>
+        </actions>
+        <active>true</active>
+        <description>Sends an email when the pricing info is changed on an Swan Price Sheet</description>
+        <formula>AND(  ISPICKVAL(Brand__c , &apos;SWAN&apos;),   ISCHANGED(  Pricing__c  ) )</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Update Former Customer Acct when changed</fullName>
+        <actions>
+            <name>Update_Former_Customer_Acct_when_changed</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>true</active>
+        <formula>ISCHANGED( Account__c ) &amp;&amp; NOT(ISBLANK(PRIORVALUE( New_Customer_Account__c )))</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Update Former Customer Acct when created</fullName>
+        <actions>
+            <name>Update_Former_Customer_Acct_when_created</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>true</active>
+        <formula>NOT(ISNULL( CreatedDate ))</formula>
+        <triggerType>onCreateOnly</triggerType>
+    </rules>
+    <rules>
+        <fullName>Update Former Pricing Info when changed</fullName>
+        <actions>
+            <name>Update_Former_Pricing_Info_when_changed</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>true</active>
+        <formula>ISCHANGED(  Pricing__c  ) &amp;&amp; NOT(ISBLANK(PRIORVALUE(  New_Pricing_Info__c  )))</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Update Former Pricing Info when created</fullName>
+        <actions>
+            <name>Update_Former_Pricing_Info_when_created</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>true</active>
+        <formula>NOT(ISNULL( CreatedDate ))</formula>
+        <triggerType>onCreateOnly</triggerType>
+    </rules>
+    <rules>
+        <fullName>Update New Customer Account upon Change</fullName>
+        <actions>
+            <name>Update_New_Customer_Account_upon_Change</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>true</active>
+        <formula>ISCHANGED( Account__c)</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Update New Pricing Info upon Change</fullName>
+        <actions>
+            <name>Update_New_Pricing_Info</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>true</active>
+        <formula>ISCHANGED(  Pricing__c )</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Update Prior Value %23 Details %28Trigger%29</fullName>
+        <actions>
+            <name>Update_Prior_Value_Details_Trigger</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>true</active>
+        <formula>ISCHANGED( Detail_Trigger__c )</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+</Workflow>

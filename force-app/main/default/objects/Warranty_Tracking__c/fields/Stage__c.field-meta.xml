@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Stage__c</fullName>
+    <label>Stage</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Submitted</fullName>
+                <default>false</default>
+                <label>Submitted</label>
+            </value>
+            <value>
+                <fullName>Processed (WO number)</fullName>
+                <default>false</default>
+                <label>Processed (WO number)</label>
+            </value>
+            <value>
+                <fullName>Repair date set</fullName>
+                <default>false</default>
+                <label>Repair date set</label>
+            </value>
+            <value>
+                <fullName>Credit/DBR</fullName>
+                <default>false</default>
+                <label>Credit/DBR</label>
+            </value>
+            <value>
+                <fullName>Replacement Processed</fullName>
+                <default>false</default>
+                <label>Replacement Processed</label>
+            </value>
+            <value>
+                <fullName>Hold</fullName>
+                <default>false</default>
+                <label>Hold</label>
+            </value>
+            <value>
+                <fullName>Closed</fullName>
+                <default>false</default>
+                <label>Closed</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

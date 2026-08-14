@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Select Yes (default value) if this customer receives nested units TO STOCK.  Select No if the exception has been approved to receive units NOT nested either at no charge or at a premium charge. --></help>
+    <label>Unités emboîtées à stocker?</label>
+    <name>Does_this_customer_get_units_Nested__c</name>
+    <picklistValues>
+        <masterLabel>LIMITED</masterLabel>
+        <translation><!-- LIMITED --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NO</masterLabel>
+        <translation><!-- NO --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>YES</masterLabel>
+        <translation><!-- YES --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

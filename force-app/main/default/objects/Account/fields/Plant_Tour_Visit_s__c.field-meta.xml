@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Plant_Tour_Visit_s__c</fullName>
+    <label>Plant Tour Visit(s)</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Bellingham (MX)</fullName>
+                <default>false</default>
+                <label>Bellingham (MX)</label>
+            </value>
+            <value>
+                <fullName>Bootz</fullName>
+                <default>false</default>
+                <label>Bootz</label>
+            </value>
+            <value>
+                <fullName>Centralia</fullName>
+                <default>false</default>
+                <label>Centralia</label>
+            </value>
+            <value>
+                <fullName>Clarion</fullName>
+                <default>false</default>
+                <label>Clarion</label>
+            </value>
+            <value>
+                <fullName>Clifton</fullName>
+                <default>false</default>
+                <label>Clifton</label>
+            </value>
+            <value>
+                <fullName>Coastal Doors</fullName>
+                <default>false</default>
+                <label>Coastal Doors</label>
+            </value>
+            <value>
+                <fullName>Corona</fullName>
+                <default>false</default>
+                <label>Corona</label>
+            </value>
+            <value>
+                <fullName>Ennis</fullName>
+                <default>false</default>
+                <label>Ennis</label>
+            </value>
+            <value>
+                <fullName>E-Town</fullName>
+                <default>false</default>
+                <label>E-Town</label>
+            </value>
+            <value>
+                <fullName>Florentino</fullName>
+                <default>false</default>
+                <label>Florentino</label>
+            </value>
+            <value>
+                <fullName>Hamilton</fullName>
+                <default>false</default>
+                <label>Hamilton</label>
+            </value>
+            <value>
+                <fullName>IMI</fullName>
+                <default>false</default>
+                <label>IMI</label>
+            </value>
+            <value>
+                <fullName>Lachine (MX)</fullName>
+                <default>false</default>
+                <label>Lachine (MX)</label>
+            </value>
+            <value>
+                <fullName>Lancaster</fullName>
+                <default>false</default>
+                <label>Lancaster</label>
+            </value>
+            <value>
+                <fullName>Martinsburg</fullName>
+                <default>false</default>
+                <label>Martinsburg</label>
+            </value>
+            <value>
+                <fullName>Moapa</fullName>
+                <default>false</default>
+                <label>Moapa</label>
+            </value>
+            <value>
+                <fullName>Plymouth (MX)</fullName>
+                <default>false</default>
+                <label>Plymouth (MX)</label>
+            </value>
+            <value>
+                <fullName>Saint Marie (MX)</fullName>
+                <default>false</default>
+                <label>Saint Marie (MX)</label>
+            </value>
+            <value>
+                <fullName>Savannah</fullName>
+                <default>false</default>
+                <label>Savannah</label>
+            </value>
+            <value>
+                <fullName>SoBo</fullName>
+                <default>false</default>
+                <label>SoBo</label>
+            </value>
+            <value>
+                <fullName>Valdosta</fullName>
+                <default>false</default>
+                <label>Valdosta</label>
+            </value>
+            <value>
+                <fullName>Valdosta (MX)</fullName>
+                <default>false</default>
+                <label>Valdosta (MX)</label>
+            </value>
+            <value>
+                <fullName>Yelm</fullName>
+                <default>false</default>
+                <label>Yelm</label>
+            </value>
+            <value>
+                <fullName>New Castle</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>New Castle</label>
+            </value>
+            <value>
+                <fullName>Ottumwa (MX)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Ottumwa (MX)</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workflow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fieldUpdates>
+        <fullName>Check_Email_Sent</fullName>
+        <field>Email_Sent__c</field>
+        <literalValue>1</literalValue>
+        <name>Check Email Sent</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Email_Sent</fullName>
+        <field>Email_Sent__c</field>
+        <literalValue>1</literalValue>
+        <name>Email Sent</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Email_Sent_Jim_Barney</fullName>
+        <field>Email_Sent__c</field>
+        <literalValue>1</literalValue>
+        <name>Email Sent Jim Barney</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Email_Sent_John_Simoncini</fullName>
+        <field>Email_Sent__c</field>
+        <literalValue>1</literalValue>
+        <name>Email Sent John Simoncini</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Email_Sent_Kevin_Carpenter</fullName>
+        <field>Email_Sent__c</field>
+        <literalValue>1</literalValue>
+        <name>Email Sent Kevin Carpenter</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Email_Sent_Laura_Harris</fullName>
+        <field>Email_Sent__c</field>
+        <literalValue>1</literalValue>
+        <name>Email Sent Laura Harris</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Email_Sent_Rick_Millard</fullName>
+        <field>Email_Sent__c</field>
+        <literalValue>1</literalValue>
+        <name>Email Sent Rick Millard</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Email_Sent_Will_Rice</fullName>
+        <field>Email_Sent__c</field>
+        <literalValue>1</literalValue>
+        <name>Email Sent Will Rice</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_contact_owner_to_Aquatic_owner</fullName>
+        <description>update all Aquatic contacts to have Aquatic owners</description>
+        <field>OwnerId</field>
+        <lookupValue>cpop@americanbathgroup.com</lookupValue>
+        <lookupValueType>User</lookupValueType>
+        <name>Update contact owner to Aquatic owner</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>LookupValue</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>true</reevaluateOnChange>
+    </fieldUpdates>
+    <rules>
+        <fullName>Update Division Ownership</fullName>
+        <active>false</active>
+        <criteriaItems>
+            <field>Contact.CreatedDate</field>
+            <operation>notEqual</operation>
+        </criteriaItems>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+</Workflow>

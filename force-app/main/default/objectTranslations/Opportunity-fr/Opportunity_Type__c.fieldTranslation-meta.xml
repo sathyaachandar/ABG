@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Opportunity Type --></label>
+    <name>Opportunity_Type__c</name>
+    <picklistValues>
+        <masterLabel>EDUCATION</masterLabel>
+        <translation><!-- EDUCATION --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>GOV&apos;T</masterLabel>
+        <translation><!-- GOV&apos;T --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HEALTHCARE</masterLabel>
+        <translation><!-- HEALTHCARE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HOSPITALITY</masterLabel>
+        <translation><!-- HOSPITALITY --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MULTI FAM</masterLabel>
+        <translation><!-- MULTI FAM --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>OTHER</masterLabel>
+        <translation><!-- OTHER --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SINGLE FAM</masterLabel>
+        <translation><!-- SINGLE FAM --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

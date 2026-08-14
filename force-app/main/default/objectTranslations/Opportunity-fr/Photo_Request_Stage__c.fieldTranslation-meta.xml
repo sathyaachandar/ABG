@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Photo Request Stage --></label>
+    <name>Photo_Request_Stage__c</name>
+    <picklistValues>
+        <masterLabel>Channel Marketing</masterLabel>
+        <translation><!-- Channel Marketing --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Completed</masterLabel>
+        <translation><!-- Completed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Date Set</masterLabel>
+        <translation><!-- Date Set --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Not Required</masterLabel>
+        <translation><!-- Not Required --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Not Started</masterLabel>
+        <translation><!-- Not Started --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Spec Manager</masterLabel>
+        <translation><!-- Spec Manager --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Lists the available Hospitality Rep Agencies that we work with. For our bounty program, we also left those rep agencies in here in an effort to track success of the bounty program. --></help>
+    <label><!-- Hospitality Rep Agency --></label>
+    <name>Hospitality_Rep_Agency__c</name>
+    <picklistValues>
+        <masterLabel>BOBIER SALES</masterLabel>
+        <translation><!-- BOBIER SALES --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CAROLINA SALES ASSOCIATES</masterLabel>
+        <translation><!-- CAROLINA SALES ASSOCIATES --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CARR COMPANY</masterLabel>
+        <translation><!-- CARR COMPANY --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ED*OS MANUFACTURING REPS</masterLabel>
+        <translation><!-- ED*OS MANUFACTURING REPS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>GRABINSKI GROUP</masterLabel>
+        <translation><!-- GRABINSKI GROUP --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HAHN HOPS</masterLabel>
+        <translation><!-- HAHN HOPS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HR INTERIORS</masterLabel>
+        <translation><!-- HR INTERIORS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>K ROSS</masterLabel>
+        <translation><!-- K ROSS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MARGRABE</masterLabel>
+        <translation><!-- MARGRABE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MUSILLO SALES</masterLabel>
+        <translation><!-- MUSILLO SALES --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NSC MARKETING GROUP</masterLabel>
+        <translation><!-- NSC MARKETING GROUP --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PARAMOUNT SALES</masterLabel>
+        <translation><!-- PARAMOUNT SALES --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RMI SALES</masterLabel>
+        <translation><!-- RMI SALES --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SIGNATURE SALES</masterLabel>
+        <translation><!-- SIGNATURE SALES --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SYNERGY SALES</masterLabel>
+        <translation><!-- SYNERGY SALES --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TABONO GROUP</masterLabel>
+        <translation><!-- TABONO GROUP --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>WRIGHT SALES</masterLabel>
+        <translation><!-- WRIGHT SALES --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

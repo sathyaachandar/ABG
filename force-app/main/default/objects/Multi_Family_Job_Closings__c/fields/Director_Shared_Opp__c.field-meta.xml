@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Director_Shared_Opp__c</fullName>
+    <label>Director Shared Opp</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Bob Baxter</fullName>
+                <default>false</default>
+                <label>Bob Baxter</label>
+            </value>
+            <value>
+                <fullName>Brian Reel</fullName>
+                <default>false</default>
+                <label>Brian Reel</label>
+            </value>
+            <value>
+                <fullName>Chuck Stoebe</fullName>
+                <default>false</default>
+                <label>Chuck Stoebe</label>
+            </value>
+            <value>
+                <fullName>Ed McCoy</fullName>
+                <default>false</default>
+                <label>Ed McCoy</label>
+            </value>
+            <value>
+                <fullName>Jeff Strabala</fullName>
+                <default>false</default>
+                <label>Jeff Strabala</label>
+            </value>
+            <value>
+                <fullName>John Klotz</fullName>
+                <default>false</default>
+                <label>John Klotz</label>
+            </value>
+            <value>
+                <fullName>John Reynolds</fullName>
+                <default>false</default>
+                <label>John Reynolds</label>
+            </value>
+            <value>
+                <fullName>Kate Emery</fullName>
+                <default>false</default>
+                <label>Kate Emery</label>
+            </value>
+            <value>
+                <fullName>Kevin Brown</fullName>
+                <default>false</default>
+                <label>Kevin Brown</label>
+            </value>
+            <value>
+                <fullName>Matt Hedlund</fullName>
+                <default>false</default>
+                <label>Matt Hedlund</label>
+            </value>
+            <value>
+                <fullName>Mike Pugh</fullName>
+                <default>false</default>
+                <label>Mike Pugh</label>
+            </value>
+            <value>
+                <fullName>Jeremy Sharpe</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Jeremy Sharpe</label>
+            </value>
+            <value>
+                <fullName>Scott Anderson</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Scott Anderson</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

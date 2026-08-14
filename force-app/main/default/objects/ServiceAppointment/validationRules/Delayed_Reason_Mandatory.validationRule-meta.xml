@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Delayed_Reason_Mandatory</fullName>
+    <active>true</active>
+    <description>ABGLLC-692</description>
+    <errorConditionFormula>AND(
+   Delayed_Completion__c  = TRUE,
+   ISPICKVAL(Delayed_Reasons__c, &quot;&quot;)
+)</errorConditionFormula>
+    <errorDisplayField>Delayed_Completion__c</errorDisplayField>
+    <errorMessage>Please provide a Delayed Reason if the job is marked as delayed.</errorMessage>
+</ValidationRule>

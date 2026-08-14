@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Market Type --></label>
+    <name>Market_Type__c</name>
+    <picklistValues>
+        <masterLabel>$$ DO NOT QUOTE $$</masterLabel>
+        <translation><!-- $$ DO NOT QUOTE $$ --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>3rd Party Management HOSP</masterLabel>
+        <translation><!-- 3rd Party Management HOSP --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Architect/Specifier</masterLabel>
+        <translation><!-- Architect/Specifier --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Building Supply Company</masterLabel>
+        <translation><!-- Building Supply Company --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Colleague - Competitor</masterLabel>
+        <translation><!-- Colleague - Competitor --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Developer</masterLabel>
+        <translation><!-- Developer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FF&amp;E</masterLabel>
+        <translation><!-- FF&amp;E --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>GC - Hospitality - New Construction</masterLabel>
+        <translation><!-- GC - Hospitality - New Construction --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>GC - Hospitality - Renovators</masterLabel>
+        <translation><!-- GC - Hospitality - Renovators --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>GC - MultiFamily - New Construction</masterLabel>
+        <translation><!-- GC - MultiFamily - New Construction --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>GC - MultiFamily - Renovators</masterLabel>
+        <translation><!-- GC - MultiFamily - Renovators --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>GC - Student Housing</masterLabel>
+        <translation><!-- GC - Student Housing --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>GC – Multifamily – New Construction</masterLabel>
+        <translation><!-- GC – Multifamily – New Construction --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Granite Fabricator</masterLabel>
+        <translation><!-- Granite Fabricator --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Healthcare - Senior Living</masterLabel>
+        <translation><!-- Healthcare - Senior Living --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hotel Brand (Corporate)</masterLabel>
+        <translation><!-- Hotel Brand (Corporate) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hotel Owner - Group</masterLabel>
+        <translation><!-- Hotel Owner - Group --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hotel Owner - Single</masterLabel>
+        <translation><!-- Hotel Owner - Single --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Installer</masterLabel>
+        <translation><!-- Installer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Insurance Restoration</masterLabel>
+        <translation><!-- Insurance Restoration --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Int&apos;l. Wholesale Account</masterLabel>
+        <translation><!-- Int&apos;l. Wholesale Account --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Interior Designer</masterLabel>
+        <translation><!-- Interior Designer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Logistics Co</masterLabel>
+        <translation><!-- Logistics Co --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MF Developer – New Construction</masterLabel>
+        <translation><!-- MF Developer – New Construction --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MF Owner/Operator</masterLabel>
+        <translation><!-- MF Owner/Operator --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mechanical CONTRACTOR</masterLabel>
+        <translation><!-- Mechanical CONTRACTOR --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mechanical ENGINEER</masterLabel>
+        <translation><!-- Mechanical ENGINEER --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MultiFamily Developer</masterLabel>
+        <translation><!-- MultiFamily Developer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>OOB - Out of Business</masterLabel>
+        <translation><!-- OOB - Out of Business --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>POD Builder - BATHROOM</masterLabel>
+        <translation><!-- POD Builder - BATHROOM --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>POD Builder - Other</masterLabel>
+        <translation><!-- POD Builder - Other --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Plumbing Contractor</masterLabel>
+        <translation><!-- Plumbing Contractor --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Plumbing Supply Co</masterLabel>
+        <translation><!-- Plumbing Supply Co --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Real Estate Investment Trust</masterLabel>
+        <translation><!-- Real Estate Investment Trust --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Repair Technician</masterLabel>
+        <translation><!-- Repair Technician --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Resort Operator</masterLabel>
+        <translation><!-- Resort Operator --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sales Rep</masterLabel>
+        <translation><!-- Sales Rep --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shower Glass INSTALLER</masterLabel>
+        <translation><!-- Shower Glass INSTALLER --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shower Glass VENDOR</masterLabel>
+        <translation><!-- Shower Glass VENDOR --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Single Family Home Builder</masterLabel>
+        <translation><!-- Single Family Home Builder --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tile Contractor</masterLabel>
+        <translation><!-- Tile Contractor --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Vacation Ownership Club</masterLabel>
+        <translation><!-- Vacation Ownership Club --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Vendor</masterLabel>
+        <translation><!-- Vendor --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

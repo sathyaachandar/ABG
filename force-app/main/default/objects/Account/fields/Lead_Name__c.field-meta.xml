@@ -1,0 +1,773 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Lead_Name__c</fullName>
+    <label>Lead Name</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Lead_Source__c</controllingField>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>AAHOA</fullName>
+                <default>false</default>
+                <label>AAHOA</label>
+            </value>
+            <value>
+                <fullName>AAHOA Regional Trade Show</fullName>
+                <default>false</default>
+                <label>AAHOA Regional Trade Show</label>
+            </value>
+            <value>
+                <fullName>ABGH Website - Contact Us Form</fullName>
+                <default>false</default>
+                <label>ABGH Website - Contact Us Form</label>
+            </value>
+            <value>
+                <fullName>ABGH Website - Get a Quote Form</fullName>
+                <default>false</default>
+                <label>ABGH Website - Get a Quote Form</label>
+            </value>
+            <value>
+                <fullName>Act-on Email</fullName>
+                <default>false</default>
+                <label>Act-on Email</label>
+            </value>
+            <value>
+                <fullName>ACUHO</fullName>
+                <default>false</default>
+                <label>ACUHO</label>
+            </value>
+            <value>
+                <fullName>ALIS Design+</fullName>
+                <default>false</default>
+                <label>ALIS Design+</label>
+            </value>
+            <value>
+                <fullName>All Points Design</fullName>
+                <default>false</default>
+                <label>All Points Design</label>
+            </value>
+            <value>
+                <fullName>Architect</fullName>
+                <default>false</default>
+                <label>Architect</label>
+            </value>
+            <value>
+                <fullName>Arc Interior</fullName>
+                <default>false</default>
+                <label>Arc Interior</label>
+            </value>
+            <value>
+                <fullName>ARCUS</fullName>
+                <default>false</default>
+                <label>ARCUS</label>
+            </value>
+            <value>
+                <fullName>ASPE</fullName>
+                <default>false</default>
+                <label>ASPE</label>
+            </value>
+            <value>
+                <fullName>BD Fall Forum</fullName>
+                <default>false</default>
+                <label>BD Fall Forum</label>
+            </value>
+            <value>
+                <fullName>BDNY</fullName>
+                <default>false</default>
+                <label>BDNY</label>
+            </value>
+            <value>
+                <fullName>Best Bath Post Bid Leads</fullName>
+                <default>false</default>
+                <label>Best Bath Post Bid Leads</label>
+            </value>
+            <value>
+                <fullName>Best Bath Specs</fullName>
+                <default>false</default>
+                <label>Best Bath Specs</label>
+            </value>
+            <value>
+                <fullName>BEST WESTERN</fullName>
+                <default>false</default>
+                <label>BEST WESTERN</label>
+            </value>
+            <value>
+                <fullName>Best Western National Convention</fullName>
+                <default>false</default>
+                <label>Best Western National Convention</label>
+            </value>
+            <value>
+                <fullName>Best Western Pipeline Report</fullName>
+                <default>false</default>
+                <label>Best Western Pipeline Report</label>
+            </value>
+            <value>
+                <fullName>BIMobject</fullName>
+                <default>false</default>
+                <label>BIMobject</label>
+            </value>
+            <value>
+                <fullName>BITAC</fullName>
+                <default>false</default>
+                <label>BITAC</label>
+            </value>
+            <value>
+                <fullName>Bisnow</fullName>
+                <default>false</default>
+                <label>Bisnow</label>
+            </value>
+            <value>
+                <fullName>BLLA</fullName>
+                <default>false</default>
+                <label>BLLA</label>
+            </value>
+            <value>
+                <fullName>Bond</fullName>
+                <default>false</default>
+                <label>Bond</label>
+            </value>
+            <value>
+                <fullName>BOND Event</fullName>
+                <default>false</default>
+                <label>BOND Event</label>
+            </value>
+            <value>
+                <fullName>BSD SpecLink</fullName>
+                <default>false</default>
+                <label>BSD SpecLink</label>
+            </value>
+            <value>
+                <fullName>Builder Team</fullName>
+                <default>false</default>
+                <label>Builder Team</label>
+            </value>
+            <value>
+                <fullName>Building Connected</fullName>
+                <default>false</default>
+                <label>Building Connected</label>
+            </value>
+            <value>
+                <fullName>BW Natl Conv</fullName>
+                <default>false</default>
+                <label>BW Natl Conv</label>
+            </value>
+            <value>
+                <fullName>CADdetails</fullName>
+                <default>false</default>
+                <label>CADdetails</label>
+            </value>
+            <value>
+                <fullName>Construct Connect</fullName>
+                <default>false</default>
+                <label>Construct Connect</label>
+            </value>
+            <value>
+                <fullName>Contractors C&amp;C</fullName>
+                <default>false</default>
+                <label>Contractors C&amp;C</label>
+            </value>
+            <value>
+                <fullName>CSI</fullName>
+                <default>false</default>
+                <label>CSI</label>
+            </value>
+            <value>
+                <fullName>Customer Care</fullName>
+                <default>false</default>
+                <label>Customer Care</label>
+            </value>
+            <value>
+                <fullName>Design Team</fullName>
+                <default>false</default>
+                <label>Design Team</label>
+            </value>
+            <value>
+                <fullName>Developer</fullName>
+                <default>false</default>
+                <label>Developer</label>
+            </value>
+            <value>
+                <fullName>Director Team</fullName>
+                <default>false</default>
+                <label>Director Team</label>
+            </value>
+            <value>
+                <fullName>Distributor</fullName>
+                <default>false</default>
+                <label>Distributor</label>
+            </value>
+            <value>
+                <fullName>Dreamline Self Generated</fullName>
+                <default>false</default>
+                <label>Dreamline Self Generated</label>
+            </value>
+            <value>
+                <fullName>EFA</fullName>
+                <default>false</default>
+                <label>EFA</label>
+            </value>
+            <value>
+                <fullName>Engineer</fullName>
+                <default>false</default>
+                <label>Engineer</label>
+            </value>
+            <value>
+                <fullName>GC</fullName>
+                <default>false</default>
+                <label>GC</label>
+            </value>
+            <value>
+                <fullName>HCD</fullName>
+                <default>false</default>
+                <label>HCD</label>
+            </value>
+            <value>
+                <fullName>HD Expo</fullName>
+                <default>false</default>
+                <label>HD Expo</label>
+            </value>
+            <value>
+                <fullName>Health Spaces</fullName>
+                <default>false</default>
+                <label>Health Spaces</label>
+            </value>
+            <value>
+                <fullName>HEFF</fullName>
+                <default>false</default>
+                <label>HEFF</label>
+            </value>
+            <value>
+                <fullName>Hilton Pipeline</fullName>
+                <default>false</default>
+                <label>Hilton Pipeline</label>
+            </value>
+            <value>
+                <fullName>Hospitality Team</fullName>
+                <default>false</default>
+                <label>Hospitality Team</label>
+            </value>
+            <value>
+                <fullName>HOTEC Design</fullName>
+                <default>false</default>
+                <label>HOTEC Design</label>
+            </value>
+            <value>
+                <fullName>HOTEL POINT</fullName>
+                <default>false</default>
+                <label>HOTEL POINT</label>
+            </value>
+            <value>
+                <fullName>HotelSpaces</fullName>
+                <default>false</default>
+                <label>HotelSpaces</label>
+            </value>
+            <value>
+                <fullName>Hubspot</fullName>
+                <default>false</default>
+                <label>Hubspot</label>
+            </value>
+            <value>
+                <fullName>ICAA</fullName>
+                <default>false</default>
+                <label>ICAA</label>
+            </value>
+            <value>
+                <fullName>ILC Confab</fullName>
+                <default>false</default>
+                <label>ILC Confab</label>
+            </value>
+            <value>
+                <fullName>ILHA</fullName>
+                <default>false</default>
+                <label>ILHA</label>
+            </value>
+            <value>
+                <fullName>IMI Self Generated</fullName>
+                <default>false</default>
+                <label>IMI Self Generated</label>
+            </value>
+            <value>
+                <fullName>IMI Website - Contact Us Form</fullName>
+                <default>false</default>
+                <label>IMI Website - Contact Us Form</label>
+            </value>
+            <value>
+                <fullName>IMI Website - Get a Quote Form</fullName>
+                <default>false</default>
+                <label>IMI Website - Get a Quote Form</label>
+            </value>
+            <value>
+                <fullName>KBIS</fullName>
+                <default>false</default>
+                <label>KBIS</label>
+            </value>
+            <value>
+                <fullName>Leading Age</fullName>
+                <default>false</default>
+                <label>Leading Age</label>
+            </value>
+            <value>
+                <fullName>LM Advertisement</fullName>
+                <default>false</default>
+                <label>LM Advertisement</label>
+            </value>
+            <value>
+                <fullName>LM Self Generated</fullName>
+                <default>false</default>
+                <label>LM Self Generated</label>
+            </value>
+            <value>
+                <fullName>LM Website - Contact Us Form</fullName>
+                <default>false</default>
+                <label>LM Website - Contact Us Form</label>
+            </value>
+            <value>
+                <fullName>LM Website - Get a Quote Form</fullName>
+                <default>false</default>
+                <label>Lm Website - Get a Quote Form</label>
+            </value>
+            <value>
+                <fullName>Lodging Conference</fullName>
+                <default>false</default>
+                <label>Lodging Conference</label>
+            </value>
+            <value>
+                <fullName>Marriott MINA</fullName>
+                <default>false</default>
+                <label>Marriott MINA</label>
+            </value>
+            <value>
+                <fullName>Marriott Pipeline Report</fullName>
+                <default>false</default>
+                <label>Marriott Pipeline Report</label>
+            </value>
+            <value>
+                <fullName>MasterSpec</fullName>
+                <default>false</default>
+                <label>MasterSpec</label>
+            </value>
+            <value>
+                <fullName>Material Bank</fullName>
+                <default>false</default>
+                <label>Material Bank</label>
+            </value>
+            <value>
+                <fullName>MF Exchange</fullName>
+                <default>false</default>
+                <label>MF Exchange</label>
+            </value>
+            <value>
+                <fullName>NEWH</fullName>
+                <default>false</default>
+                <label>NEWH</label>
+            </value>
+            <value>
+                <fullName>NEWH Event</fullName>
+                <default>false</default>
+                <label>NEWH Event</label>
+            </value>
+            <value>
+                <fullName>None</fullName>
+                <default>false</default>
+                <label>None</label>
+            </value>
+            <value>
+                <fullName>NYU</fullName>
+                <default>false</default>
+                <label>NYU</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+            <value>
+                <fullName>Other Report Sources</fullName>
+                <default>false</default>
+                <label>Other Report Sources</label>
+            </value>
+            <value>
+                <fullName>Owner</fullName>
+                <default>false</default>
+                <label>Owner</label>
+            </value>
+            <value>
+                <fullName>Plumber</fullName>
+                <default>false</default>
+                <label>Plumber</label>
+            </value>
+            <value>
+                <fullName>ProConnect</fullName>
+                <default>false</default>
+                <label>ProConnect</label>
+            </value>
+            <value>
+                <fullName>Procore</fullName>
+                <default>false</default>
+                <label>Procore</label>
+            </value>
+            <value>
+                <fullName>Senior Living Design Match</fullName>
+                <default>false</default>
+                <label>Senior Living Design Match</label>
+            </value>
+            <value>
+                <fullName>SLIF</fullName>
+                <default>false</default>
+                <label>SLIF</label>
+            </value>
+            <value>
+                <fullName>SLP</fullName>
+                <default>false</default>
+                <label>SLP</label>
+            </value>
+            <value>
+                <fullName>THD Pro Show</fullName>
+                <default>false</default>
+                <label>THD Pro Show</label>
+            </value>
+            <value>
+                <fullName>The Hospitality Show</fullName>
+                <default>false</default>
+                <label>The Hospitality Show</label>
+            </value>
+            <value>
+                <fullName>Tradetapp</fullName>
+                <default>false</default>
+                <label>Tradetapp</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Customer/Influencer</controllingFieldValue>
+            <valueName>Architect</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer/Influencer</controllingFieldValue>
+            <valueName>Developer</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer/Influencer</controllingFieldValue>
+            <valueName>Distributor</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer/Influencer</controllingFieldValue>
+            <valueName>Engineer</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer/Influencer</controllingFieldValue>
+            <valueName>GC</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer/Influencer</controllingFieldValue>
+            <controllingFieldValue>Internal ABG Team</controllingFieldValue>
+            <controllingFieldValue>Quote</controllingFieldValue>
+            <controllingFieldValue>Referral</controllingFieldValue>
+            <controllingFieldValue>Bid/Spec/Lead Program</controllingFieldValue>
+            <controllingFieldValue>Event/Trade Show</controllingFieldValue>
+            <valueName>Other</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer/Influencer</controllingFieldValue>
+            <valueName>Owner</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer/Influencer</controllingFieldValue>
+            <valueName>Plumber</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Internal ABG Team</controllingFieldValue>
+            <valueName>Builder Team</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Internal ABG Team</controllingFieldValue>
+            <valueName>Customer Care</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Internal ABG Team</controllingFieldValue>
+            <valueName>Design Team</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Internal ABG Team</controllingFieldValue>
+            <valueName>Director Team</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Internal ABG Team</controllingFieldValue>
+            <valueName>Hospitality Team</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Warm Lead</controllingFieldValue>
+            <controllingFieldValue>Best Western Pipeline Report</controllingFieldValue>
+            <valueName>Best Western Pipeline Report</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Warm Lead</controllingFieldValue>
+            <valueName>Marriott Pipeline Report</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Warm Lead</controllingFieldValue>
+            <valueName>Other Report Sources</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Inter-webs</controllingFieldValue>
+            <valueName>Hubspot</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Inter-webs</controllingFieldValue>
+            <controllingFieldValue>Website</controllingFieldValue>
+            <valueName>IMI Website - Contact Us Form</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Inter-webs</controllingFieldValue>
+            <controllingFieldValue>Website</controllingFieldValue>
+            <valueName>IMI Website - Get a Quote Form</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Inter-webs</controllingFieldValue>
+            <valueName>LM Advertisement</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Inter-webs</controllingFieldValue>
+            <valueName>LM Website - Contact Us Form</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Inter-webs</controllingFieldValue>
+            <valueName>LM Website - Get a Quote Form</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Inter-webs</controllingFieldValue>
+            <valueName>None</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Referral</controllingFieldValue>
+            <valueName>Dreamline Self Generated</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Referral</controllingFieldValue>
+            <valueName>IMI Self Generated</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Referral</controllingFieldValue>
+            <valueName>LM Self Generated</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Website</controllingFieldValue>
+            <valueName>ABGH Website - Contact Us Form</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Website</controllingFieldValue>
+            <valueName>ABGH Website - Get a Quote Form</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Bid/Spec/Lead Program</controllingFieldValue>
+            <valueName>Best Bath Post Bid Leads</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Bid/Spec/Lead Program</controllingFieldValue>
+            <valueName>Best Bath Specs</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Bid/Spec/Lead Program</controllingFieldValue>
+            <valueName>BIMobject</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Bid/Spec/Lead Program</controllingFieldValue>
+            <valueName>BSD SpecLink</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Bid/Spec/Lead Program</controllingFieldValue>
+            <valueName>Building Connected</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Bid/Spec/Lead Program</controllingFieldValue>
+            <valueName>CADdetails</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Bid/Spec/Lead Program</controllingFieldValue>
+            <valueName>Construct Connect</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Bid/Spec/Lead Program</controllingFieldValue>
+            <valueName>MasterSpec</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Bid/Spec/Lead Program</controllingFieldValue>
+            <valueName>Procore</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Bid/Spec/Lead Program</controllingFieldValue>
+            <valueName>Tradetapp</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Event/Trade Show</controllingFieldValue>
+            <valueName>AAHOA</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Event/Trade Show</controllingFieldValue>
+            <valueName>ACUHO</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Event/Trade Show</controllingFieldValue>
+            <valueName>ALIS Design+</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Event/Trade Show</controllingFieldValue>
+            <valueName>All Points Design</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Event/Trade Show</controllingFieldValue>
+            <valueName>Arc Interior</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Event/Trade Show</controllingFieldValue>
+            <valueName>ARCUS</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Event/Trade Show</controllingFieldValue>
+            <valueName>ASPE</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Event/Trade Show</controllingFieldValue>
+            <valueName>BD Fall Forum</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Event/Trade Show</controllingFieldValue>
+            <valueName>BDNY</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Event/Trade Show</controllingFieldValue>
+            <valueName>BEST WESTERN</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Event/Trade Show</controllingFieldValue>
+            <valueName>Bisnow</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Event/Trade Show</controllingFieldValue>
+            <valueName>BLLA</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Event/Trade Show</controllingFieldValue>
+            <valueName>Bond</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Event/Trade Show</controllingFieldValue>
+            <valueName>BW Natl Conv</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Event/Trade Show</controllingFieldValue>
+            <valueName>Contractors C&amp;C</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Event/Trade Show</controllingFieldValue>
+            <valueName>CSI</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Event/Trade Show</controllingFieldValue>
+            <valueName>EFA</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Event/Trade Show</controllingFieldValue>
+            <valueName>HCD</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Event/Trade Show</controllingFieldValue>
+            <valueName>HD Expo</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Event/Trade Show</controllingFieldValue>
+            <valueName>Health Spaces</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Event/Trade Show</controllingFieldValue>
+            <valueName>HEFF</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Event/Trade Show</controllingFieldValue>
+            <valueName>Hilton Pipeline</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Event/Trade Show</controllingFieldValue>
+            <valueName>HOTEC Design</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Event/Trade Show</controllingFieldValue>
+            <valueName>HOTEL POINT</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Event/Trade Show</controllingFieldValue>
+            <valueName>HotelSpaces</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Event/Trade Show</controllingFieldValue>
+            <valueName>ICAA</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Event/Trade Show</controllingFieldValue>
+            <valueName>ILC Confab</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Event/Trade Show</controllingFieldValue>
+            <valueName>ILHA</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Event/Trade Show</controllingFieldValue>
+            <valueName>KBIS</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Event/Trade Show</controllingFieldValue>
+            <valueName>Leading Age</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Event/Trade Show</controllingFieldValue>
+            <valueName>Lodging Conference</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Event/Trade Show</controllingFieldValue>
+            <valueName>Marriott MINA</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Event/Trade Show</controllingFieldValue>
+            <valueName>MF Exchange</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Event/Trade Show</controllingFieldValue>
+            <valueName>NEWH</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Event/Trade Show</controllingFieldValue>
+            <valueName>NEWH Event</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Event/Trade Show</controllingFieldValue>
+            <valueName>NYU</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Event/Trade Show</controllingFieldValue>
+            <valueName>ProConnect</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Event/Trade Show</controllingFieldValue>
+            <valueName>Senior Living Design Match</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Event/Trade Show</controllingFieldValue>
+            <valueName>SLIF</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Event/Trade Show</controllingFieldValue>
+            <valueName>SLP</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Event/Trade Show</controllingFieldValue>
+            <valueName>THD Pro Show</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Event/Trade Show</controllingFieldValue>
+            <valueName>The Hospitality Show</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

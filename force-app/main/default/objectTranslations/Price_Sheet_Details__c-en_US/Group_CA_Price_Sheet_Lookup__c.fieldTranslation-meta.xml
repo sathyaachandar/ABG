@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Looks up to Group Price Sheet.  Contractor Advantage Price Sheet if this account uses a Group CA Net Sheet. --></help>
+    <label><!-- Group CA Price Sheet Lookup --></label>
+    <name>Group_CA_Price_Sheet_Lookup__c</name>
+    <relationshipLabel><!-- Price Sheet Details (Group CA Price Sheet) --></relationshipLabel>
+</CustomFieldTranslation>

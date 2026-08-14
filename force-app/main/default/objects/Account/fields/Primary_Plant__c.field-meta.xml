@@ -1,0 +1,563 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Primary_Plant__c</fullName>
+    <description>This field is to allow us to designate the primary plant the most often ship to this customer</description>
+    <inlineHelpText>Select the plant that will be the primary or most often ship to the customer</inlineHelpText>
+    <label>Primary Plant(s)</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <controllingField>Account_Stage__c</controllingField>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>ARMSTRONG (MX)</fullName>
+                <default>false</default>
+                <label>ARMSTRONG (MX)</label>
+            </value>
+            <value>
+                <fullName>BELLINGHAM (MX)</fullName>
+                <default>false</default>
+                <label>BELLINGHAM (MX)</label>
+            </value>
+            <value>
+                <fullName>BOOTZ</fullName>
+                <default>false</default>
+                <label>BOOTZ</label>
+            </value>
+            <value>
+                <fullName>BOOTZ DC</fullName>
+                <default>false</default>
+                <label>BOOTZ DC</label>
+            </value>
+            <value>
+                <fullName>CALIFORNIA (MR.S)</fullName>
+                <default>false</default>
+                <label>CALIFORNIA (MR.S)</label>
+            </value>
+            <value>
+                <fullName>CENTRALIA (SW)</fullName>
+                <default>false</default>
+                <label>CENTRALIA (SW)</label>
+            </value>
+            <value>
+                <fullName>CLARION</fullName>
+                <default>false</default>
+                <label>CLARION</label>
+            </value>
+            <value>
+                <fullName>CORONA (AQ)</fullName>
+                <default>false</default>
+                <label>CORONA (AQ)</label>
+            </value>
+            <value>
+                <fullName>ENNIS (PR)</fullName>
+                <default>false</default>
+                <label>ENNIS (PR)</label>
+            </value>
+            <value>
+                <fullName>E-TOWN  (AQ)</fullName>
+                <default>false</default>
+                <label>E-TOWN  (AQ)</label>
+            </value>
+            <value>
+                <fullName>FLORESTONE</fullName>
+                <default>false</default>
+                <label>FLORESTONE</label>
+            </value>
+            <value>
+                <fullName>HAMILTON (PR)</fullName>
+                <default>false</default>
+                <label>HAMILTON (PR)</label>
+            </value>
+            <value>
+                <fullName>HOUSTON (CSD)</fullName>
+                <default>false</default>
+                <label>HOUSTON (CSD)</label>
+            </value>
+            <value>
+                <fullName>JACKSONVILLE (CSD)</fullName>
+                <default>false</default>
+                <label>JACKSONVILLE (CSD)</label>
+            </value>
+            <value>
+                <fullName>LACHINE (MX)</fullName>
+                <default>false</default>
+                <label>LACHINE (MX)</label>
+            </value>
+            <value>
+                <fullName>LANCASTER (AQ)</fullName>
+                <default>false</default>
+                <label>LANCASTER (AQ)</label>
+            </value>
+            <value>
+                <fullName>MARTINSBURG (MX)</fullName>
+                <default>false</default>
+                <label>MARTINSBURG (MX)</label>
+            </value>
+            <value>
+                <fullName>MOAPA (AQ)</fullName>
+                <default>false</default>
+                <label>MOAPA (AQ)</label>
+            </value>
+            <value>
+                <fullName>NEPTUNE</fullName>
+                <default>false</default>
+                <label>NEPTUNE</label>
+            </value>
+            <value>
+                <fullName>NEW YORK (MR.S)</fullName>
+                <default>false</default>
+                <label>NEW YORK (MR.S)</label>
+            </value>
+            <value>
+                <fullName>NORCROSS (CSD)</fullName>
+                <default>false</default>
+                <label>NORCROSS (CSD)</label>
+            </value>
+            <value>
+                <fullName>OKOTOKS (MX)</fullName>
+                <default>false</default>
+                <label>OKOTOKS (MX)</label>
+            </value>
+            <value>
+                <fullName>PLYMOUTH (MX)</fullName>
+                <default>false</default>
+                <label>PLYMOUTH (MX)</label>
+            </value>
+            <value>
+                <fullName>ROCKWELL (CSD)</fullName>
+                <default>false</default>
+                <label>ROCKWELL (CSD)</label>
+            </value>
+            <value>
+                <fullName>SAINT-BRUNO (MX)</fullName>
+                <default>false</default>
+                <label>SAINT-BRUNO (MX)</label>
+            </value>
+            <value>
+                <fullName>SAINTE-HYACINTHE (PN)</fullName>
+                <default>false</default>
+                <label>SAINTE-HYACINTHE (PN)</label>
+            </value>
+            <value>
+                <fullName>SAINT-MARIE (MX)</fullName>
+                <default>false</default>
+                <label>SAINT-MARIE (MX)</label>
+            </value>
+            <value>
+                <fullName>SALO</fullName>
+                <default>false</default>
+                <label>SALO</label>
+            </value>
+            <value>
+                <fullName>SAVANNAH (PR)</fullName>
+                <default>false</default>
+                <label>SAVANNAH (PR)</label>
+            </value>
+            <value>
+                <fullName>SOBO (AQ)</fullName>
+                <default>false</default>
+                <label>SOBO (AQ)</label>
+            </value>
+            <value>
+                <fullName>THREE RIVERS (AQ)</fullName>
+                <default>false</default>
+                <label>THREE RIVERS (AQ)</label>
+            </value>
+            <value>
+                <fullName>TRING (MX)</fullName>
+                <default>false</default>
+                <label>TRING (MX)</label>
+            </value>
+            <value>
+                <fullName>VALDOSTA (AQ)</fullName>
+                <default>false</default>
+                <label>VALDOSTA (AQ)</label>
+            </value>
+            <value>
+                <fullName>VALDOSTA (MX)</fullName>
+                <default>false</default>
+                <label>VALDOSTA (MX)</label>
+            </value>
+            <value>
+                <fullName>YELM (AQ)</fullName>
+                <default>false</default>
+                <label>YELM (AQ)</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>ACTIVE/STOCKING</controllingFieldValue>
+            <controllingFieldValue>JOB</controllingFieldValue>
+            <controllingFieldValue>MS TARGET(2)</controllingFieldValue>
+            <controllingFieldValue>ACTIVE</controllingFieldValue>
+            <controllingFieldValue>TARGET</controllingFieldValue>
+            <controllingFieldValue>PROSPECT</controllingFieldValue>
+            <controllingFieldValue>JOB ONLY</controllingFieldValue>
+            <controllingFieldValue>ACTIVE-SISTER DIV</controllingFieldValue>
+            <controllingFieldValue>COMMITTED</controllingFieldValue>
+            <valueName>ARMSTRONG (MX)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ACTIVE/STOCKING</controllingFieldValue>
+            <controllingFieldValue>JOB</controllingFieldValue>
+            <controllingFieldValue>MS TARGET(2)</controllingFieldValue>
+            <controllingFieldValue>ACTIVE</controllingFieldValue>
+            <controllingFieldValue>TARGET</controllingFieldValue>
+            <controllingFieldValue>PROSPECT</controllingFieldValue>
+            <controllingFieldValue>JOB ONLY</controllingFieldValue>
+            <controllingFieldValue>ACTIVE-SISTER DIV</controllingFieldValue>
+            <controllingFieldValue>COMMITTED</controllingFieldValue>
+            <valueName>BELLINGHAM (MX)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ACTIVE/STOCKING</controllingFieldValue>
+            <controllingFieldValue>JOB</controllingFieldValue>
+            <controllingFieldValue>MS TARGET(2)</controllingFieldValue>
+            <controllingFieldValue>ACTIVE</controllingFieldValue>
+            <controllingFieldValue>TARGET</controllingFieldValue>
+            <controllingFieldValue>PROSPECT</controllingFieldValue>
+            <controllingFieldValue>JOB ONLY</controllingFieldValue>
+            <controllingFieldValue>ACTIVE-SISTER DIV</controllingFieldValue>
+            <controllingFieldValue>COMMITTED</controllingFieldValue>
+            <valueName>BOOTZ</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ACTIVE/STOCKING</controllingFieldValue>
+            <controllingFieldValue>JOB</controllingFieldValue>
+            <controllingFieldValue>MS TARGET(2)</controllingFieldValue>
+            <controllingFieldValue>ACTIVE</controllingFieldValue>
+            <controllingFieldValue>TARGET</controllingFieldValue>
+            <controllingFieldValue>PROSPECT</controllingFieldValue>
+            <controllingFieldValue>JOB ONLY</controllingFieldValue>
+            <controllingFieldValue>ACTIVE-SISTER DIV</controllingFieldValue>
+            <controllingFieldValue>COMMITTED</controllingFieldValue>
+            <valueName>BOOTZ DC</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ACTIVE/STOCKING</controllingFieldValue>
+            <controllingFieldValue>ACTIVE</controllingFieldValue>
+            <controllingFieldValue>TARGET</controllingFieldValue>
+            <controllingFieldValue>PROSPECT</controllingFieldValue>
+            <valueName>CALIFORNIA (MR.S)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ACTIVE/STOCKING</controllingFieldValue>
+            <controllingFieldValue>JOB</controllingFieldValue>
+            <controllingFieldValue>MS TARGET(2)</controllingFieldValue>
+            <controllingFieldValue>ACTIVE</controllingFieldValue>
+            <controllingFieldValue>TARGET</controllingFieldValue>
+            <controllingFieldValue>PROSPECT</controllingFieldValue>
+            <controllingFieldValue>JOB ONLY</controllingFieldValue>
+            <controllingFieldValue>ACTIVE-SISTER DIV</controllingFieldValue>
+            <controllingFieldValue>COMMITTED</controllingFieldValue>
+            <valueName>CENTRALIA (SW)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ACTIVE/STOCKING</controllingFieldValue>
+            <controllingFieldValue>JOB</controllingFieldValue>
+            <controllingFieldValue>MS TARGET(2)</controllingFieldValue>
+            <controllingFieldValue>ACTIVE</controllingFieldValue>
+            <controllingFieldValue>TARGET</controllingFieldValue>
+            <controllingFieldValue>PROSPECT</controllingFieldValue>
+            <controllingFieldValue>JOB ONLY</controllingFieldValue>
+            <controllingFieldValue>ACTIVE-SISTER DIV</controllingFieldValue>
+            <controllingFieldValue>COMMITTED</controllingFieldValue>
+            <valueName>CLARION</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ACTIVE/STOCKING</controllingFieldValue>
+            <controllingFieldValue>JOB</controllingFieldValue>
+            <controllingFieldValue>MS TARGET(2)</controllingFieldValue>
+            <controllingFieldValue>ACTIVE</controllingFieldValue>
+            <controllingFieldValue>TARGET</controllingFieldValue>
+            <controllingFieldValue>PROSPECT</controllingFieldValue>
+            <controllingFieldValue>JOB ONLY</controllingFieldValue>
+            <controllingFieldValue>ACTIVE-SISTER DIV</controllingFieldValue>
+            <controllingFieldValue>COMMITTED</controllingFieldValue>
+            <valueName>CORONA (AQ)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ACTIVE/STOCKING</controllingFieldValue>
+            <controllingFieldValue>JOB</controllingFieldValue>
+            <controllingFieldValue>MS TARGET(2)</controllingFieldValue>
+            <controllingFieldValue>ACTIVE</controllingFieldValue>
+            <controllingFieldValue>TARGET</controllingFieldValue>
+            <controllingFieldValue>PROSPECT</controllingFieldValue>
+            <controllingFieldValue>JOB ONLY</controllingFieldValue>
+            <controllingFieldValue>ACTIVE-SISTER DIV</controllingFieldValue>
+            <controllingFieldValue>COMMITTED</controllingFieldValue>
+            <valueName>ENNIS (PR)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ACTIVE/STOCKING</controllingFieldValue>
+            <controllingFieldValue>JOB</controllingFieldValue>
+            <controllingFieldValue>MS TARGET(2)</controllingFieldValue>
+            <controllingFieldValue>ACTIVE</controllingFieldValue>
+            <controllingFieldValue>TARGET</controllingFieldValue>
+            <controllingFieldValue>PROSPECT</controllingFieldValue>
+            <controllingFieldValue>JOB ONLY</controllingFieldValue>
+            <controllingFieldValue>ACTIVE-SISTER DIV</controllingFieldValue>
+            <controllingFieldValue>COMMITTED</controllingFieldValue>
+            <valueName>E-TOWN  (AQ)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ACTIVE/STOCKING</controllingFieldValue>
+            <controllingFieldValue>JOB</controllingFieldValue>
+            <controllingFieldValue>MS TARGET(2)</controllingFieldValue>
+            <controllingFieldValue>ACTIVE</controllingFieldValue>
+            <controllingFieldValue>TARGET</controllingFieldValue>
+            <controllingFieldValue>PROSPECT</controllingFieldValue>
+            <controllingFieldValue>JOB ONLY</controllingFieldValue>
+            <controllingFieldValue>ACTIVE-SISTER DIV</controllingFieldValue>
+            <valueName>FLORESTONE</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ACTIVE/STOCKING</controllingFieldValue>
+            <controllingFieldValue>JOB</controllingFieldValue>
+            <controllingFieldValue>MS TARGET(2)</controllingFieldValue>
+            <controllingFieldValue>ACTIVE</controllingFieldValue>
+            <controllingFieldValue>TARGET</controllingFieldValue>
+            <controllingFieldValue>PROSPECT</controllingFieldValue>
+            <controllingFieldValue>JOB ONLY</controllingFieldValue>
+            <controllingFieldValue>ACTIVE-SISTER DIV</controllingFieldValue>
+            <controllingFieldValue>COMMITTED</controllingFieldValue>
+            <valueName>HAMILTON (PR)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ACTIVE/STOCKING</controllingFieldValue>
+            <controllingFieldValue>ACTIVE</controllingFieldValue>
+            <controllingFieldValue>TARGET</controllingFieldValue>
+            <controllingFieldValue>PROSPECT</controllingFieldValue>
+            <valueName>HOUSTON (CSD)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ACTIVE/STOCKING</controllingFieldValue>
+            <controllingFieldValue>ACTIVE</controllingFieldValue>
+            <controllingFieldValue>TARGET</controllingFieldValue>
+            <controllingFieldValue>PROSPECT</controllingFieldValue>
+            <valueName>JACKSONVILLE (CSD)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ACTIVE/STOCKING</controllingFieldValue>
+            <controllingFieldValue>JOB</controllingFieldValue>
+            <controllingFieldValue>MS TARGET(2)</controllingFieldValue>
+            <controllingFieldValue>ACTIVE</controllingFieldValue>
+            <controllingFieldValue>TARGET</controllingFieldValue>
+            <controllingFieldValue>PROSPECT</controllingFieldValue>
+            <controllingFieldValue>JOB ONLY</controllingFieldValue>
+            <controllingFieldValue>ACTIVE-SISTER DIV</controllingFieldValue>
+            <controllingFieldValue>COMMITTED</controllingFieldValue>
+            <valueName>LACHINE (MX)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ACTIVE/STOCKING</controllingFieldValue>
+            <controllingFieldValue>JOB</controllingFieldValue>
+            <controllingFieldValue>MS TARGET(2)</controllingFieldValue>
+            <controllingFieldValue>ACTIVE</controllingFieldValue>
+            <controllingFieldValue>TARGET</controllingFieldValue>
+            <controllingFieldValue>PROSPECT</controllingFieldValue>
+            <controllingFieldValue>JOB ONLY</controllingFieldValue>
+            <controllingFieldValue>ACTIVE-SISTER DIV</controllingFieldValue>
+            <controllingFieldValue>COMMITTED</controllingFieldValue>
+            <valueName>LANCASTER (AQ)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ACTIVE/STOCKING</controllingFieldValue>
+            <controllingFieldValue>JOB</controllingFieldValue>
+            <controllingFieldValue>MS TARGET(2)</controllingFieldValue>
+            <controllingFieldValue>ACTIVE</controllingFieldValue>
+            <controllingFieldValue>TARGET</controllingFieldValue>
+            <controllingFieldValue>PROSPECT</controllingFieldValue>
+            <controllingFieldValue>JOB ONLY</controllingFieldValue>
+            <controllingFieldValue>ACTIVE-SISTER DIV</controllingFieldValue>
+            <controllingFieldValue>COMMITTED</controllingFieldValue>
+            <valueName>MARTINSBURG (MX)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ACTIVE/STOCKING</controllingFieldValue>
+            <controllingFieldValue>JOB</controllingFieldValue>
+            <controllingFieldValue>MS TARGET(2)</controllingFieldValue>
+            <controllingFieldValue>ACTIVE</controllingFieldValue>
+            <controllingFieldValue>TARGET</controllingFieldValue>
+            <controllingFieldValue>PROSPECT</controllingFieldValue>
+            <controllingFieldValue>JOB ONLY</controllingFieldValue>
+            <controllingFieldValue>ACTIVE-SISTER DIV</controllingFieldValue>
+            <controllingFieldValue>COMMITTED</controllingFieldValue>
+            <valueName>MOAPA (AQ)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ACTIVE/STOCKING</controllingFieldValue>
+            <controllingFieldValue>ACTIVE</controllingFieldValue>
+            <controllingFieldValue>TARGET</controllingFieldValue>
+            <controllingFieldValue>PROSPECT</controllingFieldValue>
+            <valueName>NEPTUNE</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ACTIVE/STOCKING</controllingFieldValue>
+            <controllingFieldValue>JOB</controllingFieldValue>
+            <controllingFieldValue>ACTIVE</controllingFieldValue>
+            <controllingFieldValue>TARGET</controllingFieldValue>
+            <controllingFieldValue>PROSPECT</controllingFieldValue>
+            <controllingFieldValue>JOB ONLY</controllingFieldValue>
+            <controllingFieldValue>ACTIVE-SISTER DIV</controllingFieldValue>
+            <valueName>NEW YORK (MR.S)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ACTIVE/STOCKING</controllingFieldValue>
+            <controllingFieldValue>ACTIVE</controllingFieldValue>
+            <controllingFieldValue>TARGET</controllingFieldValue>
+            <controllingFieldValue>PROSPECT</controllingFieldValue>
+            <valueName>NORCROSS (CSD)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ACTIVE/STOCKING</controllingFieldValue>
+            <controllingFieldValue>ACTIVE</controllingFieldValue>
+            <controllingFieldValue>TARGET</controllingFieldValue>
+            <controllingFieldValue>PROSPECT</controllingFieldValue>
+            <valueName>OKOTOKS (MX)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ACTIVE/STOCKING</controllingFieldValue>
+            <controllingFieldValue>JOB</controllingFieldValue>
+            <controllingFieldValue>MS TARGET(2)</controllingFieldValue>
+            <controllingFieldValue>ACTIVE</controllingFieldValue>
+            <controllingFieldValue>TARGET</controllingFieldValue>
+            <controllingFieldValue>PROSPECT</controllingFieldValue>
+            <controllingFieldValue>JOB ONLY</controllingFieldValue>
+            <controllingFieldValue>ACTIVE-SISTER DIV</controllingFieldValue>
+            <controllingFieldValue>COMMITTED</controllingFieldValue>
+            <valueName>PLYMOUTH (MX)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ACTIVE/STOCKING</controllingFieldValue>
+            <controllingFieldValue>ACTIVE</controllingFieldValue>
+            <controllingFieldValue>TARGET</controllingFieldValue>
+            <controllingFieldValue>PROSPECT</controllingFieldValue>
+            <valueName>ROCKWELL (CSD)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ACTIVE/STOCKING</controllingFieldValue>
+            <controllingFieldValue>ACTIVE</controllingFieldValue>
+            <controllingFieldValue>TARGET</controllingFieldValue>
+            <controllingFieldValue>PROSPECT</controllingFieldValue>
+            <valueName>SAINT-BRUNO (MX)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ACTIVE/STOCKING</controllingFieldValue>
+            <controllingFieldValue>ACTIVE</controllingFieldValue>
+            <controllingFieldValue>TARGET</controllingFieldValue>
+            <controllingFieldValue>PROSPECT</controllingFieldValue>
+            <valueName>SAINTE-HYACINTHE (PN)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ACTIVE/STOCKING</controllingFieldValue>
+            <controllingFieldValue>JOB</controllingFieldValue>
+            <controllingFieldValue>MS TARGET(2)</controllingFieldValue>
+            <controllingFieldValue>ACTIVE</controllingFieldValue>
+            <controllingFieldValue>TARGET</controllingFieldValue>
+            <controllingFieldValue>PROSPECT</controllingFieldValue>
+            <controllingFieldValue>JOB ONLY</controllingFieldValue>
+            <controllingFieldValue>ACTIVE-SISTER DIV</controllingFieldValue>
+            <controllingFieldValue>COMMITTED</controllingFieldValue>
+            <valueName>SAINT-MARIE (MX)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ACTIVE/STOCKING</controllingFieldValue>
+            <controllingFieldValue>JOB</controllingFieldValue>
+            <controllingFieldValue>MS TARGET(2)</controllingFieldValue>
+            <controllingFieldValue>ACTIVE</controllingFieldValue>
+            <controllingFieldValue>TARGET</controllingFieldValue>
+            <controllingFieldValue>PROSPECT</controllingFieldValue>
+            <controllingFieldValue>JOB ONLY</controllingFieldValue>
+            <controllingFieldValue>ACTIVE-SISTER DIV</controllingFieldValue>
+            <valueName>SALO</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ACTIVE/STOCKING</controllingFieldValue>
+            <controllingFieldValue>JOB</controllingFieldValue>
+            <controllingFieldValue>MS TARGET(2)</controllingFieldValue>
+            <controllingFieldValue>ACTIVE</controllingFieldValue>
+            <controllingFieldValue>TARGET</controllingFieldValue>
+            <controllingFieldValue>PROSPECT</controllingFieldValue>
+            <controllingFieldValue>JOB ONLY</controllingFieldValue>
+            <controllingFieldValue>ACTIVE-SISTER DIV</controllingFieldValue>
+            <controllingFieldValue>COMMITTED</controllingFieldValue>
+            <valueName>SAVANNAH (PR)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ACTIVE/STOCKING</controllingFieldValue>
+            <controllingFieldValue>JOB</controllingFieldValue>
+            <controllingFieldValue>MS TARGET(2)</controllingFieldValue>
+            <controllingFieldValue>ACTIVE</controllingFieldValue>
+            <controllingFieldValue>TARGET</controllingFieldValue>
+            <controllingFieldValue>PROSPECT</controllingFieldValue>
+            <controllingFieldValue>JOB ONLY</controllingFieldValue>
+            <controllingFieldValue>ACTIVE-SISTER DIV</controllingFieldValue>
+            <controllingFieldValue>COMMITTED</controllingFieldValue>
+            <valueName>SOBO (AQ)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ACTIVE/STOCKING</controllingFieldValue>
+            <controllingFieldValue>JOB</controllingFieldValue>
+            <controllingFieldValue>MS TARGET(2)</controllingFieldValue>
+            <controllingFieldValue>ACTIVE</controllingFieldValue>
+            <controllingFieldValue>TARGET</controllingFieldValue>
+            <controllingFieldValue>PROSPECT</controllingFieldValue>
+            <controllingFieldValue>JOB ONLY</controllingFieldValue>
+            <controllingFieldValue>ACTIVE-SISTER DIV</controllingFieldValue>
+            <controllingFieldValue>COMMITTED</controllingFieldValue>
+            <valueName>THREE RIVERS (AQ)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ACTIVE/STOCKING</controllingFieldValue>
+            <controllingFieldValue>JOB</controllingFieldValue>
+            <controllingFieldValue>MS TARGET(2)</controllingFieldValue>
+            <controllingFieldValue>ACTIVE</controllingFieldValue>
+            <controllingFieldValue>TARGET</controllingFieldValue>
+            <controllingFieldValue>PROSPECT</controllingFieldValue>
+            <controllingFieldValue>JOB ONLY</controllingFieldValue>
+            <controllingFieldValue>ACTIVE-SISTER DIV</controllingFieldValue>
+            <valueName>TRING (MX)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ACTIVE/STOCKING</controllingFieldValue>
+            <controllingFieldValue>JOB</controllingFieldValue>
+            <controllingFieldValue>MS TARGET(2)</controllingFieldValue>
+            <controllingFieldValue>ACTIVE</controllingFieldValue>
+            <controllingFieldValue>TARGET</controllingFieldValue>
+            <controllingFieldValue>PROSPECT</controllingFieldValue>
+            <controllingFieldValue>JOB ONLY</controllingFieldValue>
+            <controllingFieldValue>ACTIVE-SISTER DIV</controllingFieldValue>
+            <controllingFieldValue>COMMITTED</controllingFieldValue>
+            <valueName>VALDOSTA (AQ)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ACTIVE/STOCKING</controllingFieldValue>
+            <controllingFieldValue>JOB</controllingFieldValue>
+            <controllingFieldValue>MS TARGET(2)</controllingFieldValue>
+            <controllingFieldValue>ACTIVE</controllingFieldValue>
+            <controllingFieldValue>TARGET</controllingFieldValue>
+            <controllingFieldValue>PROSPECT</controllingFieldValue>
+            <controllingFieldValue>JOB ONLY</controllingFieldValue>
+            <controllingFieldValue>ACTIVE-SISTER DIV</controllingFieldValue>
+            <controllingFieldValue>COMMITTED</controllingFieldValue>
+            <valueName>VALDOSTA (MX)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ACTIVE/STOCKING</controllingFieldValue>
+            <controllingFieldValue>JOB</controllingFieldValue>
+            <controllingFieldValue>MS TARGET(2)</controllingFieldValue>
+            <controllingFieldValue>ACTIVE</controllingFieldValue>
+            <controllingFieldValue>TARGET</controllingFieldValue>
+            <controllingFieldValue>PROSPECT</controllingFieldValue>
+            <controllingFieldValue>JOB ONLY</controllingFieldValue>
+            <controllingFieldValue>ACTIVE-SISTER DIV</controllingFieldValue>
+            <controllingFieldValue>COMMITTED</controllingFieldValue>
+            <valueName>YELM (AQ)</valueName>
+        </valueSettings>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

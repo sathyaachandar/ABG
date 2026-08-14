@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Queue xmlns="http://soap.sforce.com/2006/04/metadata">
+    <doesIncludeBosses>true</doesIncludeBosses>
+    <doesSendEmailToMembers>false</doesSendEmailToMembers>
+    <email>warranty@americanbathgroup.com</email>
+    <name>ABG TS Queue</name>
+    <queueMembers>
+        <roles>
+            <role>PraxisBusinessManagement</role>
+            <role>Praxis_Customer_Care</role>
+            <role>Praxis_Quote_Admin</role>
+            <role>Praxis_Technical_Service</role>
+            <role>Praxis_Hierarchy</role>
+            <role>System_Administrator</role>
+        </roles>
+        <users>
+            <user>admin+abg2@crosspeaksolutions.com</user>
+        </users>
+    </queueMembers>
+    <queueSobject>
+        <sobjectType>Case</sobjectType>
+    </queueSobject>
+</Queue>

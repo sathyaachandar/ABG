@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Buy_Sell_Target_Brands__c</fullName>
+    <label>Buy/Sell Target Brands</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>AKER</fullName>
+                <default>false</default>
+                <label>AKER</label>
+            </value>
+            <value>
+                <fullName>AQUARIUS</fullName>
+                <default>false</default>
+                <label>AQUARIUS</label>
+            </value>
+            <value>
+                <fullName>AQUATIC</fullName>
+                <default>false</default>
+                <label>AQUATIC</label>
+            </value>
+            <value>
+                <fullName>BOOTZ</fullName>
+                <default>false</default>
+                <label>BOOTZ</label>
+            </value>
+            <value>
+                <fullName>CLARION</fullName>
+                <default>false</default>
+                <label>CLARION</label>
+            </value>
+            <value>
+                <fullName>COMFORT DESIGNS</fullName>
+                <default>false</default>
+                <label>COMFORT DESIGNS</label>
+            </value>
+            <value>
+                <fullName>FLORESTONE</fullName>
+                <default>false</default>
+                <label>FLORESTONE</label>
+            </value>
+            <value>
+                <fullName>HAMILTON</fullName>
+                <default>false</default>
+                <label>HAMILTON</label>
+            </value>
+            <value>
+                <fullName>MAAX</fullName>
+                <default>false</default>
+                <label>MAAX</label>
+            </value>
+            <value>
+                <fullName>SWAN</fullName>
+                <default>false</default>
+                <label>SWAN</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

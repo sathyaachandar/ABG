@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionCalls>
+        <name>Price_Level_and_Order_added</name>
+        <label>Price Level and Order# added</label>
+        <locationX>176</locationX>
+        <locationY>323</locationY>
+        <actionName>Spec_Comm_Credit_Form__c.Spec_Commission_Form_Price_Level_Order_added</actionName>
+        <actionType>emailAlert</actionType>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>SObjectRowId</name>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </inputParameters>
+        <nameSegment>Spec_Comm_Credit_Form__c.Spec_Commission_Form_Price_Level_Order_added</nameSegment>
+        <offset>0</offset>
+    </actionCalls>
+    <apiVersion>61.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <environments>Default</environments>
+    <interviewLabel>Email Spec Commission Price Level &amp; Order# added {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Email Spec Commission Price Level &amp; Order# added</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <start>
+        <locationX>50</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Price_Level_and_Order_added</targetReference>
+        </connector>
+        <filterLogic>(1 and 3 and 4) or (2 and 3 and 4)</filterLogic>
+        <filters>
+            <field>Opp_Stage__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Won - Closed</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>Opp_Stage__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Submitted to SC</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>Price_Level__c</field>
+            <operator>NotEqualTo</operator>
+        </filters>
+        <filters>
+            <field>Order_Number__c</field>
+            <operator>NotEqualTo</operator>
+        </filters>
+        <object>Spec_Comm_Credit_Form__c</object>
+        <recordTriggerType>Update</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+</Flow>

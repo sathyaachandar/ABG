@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <encodingKey>ISO-8859-1</encodingKey>
+    <letterhead>New_LetterHead</letterhead>
+    <name>Status Update on SPA</name>
+    <style>freeForm</style>
+    <subject>Status Update on SPA</subject>
+    <textOnly>Hi  ,
+
+
+SPA#  has an expected order date of . Can you please check the status of this SPA and let us know whether this is won/lost/new expected order date?
+
+
+Thank You,
+
+
+
+Rita Kuhn
+
+Commercial Sales Manager
+
+Swan Surfaces, LLC.
+
+Cell 815.993.2228
+
+rkuhn@swanstone.com
+
+www.swanstone.com</textOnly>
+    <type>html</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

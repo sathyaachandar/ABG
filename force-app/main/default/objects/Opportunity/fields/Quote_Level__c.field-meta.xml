@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Quote_Level__c</fullName>
+    <label>Quote Level:</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Architect/Owner Budget</fullName>
+                <default>false</default>
+                <label>Architect/Owner Budget</label>
+            </value>
+            <value>
+                <fullName>Direct Quote</fullName>
+                <default>false</default>
+                <label>Direct Quote</label>
+            </value>
+            <value>
+                <fullName>Wholesale Bid</fullName>
+                <default>false</default>
+                <label>Wholesale Bid</label>
+            </value>
+            <value>
+                <fullName>Wholesale Buy</fullName>
+                <default>false</default>
+                <label>Wholesale Buy</label>
+            </value>
+            <value>
+                <fullName>Wholesale Re-Bid</fullName>
+                <default>false</default>
+                <label>Wholesale Re-Bid</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Sous-catégories</label>
+    <name>Sub_Category__c</name>
+    <picklistValues>
+        <masterLabel>2E - Hotels and Accommodation</masterLabel>
+        <translation>2E-Hôtel et hébergement</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>2F - Recreation, Sports and Entertainment</masterLabel>
+        <translation>2F-Récréatif, sportif et divertissement</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>2G - Restaurants</masterLabel>
+        <translation>2G-Restauration</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>3F - Health and Social Services</masterLabel>
+        <translation>3F-Santé et services sociaux</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>4A - Condominiums</masterLabel>
+        <translation>4A-Condominiums</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>4B - Residential Development</masterLabel>
+        <translation>4B-Développement résidentiel</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>4C - Multi-Unit Dwellings</masterLabel>
+        <translation>4C-Logements multiples</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>4D - Senior and Specialized Residences</masterLabel>
+        <translation>4D-Résidences pour aînés et spécialisées</translation>
+    </picklistValues>
+</CustomFieldTranslation>

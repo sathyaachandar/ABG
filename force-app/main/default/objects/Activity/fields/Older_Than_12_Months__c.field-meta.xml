@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Older_Than_12_Months__c</fullName>
+    <description>Created to Deactivate a Workflow and Create a new Schdule Flow ABGMSA-435</description>
+    <formula>ActivityDate &lt;= TODAY() - 365</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Older Than 12 Months</label>
+    <type>Checkbox</type>
+</CustomField>

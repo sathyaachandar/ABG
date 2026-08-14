@@ -1,0 +1,3 @@
+A new {!Price_Sheet__c.Brand__c} Price Sheet has been created by {!Price_Sheet__c.CreatedBy} on {!Price_Sheet__c.CreatedDate}. The customer account is {!Price_Sheet__c.Account__c}.
+
+The record can be accessed here: {!Price_Sheet__c.Link}.

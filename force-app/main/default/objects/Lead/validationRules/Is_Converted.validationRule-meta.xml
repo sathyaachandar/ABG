@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Is_Converted</fullName>
+    <active>false</active>
+    <errorConditionFormula>IsConverted = TRUE
+&amp;&amp;
+NOT( ISCHANGED( LeadSource ))</errorConditionFormula>
+    <errorMessage>Change the Lead Source in order to Convert this Lead.</errorMessage>
+</ValidationRule>

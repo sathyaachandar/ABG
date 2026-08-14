@@ -1,0 +1,8 @@
+Dear {!Case.OwnerFullName},
+
+Case {!Case.CaseNumber} has been pending resolution for 24 hours and has breached the resolution milestone.
+
+Immediate action is required to address this delay.
+
+Thank you,  
+Support Team

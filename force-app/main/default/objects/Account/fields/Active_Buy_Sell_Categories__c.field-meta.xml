@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Active_Buy_Sell_Categories__c</fullName>
+    <label>Active Buy/Sell Categories</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Bases</fullName>
+                <default>false</default>
+                <label>Bases</label>
+            </value>
+            <value>
+                <fullName>Walls</fullName>
+                <default>false</default>
+                <label>Walls</label>
+            </value>
+            <value>
+                <fullName>Freestanding</fullName>
+                <default>false</default>
+                <label>Freestanding</label>
+            </value>
+            <value>
+                <fullName>Laundry Tubs</fullName>
+                <default>false</default>
+                <label>Laundry Tubs</label>
+            </value>
+            <value>
+                <fullName>ADA/FHA AcrylX Offering</fullName>
+                <default>false</default>
+                <label>ADA/FHA AcrylX Offering</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

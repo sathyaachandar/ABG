@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <encodingKey>ISO-8859-1</encodingKey>
+    <letterhead>New_LetterHead</letterhead>
+    <name>Swan Specified Lead emailed to Rep</name>
+    <style>freeForm</style>
+    <subject>Swan Specified Lead emailed to Rep</subject>
+    <textOnly>Hi  ,
+
+
+Please see attached to view this Swan specified lead. Scroll to the very bottom of the pdf to view the Swan specification.
+
+
+The bid date for this project is . Do you already have a bid out for this? If so please confirm, if not Please submit all project quotes to Nancy at quotes@swanstone.com for an SPA.
+
+
+
+Thank You,
+
+Rita Kuhn
+
+Commercial Sales Manager
+
+Swan Surfaces, LLC.
+
+Cell 815.993.2228
+
+rkuhn@swanstone.com
+
+www.swanstone.com</textOnly>
+    <type>html</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

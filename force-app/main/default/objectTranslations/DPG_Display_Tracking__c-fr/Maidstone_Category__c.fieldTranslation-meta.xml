@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Maidstone Category --></label>
+    <name>Maidstone_Category__c</name>
+    <picklistValues>
+        <masterLabel>Accessories</masterLabel>
+        <translation><!-- Accessories --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Alcove Tub</masterLabel>
+        <translation><!-- Alcove Tub --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Drop-In Tub</masterLabel>
+        <translation><!-- Drop-In Tub --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FS Tub</masterLabel>
+        <translation><!-- FS Tub --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>In House Foam / Custom Paint</masterLabel>
+        <translation><!-- In House Foam / Custom Paint --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kitchen Faucet</masterLabel>
+        <translation><!-- Kitchen Faucet --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kitchen Sink</masterLabel>
+        <translation><!-- Kitchen Sink --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Laundry Sink</masterLabel>
+        <translation><!-- Laundry Sink --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lav Faucet</masterLabel>
+        <translation><!-- Lav Faucet --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lighting</masterLabel>
+        <translation><!-- Lighting --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mirror</masterLabel>
+        <translation><!-- Mirror --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shower Base</masterLabel>
+        <translation><!-- Shower Base --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shower Drain</masterLabel>
+        <translation><!-- Shower Drain --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shower Faucet</masterLabel>
+        <translation><!-- Shower Faucet --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>T/S Faucet</masterLabel>
+        <translation><!-- T/S Faucet --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tub Faucet</masterLabel>
+        <translation><!-- Tub Faucet --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Vanity</masterLabel>
+        <translation><!-- Vanity --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Vessel Sink</masterLabel>
+        <translation><!-- Vessel Sink --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- ADA/Commercial (Aquatic) --></label>
+    <name>ADACommercial_Aquatic__c</name>
+</CustomFieldTranslation>

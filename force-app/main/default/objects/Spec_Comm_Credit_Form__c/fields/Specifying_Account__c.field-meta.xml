@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Specifying_Account__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>hospitality spec form only</description>
+    <label>Specifying Account</label>
+    <referenceTo>Account</referenceTo>
+    <relationshipLabel>Spec Comm Credit Forms (Specifying Account)</relationshipLabel>
+    <relationshipName>Spec_Comm_Credit_Forms</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

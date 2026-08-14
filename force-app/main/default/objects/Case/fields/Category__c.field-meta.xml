@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Category__c</fullName>
+    <label>Category</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Credit/ Invoices</fullName>
+                <default>false</default>
+                <label>Credit/ Invoices</label>
+            </value>
+            <value>
+                <fullName>Customer Satisfaction- Replacement Part</fullName>
+                <default>false</default>
+                <label>Customer Satisfaction- Replacement Part</label>
+            </value>
+            <value>
+                <fullName>Customer Wants to Change/Cancel</fullName>
+                <default>false</default>
+                <label>Customer Wants to Change/Cancel</label>
+            </value>
+            <value>
+                <fullName>Freight Damage/Returns/Replacements</fullName>
+                <default>false</default>
+                <label>Freight Damage/Returns/Replacements</label>
+            </value>
+            <value>
+                <fullName>Freight Quote</fullName>
+                <default>false</default>
+                <label>Freight Quote</label>
+            </value>
+            <value>
+                <fullName>How to Order/Ordering Questions</fullName>
+                <default>false</default>
+                <label>How to Order/Ordering Questions</label>
+            </value>
+            <value>
+                <fullName>Installation/ How to</fullName>
+                <default>false</default>
+                <label>Installation/ How to</label>
+            </value>
+            <value>
+                <fullName>Item(s) Missing from Package</fullName>
+                <default>false</default>
+                <label>Item(s) Missing from Package</label>
+            </value>
+            <value>
+                <fullName>List Price/Multiplier/Lead Time/FFA</fullName>
+                <default>false</default>
+                <label>List Price/Multiplier/Lead Time/FFA</label>
+            </value>
+            <value>
+                <fullName>Non-Customer Service Phone Call</fullName>
+                <default>false</default>
+                <label>Non-Customer Service Phone Call</label>
+            </value>
+            <value>
+                <fullName>Non-Customer Service Related Issue</fullName>
+                <default>false</default>
+                <label>Non-Customer Service Related Issue</label>
+            </value>
+            <value>
+                <fullName>Order Tracking</fullName>
+                <default>false</default>
+                <label>Order Tracking</label>
+            </value>
+            <value>
+                <fullName>Part Number Inquiry/Which Products Go Together</fullName>
+                <default>false</default>
+                <label>Part Number Inquiry/Which Products Go Together</label>
+            </value>
+            <value>
+                <fullName>Patch Kit</fullName>
+                <default>false</default>
+                <label>Patch Kit</label>
+            </value>
+            <value>
+                <fullName>Phone Call</fullName>
+                <default>false</default>
+                <label>Phone Call</label>
+            </value>
+            <value>
+                <fullName>Product/Technical Information</fullName>
+                <default>false</default>
+                <label>Product/Technical Information</label>
+            </value>
+            <value>
+                <fullName>Product Availability/ Do You Make</fullName>
+                <default>false</default>
+                <label>Product Availability/ Do You Make</label>
+            </value>
+            <value>
+                <fullName>Product Care</fullName>
+                <default>false</default>
+                <label>Product Care</label>
+            </value>
+            <value>
+                <fullName>Production/Late Calls</fullName>
+                <default>false</default>
+                <label>Production/Late Calls</label>
+            </value>
+            <value>
+                <fullName>Rep</fullName>
+                <default>false</default>
+                <label>Rep</label>
+            </value>
+            <value>
+                <fullName>Samples/Marketing</fullName>
+                <default>false</default>
+                <label>Samples/Marketing</label>
+            </value>
+            <value>
+                <fullName>Shipping/Diligent Issues</fullName>
+                <default>false</default>
+                <label>Shipping/Diligent Issues</label>
+            </value>
+            <value>
+                <fullName>Warranty Repair</fullName>
+                <default>false</default>
+                <label>Warranty Repair</label>
+            </value>
+            <value>
+                <fullName>Warranty Replacement- Installed Product</fullName>
+                <default>false</default>
+                <label>Warranty Replacement- Installed Product</label>
+            </value>
+            <value>
+                <fullName>Menards</fullName>
+                <default>false</default>
+                <label>Menards</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

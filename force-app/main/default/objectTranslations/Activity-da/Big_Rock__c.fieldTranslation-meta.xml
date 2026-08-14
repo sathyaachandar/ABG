@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Big Rock --></label>
+    <name>Big_Rock__c</name>
+    <picklistValues>
+        <masterLabel>ACCOUNT EFFORT</masterLabel>
+        <translation><!-- ACCOUNT EFFORT --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AGENCY LEADERSHIP</masterLabel>
+        <translation><!-- AGENCY LEADERSHIP --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MISCELLANEOUS</masterLabel>
+        <translation><!-- MISCELLANEOUS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NEW PRODUCT ROLL OUT</masterLabel>
+        <translation><!-- NEW PRODUCT ROLL OUT --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RELATIONSHIP DEVELOPMENT</masterLabel>
+        <translation><!-- RELATIONSHIP DEVELOPMENT --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

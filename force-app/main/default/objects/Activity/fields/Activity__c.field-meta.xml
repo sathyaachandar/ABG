@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Activity__c</fullName>
+    <label>Activity</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Big_Rocks__c</controllingField>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Research</fullName>
+                <default>false</default>
+                <label>Research</label>
+            </value>
+            <value>
+                <fullName>Make Contact NEW</fullName>
+                <default>false</default>
+                <label>Make Contact NEW</label>
+            </value>
+            <value>
+                <fullName>Prepare</fullName>
+                <default>false</default>
+                <label>Prepare</label>
+            </value>
+            <value>
+                <fullName>Selling Activities</fullName>
+                <default>false</default>
+                <label>Selling Activities</label>
+            </value>
+            <value>
+                <fullName>Follow Up</fullName>
+                <default>false</default>
+                <label>Follow Up</label>
+            </value>
+            <value>
+                <fullName>Completing the Circle</fullName>
+                <default>false</default>
+                <label>Completing the Circle</label>
+            </value>
+            <value>
+                <fullName>Job Tracking</fullName>
+                <default>false</default>
+                <label>Job Tracking</label>
+            </value>
+            <value>
+                <fullName>Confirmed Closed</fullName>
+                <default>false</default>
+                <label>Confirmed Closed</label>
+            </value>
+            <value>
+                <fullName>Grow Wallet Share</fullName>
+                <default>false</default>
+                <label>Grow Wallet Share</label>
+            </value>
+            <value>
+                <fullName>Grow Relationships</fullName>
+                <default>false</default>
+                <label>Grow Relationships</label>
+            </value>
+            <value>
+                <fullName>Team Communications</fullName>
+                <default>false</default>
+                <label>Team Communications</label>
+            </value>
+            <value>
+                <fullName>Industry News</fullName>
+                <default>false</default>
+                <label>Industry News</label>
+            </value>
+            <value>
+                <fullName>Office Work</fullName>
+                <default>false</default>
+                <label>Office Work</label>
+            </value>
+            <value>
+                <fullName>Vacation</fullName>
+                <default>false</default>
+                <label>Vacation</label>
+            </value>
+            <value>
+                <fullName>Training</fullName>
+                <default>false</default>
+                <label>Training</label>
+            </value>
+            <value>
+                <fullName>Documentation Only</fullName>
+                <default>false</default>
+                <label>Documentation Only</label>
+            </value>
+            <value>
+                <fullName>Service/Quality/Warranty</fullName>
+                <default>false</default>
+                <label>Service/Quality/Warranty</label>
+            </value>
+            <value>
+                <fullName>Specification Won</fullName>
+                <default>false</default>
+                <label>Specification Won</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>PROSPECT</controllingFieldValue>
+            <valueName>Research</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROSPECT</controllingFieldValue>
+            <valueName>Make Contact NEW</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CONSULT</controllingFieldValue>
+            <valueName>Prepare</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CONSULT</controllingFieldValue>
+            <valueName>Selling Activities</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CONSULT</controllingFieldValue>
+            <valueName>Follow Up</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CLOSE</controllingFieldValue>
+            <valueName>Completing the Circle</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CLOSE</controllingFieldValue>
+            <valueName>Job Tracking</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CLOSE</controllingFieldValue>
+            <valueName>Confirmed Closed</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>GROW</controllingFieldValue>
+            <valueName>Grow Wallet Share</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>GROW</controllingFieldValue>
+            <valueName>Grow Relationships</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>GROW</controllingFieldValue>
+            <valueName>Team Communications</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>MISCELLANEOUS</controllingFieldValue>
+            <valueName>Industry News</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>MISCELLANEOUS</controllingFieldValue>
+            <valueName>Office Work</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>MISCELLANEOUS</controllingFieldValue>
+            <valueName>Vacation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>MISCELLANEOUS</controllingFieldValue>
+            <valueName>Training</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>MISCELLANEOUS</controllingFieldValue>
+            <valueName>Documentation Only</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>MISCELLANEOUS</controllingFieldValue>
+            <valueName>Service/Quality/Warranty</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

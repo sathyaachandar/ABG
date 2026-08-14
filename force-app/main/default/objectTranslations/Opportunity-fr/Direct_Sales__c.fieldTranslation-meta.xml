@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Lists the possible options of folks that are responsible for this opportunity from our Direct Sales team. --></help>
+    <label><!-- Direct Sales --></label>
+    <name>Direct_Sales__c</name>
+    <picklistValues>
+        <masterLabel>CLINT HINES</masterLabel>
+        <translation><!-- CLINT HINES --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ERYKA TURNER</masterLabel>
+        <translation><!-- ERYKA TURNER --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>GAYLE HARRISON</masterLabel>
+        <translation><!-- GAYLE HARRISON --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>LOUIS COX</masterLabel>
+        <translation><!-- LOUIS COX --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MEREDITH KIM</masterLabel>
+        <translation><!-- MEREDITH KIM --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NA</masterLabel>
+        <translation><!-- NA --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RAIF SULA</masterLabel>
+        <translation><!-- RAIF SULA --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RYAN SAK</masterLabel>
+        <translation><!-- RYAN SAK --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

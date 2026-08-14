@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Builder_RSM__c</fullName>
+    <label>Builder RSM</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>George Stewart</fullName>
+                <default>false</default>
+                <label>George Stewart</label>
+            </value>
+            <value>
+                <fullName>Jimmy Profita</fullName>
+                <default>false</default>
+                <label>Jimmy Profita</label>
+            </value>
+            <value>
+                <fullName>Juli Waterman</fullName>
+                <default>false</default>
+                <label>Juli Waterman</label>
+            </value>
+            <value>
+                <fullName>Lenny Davis</fullName>
+                <default>false</default>
+                <label>Lenny Davis</label>
+            </value>
+            <value>
+                <fullName>Merv Barcellos</fullName>
+                <default>false</default>
+                <label>Merv Barcellos</label>
+            </value>
+            <value>
+                <fullName>Michael Payne</fullName>
+                <default>false</default>
+                <label>Michael Payne</label>
+            </value>
+            <value>
+                <fullName>Mike Brisky</fullName>
+                <default>false</default>
+                <label>Mike Brisky</label>
+            </value>
+            <value>
+                <fullName>Mike Pugh</fullName>
+                <default>false</default>
+                <label>Mike Pugh</label>
+            </value>
+            <value>
+                <fullName>Rob Jones</fullName>
+                <default>false</default>
+                <label>Rob Jones</label>
+            </value>
+            <value>
+                <fullName>Steve Simon</fullName>
+                <default>false</default>
+                <label>Steve Simon</label>
+            </value>
+            <value>
+                <fullName>Dean Hale</fullName>
+                <default>false</default>
+                <label>Dean Hale</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

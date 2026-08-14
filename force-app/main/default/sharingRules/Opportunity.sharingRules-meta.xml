@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SharingRules xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sharingCriteriaRules>
+        <fullName>ABG_Hospitality_Opps</fullName>
+        <accessLevel>Edit</accessLevel>
+        <description>shared with hospitality quoting team</description>
+        <label>ABG Hospitality Opps</label>
+        <sharedTo>
+            <group>Hospitality_Quoting_Team</group>
+        </sharedTo>
+        <criteriaItems>
+            <field>RecordTypeId</field>
+            <operation>equals</operation>
+            <value>ABG HOSPITALITY OPPS</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+    <sharingCriteriaRules>
+        <fullName>ABG_Hospittality_Opps</fullName>
+        <accessLevel>Edit</accessLevel>
+        <label>ABG Hospittality Opps</label>
+        <sharedTo>
+            <role>Hospitality_Sales</role>
+        </sharedTo>
+        <criteriaItems>
+            <field>RecordTypeId</field>
+            <operation>equals</operation>
+            <value>ABG HOSPITALITY OPPS</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+    <sharingCriteriaRules>
+        <fullName>Canada_Sales_Opps</fullName>
+        <accessLevel>Edit</accessLevel>
+        <label>Canada Sales Opps</label>
+        <sharedTo>
+            <role>Canada_Sales</role>
+        </sharedTo>
+        <criteriaItems>
+            <field>RecordTypeId</field>
+            <operation>equals</operation>
+            <value>Canada Opportunities</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+    <sharingCriteriaRules>
+        <fullName>Comm_Wholesale_Opps</fullName>
+        <accessLevel>Edit</accessLevel>
+        <label>Comm Wholesale Opps</label>
+        <sharedTo>
+            <group>Comm_Wholesale_Team</group>
+        </sharedTo>
+        <criteriaItems>
+            <field>RecordTypeId</field>
+            <operation>equals</operation>
+            <value>Comm Wholesale Opps</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+    <sharingCriteriaRules>
+        <fullName>Comm_Wholesale_Opps_with_Michael_Burke</fullName>
+        <accessLevel>Read</accessLevel>
+        <label>Comm Wholesale Opps with Michael Burke</label>
+        <sharedTo>
+            <group>Michael_Burke</group>
+        </sharedTo>
+        <criteriaItems>
+            <field>RecordTypeId</field>
+            <operation>equals</operation>
+            <value>Comm Wholesale Opps</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+    <sharingCriteriaRules>
+        <fullName>Comm_Wholesale_Opps_with_Will_Rice</fullName>
+        <accessLevel>Edit</accessLevel>
+        <label>Comm Wholesale Opps with Will Rice</label>
+        <sharedTo>
+            <group>Will_Rice</group>
+        </sharedTo>
+        <criteriaItems>
+            <field>RecordTypeId</field>
+            <operation>equals</operation>
+            <value>ABG HOSPITALITY OPPS,LM Direct Opps,Comm Wholesale Opps</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+    <sharingCriteriaRules>
+        <fullName>Kenny_Crowson_Opps</fullName>
+        <accessLevel>Edit</accessLevel>
+        <label>Kenny Crowson Opps</label>
+        <sharedTo>
+            <group>Kenny_Crowson</group>
+        </sharedTo>
+        <criteriaItems>
+            <field>RecordTypeId</field>
+            <operation>equals</operation>
+            <value>Comm Wholesale Opps</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+    <sharingCriteriaRules>
+        <fullName>LM_Direct_Opportunities</fullName>
+        <accessLevel>Edit</accessLevel>
+        <label>LM Direct Opportunities</label>
+        <sharedTo>
+            <role>PraxisSalesManager</role>
+        </sharedTo>
+        <criteriaItems>
+            <field>RecordTypeId</field>
+            <operation>equals</operation>
+            <value>LM Direct Opps</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+    <sharingCriteriaRules>
+        <fullName>LM_Direct_Opps</fullName>
+        <accessLevel>Edit</accessLevel>
+        <description>for Gayle H and Rolando</description>
+        <label>LM Direct Opps</label>
+        <sharedTo>
+            <group>Gayle_and_Rolando</group>
+        </sharedTo>
+        <criteriaItems>
+            <field>RecordTypeId</field>
+            <operation>equals</operation>
+            <value>LM Direct Opps</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+    <sharingCriteriaRules>
+        <fullName>LM_Direct_Sales_Opps_Access</fullName>
+        <accessLevel>Edit</accessLevel>
+        <label>LM Direct Sales Opps Access</label>
+        <sharedTo>
+            <role>LM_Direct_Sales</role>
+        </sharedTo>
+        <criteriaItems>
+            <field>RecordTypeId</field>
+            <operation>equals</operation>
+            <value>LM Direct Opps</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+    <sharingCriteriaRules>
+        <fullName>MF_Team_Comm_Wholesale_Opps_View</fullName>
+        <accessLevel>Edit</accessLevel>
+        <description>visibility to Comm Wholesale Opps given to MF Team</description>
+        <label>MF Team Comm Wholesale Opps View</label>
+        <sharedTo>
+            <group>Multi_Family_Directors</group>
+        </sharedTo>
+        <criteriaItems>
+            <field>RecordTypeId</field>
+            <operation>equals</operation>
+            <value>Comm Wholesale Opps</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Focus_Opportunity__c</field>
+            <operation>equals</operation>
+            <value>No - MF,Yes - MF</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+    <sharingCriteriaRules>
+        <fullName>US_Retail_Opportunities</fullName>
+        <accessLevel>Edit</accessLevel>
+        <label>US Retail Opportunities</label>
+        <sharedTo>
+            <group>ABG_Retail</group>
+        </sharedTo>
+        <criteriaItems>
+            <field>RecordTypeId</field>
+            <operation>equals</operation>
+            <value>Retail Opportunities</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+</SharingRules>

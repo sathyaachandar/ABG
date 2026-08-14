@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Place a check mark beside the brand(s) that this account SHOULD be receiving email communications from --></help>
+    <label><!-- RBS --></label>
+    <name>RBS__c</name>
+</CustomFieldTranslation>

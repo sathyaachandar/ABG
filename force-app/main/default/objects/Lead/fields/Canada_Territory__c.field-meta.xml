@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Canada_Territory__c</fullName>
+    <label>Canada Territory</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>West: BC, AB, SK, MB</fullName>
+                <default>false</default>
+                <label>West: BC, AB, SK, MB</label>
+            </value>
+            <value>
+                <fullName>Atlantic: PE, NB, NS, NL</fullName>
+                <default>false</default>
+                <label>Atlantic: PE, NB, NS, NL</label>
+            </value>
+            <value>
+                <fullName>Quebec</fullName>
+                <default>false</default>
+                <label>Quebec</label>
+            </value>
+            <value>
+                <fullName>Ontario</fullName>
+                <default>false</default>
+                <label>Ontario</label>
+            </value>
+            <value>
+                <fullName>Territories: NU, YT, NT</fullName>
+                <default>false</default>
+                <label>Territories: NU, YT, NT</label>
+            </value>
+            <value>
+                <fullName>Canada National</fullName>
+                <default>false</default>
+                <label>Canada National</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

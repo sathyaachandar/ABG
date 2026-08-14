@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Product --></label>
+    <name>Product__c</name>
+    <picklistValues>
+        <masterLabel>ACCESSORIES</masterLabel>
+        <translation><!-- ACCESSORIES --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ADA SHOWER/TUB SHOWER</masterLabel>
+        <translation><!-- ADA SHOWER/TUB SHOWER --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BARN DOORS</masterLabel>
+        <translation><!-- BARN DOORS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BASE</masterLabel>
+        <translation><!-- BASE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BASES</masterLabel>
+        <translation><!-- BASES --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CAST MARBLE</masterLabel>
+        <translation><!-- CAST MARBLE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FHA</masterLabel>
+        <translation><!-- FHA --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FREESTANDING TUB</masterLabel>
+        <translation><!-- FREESTANDING TUB --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>GLASS DOORS</masterLabel>
+        <translation><!-- GLASS DOORS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ICON BASE</masterLabel>
+        <translation><!-- ICON BASE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MULTI PIECE</masterLabel>
+        <translation><!-- MULTI PIECE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NEXTILE</masterLabel>
+        <translation><!-- NEXTILE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NEXTILE PRO</masterLabel>
+        <translation><!-- NEXTILE PRO --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SHOWER BASE</masterLabel>
+        <translation><!-- SHOWER BASE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SHOWER DOOR</masterLabel>
+        <translation><!-- SHOWER DOOR --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SMOOTH WALL - GENERIC</masterLabel>
+        <translation><!-- SMOOTH WALL - GENERIC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SMOOTH WALL - ICON</masterLabel>
+        <translation><!-- SMOOTH WALL - ICON --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>STEAM</masterLabel>
+        <translation><!-- STEAM --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SUBWAY TILE</masterLabel>
+        <translation><!-- SUBWAY TILE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TILEPRIME BASE</masterLabel>
+        <translation><!-- TILEPRIME BASE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TRENCH</masterLabel>
+        <translation><!-- TRENCH --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TUB ONLY - GENERIC</masterLabel>
+        <translation><!-- TUB ONLY - GENERIC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TUB ONLY - SMIN</masterLabel>
+        <translation><!-- TUB ONLY - SMIN --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>VERITEK</masterLabel>
+        <translation><!-- VERITEK --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>VERITEK PRO</masterLabel>
+        <translation><!-- VERITEK PRO --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>WALLS</masterLabel>
+        <translation><!-- WALLS --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

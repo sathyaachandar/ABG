@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MAAX_Rep_Agency__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>Canada Sales</description>
+    <label>MAAX - Rep Agency</label>
+    <referenceTo>Account</referenceTo>
+    <relationshipLabel>Display Trackings (MAAX - Rep Agency)</relationshipLabel>
+    <relationshipName>DPG_Display_Trackings2</relationshipName>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

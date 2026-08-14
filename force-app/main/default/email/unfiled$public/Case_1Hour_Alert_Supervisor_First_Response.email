@@ -1,0 +1,1 @@
+Dear {!Case.OwnerFullName}, Case {!Case.CaseNumber} has exceeded the 1-hour response time and is yet to be addressed. Immediate attention is required to ensure SLA compliance. Thank you, Support Team

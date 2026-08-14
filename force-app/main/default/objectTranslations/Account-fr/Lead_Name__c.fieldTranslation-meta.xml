@@ -1,0 +1,349 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Nom du prospect</label>
+    <name>Lead_Name__c</name>
+    <picklistValues>
+        <masterLabel>AAHOA</masterLabel>
+        <translation><!-- AAHOA --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AAHOA Regional Trade Show</masterLabel>
+        <translation><!-- AAHOA Regional Trade Show --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ABGH Website - Contact Us Form</masterLabel>
+        <translation><!-- ABGH Website - Contact Us Form --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ABGH Website - Get a Quote Form</masterLabel>
+        <translation><!-- ABGH Website - Get a Quote Form --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ACUHO</masterLabel>
+        <translation><!-- ACUHO --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ALIS Design+</masterLabel>
+        <translation><!-- ALIS Design+ --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ARCUS</masterLabel>
+        <translation><!-- ARCUS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ASPE</masterLabel>
+        <translation><!-- ASPE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Act-on Email</masterLabel>
+        <translation><!-- Act-on Email --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>All Points Design</masterLabel>
+        <translation><!-- All Points Design --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Arc Interior</masterLabel>
+        <translation><!-- Arc Interior --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Architect</masterLabel>
+        <translation><!-- Architect --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BD Fall Forum</masterLabel>
+        <translation><!-- BD Fall Forum --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BDNY</masterLabel>
+        <translation><!-- BDNY --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BEST WESTERN</masterLabel>
+        <translation><!-- BEST WESTERN --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BIMobject</masterLabel>
+        <translation><!-- BIMobject --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BITAC</masterLabel>
+        <translation><!-- BITAC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BLLA</masterLabel>
+        <translation><!-- BLLA --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BOND Event</masterLabel>
+        <translation><!-- BOND Event --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BSD SpecLink</masterLabel>
+        <translation><!-- BSD SpecLink --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BW Natl Conv</masterLabel>
+        <translation><!-- BW Natl Conv --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Best Bath Post Bid Leads</masterLabel>
+        <translation><!-- Best Bath Post Bid Leads --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Best Bath Specs</masterLabel>
+        <translation><!-- Best Bath Specs --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Best Western National Convention</masterLabel>
+        <translation><!-- Best Western National Convention --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Best Western Pipeline Report</masterLabel>
+        <translation><!-- Best Western Pipeline Report --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bisnow</masterLabel>
+        <translation><!-- Bisnow --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bond</masterLabel>
+        <translation><!-- Bond --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Builder Team</masterLabel>
+        <translation><!-- Builder Team --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Building Connected</masterLabel>
+        <translation><!-- Building Connected --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CADdetails</masterLabel>
+        <translation><!-- CADdetails --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CSI</masterLabel>
+        <translation><!-- CSI --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Construct Connect</masterLabel>
+        <translation><!-- Construct Connect --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Contractors C&amp;C</masterLabel>
+        <translation><!-- Contractors C&amp;C --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Customer Care</masterLabel>
+        <translation><!-- Customer Care --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Design Team</masterLabel>
+        <translation><!-- Design Team --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Developer</masterLabel>
+        <translation><!-- Developer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Director Team</masterLabel>
+        <translation><!-- Director Team --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Distributor</masterLabel>
+        <translation><!-- Distributor --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dreamline Self Generated</masterLabel>
+        <translation><!-- Dreamline Self Generated --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>EFA</masterLabel>
+        <translation><!-- EFA --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Engineer</masterLabel>
+        <translation><!-- Engineer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>GC</masterLabel>
+        <translation><!-- GC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HCD</masterLabel>
+        <translation><!-- HCD --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HD Expo</masterLabel>
+        <translation><!-- HD Expo --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HEFF</masterLabel>
+        <translation><!-- HEFF --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HOTEC Design</masterLabel>
+        <translation><!-- HOTEC Design --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HOTEL POINT</masterLabel>
+        <translation><!-- HOTEL POINT --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Health Spaces</masterLabel>
+        <translation><!-- Health Spaces --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hilton Pipeline</masterLabel>
+        <translation><!-- Hilton Pipeline --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hospitality Team</masterLabel>
+        <translation><!-- Hospitality Team --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HotelSpaces</masterLabel>
+        <translation><!-- HotelSpaces --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hubspot</masterLabel>
+        <translation><!-- Hubspot --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ICAA</masterLabel>
+        <translation><!-- ICAA --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ILC Confab</masterLabel>
+        <translation><!-- ILC Confab --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ILHA</masterLabel>
+        <translation><!-- ILHA --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>IMI Self Generated</masterLabel>
+        <translation><!-- IMI Self Generated --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>IMI Website - Contact Us Form</masterLabel>
+        <translation><!-- IMI Website - Contact Us Form --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>IMI Website - Get a Quote Form</masterLabel>
+        <translation><!-- IMI Website - Get a Quote Form --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>KBIS</masterLabel>
+        <translation><!-- KBIS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>LM Advertisement</masterLabel>
+        <translation><!-- LM Advertisement --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>LM Self Generated</masterLabel>
+        <translation><!-- LM Self Generated --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>LM Website - Contact Us Form</masterLabel>
+        <translation><!-- LM Website - Contact Us Form --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Leading Age</masterLabel>
+        <translation><!-- Leading Age --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lm Website - Get a Quote Form</masterLabel>
+        <translation><!-- Lm Website - Get a Quote Form --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lodging Conference</masterLabel>
+        <translation><!-- Lodging Conference --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MF Exchange</masterLabel>
+        <translation><!-- MF Exchange --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Marriott MINA</masterLabel>
+        <translation><!-- Marriott MINA --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Marriott Pipeline Report</masterLabel>
+        <translation><!-- Marriott Pipeline Report --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MasterSpec</masterLabel>
+        <translation><!-- MasterSpec --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Material Bank</masterLabel>
+        <translation><!-- Material Bank --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NEWH</masterLabel>
+        <translation><!-- NEWH --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NEWH Event</masterLabel>
+        <translation><!-- NEWH Event --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NYU</masterLabel>
+        <translation><!-- NYU --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>None</masterLabel>
+        <translation><!-- None --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other</masterLabel>
+        <translation><!-- Other --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other Report Sources</masterLabel>
+        <translation><!-- Other Report Sources --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Owner</masterLabel>
+        <translation><!-- Owner --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Plumber</masterLabel>
+        <translation><!-- Plumber --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ProConnect</masterLabel>
+        <translation><!-- ProConnect --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Procore</masterLabel>
+        <translation><!-- Procore --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SLIF</masterLabel>
+        <translation><!-- SLIF --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SLP</masterLabel>
+        <translation><!-- SLP --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Senior Living Design Match</masterLabel>
+        <translation><!-- Senior Living Design Match --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>THD Pro Show</masterLabel>
+        <translation><!-- THD Pro Show --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>The Hospitality Show</masterLabel>
+        <translation><!-- The Hospitality Show --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tradetapp</masterLabel>
+        <translation><!-- Tradetapp --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

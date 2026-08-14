@@ -1,0 +1,13 @@
+<html>
+<head>
+	<title></title>
+</head>
+<body style="height: auto; min-height: auto;">Greeting [Name}<br />
+<br />
+<span style="font-size:12pt"><span style="font-family:Aptos,sans-serif"><span style="font-family:&quot;Arial&quot;,sans-serif">Regarding PO# [<strong>Insert PO#]</strong>, approval is required for shipping charges in the amount of [Insert Dollar Amount]. The order is currently on hold until we receive confirmation of this approval.</span></span></span><br />
+<br />
+<span style="font-size:12pt"><span style="font-family:Aptos,sans-serif"><span style="font-family:&quot;Arial&quot;,sans-serif">I appreciate your help with this order. Please let me know if you have any questions.</span></span></span><br />
+<br />
+<span style="font-size:12pt"><span style="font-family:Aptos,sans-serif"><span style="font-family:&quot;Arial&quot;,sans-serif">Thank you,</span></span></span><br />
+&nbsp;</body>
+</html>

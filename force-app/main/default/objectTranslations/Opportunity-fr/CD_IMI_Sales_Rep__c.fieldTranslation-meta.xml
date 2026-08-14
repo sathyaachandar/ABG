@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- CD/IMI Sales Rep --></label>
+    <name>CD_IMI_Sales_Rep__c</name>
+    <picklistValues>
+        <masterLabel>Andy Linaman</masterLabel>
+        <translation><!-- Andy Linaman --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Terri Killion</masterLabel>
+        <translation><!-- Terri Killion --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionCalls>
+        <name>Rep_Agency_has_been_Terminated_in_SF</name>
+        <label>Account.Rep_Agency_has_been_Terminated_in_SF</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <actionName>Account.Rep_Agency_has_been_Terminated_in_SF</actionName>
+        <actionType>emailAlert</actionType>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>SObjectRowId</name>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </inputParameters>
+        <nameSegment>Account.Rep_Agency_has_been_Terminated_in_SF</nameSegment>
+    </actionCalls>
+    <apiVersion>55.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <description>Migrated from the: Rep Agency has been terminated workflow rule
+Workflow rule description: Rep agency has been terminated&quot;</description>
+    <label>Rep Agency has been terminated</label>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Rep_Agency_has_been_Terminated_in_SF</targetReference>
+        </connector>
+        <doesRequireRecordChangedToMeetCriteria>true</doesRequireRecordChangedToMeetCriteria>
+        <filterLogic>(1 OR 2 OR 3) AND 4</filterLogic>
+        <filters>
+            <field>Account_Stage__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>DISQUALIFIED</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>Account_Stage__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>LOST</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>Account_Stage__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>TERMINATED</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>Type</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>REP</stringValue>
+            </value>
+        </filters>
+        <object>Account</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Obsolete</status>
+</Flow>

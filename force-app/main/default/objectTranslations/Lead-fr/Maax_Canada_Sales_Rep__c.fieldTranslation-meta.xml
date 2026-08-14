@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Maax Canada Sales Rep --></label>
+    <name>Maax_Canada_Sales_Rep__c</name>
+    <picklistValues>
+        <masterLabel>Babin Richard</masterLabel>
+        <translation><!-- Babin Richard --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Baker Steve</masterLabel>
+        <translation><!-- Baker Steve --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Byron Matt</masterLabel>
+        <translation><!-- Byron Matt --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DeLong Robert</masterLabel>
+        <translation><!-- DeLong Robert --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Fortin Stephane</masterLabel>
+        <translation><!-- Fortin Stephane --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Goodridge Brad</masterLabel>
+        <translation><!-- Goodridge Brad --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Keating Matt</masterLabel>
+        <translation><!-- Keating Matt --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Martin Natacha</masterLabel>
+        <translation><!-- Martin Natacha --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Montreuil Chantal</masterLabel>
+        <translation><!-- Montreuil Chantal --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pelley Gabriel</masterLabel>
+        <translation><!-- Pelley Gabriel --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pontarini Susie</masterLabel>
+        <translation><!-- Pontarini Susie --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Poulin-Champoux Gabrielle</masterLabel>
+        <translation><!-- Poulin-Champoux Gabrielle --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Savoie Dufresne Benoit</masterLabel>
+        <translation><!-- Savoie Dufresne Benoit --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sciulli Livio</masterLabel>
+        <translation><!-- Sciulli Livio --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Storrs Jeremy</masterLabel>
+        <translation><!-- Storrs Jeremy --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tardif Guylaine</masterLabel>
+        <translation><!-- Tardif Guylaine --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Trepanier Pascal</masterLabel>
+        <translation><!-- Trepanier Pascal --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Wurst Nathan</masterLabel>
+        <translation><!-- Wurst Nathan --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

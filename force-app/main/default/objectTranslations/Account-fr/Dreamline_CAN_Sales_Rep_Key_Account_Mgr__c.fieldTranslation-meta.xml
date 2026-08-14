@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Dreamline CAN - Rep. ventes/Dir. compte</label>
+    <name>Dreamline_CAN_Sales_Rep_Key_Account_Mgr__c</name>
+    <picklistValues>
+        <masterLabel>Ashley Brown</masterLabel>
+        <translation><!-- Ashley Brown --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Daniel Raschella</masterLabel>
+        <translation><!-- Daniel Raschella --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Elsa Assouline</masterLabel>
+        <translation><!-- Elsa Assouline --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Geneviève  Bolduc</masterLabel>
+        <translation><!-- Geneviève  Bolduc --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lucia Cieza</masterLabel>
+        <translation><!-- Lucia Cieza --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sarah Hardgrove</masterLabel>
+        <translation><!-- Sarah Hardgrove --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

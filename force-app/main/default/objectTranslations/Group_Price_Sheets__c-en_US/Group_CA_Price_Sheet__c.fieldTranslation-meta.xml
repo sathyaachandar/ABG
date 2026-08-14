@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Contractor Advantage Net Sheet if this account uses a Group CA Net Sheet --></help>
+    <label><!-- Group CA Price Sheet --></label>
+    <name>Group_CA_Price_Sheet__c</name>
+</CustomFieldTranslation>

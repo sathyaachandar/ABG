@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Time Dependency --></label>
+    <name>FSL__Time_Dependency__c</name>
+    <picklistValues>
+        <masterLabel>Finish Before Start</masterLabel>
+        <translation>Fine precedente all&apos;inizio</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Immediately Follow</masterLabel>
+        <translation><!-- Immediately Follow --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Same Start</masterLabel>
+        <translation>Stesso inizio</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Start After Finish</masterLabel>
+        <translation>Inizio successivo alla fine</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Start After Finish And Same Day</masterLabel>
+        <translation><!-- Start After Finish And Same Day --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

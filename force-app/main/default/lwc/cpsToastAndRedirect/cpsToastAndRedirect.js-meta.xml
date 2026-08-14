@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>64.0</apiVersion>
+    <isExposed>true</isExposed>
+    <targets>
+        <target>lightning__FlowScreen</target>
+    </targets>
+    <targetConfigs>
+        <targetConfig targets="lightning__FlowScreen">
+            <property name="recordId" type="String" label="Record Id" description="The Id of the record to navigate to" required="true"/>
+            <property name="toastTitle" type="String" label="Toast Title" description="The title of the toast message" default="Notification"/>
+            <property name="toastMessage" type="String" label="Toast Message" description="The content of the toast message" required="true"/>
+            <property name="toastVariant" type="String" label="Toast Type" description="The type of toast message (success, error, warning, info)" default="success" 
+                datasource="success,error,warning,info"/>
+        </targetConfig>
+    </targetConfigs>
+</LightningComponentBundle>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <aggregates>
+        <calculatedFormula>Multi_Family_Job_Closings__c.JobWorth__c:SUM</calculatedFormula>
+        <datatype>currency</datatype>
+        <developerName>FORMULA1</developerName>
+        <isActive>true</isActive>
+        <isCrossBlock>false</isCrossBlock>
+        <masterLabel>MF Job Worth Total</masterLabel>
+        <scale>0</scale>
+    </aggregates>
+    <columns>
+        <field>CUST_NAME</field>
+    </columns>
+    <columns>
+        <field>FK_NAME</field>
+    </columns>
+    <columns>
+        <field>Multi_Family_Job_Closings__c.JobProjectName__c</field>
+    </columns>
+    <columns>
+        <field>Multi_Family_Job_Closings__c.JobStatus__c</field>
+    </columns>
+    <columns>
+        <field>Multi_Family_Job_Closings__c.JobWorth__c</field>
+    </columns>
+    <columns>
+        <field>FK_$Account.Old_Builder_RSM__c</field>
+    </columns>
+    <columns>
+        <field>Multi_Family_Job_Closings__c.DateLost__c</field>
+    </columns>
+    <filter>
+        <criteriaItems>
+            <column>FK_$Account.Old_Builder_RSM__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value>Mike Brisky</value>
+        </criteriaItems>
+        <language>en_US</language>
+    </filter>
+    <format>Summary</format>
+    <groupingsDown>
+        <dateGranularity>Year</dateGranularity>
+        <field>Multi_Family_Job_Closings__c.DateClosed__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>Mike B&apos;s MF Job Tracking</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>CustomEntity$Multi_Family_Job_Closings__c@Multi_Family_Job_Closings__c.Account__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>Multi_Family_Job_Closings__c.DateClosed__c</dateColumn>
+        <interval>INTERVAL_CURY</interval>
+    </timeFrameFilter>
+</Report>

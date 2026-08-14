@@ -1,0 +1,373 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Sub-Activity --></label>
+    <name>Sub_Activity__c</name>
+    <picklistValues>
+        <masterLabel>Adding New Brands</masterLabel>
+        <translation><!-- Adding New Brands --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Adding New Products</masterLabel>
+        <translation><!-- Adding New Products --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Additional Meeting</masterLabel>
+        <translation><!-- Additional Meeting --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ask for Appt</masterLabel>
+        <translation><!-- Ask for Appt --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ask next Steps</masterLabel>
+        <translation><!-- Ask next Steps --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>At Risk Customer</masterLabel>
+        <translation><!-- At Risk Customer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Builder Confirmed</masterLabel>
+        <translation><!-- Builder Confirmed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CX Plant Thank Yous</masterLabel>
+        <translation><!-- CX Plant Thank Yous --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Captured/Closed Win in SF</masterLabel>
+        <translation><!-- Captured/Closed Win in SF --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Channel Training</masterLabel>
+        <translation><!-- Channel Training --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Chasing Pricing</masterLabel>
+        <translation><!-- Chasing Pricing --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Chasing Sample</masterLabel>
+        <translation><!-- Chasing Sample --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Competitor News</masterLabel>
+        <translation><!-- Competitor News --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Customer Blitz</masterLabel>
+        <translation><!-- Customer Blitz --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Customer Care Related</masterLabel>
+        <translation><!-- Customer Care Related --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Customer Entertainment</masterLabel>
+        <translation><!-- Customer Entertainment --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Distributor Confirmed</masterLabel>
+        <translation><!-- Distributor Confirmed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ECO calls, Job Tracking Calls</masterLabel>
+        <translation><!-- ECO calls, Job Tracking Calls --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Email</masterLabel>
+        <translation><!-- Email --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Existing Builder</masterLabel>
+        <translation><!-- Existing Builder --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Existing M.S. Manufacturer</masterLabel>
+        <translation><!-- Existing M.S. Manufacturer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Existing Plumber</masterLabel>
+        <translation><!-- Existing Plumber --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Finalizing Product Selections</masterLabel>
+        <translation><!-- Finalizing Product Selections --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Finance Related</masterLabel>
+        <translation><!-- Finance Related --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Follow Up (Speed Date Event)</masterLabel>
+        <translation><!-- Follow Up (Speed Date Event) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>General Customer Follow-up</masterLabel>
+        <translation><!-- General Customer Follow-up --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>General Customer Touchpoint</masterLabel>
+        <translation><!-- General Customer Touchpoint --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>General Industry News</masterLabel>
+        <translation><!-- General Industry News --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Grow New Product</masterLabel>
+        <translation><!-- Grow New Product --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Grow Relationship</masterLabel>
+        <translation><!-- Grow Relationship --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Grow Wallet Share</masterLabel>
+        <translation><!-- Grow Wallet Share --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Handwritten Note</masterLabel>
+        <translation><!-- Handwritten Note --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Installation Trainings</masterLabel>
+        <translation><!-- Installation Trainings --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Investigating</masterLabel>
+        <translation><!-- Investigating --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Leadership Training</masterLabel>
+        <translation><!-- Leadership Training --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Logistics Related</masterLabel>
+        <translation><!-- Logistics Related --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>M.S. Confirmed</masterLabel>
+        <translation><!-- M.S. Confirmed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MF Quarterly Alignment</masterLabel>
+        <translation><!-- MF Quarterly Alignment --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Manufacturer Weeds</masterLabel>
+        <translation><!-- Manufacturer Weeds --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Negotiating Details</masterLabel>
+        <translation><!-- Negotiating Details --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Networking</masterLabel>
+        <translation><!-- Networking --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Networking Events</masterLabel>
+        <translation><!-- Networking Events --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New Builder</masterLabel>
+        <translation><!-- New Builder --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New Developer</masterLabel>
+        <translation><!-- New Developer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New Developer Spec Won</masterLabel>
+        <translation><!-- New Developer Spec Won --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New General Contractor</masterLabel>
+        <translation><!-- New General Contractor --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New M.S. Manufacturer</masterLabel>
+        <translation><!-- New M.S. Manufacturer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New Plumber</masterLabel>
+        <translation><!-- New Plumber --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New Product Blasts</masterLabel>
+        <translation><!-- New Product Blasts --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>None</masterLabel>
+        <translation><!-- None --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Not in Weekly Report</masterLabel>
+        <translation><!-- Not in Weekly Report --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Onboarding Training</masterLabel>
+        <translation><!-- Onboarding Training --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Overcoming Objections</masterLabel>
+        <translation><!-- Overcoming Objections --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Phone Call</masterLabel>
+        <translation><!-- Phone Call --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Plant Tours</masterLabel>
+        <translation><!-- Plant Tours --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Plant iAudit</masterLabel>
+        <translation><!-- Plant iAudit --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Plumber Confirmed</masterLabel>
+        <translation><!-- Plumber Confirmed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Post Meeting IOU info</masterLabel>
+        <translation><!-- Post Meeting IOU info --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pre-Planning</masterLabel>
+        <translation><!-- Pre-Planning --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Presentation</masterLabel>
+        <translation><!-- Presentation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Presented Program to Customer</masterLabel>
+        <translation><!-- Presented Program to Customer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Programs Summitted to ABG</masterLabel>
+        <translation><!-- Programs Summitted to ABG --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pulling in help - Director/Rep/Distr</masterLabel>
+        <translation><!-- Pulling in help - Director/Rep/Distr --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Quality Related</masterLabel>
+        <translation><!-- Quality Related --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rebate Maintenance</masterLabel>
+        <translation><!-- Rebate Maintenance --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Received Commitment</masterLabel>
+        <translation><!-- Received Commitment --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Relationship Management</masterLabel>
+        <translation><!-- Relationship Management --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sales Call (No Trailer)</masterLabel>
+        <translation><!-- Sales Call (No Trailer) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sales Call (Speed Date Event)</masterLabel>
+        <translation><!-- Sales Call (Speed Date Event) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sales Call (Virtual)</masterLabel>
+        <translation><!-- Sales Call (Virtual) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sales Call Solo (Individual Product)</masterLabel>
+        <translation><!-- Sales Call Solo (Individual Product) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sales Call Solo (Trailer Review)</masterLabel>
+        <translation><!-- Sales Call Solo (Trailer Review) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sales Call w/ Distr. (Individual Product)</masterLabel>
+        <translation><!-- Sales Call w/ Distr. (Individual Product) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sales Call w/ Distr. (Trailer Review)</masterLabel>
+        <translation><!-- Sales Call w/ Distr. (Trailer Review) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Service Agent Contact</masterLabel>
+        <translation><!-- Service Agent Contact --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shipment/Delivery Weeds</masterLabel>
+        <translation><!-- Shipment/Delivery Weeds --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Spec Book Recommendations</masterLabel>
+        <translation><!-- Spec Book Recommendations --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sticky Contact</masterLabel>
+        <translation><!-- Sticky Contact --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Team Communications</masterLabel>
+        <translation><!-- Team Communications --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Territory/Rep Job Tracking</masterLabel>
+        <translation><!-- Territory/Rep Job Tracking --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Thank You Email</masterLabel>
+        <translation><!-- Thank You Email --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Thank You Hand Written Note</masterLabel>
+        <translation><!-- Thank You Hand Written Note --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Trade Referrals</masterLabel>
+        <translation><!-- Trade Referrals --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Uncovering Obstacles</masterLabel>
+        <translation><!-- Uncovering Obstacles --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Updates, Scheduling, etc.</masterLabel>
+        <translation><!-- Updates, Scheduling, etc. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Uploaded to Salesforce</masterLabel>
+        <translation><!-- Uploaded to Salesforce --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Vacation Days</masterLabel>
+        <translation><!-- Vacation Days --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Warranty Related Recurring</masterLabel>
+        <translation><!-- Warranty Related Recurring --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Warranty Weeds</masterLabel>
+        <translation><!-- Warranty Weeds --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Wholesaler Weeds</masterLabel>
+        <translation><!-- Wholesaler Weeds --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Wolfpack Targeting</masterLabel>
+        <translation><!-- Wolfpack Targeting --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Written or Verbal</masterLabel>
+        <translation><!-- Written or Verbal --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

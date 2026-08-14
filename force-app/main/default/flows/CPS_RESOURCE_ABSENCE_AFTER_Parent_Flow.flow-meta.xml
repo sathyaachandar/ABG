@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>59.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <decisions>
+        <name>New_Existing</name>
+        <label>New/Existing?</label>
+        <locationX>182</locationX>
+        <locationY>323</locationY>
+        <defaultConnectorLabel>Existing Absence record</defaultConnectorLabel>
+        <rules>
+            <name>New_Absence_record</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>IS_NEW</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Trigger_Approval_process</targetReference>
+            </connector>
+            <label>New Absence record</label>
+        </rules>
+    </decisions>
+    <description>This flow runs on after even on the Resource Absence object. This is a parent flow which calls the sub-flows (containing actual functionality). It controls the order of execution of the sub-flows</description>
+    <environments>Default</environments>
+    <formulas>
+        <name>IS_NEW</name>
+        <dataType>Boolean</dataType>
+        <expression>ISNEW()</expression>
+    </formulas>
+    <interviewLabel>[CPS] RESOURCE ABSENCE : AFTER ( Parent Flow) {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>[CPS] RESOURCE ABSENCE : AFTER ( Parent Flow)</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <start>
+        <locationX>56</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>New_Existing</targetReference>
+        </connector>
+        <object>ResourceAbsence</object>
+        <recordTriggerType>Create</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Obsolete</status>
+    <subflows>
+        <name>Trigger_Approval_process</name>
+        <label>Trigger Approval process</label>
+        <locationX>50</locationX>
+        <locationY>431</locationY>
+        <flowName>CPS_Resource_Absence_Send_for_Approval_SUB_FLOW</flowName>
+        <inputAssignments>
+            <name>resourceAbsence_Record</name>
+            <value>
+                <elementReference>$Record</elementReference>
+            </value>
+        </inputAssignments>
+    </subflows>
+</Flow>

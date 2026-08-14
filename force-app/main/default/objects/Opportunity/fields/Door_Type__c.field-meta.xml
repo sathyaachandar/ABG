@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Door_Type__c</fullName>
+    <label>Door Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>ADA SERIES</fullName>
+                <default>false</default>
+                <label>ADA SERIES</label>
+            </value>
+            <value>
+                <fullName>ALUM</fullName>
+                <default>false</default>
+                <label>ALUM</label>
+            </value>
+            <value>
+                <fullName>ARRIVA</fullName>
+                <default>false</default>
+                <label>ARRIVA</label>
+            </value>
+            <value>
+                <fullName>ATHENS</fullName>
+                <default>false</default>
+                <label>ATHENS</label>
+            </value>
+            <value>
+                <fullName>ATHENS GS</fullName>
+                <default>false</default>
+                <label>ATHENS GS</label>
+            </value>
+            <value>
+                <fullName>AURO</fullName>
+                <default>false</default>
+                <label>AURO</label>
+            </value>
+            <value>
+                <fullName>BALI PRO GS</fullName>
+                <default>false</default>
+                <label>BALI PRO GS</label>
+            </value>
+            <value>
+                <fullName>Capella</fullName>
+                <default>false</default>
+                <label>CAPELLA</label>
+            </value>
+            <value>
+                <fullName>COASTAL CUSTOM</fullName>
+                <default>false</default>
+                <label>COASTAL CUSTOM</label>
+            </value>
+            <value>
+                <fullName>CODE</fullName>
+                <default>false</default>
+                <label>CODE</label>
+            </value>
+            <value>
+                <fullName>COSMOPOLITAN</fullName>
+                <default>false</default>
+                <label>COSMOPOLITAN</label>
+            </value>
+            <value>
+                <fullName>CRYSTAL</fullName>
+                <default>false</default>
+                <label>CRYSTAL</label>
+            </value>
+            <value>
+                <fullName>DUET</fullName>
+                <default>false</default>
+                <label>DUET</label>
+            </value>
+            <value>
+                <fullName>ENCORE</fullName>
+                <default>false</default>
+                <label>ENCORE</label>
+            </value>
+            <value>
+                <fullName>ENIGMA</fullName>
+                <default>false</default>
+                <label>ENIGMA</label>
+            </value>
+            <value>
+                <fullName>ESSENCE-H</fullName>
+                <default>false</default>
+                <label>ESSENCE-H</label>
+            </value>
+            <value>
+                <fullName>FIJI</fullName>
+                <default>false</default>
+                <label>FIJI</label>
+            </value>
+            <value>
+                <fullName>FLEX</fullName>
+                <default>false</default>
+                <label>FLEX</label>
+            </value>
+            <value>
+                <fullName>GRANADA</fullName>
+                <default>false</default>
+                <label>GRANADA</label>
+            </value>
+            <value>
+                <fullName>GRIDSCAPE</fullName>
+                <default>false</default>
+                <label>GRIDSCAPE</label>
+            </value>
+            <value>
+                <fullName>Halo Pro</fullName>
+                <default>false</default>
+                <label>HALO PRO</label>
+            </value>
+            <value>
+                <fullName>IBIZA</fullName>
+                <default>false</default>
+                <label>IBIZA</label>
+            </value>
+            <value>
+                <fullName>IBIZA CURVE</fullName>
+                <default>false</default>
+                <label>IBIZA CURVE</label>
+            </value>
+            <value>
+                <fullName>INCOGNITO</fullName>
+                <default>false</default>
+                <label>INCOGNITO</label>
+            </value>
+            <value>
+                <fullName>Kameleon</fullName>
+                <default>false</default>
+                <label>KAMELEON</label>
+            </value>
+            <value>
+                <fullName>KRISTEN</fullName>
+                <default>false</default>
+                <label>KRISTEN</label>
+            </value>
+            <value>
+                <fullName>LE BRUXELLES</fullName>
+                <default>false</default>
+                <label>LE BRUXELLES</label>
+            </value>
+            <value>
+                <fullName>MAAX</fullName>
+                <default>false</default>
+                <label>MAAX</label>
+            </value>
+            <value>
+                <fullName>MADRID</fullName>
+                <default>false</default>
+                <label>MADRID</label>
+            </value>
+            <value>
+                <fullName>MALTA</fullName>
+                <default>false</default>
+                <label>MALTA</label>
+            </value>
+            <value>
+                <fullName>MARLA 54&quot;</fullName>
+                <default>false</default>
+                <label>MARLA 54&quot;</label>
+            </value>
+            <value>
+                <fullName>MARLA 60&quot;</fullName>
+                <default>false</default>
+                <label>MARLA 60&quot;</label>
+            </value>
+            <value>
+                <fullName>MARLA 72&quot;</fullName>
+                <default>false</default>
+                <label>MARLA 72&quot;</label>
+            </value>
+            <value>
+                <fullName>METER-TRU</fullName>
+                <default>false</default>
+                <label>METER-TRU</label>
+            </value>
+            <value>
+                <fullName>METER-U</fullName>
+                <default>false</default>
+                <label>METER-U</label>
+            </value>
+            <value>
+                <fullName>MILANO</fullName>
+                <default>false</default>
+                <label>MILANO</label>
+            </value>
+            <value>
+                <fullName>MIRARI</fullName>
+                <default>false</default>
+                <label>MIRARI</label>
+            </value>
+            <value>
+                <fullName>N/A</fullName>
+                <default>false</default>
+                <label>N/A</label>
+            </value>
+            <value>
+                <fullName>NEXUS</fullName>
+                <default>false</default>
+                <label>NEXUS</label>
+            </value>
+            <value>
+                <fullName>PALAWAN</fullName>
+                <default>false</default>
+                <label>PALAWAN</label>
+            </value>
+            <value>
+                <fullName>PRESIDENTE</fullName>
+                <default>false</default>
+                <label>PRESIDENTE</label>
+            </value>
+            <value>
+                <fullName>PRISMA</fullName>
+                <default>false</default>
+                <label>PRISMA</label>
+            </value>
+            <value>
+                <fullName>SANTORINI</fullName>
+                <default>false</default>
+                <label>SANTORINI</label>
+            </value>
+            <value>
+                <fullName>SEREN</fullName>
+                <default>false</default>
+                <label>SEREN</label>
+            </value>
+            <value>
+                <fullName>SEREN PRINT</fullName>
+                <default>false</default>
+                <label>SEREN PRINT</label>
+            </value>
+            <value>
+                <fullName>SEREN SWING</fullName>
+                <default>false</default>
+                <label>SEREN SWING</label>
+            </value>
+            <value>
+                <fullName>SIMPLE</fullName>
+                <default>false</default>
+                <label>SIMPLE</label>
+            </value>
+            <value>
+                <fullName>STRATA</fullName>
+                <default>false</default>
+                <label>STRATA</label>
+            </value>
+            <value>
+                <fullName>STRATA CURVE</fullName>
+                <default>false</default>
+                <label>STRATA CURVE</label>
+            </value>
+            <value>
+                <fullName>UNIDOOR</fullName>
+                <default>false</default>
+                <label>UNIDOOR</label>
+            </value>
+            <value>
+                <fullName>VALUELINE</fullName>
+                <default>false</default>
+                <label>VALUELINE</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

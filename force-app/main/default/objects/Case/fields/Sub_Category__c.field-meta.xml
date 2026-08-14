@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Sub_Category__c</fullName>
+    <label>Sub-Category</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Manufactured Structures</fullName>
+                <default>false</default>
+                <label>Manufactured Structures</label>
+            </value>
+            <value>
+                <fullName>Returns</fullName>
+                <default>false</default>
+                <label>Returns</label>
+            </value>
+            <value>
+                <fullName>Jobsite</fullName>
+                <default>false</default>
+                <label>Jobsite</label>
+            </value>
+            <value>
+                <fullName>Warehouse/Yard</fullName>
+                <default>false</default>
+                <label>Warehouse/Yard</label>
+            </value>
+            <value>
+                <fullName>Damaged Beyond Repair</fullName>
+                <default>false</default>
+                <label>Damaged Beyond Repair</label>
+            </value>
+            <value>
+                <fullName>Homeowners</fullName>
+                <default>false</default>
+                <label>Homeowners</label>
+            </value>
+            <value>
+                <fullName>Compensation</fullName>
+                <default>false</default>
+                <label>Compensation</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Province de l&apos;opportunité</label>
+    <name>Opps_Province__c</name>
+    <picklistValues>
+        <masterLabel>Alberta</masterLabel>
+        <translation>Alberta</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>British Columbia</masterLabel>
+        <translation>Colombie-Britannique</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Manitoba</masterLabel>
+        <translation>Manitoba</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New Brunswick</masterLabel>
+        <translation>Nouveau-Brunswick</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Newfoundland and Labrador</masterLabel>
+        <translation>Terre-Neuve-et-Labrador</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Northwest Territories</masterLabel>
+        <translation>Territoires du Nord-Ouest</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Nova Scotia</masterLabel>
+        <translation>Nouvelle-Écosse</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Nunavut</masterLabel>
+        <translation>Nunavut</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ontario</masterLabel>
+        <translation>Ontario</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Prince Edward Island</masterLabel>
+        <translation>Île-du-Prince-Édouard</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Quebec</masterLabel>
+        <translation>Québec</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Saskatchewan</masterLabel>
+        <translation>Saskatchewan</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Yukon</masterLabel>
+        <translation>Yukon</translation>
+    </picklistValues>
+</CustomFieldTranslation>

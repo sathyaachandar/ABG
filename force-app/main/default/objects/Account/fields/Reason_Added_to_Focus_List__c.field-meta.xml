@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Reason_Added_to_Focus_List__c</fullName>
+    <encryptionScheme>None</encryptionScheme>
+    <inlineHelpText>Provide reason for adding account to the Focus Acct List</inlineHelpText>
+    <label>Reason Added to Focus List</label>
+    <length>2500</length>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>LongTextArea</type>
+    <visibleLines>3</visibleLines>
+</CustomField>

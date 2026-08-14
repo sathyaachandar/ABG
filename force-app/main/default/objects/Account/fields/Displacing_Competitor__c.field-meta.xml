@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Displacing_Competitor__c</fullName>
+    <label>Displacing Competitor</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>American Standard</fullName>
+                <default>false</default>
+                <label>American Standard</label>
+            </value>
+            <value>
+                <fullName>BCI</fullName>
+                <default>false</default>
+                <label>BCI</label>
+            </value>
+            <value>
+                <fullName>Best Bath</fullName>
+                <default>false</default>
+                <label>Best Bath</label>
+            </value>
+            <value>
+                <fullName>Diamond</fullName>
+                <default>false</default>
+                <label>Diamond</label>
+            </value>
+            <value>
+                <fullName>Fiat</fullName>
+                <default>false</default>
+                <label>Fiat</label>
+            </value>
+            <value>
+                <fullName>Fiber Care</fullName>
+                <default>false</default>
+                <label>Fiber Care</label>
+            </value>
+            <value>
+                <fullName>InPro</fullName>
+                <default>false</default>
+                <label>InPro</label>
+            </value>
+            <value>
+                <fullName>Kohler</fullName>
+                <default>false</default>
+                <label>Kohler</label>
+            </value>
+            <value>
+                <fullName>Mincey Marble</fullName>
+                <default>false</default>
+                <label>Mincey Marble</label>
+            </value>
+            <value>
+                <fullName>MPL</fullName>
+                <default>false</default>
+                <label>MPL</label>
+            </value>
+            <value>
+                <fullName>MTI</fullName>
+                <default>false</default>
+                <label>MTI</label>
+            </value>
+            <value>
+                <fullName>Oasis</fullName>
+                <default>false</default>
+                <label>Oasis</label>
+            </value>
+            <value>
+                <fullName>Onyx Collection</fullName>
+                <default>false</default>
+                <label>Onyx Collection</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+            <value>
+                <fullName>Salo</fullName>
+                <default>false</default>
+                <label>Salo</label>
+            </value>
+            <value>
+                <fullName>Shower Walls-Mexico</fullName>
+                <default>false</default>
+                <label>Shower Walls-Mexico</label>
+            </value>
+            <value>
+                <fullName>Tile</fullName>
+                <default>false</default>
+                <label>Tile</label>
+            </value>
+            <value>
+                <fullName>Warm Rain</fullName>
+                <default>false</default>
+                <label>Warm Rain</label>
+            </value>
+            <value>
+                <fullName>Royal Bath</fullName>
+                <default>false</default>
+                <label>Royal Bath</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

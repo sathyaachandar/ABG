@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Property Type --></label>
+    <name>Property_Type__c</name>
+    <picklistValues>
+        <masterLabel>Best western</masterLabel>
+        <translation><!-- Best western --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Choice</masterLabel>
+        <translation><!-- Choice --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hilton</masterLabel>
+        <translation><!-- Hilton --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hilton Vacations</masterLabel>
+        <translation><!-- Hilton Vacations --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hyatt</masterLabel>
+        <translation><!-- Hyatt --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>IHG</masterLabel>
+        <translation><!-- IHG --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Marriott</masterLabel>
+        <translation><!-- Marriott --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Marriott vacations</masterLabel>
+        <translation><!-- Marriott vacations --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Multi family</masterLabel>
+        <translation><!-- Multi family --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Omni</masterLabel>
+        <translation><!-- Omni --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other</masterLabel>
+        <translation><!-- Other --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Premium</masterLabel>
+        <translation><!-- Premium --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Senior living</masterLabel>
+        <translation><!-- Senior living --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sonesta</masterLabel>
+        <translation><!-- Sonesta --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Student housing</masterLabel>
+        <translation><!-- Student housing --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Wyndham</masterLabel>
+        <translation><!-- Wyndham --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

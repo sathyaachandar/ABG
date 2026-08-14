@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Denied_Reason__c</fullName>
+    <label>Denied Reason</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <controllingField>Decision__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Special order and non-standard color products cannot be returned for any reason.</fullName>
+                <default>false</default>
+                <label>**Special order and non-standard color products cannot be returned for any reason.</label>
+            </value>
+            <value>
+                <fullName>Modified units requiring special accessories cannot be returned.</fullName>
+                <default>false</default>
+                <label>**Modified units requiring special accessories cannot be returned.</label>
+            </value>
+            <value>
+                <fullName>Product cannot be returned after eight weeks from the ship date.</fullName>
+                <default>false</default>
+                <label>**Product cannot be returned after eight weeks from the ship date.</label>
+            </value>
+            <value>
+                <fullName>Damaged products must be notated at the time of delivery on the POD signed by the driver and customer.</fullName>
+                <default>false</default>
+                <label>**Damaged products must be notated at the time of delivery on the POD signed by the driver and customer.</label>
+            </value>
+            <value>
+                <fullName>Other – see comments</fullName>
+                <default>false</default>
+                <label>**Other – see comments</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Denied</controllingFieldValue>
+            <valueName>Special order and non-standard color products cannot be returned for any reason.</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Denied</controllingFieldValue>
+            <valueName>Modified units requiring special accessories cannot be returned.</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Denied</controllingFieldValue>
+            <valueName>Product cannot be returned after eight weeks from the ship date.</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Denied</controllingFieldValue>
+            <valueName>Damaged products must be notated at the time of delivery on the POD signed by the driver and customer.</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Denied</controllingFieldValue>
+            <valueName>Other – see comments</valueName>
+        </valueSettings>
+    </valueSet>
+    <visibleLines>5</visibleLines>
+</CustomField>

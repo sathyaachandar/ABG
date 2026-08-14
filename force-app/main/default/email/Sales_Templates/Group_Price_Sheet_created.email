@@ -1,0 +1,3 @@
+A new {!Group_Price_Sheets__c.Brand__c} Group Price Sheet has been created by {!Group_Price_Sheets__c.CreatedBy} on {!Group_Price_Sheets__c.CreatedDate}. The customer account is {!Group_Price_Sheets__c.Account__c}.
+
+The record can be accessed here: {!Group_Price_Sheets__c.Link}.

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Interior Designer Firm --></label>
+    <name>Interior_Designer_Firm__c</name>
+    <relationshipLabel><!-- Opportunities (Interior Designer Firm) --></relationshipLabel>
+</CustomFieldTranslation>

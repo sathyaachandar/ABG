@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- A comma separated list of the Profiles that should not be able to use the component. The component will still be visible on the Utility Bar but they won&apos;t be able to use it. --></help>
+    <label><!-- Excluded Profiles --></label>
+    <name>Excluded_Profiles__c</name>
+</CustomFieldTranslation>

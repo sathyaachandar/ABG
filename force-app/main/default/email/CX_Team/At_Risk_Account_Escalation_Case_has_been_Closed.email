@@ -1,0 +1,11 @@
+The Escalation Case (case# {!Case.CaseNumber}) for {!Account.Name} has been closed.
+
+
+Case Description: {!Case.Description}
+
+Contact Person: {!Case.Contact}
+
+Case Last Modified By: {!Case.LastModifiedBy}
+
+
+Please refer to the following link for more details into this occurrence: {!Case.Link}

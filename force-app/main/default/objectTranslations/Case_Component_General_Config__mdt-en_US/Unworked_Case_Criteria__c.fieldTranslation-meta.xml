@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- The criteria that will be used to identify Cases that are considered &quot;Not worked on yet&quot; so that they can be highlighted on the component. Example: Status = &quot;New&quot; OR (Status = &quot;Response Received&quot;) --></help>
+    <label><!-- Unworked Case Criteria --></label>
+    <name>Unworked_Case_Criteria__c</name>
+</CustomFieldTranslation>

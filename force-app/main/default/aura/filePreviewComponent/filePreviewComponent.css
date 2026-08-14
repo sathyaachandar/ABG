@@ -1,0 +1,37 @@
+/* Container for the entire file previews section */
+.THIS .file-previews-section {
+    background-color: #f3f2f2; /* Light grey background */
+    border-radius: 8px;        /* Slightly more rounded corners for a modern look */
+    padding-bottom: 1rem;      /* Ensure some space below the last row of files */
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.05); /* Subtle shadow for depth */
+}
+
+/* Styling for each individual file card box */
+.THIS .file-item-card-box {
+    min-height: 220px; /* Adjust as needed for consistent card height */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* Pushes content to top/bottom, good for button placement */
+    border: 1px solid #e0e0e0; /* Light border */
+    box-shadow: 0 2px 4px 0 rgba(0,0,0,0.08); /* A bit more prominent shadow for each card */
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out; /* Smooth transitions for hover */
+}
+
+.THIS .file-item-card-box:hover {
+    transform: translateY(-5px); /* Lifts the card on hover */
+    box-shadow: 0 8px 16px 0 rgba(0,0,0,0.15); /* More pronounced shadow on hover */
+}
+
+/* Area for the lightning:fileCard itself */
+.THIS .file-preview-area {
+    flex-grow: 1; /* Allows the preview to take up all available vertical space */
+    display: flex;
+    align-items: center;   /* Vertically center the content inside */
+    justify-content: center; /* Horizontally center the content inside */
+    margin-bottom: 0.75rem; /* Space between the file preview and the button */
+}
+
+/* To ensure lightning:fileCard behaves well within the flex container */
+.THIS .file-preview-area .lightning-file-card {
+    width: 100%; /* Ensure file card takes full width of its container */
+}

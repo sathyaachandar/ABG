@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Warranty Reason --></label>
+    <name>Warranty_Reason__c</name>
+    <picklistValues>
+        <masterLabel>BOTH</masterLabel>
+        <translation><!-- BOTH --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MFG</masterLabel>
+        <translation><!-- MFG --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SHIP</masterLabel>
+        <translation><!-- SHIP --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

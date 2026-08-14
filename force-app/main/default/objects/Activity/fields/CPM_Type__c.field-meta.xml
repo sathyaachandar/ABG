@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CPM_Type__c</fullName>
+    <label>CPM Type</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>X4Rock__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Installation Instructions/Warranty Procedures</fullName>
+                <default>false</default>
+                <label>Installation Instructions/Warranty Procedures</label>
+            </value>
+            <value>
+                <fullName>Onsite/Virtual Installation Training</fullName>
+                <default>false</default>
+                <label>Onsite/Virtual Installation Training</label>
+            </value>
+            <value>
+                <fullName>Proactive Communication</fullName>
+                <default>false</default>
+                <label>Proactive Communication</label>
+            </value>
+            <value>
+                <fullName>Project Schedule/Timeframe</fullName>
+                <default>false</default>
+                <label>Project Schedule/Timeframe</label>
+            </value>
+            <value>
+                <fullName>Rep Trainings</fullName>
+                <default>false</default>
+                <label>Rep Trainings</label>
+            </value>
+            <value>
+                <fullName>Review Orders</fullName>
+                <default>false</default>
+                <label>Review Orders</label>
+            </value>
+            <value>
+                <fullName>Escalated Warranty Assistance</fullName>
+                <default>false</default>
+                <label>Escalated Warranty Assistance</label>
+            </value>
+            <value>
+                <fullName>Appreciation Cards / Gifts</fullName>
+                <default>false</default>
+                <label>Appreciation Cards / Gifts</label>
+            </value>
+            <value>
+                <fullName>Wolf Pack Interactions</fullName>
+                <default>false</default>
+                <label>Wolf Pack Interactions</label>
+            </value>
+            <value>
+                <fullName>Jobsite Contact</fullName>
+                <default>false</default>
+                <label>Jobsite Contact</label>
+            </value>
+            <value>
+                <fullName>Plant Personnel</fullName>
+                <default>false</default>
+                <label>Plant Personnel</label>
+            </value>
+            <value>
+                <fullName>Rep/Customer/Jobsite Visits</fullName>
+                <default>false</default>
+                <label>Rep/Customer/Jobsite Visits</label>
+            </value>
+            <value>
+                <fullName>Spec Manager</fullName>
+                <default>false</default>
+                <label>Spec Manager</label>
+            </value>
+            <value>
+                <fullName>Meetings/Calls</fullName>
+                <default>false</default>
+                <label>Meetings/Calls</label>
+            </value>
+            <value>
+                <fullName>Attend L&amp;Ls</fullName>
+                <default>false</default>
+                <label>Attend L&amp;Ls</label>
+            </value>
+            <value>
+                <fullName>Best Practices Calls</fullName>
+                <default>false</default>
+                <label>Best Practices Calls</label>
+            </value>
+            <value>
+                <fullName>Competition</fullName>
+                <default>false</default>
+                <label>Competition</label>
+            </value>
+            <value>
+                <fullName>Customer Care Processes</fullName>
+                <default>false</default>
+                <label>Customer Care Processes</label>
+            </value>
+            <value>
+                <fullName>ERP Systems</fullName>
+                <default>false</default>
+                <label>ERP Systems</label>
+            </value>
+            <value>
+                <fullName>Installation Info</fullName>
+                <default>false</default>
+                <label>Installation Info</label>
+            </value>
+            <value>
+                <fullName>JSC Processes</fullName>
+                <default>false</default>
+                <label>JSC Processes</label>
+            </value>
+            <value>
+                <fullName>Plant Tours</fullName>
+                <default>false</default>
+                <label>Plant Tours</label>
+            </value>
+            <value>
+                <fullName>Product Knowledge</fullName>
+                <default>false</default>
+                <label>Product Knowledge</label>
+            </value>
+            <value>
+                <fullName>Warranty Processes</fullName>
+                <default>false</default>
+                <label>Warranty Processes</label>
+            </value>
+            <value>
+                <fullName>Construct Connect</fullName>
+                <default>false</default>
+                <label>Construct Connect</label>
+            </value>
+            <value>
+                <fullName>Quote Tracker Calls</fullName>
+                <default>false</default>
+                <label>Quote Tracker Calls</label>
+            </value>
+            <value>
+                <fullName>Mock Up Unit Coordination</fullName>
+                <default>false</default>
+                <label>Mock Up Unit Coordination</label>
+            </value>
+            <value>
+                <fullName>PM Workstation</fullName>
+                <default>false</default>
+                <label>PM Workstation</label>
+            </value>
+            <value>
+                <fullName>Sample Coordination</fullName>
+                <default>false</default>
+                <label>Sample Coordination</label>
+            </value>
+            <value>
+                <fullName>Training Others on SF</fullName>
+                <default>false</default>
+                <label>Training Others on SF</label>
+            </value>
+            <value>
+                <fullName>Non-CPM Activity</fullName>
+                <default>false</default>
+                <label>Non-CPM Activity</label>
+            </value>
+            <value>
+                <fullName>Vacation</fullName>
+                <default>false</default>
+                <label>Vacation</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+            <value>
+                <fullName>Training</fullName>
+                <default>false</default>
+                <label>Training</label>
+            </value>
+            <value>
+                <fullName>Problem Resolution</fullName>
+                <default>false</default>
+                <label>Problem Resolution</label>
+            </value>
+            <value>
+                <fullName>Proactive Warranty Communications</fullName>
+                <default>false</default>
+                <label>Proactive Warranty Communications</label>
+            </value>
+            <value>
+                <fullName>Opportunity Summary</fullName>
+                <default>false</default>
+                <label>Opportunity Summary</label>
+            </value>
+            <value>
+                <fullName>Warm Sales Leads</fullName>
+                <default>false</default>
+                <label>Warm Sales Leads</label>
+            </value>
+            <value>
+                <fullName>Documentation Only</fullName>
+                <default>false</default>
+                <label>Documentation Only</label>
+            </value>
+            <value>
+                <fullName>Meetings</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Meetings</label>
+            </value>
+            <value>
+                <fullName>Wolf Pack Meetings / Calls</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Wolf Pack Meetings / Calls</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Prevention</controllingFieldValue>
+            <valueName>Installation Instructions/Warranty Procedures</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Prevention</controllingFieldValue>
+            <valueName>Onsite/Virtual Installation Training</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Prevention</controllingFieldValue>
+            <valueName>Proactive Communication</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Prevention</controllingFieldValue>
+            <valueName>Rep Trainings</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Prevention</controllingFieldValue>
+            <valueName>Review Orders</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Prevention</controllingFieldValue>
+            <valueName>Escalated Warranty Assistance</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Prevention</controllingFieldValue>
+            <valueName>Mock Up Unit Coordination</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Prevention</controllingFieldValue>
+            <valueName>Proactive Warranty Communications</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>People</controllingFieldValue>
+            <valueName>Appreciation Cards / Gifts</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>People</controllingFieldValue>
+            <valueName>Wolf Pack Interactions</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>People</controllingFieldValue>
+            <valueName>Rep/Customer/Jobsite Visits</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Power</controllingFieldValue>
+            <valueName>Plant Tours</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Process</controllingFieldValue>
+            <valueName>Construct Connect</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Process</controllingFieldValue>
+            <valueName>Opportunity Summary</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Process</controllingFieldValue>
+            <valueName>Warm Sales Leads</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Office/General</controllingFieldValue>
+            <valueName>Meetings/Calls</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Office/General</controllingFieldValue>
+            <valueName>Vacation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Office/General</controllingFieldValue>
+            <valueName>Other</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Office/General</controllingFieldValue>
+            <valueName>Documentation Only</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Opportunity</controllingFieldValue>
+            <valueName>PM Workstation</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

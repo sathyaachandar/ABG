@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Retail_Sales_Director__c</fullName>
+    <label>Retail Sales Director</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Jim Nick</fullName>
+                <default>false</default>
+                <label>Jim Nick</label>
+            </value>
+            <value>
+                <fullName>Scott McCann</fullName>
+                <default>false</default>
+                <label>Scott McCann</label>
+            </value>
+            <value>
+                <fullName>Jim Gallagher</fullName>
+                <default>false</default>
+                <label>Jim Gallagher</label>
+            </value>
+            <value>
+                <fullName>Rick Millard</fullName>
+                <default>false</default>
+                <label>Rick Millard</label>
+            </value>
+            <value>
+                <fullName>Jamie Hoagland</fullName>
+                <default>false</default>
+                <label>Jamie Hoagland</label>
+            </value>
+            <value>
+                <fullName>Jeremy Hardy</fullName>
+                <default>false</default>
+                <label>Jeremy Hardy</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

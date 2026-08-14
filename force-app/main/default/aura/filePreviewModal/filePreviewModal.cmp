@@ -1,0 +1,100 @@
+<aura:component>
+    <aura:attribute name="fileUrls" type="List" default="[]"/>
+    <aura:attribute name="zoomLevel" type="Integer" default="100"/>
+    <aura:attribute name="currentFileIndex" type="Integer" default="0"/>
+    <aura:attribute name="viewMode" type="String" default="single" /> <!-- 'single' or 'all' -->
+    <aura:attribute name="previewAllInitialized" type="Boolean" default="false"/>
+    <div class="preview-container">
+        <!-- Header with navigation controls -->
+        <iframe aura:id="mergedPrintFrame"
+        class="hidden-merged-iframe"
+        src=""
+        style="display: none; width: 0; height: 0;"
+        frameborder="0">
+</iframe>
+        <div class="header-controls slds-grid slds-grid_align-spread slds-p-bottom_medium">
+            <div class="slds-grid slds-grid_vertical-align-center">
+                <aura:if isTrue="{!v.viewMode == 'single'}">
+                    <lightning:buttonIcon iconName="utility:left" 
+                                         variant="border-filled"
+                                         onclick="{!c.previousFile}"
+                                         alternativeText="Previous File"
+                                         class="slds-m-right_x-small"
+                                         disabled="{!v.currentFileIndex == 0}"/>
+                    <span class="slds-text-heading_small">
+                        File {!v.currentFileIndex + 1} of {!v.fileUrls.length}
+                    </span>
+                    <lightning:buttonIcon iconName="utility:right" 
+                                         variant="border-filled"
+                                         onclick="{!c.nextFile}"
+                                         alternativeText="Next File"
+                                         class="slds-m-left_x-small"
+                                         disabled="{!v.currentFileIndex == v.fileUrls.length - 1}"/>
+                </aura:if>
+            </div>
+            
+            <div class="slds-grid slds-grid_vertical-align-center">
+                <lightning:buttonGroup class="slds-m-right_medium">
+                    <lightning:buttonIcon iconName="utility:zoomout" 
+                                         variant="border-filled"
+                                         onclick="{!c.zoomOut}"/>
+                    <lightning:button variant="neutral" 
+                                      label="{!v.zoomLevel + '%'}"/>
+                    <lightning:buttonIcon iconName="utility:zoomin" 
+                                         variant="border-filled"
+                                         onclick="{!c.zoomIn}"/>
+                </lightning:buttonGroup>
+                
+                <!-- Toggle between single/all view -->
+                <lightning:button label="{!v.viewMode == 'single' ? 'Preview All' : 'Preview Single'}" 
+                                variant="neutral"
+                                onclick="{!c.toggleViewMode}"
+                                class="slds-m-right_medium"/>
+                
+                <lightning:button label="Print Current" 
+                                variant="brand" 
+                                iconName="utility:print"
+                                onclick="{!c.printCurrentFile}"
+                                disabled="{!v.viewMode == 'all'}"/>
+                <lightning:button label="Print All" 
+                  variant="neutral" 
+                  iconName="utility:print"
+                  onclick="{!c.printAllFiles}"
+                  class="slds-m-left_x-small"
+                  disabled="{!not(v.previewAllInitialized)}"
+                  title="{!v.previewAllInitialized ? '' : 'Click Preview All before printing all files'}"/>
+
+            </div>
+        </div>
+        
+        <!-- File Content -->
+        <aura:if isTrue="{!v.viewMode == 'single'}">
+            <!-- Single file view -->
+            <div class="file-content-container">
+                <aura:iteration items="{!v.fileUrls}" var="url" indexVar="index">
+                    <div class="{!index == v.currentFileIndex ? 'slds-card active-file' : 'slds-card hidden-file'}" 
+                         style="{!'transform: scale(' + (v.zoomLevel/100) + '); transform-origin: top center;'}">
+                        <div class="slds-card__body slds-card__body_inner">
+                            <iframe src="{!url}" class="preview-iframe" width="100%" height="100%" frameborder="0"/>
+                        </div>
+                        <footer class="slds-card__footer">
+                            <lightning:button label="Print" 
+                                            variant="bare"
+                                            onclick="{!c.printCurrentFile}"
+                                            class="slds-float_right"/>
+                        </footer>
+                    </div>
+                </aura:iteration>
+            </div>
+            <aura:set attribute="else">
+                <!-- All files view -->
+                <div class="all-files-container" style="overflow-y: auto; max-height: 70vh;">
+                    <iframe aura:id="mergedPreviewFrame"
+        src=""
+        class="merged-preview-frame"
+        style="width: 100%; height: 80vh; border: none;"></iframe>
+                </div>
+            </aura:set>
+        </aura:if>
+    </div>
+</aura:component>

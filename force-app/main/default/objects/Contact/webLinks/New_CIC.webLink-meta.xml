@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebLink xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>New_CIC</fullName>
+    <availability>online</availability>
+    <displayType>button</displayType>
+    <encodingKey>UTF-8</encodingKey>
+    <height>600</height>
+    <linkType>url</linkType>
+    <masterLabel>New CIC</masterLabel>
+    <openType>sidebar</openType>
+    <protected>false</protected>
+    <url>/lightning/o/Case/new?navigationLocation=LIST_VIEW&amp;recordTypeId=01260000000Dy3ZAAS&amp;saveNewUrl=%2F500%2Fe&amp;nooverride=true&amp;useRecordTypeCheck=true&amp;defaultFieldValues=ContactId={!Contact.Id},AccountId={!Account.Id}</url>
+</WebLink>

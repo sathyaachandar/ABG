@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Segment --></label>
+    <name>Segment__c</name>
+    <picklistValues>
+        <masterLabel>Brand Field Feedback</masterLabel>
+        <translation><!-- Brand Field Feedback --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Close-New Orders</masterLabel>
+        <translation><!-- Close-New Orders --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Close/New Orders</masterLabel>
+        <translation><!-- Close/New Orders --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Documentation Only</masterLabel>
+        <translation><!-- Documentation Only --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Events Attended</masterLabel>
+        <translation><!-- Events Attended --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Industry News</masterLabel>
+        <translation><!-- Industry News --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New Account</masterLabel>
+        <translation><!-- New Account --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New Product Training</masterLabel>
+        <translation><!-- New Product Training --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Office work</masterLabel>
+        <translation><!-- Office work --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pioneer One Installation Program</masterLabel>
+        <translation><!-- Pioneer One Installation Program --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pre-Planning Activities</masterLabel>
+        <translation><!-- Pre-Planning Activities --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rep Agency Management</masterLabel>
+        <translation><!-- Rep Agency Management --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rep Onboarding</masterLabel>
+        <translation><!-- Rep Onboarding --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rep Relationship Development</masterLabel>
+        <translation><!-- Rep Relationship Development --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rep Training</masterLabel>
+        <translation><!-- Rep Training --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Scheduled Calls</masterLabel>
+        <translation><!-- Scheduled Calls --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sticky Contact</masterLabel>
+        <translation><!-- Sticky Contact --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Strategic Planning</masterLabel>
+        <translation><!-- Strategic Planning --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Strategy Planning</masterLabel>
+        <translation><!-- Strategy Planning --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Territory Wins</masterLabel>
+        <translation><!-- Territory Wins --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Top Account Touchpoint</masterLabel>
+        <translation><!-- Top Account Touchpoint --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Training</masterLabel>
+        <translation><!-- Training --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Vacation</masterLabel>
+        <translation><!-- Vacation --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

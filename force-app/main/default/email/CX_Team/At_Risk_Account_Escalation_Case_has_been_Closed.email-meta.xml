@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <description>To be used with Email notification regarding Accts that are marked as At Risk</description>
+    <encodingKey>ISO-8859-1</encodingKey>
+    <name>At Risk Account Escalation Case has been Closed</name>
+    <style>none</style>
+    <subject>Escalation Case# {!Case.CaseNumber} regarding {!Account.Name} has been closed</subject>
+    <type>text</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

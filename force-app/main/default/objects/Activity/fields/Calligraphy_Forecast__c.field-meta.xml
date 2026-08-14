@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Calligraphy_Forecast__c</fullName>
+    <label>Calligraphy Forecast</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Hospitality_Activity_Type__c</controllingField>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>100+</fullName>
+                <default>false</default>
+                <label>100+</label>
+            </value>
+            <value>
+                <fullName>300+</fullName>
+                <default>false</default>
+                <label>300+</label>
+            </value>
+            <value>
+                <fullName>500+</fullName>
+                <default>false</default>
+                <label>500+</label>
+            </value>
+            <value>
+                <fullName>1000+</fullName>
+                <default>false</default>
+                <label>1000+</label>
+            </value>
+            <value>
+                <fullName>5000+</fullName>
+                <default>false</default>
+                <label>5000+</label>
+            </value>
+            <value>
+                <fullName>10000+</fullName>
+                <default>false</default>
+                <label>10000+</label>
+            </value>
+            <value>
+                <fullName>50000+</fullName>
+                <default>false</default>
+                <label>50000+</label>
+            </value>
+            <value>
+                <fullName>100000+</fullName>
+                <default>false</default>
+                <label>100000+</label>
+            </value>
+            <value>
+                <fullName>300000+</fullName>
+                <default>false</default>
+                <label>300000+</label>
+            </value>
+            <value>
+                <fullName>N/A</fullName>
+                <default>false</default>
+                <label>N/A</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Calligraphy Opportunity</controllingFieldValue>
+            <valueName>100+</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Calligraphy Opportunity</controllingFieldValue>
+            <valueName>300+</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Calligraphy Opportunity</controllingFieldValue>
+            <valueName>500+</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Calligraphy Opportunity</controllingFieldValue>
+            <valueName>1000+</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Calligraphy Opportunity</controllingFieldValue>
+            <valueName>5000+</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Calligraphy Opportunity</controllingFieldValue>
+            <valueName>10000+</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Calligraphy Opportunity</controllingFieldValue>
+            <valueName>50000+</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Calligraphy Opportunity</controllingFieldValue>
+            <valueName>100000+</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Calligraphy Opportunity</controllingFieldValue>
+            <valueName>300000+</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Calligraphy Opportunity</controllingFieldValue>
+            <valueName>N/A</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

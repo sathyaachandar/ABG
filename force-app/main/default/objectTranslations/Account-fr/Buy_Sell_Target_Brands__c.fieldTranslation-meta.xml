@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Buy/Sell Target Brands --></label>
+    <name>Buy_Sell_Target_Brands__c</name>
+    <picklistValues>
+        <masterLabel>AKER</masterLabel>
+        <translation><!-- AKER --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AQUARIUS</masterLabel>
+        <translation><!-- AQUARIUS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AQUATIC</masterLabel>
+        <translation><!-- AQUATIC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BOOTZ</masterLabel>
+        <translation><!-- BOOTZ --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CLARION</masterLabel>
+        <translation><!-- CLARION --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>COMFORT DESIGNS</masterLabel>
+        <translation><!-- COMFORT DESIGNS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FLORESTONE</masterLabel>
+        <translation><!-- FLORESTONE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HAMILTON</masterLabel>
+        <translation><!-- HAMILTON --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MAAX</masterLabel>
+        <translation><!-- MAAX --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SWAN</masterLabel>
+        <translation><!-- SWAN --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

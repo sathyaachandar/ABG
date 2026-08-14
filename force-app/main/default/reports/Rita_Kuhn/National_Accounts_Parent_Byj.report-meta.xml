@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>ACCOUNT.NAME</field>
+    </columns>
+    <columns>
+        <field>ADDRESS2_CITY</field>
+    </columns>
+    <columns>
+        <field>ADDRESS2_STATE</field>
+    </columns>
+    <filter>
+        <criteriaItems>
+            <column>RECORDTYPE</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value>Account.Architect_Engineer</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>PARENT.NAME</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>notEqual</operator>
+            <value>ARCHCARE</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>PARENT.NAME</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>contains</operator>
+            <value>GENSLER -HQ,BWBR ARCHITECTS - ST. PAUL,MN,HDR OMAHA,RYAN COMPANIES-HQ MINNEAPOLIS,Sanford Health - Corp Ofc,ESSENTIA HEALTH - CORPORATE HQ,Trinity Health - Minot,UNIVERSITY OF NEW MEXICO,NORTHWELL HEALTH,HARBORVIEW MEDICAL CENTER,KAISER PERMANENTE-CORPORATE,Children&apos;s Hospital of Philadelphia,UC DAVIS HEALTH SYSTEMS,MAYO CLINIC ROCHESTER,HCA,NEW PERSPECTIVE SENIOR LIVING,PRIMROSE RETIREMENT COMMUNITIES,ATRIA SENIOR LIVING,LIFE CARE SERVICES-HQ,AFFINITY LIVING GROUP,VITALITY SENIOR LIVING,INSPIRIT SENIOR LIVING,BROOKDALE SENIOR LIVING-HQ,ERICKSON LIVING - HQ,CIVITAS SENIOR LIVING,MERIDIAN SENIOR LIVINGBRIGHTVIEW SENIOR LIVING-HQ,ALLEGRO DEVELOPMENT CO LLC - ST LOUIS,MO,SUNRISE SENIOR LIVING,FIVE STAR SENIOR LIVING,SENIOR LIFESTYLE CORP-HQ,BENCHMARK SENIOR LIVING - HQ,CAPITAL SENIOR LIVING CORP.,CORE SPACES - IL,CA VENTURES LIVING</value>
+        </criteriaItems>
+        <language>en_US</language>
+    </filter>
+    <format>Summary</format>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>PARENT.NAME</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>National Accounts -Parent</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>AccountList</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>CREATED_DATE</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

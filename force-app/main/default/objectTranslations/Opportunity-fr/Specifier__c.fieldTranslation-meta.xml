@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Use if the Specifier is outside the project territory --></help>
+    <label><!-- Specifier --></label>
+    <name>Specifier__c</name>
+    <picklistValues>
+        <masterLabel>Andrew Sharpe</masterLabel>
+        <translation><!-- Andrew Sharpe --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dan Ford</masterLabel>
+        <translation><!-- Dan Ford --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Joe Grote</masterLabel>
+        <translation><!-- Joe Grote --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jourdan Merritt</masterLabel>
+        <translation><!-- Jourdan Merritt --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>None</masterLabel>
+        <translation><!-- None --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ray Ferri</masterLabel>
+        <translation><!-- Ray Ferri --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Richele Smith</masterLabel>
+        <translation><!-- Richele Smith --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rita Kuhn</masterLabel>
+        <translation><!-- Rita Kuhn --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>American_Standard_CAN_Channel_Manager__c</fullName>
+    <label>American Standard CAN - Channel Manager</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Aude Simard</fullName>
+                <default>false</default>
+                <label>Aude Simard</label>
+            </value>
+            <value>
+                <fullName>Lina Napoli</fullName>
+                <default>false</default>
+                <label>Lina Napoli</label>
+            </value>
+            <value>
+                <fullName>Olivia Mengoudis</fullName>
+                <default>false</default>
+                <label>Olivia Mengoudis</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

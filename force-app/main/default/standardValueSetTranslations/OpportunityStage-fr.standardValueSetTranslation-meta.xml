@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<StandardValueSetTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <valueTranslation>
+        <masterLabel>Awarded - Waiting on Docs, $</masterLabel>
+        <translation><!-- Awarded - Waiting on Docs, $ --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Awarded Shops Received</masterLabel>
+        <translation><!-- Awarded Shops Received --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>BID SUBMITTED 1(GC Bidding Phase)</masterLabel>
+        <translation><!-- BID SUBMITTED 1(GC Bidding Phase) --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>BID SUBMITTED 2 (GC Awarded Phase)</masterLabel>
+        <translation><!-- BID SUBMITTED 2 (GC Awarded Phase) --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>BID SUBMITTED 3 (Revisions/VE Phase)</masterLabel>
+        <translation><!-- BID SUBMITTED 3 (Revisions/VE Phase) --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Bid Into IMI Estimator</masterLabel>
+        <translation><!-- Bid Into IMI Estimator --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Bid Submitted To Prospect - GC Awarded</masterLabel>
+        <translation><!-- Bid Submitted To Prospect - GC Awarded --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Bid Submitted To Prospect - GC Bidding</masterLabel>
+        <translation><!-- Bid Submitted To Prospect - GC Bidding --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Closed - Won</masterLabel>
+        <translation>Clôturé - Gagné</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Closed LOST to other GC</masterLabel>
+        <translation><!-- Closed LOST to other GC --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Closed Lost</masterLabel>
+        <translation>Clôturé - Perdu</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Closed Lost to ABG Direct Team</masterLabel>
+        <translation><!-- Closed Lost to ABG Direct Team --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Closed Lost to other Wholesaler</masterLabel>
+        <translation><!-- Closed Lost to other Wholesaler --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>DELAYED</masterLabel>
+        <translation><!-- DELAYED --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Draw</masterLabel>
+        <translation><!-- Draw --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Duplicate</masterLabel>
+        <translation><!-- Duplicate --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Hospitality Pipeline Opp</masterLabel>
+        <translation><!-- Hospitality Pipeline Opp --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>In Submission</masterLabel>
+        <translation>En cours de soumission</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Job Cancelled</masterLabel>
+        <translation><!-- Job Cancelled --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Lost</masterLabel>
+        <translation><!-- Lost --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Lost to ABG Wholesale</masterLabel>
+        <translation><!-- Lost to ABG Wholesale --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>NA</masterLabel>
+        <translation>Négociation</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>NOT IMI SCOPE - PURSUE OPP</masterLabel>
+        <translation><!-- NOT IMI SCOPE - PURSUE OPP --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>NOT OUR SCOPE</masterLabel>
+        <translation><!-- NOT OUR SCOPE --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>NOT OUR SCOPE 2</masterLabel>
+        <translation><!-- NOT OUR SCOPE 2 --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Negotiation</masterLabel>
+        <translation><!-- Negotiation --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Negotiation/Review</masterLabel>
+        <translation><!-- Negotiation/Review --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>ORDER IN PRODUCTION</masterLabel>
+        <translation><!-- ORDER IN PRODUCTION --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Open</masterLabel>
+        <translation>Ouvert</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Plans and Specifications</masterLabel>
+        <translation><!-- Plans and Specifications --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Preliminary draft</masterLabel>
+        <translation><!-- Preliminary draft --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Preliminary study</masterLabel>
+        <translation><!-- Preliminary study --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Qualifying</masterLabel>
+        <translation>Qualification</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Quick Ship Open</masterLabel>
+        <translation><!-- Quick Ship Open --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Quick Ship Won</masterLabel>
+        <translation><!-- Quick Ship Won --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>QuickStart</masterLabel>
+        <translation><!-- QuickStart --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Quote READY</masterLabel>
+        <translation><!-- Quote READY --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Quote in Process</masterLabel>
+        <translation><!-- Quote in Process --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Ready for Review</masterLabel>
+        <translation><!-- Ready for Review --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Specification Won</masterLabel>
+        <translation><!-- Specification Won --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Specified</masterLabel>
+        <translation><!-- Specified --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Submitted to SC</masterLabel>
+        <translation><!-- Submitted to SC --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>WON (PO &amp; Deposit Received)</masterLabel>
+        <translation><!-- WON (PO &amp; Deposit Received) --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>WON - Waiting for Docs</masterLabel>
+        <translation><!-- WON - Waiting for Docs --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>WON VERBAL (Awaiting Deposit)</masterLabel>
+        <translation><!-- WON VERBAL (Awaiting Deposit) --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>WON-SHIPPED</masterLabel>
+        <translation><!-- WON-SHIPPED --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Waiting to begin</masterLabel>
+        <translation><!-- Waiting to begin --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Won</masterLabel>
+        <translation><!-- Won --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Won - Closed</masterLabel>
+        <translation><!-- Won - Closed --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Won - In Order</masterLabel>
+        <translation>Clôturé - Perdu</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Won - Ordered</masterLabel>
+        <translation><!-- Won - Ordered --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Won - Verbal</masterLabel>
+        <translation><!-- Won - Verbal --></translation>
+    </valueTranslation>
+</StandardValueSetTranslation>

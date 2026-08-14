@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Coastal_Sales_Manager__c</fullName>
+    <label>Coastal Sales Manager</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Robbie Dedrick</fullName>
+                <default>false</default>
+                <label>Robbie Dedrick</label>
+            </value>
+            <value>
+                <fullName>Kiley Buchanan</fullName>
+                <default>false</default>
+                <label>Kiley Buchanan</label>
+            </value>
+            <value>
+                <fullName>Phillip Woods</fullName>
+                <default>false</default>
+                <label>Phillip Woods</label>
+            </value>
+            <value>
+                <fullName>Tom Memory</fullName>
+                <default>false</default>
+                <label>Tom Memory</label>
+            </value>
+            <value>
+                <fullName>Patrick Cobb</fullName>
+                <default>false</default>
+                <label>Patrick Cobb</label>
+            </value>
+            <value>
+                <fullName>Ryan Cheek</fullName>
+                <default>false</default>
+                <label>Ryan Cheek</label>
+            </value>
+            <value>
+                <fullName>Natalie Musso</fullName>
+                <default>false</default>
+                <label>Natalie Musso</label>
+            </value>
+            <value>
+                <fullName>Coastal House Acct</fullName>
+                <default>false</default>
+                <label>Coastal House Acct</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

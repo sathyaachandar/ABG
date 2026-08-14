@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Neptune_Sales_Rep_Key_Account_Manager__c</fullName>
+    <label>Neptune - Sales Rep /Key Account Manager</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Alain Cormier</fullName>
+                <default>false</default>
+                <label>Alain Cormier</label>
+            </value>
+            <value>
+                <fullName>Antoinette Ippolito</fullName>
+                <default>false</default>
+                <label>Antoinette Ippolito</label>
+            </value>
+            <value>
+                <fullName>Cynthia Lefebvre</fullName>
+                <default>false</default>
+                <label>Cynthia Lefebvre</label>
+            </value>
+            <value>
+                <fullName>Lucy Pasqualino</fullName>
+                <default>false</default>
+                <label>Lucy Pasqualino</label>
+            </value>
+            <value>
+                <fullName>Lyne Morrow</fullName>
+                <default>false</default>
+                <label>Lyne Morrow</label>
+            </value>
+            <value>
+                <fullName>Steven O’Connor</fullName>
+                <default>false</default>
+                <label>Steven O’Connor</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Maax West</label>
+    <protected>false</protected>
+    <values>
+        <field>Alias_Email_Addresses__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Business_Hours__c</field>
+        <value xsi:type="xsd:string">Default</value>
+    </values>
+    <values>
+        <field>Business_Unit__c</field>
+        <value xsi:type="xsd:string">MAAX US</value>
+    </values>
+    <values>
+        <field>EmailAddress__c</field>
+        <value xsi:type="xsd:string">maaxwest@maax.com</value>
+    </values>
+    <values>
+        <field>Entitlement__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Queue_ID__c</field>
+        <value xsi:type="xsd:string">00GVr000003ENu4MAG</value>
+    </values>
+    <values>
+        <field>Record_Type_ID__c</field>
+        <value xsi:type="xsd:string">012Vr00000At0CvIAJ</value>
+    </values>
+    <values>
+        <field>Skill__c</field>
+        <value xsi:nil="true"/>
+    </values>
+</CustomMetadata>

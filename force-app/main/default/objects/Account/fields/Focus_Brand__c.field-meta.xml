@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Focus_Brand__c</fullName>
+    <label>Focus Brand</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>American Standard CAN</fullName>
+                <default>false</default>
+                <label>American Standard CAN</label>
+            </value>
+            <value>
+                <fullName>Briggs</fullName>
+                <default>false</default>
+                <label>Briggs</label>
+            </value>
+            <value>
+                <fullName>Dreamline CAN</fullName>
+                <default>false</default>
+                <label>Dreamline CAN</label>
+            </value>
+            <value>
+                <fullName>MAAX</fullName>
+                <default>false</default>
+                <label>MAAX</label>
+            </value>
+            <value>
+                <fullName>Produits Neptune</fullName>
+                <default>false</default>
+                <label>Produits Neptune</label>
+            </value>
+            <value>
+                <fullName>Vintage CAN</fullName>
+                <default>false</default>
+                <label>Vintage CAN</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

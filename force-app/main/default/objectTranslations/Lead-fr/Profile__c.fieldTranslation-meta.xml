@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Profil</label>
+    <name>Profile__c</name>
+    <picklistValues>
+        <masterLabel>Architect</masterLabel>
+        <translation>Architecte</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Building Manager</masterLabel>
+        <translation>Gestionnaire immobilier</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Designer</masterLabel>
+        <translation>Designer</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Developer</masterLabel>
+        <translation>Promoteur immobilier</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>E-commerce</masterLabel>
+        <translation>E-commerce</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>General Contractor</masterLabel>
+        <translation>Entrepreneur général</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hospitality</masterLabel>
+        <translation>Hôtellerie</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MRO</masterLabel>
+        <translation>MRO</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Owner</masterLabel>
+        <translation>Propriétaire</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Plumber</masterLabel>
+        <translation>Plombier</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Plumbing Engineer</masterLabel>
+        <translation>Ingénieur en plomberie</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Retail</masterLabel>
+        <translation>Commerce de détail</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Showroom - Independent</masterLabel>
+        <translation>Salle de montre indépendante</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Showroom - Wholesaler</masterLabel>
+        <translation>Salle de montre grossiste</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Wholesale</masterLabel>
+        <translation>Grossiste</translation>
+    </picklistValues>
+</CustomFieldTranslation>

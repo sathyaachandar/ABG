@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Specification_Type__c</fullName>
+    <inlineHelpText>•	Approved Equal – A/E approved
+•	Basis of Design – A/E #1 choice
+•	National – signed contract
+•	Performance – no mfg listed
+•	Proprietary – competition not allowed</inlineHelpText>
+    <label>Specification Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Approved Equal</fullName>
+                <default>false</default>
+                <label>Approved Equal</label>
+            </value>
+            <value>
+                <fullName>Basis of Design</fullName>
+                <default>false</default>
+                <label>Basis of Design</label>
+            </value>
+            <value>
+                <fullName>National</fullName>
+                <default>false</default>
+                <label>National</label>
+            </value>
+            <value>
+                <fullName>Performance</fullName>
+                <default>false</default>
+                <label>Performance</label>
+            </value>
+            <value>
+                <fullName>Proprietary</fullName>
+                <default>false</default>
+                <label>Proprietary</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+            <value>
+                <fullName>Value Engineer</fullName>
+                <default>false</default>
+                <label>Value Engineer</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

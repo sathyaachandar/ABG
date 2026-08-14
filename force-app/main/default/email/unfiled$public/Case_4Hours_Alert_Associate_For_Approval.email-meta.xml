@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <encodingKey>UTF-8</encodingKey>
+    <name>Case_4Hours_Alert_Associate_For_Approval</name>
+    <style>none</style>
+    <subject>Response Received</subject>
+    <textOnly>Dear {!Case.OwnerFullName},
+Case {!Case.CaseNumber} has exceeded the 4-hour response time and is yet to be addressed. Immediate attention is required to ensure SLA compliance.
+Thank you,
+Support Team</textOnly>
+    <type>custom</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

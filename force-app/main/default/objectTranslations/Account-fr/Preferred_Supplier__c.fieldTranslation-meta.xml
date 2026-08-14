@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Please choose the preferred supplier for this account. This applies to Relocation Target Accounts only --></help>
+    <label><!-- Preferred Supplier --></label>
+    <name>Preferred_Supplier__c</name>
+    <picklistValues>
+        <masterLabel>AQUARIUS</masterLabel>
+        <translation><!-- AQUARIUS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AQUATIC</masterLabel>
+        <translation><!-- AQUATIC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BATHCRAFT</masterLabel>
+        <translation><!-- BATHCRAFT --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BOOTZ</masterLabel>
+        <translation><!-- BOOTZ --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CLARION</masterLabel>
+        <translation><!-- CLARION --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ENNIS</masterLabel>
+        <translation><!-- ENNIS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HAMILTON</masterLabel>
+        <translation><!-- HAMILTON --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MAAX</masterLabel>
+        <translation><!-- MAAX --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PRAXIS</masterLabel>
+        <translation><!-- PRAXIS --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

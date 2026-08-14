@@ -1,0 +1,2 @@
+The following rep agency {!Account.Name} account has been created for
+{!Account.Division_Ownership__c}. You can access this account via the following link {!Account.Link}.

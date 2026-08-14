@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>AQ - Savannah, TN</fullName>
+        <default>false</default>
+        <label>AQ - Savannah, TN</label>
+    </customValue>
+    <customValue>
+        <fullName>ET - Elizabethtown, PA</fullName>
+        <default>false</default>
+        <label>ET - Elizabethtown, PA</label>
+    </customValue>
+    <customValue>
+        <fullName>FL - Clifton, TN</fullName>
+        <default>false</default>
+        <label>FL - Clifton, TN</label>
+    </customValue>
+    <customValue>
+        <fullName>HM - Hamilton, AL</fullName>
+        <default>false</default>
+        <label>HM - Hamilton, AL</label>
+    </customValue>
+    <customValue>
+        <fullName>LC - Lancater, TX</fullName>
+        <default>false</default>
+        <label>LC - Lancater, TX</label>
+    </customValue>
+    <customValue>
+        <fullName>MO - Moapa, NV</fullName>
+        <default>false</default>
+        <label>MO - Moapa, NV</label>
+    </customValue>
+    <customValue>
+        <fullName>SB - South Boston, VA</fullName>
+        <default>false</default>
+        <label>SB - South Boston, VA</label>
+    </customValue>
+    <customValue>
+        <fullName>TR - Three Rivers, MI</fullName>
+        <default>false</default>
+        <label>TR - Three Rivers, MI</label>
+    </customValue>
+    <customValue>
+        <fullName>TX - Ennis, TX</fullName>
+        <default>false</default>
+        <label>TX - Ennis, TX</label>
+    </customValue>
+    <customValue>
+        <fullName>VL - Valdosta, GA</fullName>
+        <default>false</default>
+        <label>VL - Valdosta, GA</label>
+    </customValue>
+    <customValue>
+        <fullName>YE - Yelm, WA</fullName>
+        <default>false</default>
+        <label>YE - Yelm, WA</label>
+    </customValue>
+    <masterLabel>Manufacturing Plants</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

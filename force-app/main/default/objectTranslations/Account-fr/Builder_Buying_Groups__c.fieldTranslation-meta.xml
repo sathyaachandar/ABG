@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Groupement d&apos;achat pour contracteurs</label>
+    <name>Builder_Buying_Groups__c</name>
+    <picklistValues>
+        <masterLabel>ABG - Affiliated Buying Group</masterLabel>
+        <translation><!-- ABG - Affiliated Buying Group --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BBG – Builders Buying Group</masterLabel>
+        <translation><!-- BBG – Builders Buying Group --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Builder Partnerships</masterLabel>
+        <translation><!-- Builder Partnerships --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CBUSA</masterLabel>
+        <translation><!-- CBUSA --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HomeSphere</masterLabel>
+        <translation><!-- HomeSphere --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

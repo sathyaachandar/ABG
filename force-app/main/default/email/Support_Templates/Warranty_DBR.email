@@ -1,0 +1,11 @@
+Case number {!Case.CaseNumber} has been determined to be Damaged Beyond Repair and credits have been issued.
+
+Credit Date: {!Case.ClosedDate}
+Account: {!Case.Account}
+Service Partner: {!Case.Service_Partner__c}
+Brand: {!Case.Division_Brand__c}
+Plant: {!Case.Plant__c}
+Created By: {!Case.CreatedBy}
+
+
+Complete details can be viewed in salesforce {!Case.Link}

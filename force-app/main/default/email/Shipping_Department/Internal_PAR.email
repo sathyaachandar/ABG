@@ -1,0 +1,32 @@
+An Internal PAR report has been submitted by {!Task.CreatedBy}.
+
+PAR Details:
+
+Load Date: {!Task.00Nf20000034h02}
+Ship from Plant: {!Task.00Nf20000034h07}
+Ship to Plant: {!Task.00Nf20000034h0C} 
+Receiver: {!Task.00Nf20000034h0R}
+Order #(s): {!Task.00Nf20000034h0W} 
+Load/Trip #: {!Task.00Nf20000034h0b}
+Carrier & #: {!Task.00Nf20000034h0g}
+Loaded by: {!Task.00Nf20000034h0q}
+B/L's: {!Task.00Nf20000034h0v} 
+
+Issues w/Load: {!Task.00Nf20000034iqi} 
+
+Product: {!Task.00Nf20000034h10}
+
+Color: {!Task.00Nf20000034h15}
+
+Serial Number: {!Task.00Nf20000034h1A}
+
+Defect/Damage Code: {!Task.00Nf20000034h1F}
+
+Damage Location: {!Task.00Nf20000034h1K}
+
+Other Information: {!Task.00Nf20000034h1P}
+
+Received Date: {!Task.00Nf20000034h1Z}
+
+
+All of this information can be viewed by clicking on the following link: {!Task.Link}

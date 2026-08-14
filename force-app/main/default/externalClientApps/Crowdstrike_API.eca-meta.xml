@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ExternalClientApplication xmlns="http://soap.sforce.com/2006/04/metadata">
+    <contactEmail>abgsfcsapi@americanbathgroup.com</contactEmail>
+    <distributionState>Local</distributionState>
+    <isProtected>false</isProtected>
+    <label>Crowdstrike API</label>
+    <orgScopedExternalApp>00DHp000002LWlC:Crowdstrike_API</orgScopedExternalApp>
+</ExternalClientApplication>

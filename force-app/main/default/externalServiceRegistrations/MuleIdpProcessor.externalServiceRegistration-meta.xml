@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ExternalServiceRegistration xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>MuleIdpProcessor</label>
+    <namedCredentialReference>MuleIDPPrcAPP</namedCredentialReference>
+    <operations>
+        <active>true</active>
+        <name>mulex20idpx20processor</name>
+    </operations>
+    <registrationProviderType>SchemaInferred</registrationProviderType>
+    <schema>{&quot;openapi&quot;:&quot;3.0.1&quot;,&quot;info&quot;:{&quot;title&quot;:&quot;MuleIdpProcessor&quot;,&quot;description&quot;:&quot;&quot;},&quot;paths&quot;:{&quot;/purchase-order&quot;:{&quot;post&quot;:{&quot;description&quot;:&quot;&quot;,&quot;operationId&quot;:&quot;Mule IDP Processor&quot;,&quot;requestBody&quot;:{&quot;description&quot;:&quot;&quot;,&quot;content&quot;:{&quot;application/json&quot;:{&quot;schema&quot;:{&quot;type&quot;:&quot;object&quot;,&quot;properties&quot;:{&quot;orderType&quot;:{&quot;type&quot;:&quot;string&quot;},&quot;isBlock&quot;:{&quot;type&quot;:&quot;boolean&quot;},&quot;specialInstruction&quot;:{&quot;type&quot;:&quot;string&quot;},&quot;source&quot;:{&quot;type&quot;:&quot;string&quot;},&quot;prepaidCollect&quot;:{&quot;type&quot;:&quot;string&quot;},&quot;carrier&quot;:{&quot;type&quot;:&quot;string&quot;},&quot;quote&quot;:{&quot;type&quot;:&quot;string&quot;},&quot;createdDate&quot;:{&quot;type&quot;:&quot;string&quot;},&quot;service&quot;:{&quot;type&quot;:&quot;string&quot;},&quot;caseNumber&quot;:{&quot;type&quot;:&quot;string&quot;},&quot;caseId&quot;:{&quot;type&quot;:&quot;string&quot;},&quot;contentVersionId&quot;:{&quot;type&quot;:&quot;array&quot;,&quot;items&quot;:{&quot;type&quot;:&quot;string&quot;}},&quot;shipToNumber&quot;:{&quot;type&quot;:&quot;string&quot;},&quot;soldToNumber&quot;:{&quot;type&quot;:&quot;string&quot;}}}}},&quot;required&quot;:true},&quot;responses&quot;:{&quot;2XX&quot;:{&quot;description&quot;:&quot;&quot;,&quot;content&quot;:{&quot;application/json&quot;:{&quot;schema&quot;:{&quot;type&quot;:&quot;object&quot;,&quot;properties&quot;:{&quot;result&quot;:{&quot;type&quot;:&quot;string&quot;},&quot;eventId&quot;:{&quot;type&quot;:&quot;string&quot;}}}}}}}}}}}</schema>
+    <schemaType>OpenApi3</schemaType>
+    <serviceBinding>{&quot;host&quot;:&quot;&quot;,&quot;basePath&quot;:&quot;/&quot;,&quot;allowedSchemes&quot;:[],&quot;requestMediaTypes&quot;:[],&quot;responseMediaTypes&quot;:[],&quot;compatibleMediaTypes&quot;:{},&quot;integrationFlags&quot;:null,&quot;extensions&quot;:{}}</serviceBinding>
+    <status>Complete</status>
+    <systemVersion>7</systemVersion>
+</ExternalServiceRegistration>

@@ -1,0 +1,20 @@
+<messaging:emailTemplate subject="New Strategic Target Handoff: {!relatedTo.Name}"
+    recipientType="User"
+    relatedToType="Single_Family_Opportunities__c">
+
+    <messaging:plainTextEmailBody >
+Hi {!relatedTo.Director_Owner__c},
+
+A new Big Builder Single Family Opportunity has been created at the Strategic Target Handoff stage.
+
+Account Name: {!relatedTo.Account__r.Name}
+Stage: {!relatedTo.Stage__c}
+Created Date: {!relatedTo.CreatedDate}
+Created By: {!relatedTo.CreatedBy.Name}
+Notes: {!relatedTo.Notes__c}
+
+Please click the following link for more information:
+https://americanbathgroupllc.my.salesforce.com/{!relatedTo.Id}
+    </messaging:plainTextEmailBody>
+
+</messaging:emailTemplate>

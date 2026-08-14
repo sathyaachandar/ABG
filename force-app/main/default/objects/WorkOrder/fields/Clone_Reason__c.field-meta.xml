@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Clone_Reason__c</fullName>
+    <label>Clone Reason</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>NL</fullName>
+                <default>false</default>
+                <label>NL</label>
+            </value>
+            <value>
+                <fullName>NRFW</fullName>
+                <default>false</default>
+                <label>NRFW</label>
+            </value>
+            <value>
+                <fullName>PSPI</fullName>
+                <default>false</default>
+                <label>PSPI</label>
+            </value>
+            <value>
+                <fullName>SO</fullName>
+                <default>false</default>
+                <label>SO</label>
+            </value>
+            <value>
+                <fullName>DD</fullName>
+                <default>false</default>
+                <label>DD</label>
+            </value>
+            <value>
+                <fullName>BRFW</fullName>
+                <default>false</default>
+                <label>BRFW</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

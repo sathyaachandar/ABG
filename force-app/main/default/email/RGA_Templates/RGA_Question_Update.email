@@ -1,0 +1,8 @@
+Hi {!Case.Contact},
+
+I wanted to let you know that I am working on your question regarding {!Case.Subject}.
+
+I will email you as soon as I have resolution or a significant update to report.  You can see the latest correspondence in SalesForce at this link {!Case.Link}.
+
+Thank You,
+Lisa

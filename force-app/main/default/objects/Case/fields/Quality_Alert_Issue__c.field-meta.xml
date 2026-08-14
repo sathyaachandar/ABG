@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Quality_Alert_Issue__c</fullName>
+    <label>Quality Alert Issue</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Soft bottoms</fullName>
+                <default>false</default>
+                <label>Soft bottoms</label>
+            </value>
+            <value>
+                <fullName>Soft dams</fullName>
+                <default>false</default>
+                <label>Soft dams</label>
+            </value>
+            <value>
+                <fullName>Soft aprons</fullName>
+                <default>false</default>
+                <label>Soft aprons</label>
+            </value>
+            <value>
+                <fullName>Drains thickness</fullName>
+                <default>false</default>
+                <label>Drains thickness</label>
+            </value>
+            <value>
+                <fullName>Drain and overflow seal surface</fullName>
+                <default>false</default>
+                <label>Drain and overflow seal surface</label>
+            </value>
+            <value>
+                <fullName>Flange thickness</fullName>
+                <default>false</default>
+                <label>Flange thickness</label>
+            </value>
+            <value>
+                <fullName>Apron length</fullName>
+                <default>false</default>
+                <label>Apron length</label>
+            </value>
+            <value>
+                <fullName>Mold marks</fullName>
+                <default>false</default>
+                <label>Mold marks</label>
+            </value>
+            <value>
+                <fullName>Doesn&apos;t meet code standard</fullName>
+                <default>false</default>
+                <label>Doesn&apos;t meet code standard</label>
+            </value>
+            <value>
+                <fullName>Wrong unit (doesn&apos;t correlate with order)</fullName>
+                <default>false</default>
+                <label>Wrong unit (doesn&apos;t correlate with order)</label>
+            </value>
+            <value>
+                <fullName>Wrong hand (left handed, right handed)</fullName>
+                <default>false</default>
+                <label>Wrong hand (left handed, right handed)</label>
+            </value>
+            <value>
+                <fullName>Incorrect accessory location</fullName>
+                <default>false</default>
+                <label>Incorrect accessory location</label>
+            </value>
+            <value>
+                <fullName>Incorrect accessory type</fullName>
+                <default>false</default>
+                <label>Incorrect accessory type</label>
+            </value>
+            <value>
+                <fullName>Other - comment in description</fullName>
+                <default>false</default>
+                <label>Other - comment in description</label>
+            </value>
+            <value>
+                <fullName>Squeaky/soft/excess flex in floor, popping in floor, cracking sound in floor</fullName>
+                <default>false</default>
+                <label>Squeaky/soft/excess flex in floor, popping in floor, cracking sound in floor</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

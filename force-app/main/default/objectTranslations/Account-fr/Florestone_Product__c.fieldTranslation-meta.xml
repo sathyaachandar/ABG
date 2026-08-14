@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Florestone Product --></label>
+    <name>Florestone_Product__c</name>
+    <picklistValues>
+        <masterLabel>ADA AcrylX</masterLabel>
+        <translation><!-- ADA AcrylX --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AcrylX</masterLabel>
+        <translation><!-- AcrylX --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bases – RTM</masterLabel>
+        <translation><!-- Bases – RTM --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bases – Saflor</masterLabel>
+        <translation><!-- Bases – Saflor --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Terrazzo</masterLabel>
+        <translation><!-- Terrazzo --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

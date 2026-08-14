@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AnalyticsVisualization xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <analyticsWorkspace>Digital_Wallet_Consumption_Analytics</analyticsWorkspace>
+    <dataSource>ConsumptionInsightsSDM_sfdw</dataSource>
+    <fields>
+        <displayCategory>Continuous</displayCategory>
+        <fieldKey>F1</fieldKey>
+        <fieldName>Units_Consumed</fieldName>
+        <function>Sum</function>
+        <label>Credits Consumed</label>
+        <objectName>ConsumptionInsightsDMO_sfdw</objectName>
+        <role>Measure</role>
+        <type>Field</type>
+    </fields>
+    <fields>
+        <displayCategory>Continuous</displayCategory>
+        <fieldKey>F2</fieldKey>
+        <fieldName>ConsumptionByDate_clc</fieldName>
+        <function>DateTruncMonth</function>
+        <label>Consumption by Month</label>
+        <role>Dimension</role>
+        <type>Field</type>
+    </fields>
+    <fields>
+        <displayCategory>Discrete</displayCategory>
+        <fieldKey>F3</fieldKey>
+        <fieldName>Card_Name</fieldName>
+        <label>Card Name</label>
+        <objectName>ConsumptionInsightsDMO_sfdw</objectName>
+        <role>Dimension</role>
+        <type>Field</type>
+    </fields>
+    <fields>
+        <displayCategory>Discrete</displayCategory>
+        <fieldKey>F4</fieldKey>
+        <fieldName>Entitlement_Org_Id</fieldName>
+        <objectName>ConsumptionInsightsDMO_sfdw</objectName>
+        <role>Dimension</role>
+        <type>Field</type>
+    </fields>
+    <fields>
+        <displayCategory>Discrete</displayCategory>
+        <fieldKey>F5</fieldKey>
+        <fieldName>Usage_Type_Developer_Name</fieldName>
+        <objectName>ConsumptionInsightsDMO_sfdw</objectName>
+        <role>Dimension</role>
+        <type>Field</type>
+    </fields>
+    <masterLabel>Consumption Forecast</masterLabel>
+    <templateAssetSourceName>Consumption_Forecasting</templateAssetSourceName>
+    <templateSource>sfdc_internal__DigitalWalletConsumptionTagging</templateSource>
+    <version>65.0</version>
+    <views>
+        <fullName>Consumption_Forecasting_default</fullName>
+        <isOriginal>true</isOriginal>
+        <masterLabel>default</masterLabel>
+        <version>65.0</version>
+        <viewSpecification>{&quot;filters&quot;:[{&quot;fieldKey&quot;:&quot;F5&quot;,&quot;isContext&quot;:false,&quot;filterInfos&quot;:[{&quot;type&quot;:&quot;In&quot;,&quot;useAll&quot;:false,&quot;isCustom&quot;:false,&quot;values&quot;:[&quot;DataCloud_Storage&quot;,&quot;DataCloud_RealTimeProfiles&quot;],&quot;isExcludes&quot;:true},{&quot;type&quot;:&quot;WildCard&quot;,&quot;value&quot;:&quot;&quot;,&quot;operator&quot;:&quot;Contains&quot;,&quot;isExcludes&quot;:false,&quot;includeAllValuesWhenEmpty&quot;:true}]},{&quot;fieldKey&quot;:&quot;F4&quot;,&quot;isContext&quot;:false,&quot;filterInfos&quot;:[{&quot;type&quot;:&quot;In&quot;,&quot;useAll&quot;:true,&quot;isCustom&quot;:false,&quot;values&quot;:[],&quot;isExcludes&quot;:false},{&quot;type&quot;:&quot;WildCard&quot;,&quot;value&quot;:&quot;00DHp000002LWlC&quot;,&quot;operator&quot;:&quot;Contains&quot;,&quot;isExcludes&quot;:false,&quot;includeAllValuesWhenEmpty&quot;:true}]}],&quot;sortOrders&quot;:{&quot;fields&quot;:{},&quot;rows&quot;:[],&quot;columns&quot;:[]}}</viewSpecification>
+    </views>
+    <visualSpecification>eyJtb2RlIjoiVmlzdWFsaXphdGlvbiIsInJvd3MiOlsiRjEiXSwiY29sdW1ucyI6WyJGMiJdLCJtYXJrcyI6eyJBTEwiOnsidHlwZSI6IkxpbmUiLCJpc0F1dG9tYXRpYyI6ZmFsc2UsInN0YWNrIjp7ImlzQXV0b21hdGljIjp0cnVlLCJpc1N0YWNrZWQiOmZhbHNlfSwiZW5jb2RpbmdzIjpbeyJmaWVsZEtleSI6IkYzIiwidHlwZSI6IkNvbG9yIn1dfX0sInN0eWxlIjp7ImZpdCI6IlN0YW5kYXJkIiwidGl0bGUiOnsiaXNWaXNpYmxlIjp0cnVlfSwic2hvd0RhdGFQbGFjZWhvbGRlciI6ZmFsc2UsImhlYWRlcnMiOnt9LCJheGlzIjp7IkYxIjp7ImlzVmlzaWJsZSI6dHJ1ZSwicmFuZ2UiOnsidHlwZSI6IkF1dG8iLCJpbmNsdWRlWmVybyI6dHJ1ZX0sInNjYWxlIjp7ImZvcm1hdCI6eyJudW1iZXJGb3JtYXRJbmZvIjp7InR5cGUiOiJOdW1iZXJTaG9ydCIsImRlY2ltYWxQbGFjZXMiOjIsIm5lZ2F0aXZlVmFsdWVzRm9ybWF0IjoiQXV0byIsImRpc3BsYXlVbml0cyI6IkF1dG8iLCJwcmVmaXgiOiIiLCJzdWZmaXgiOiIiLCJpbmNsdWRlVGhvdXNhbmRTZXBhcmF0b3IiOnRydWV9fX0sInRpY2tzIjp7Im1ham9yVGlja3MiOnsidHlwZSI6IkF1dG8ifSwibWlub3JUaWNrcyI6eyJ0eXBlIjoiQXV0byJ9fX0sIkYyIjp7ImlzVmlzaWJsZSI6dHJ1ZSwicmFuZ2UiOnsidHlwZSI6IkF1dG8iLCJpbmNsdWRlWmVybyI6ZmFsc2V9LCJzY2FsZSI6eyJmb3JtYXQiOnsiZGF0ZVRlbXBsYXRlIjoiIn19LCJ0aWNrcyI6eyJtYWpvclRpY2tzIjp7InR5cGUiOiJBdXRvIn0sIm1pbm9yVGlja3MiOnsidHlwZSI6IkF1dG8ifX19fSwicGFuZXMiOnsiRjEiOnsiZGVmYXVsdHMiOnsiZm9ybWF0Ijp7Im51bWJlckZvcm1hdEluZm8iOnsidHlwZSI6Ik51bWJlciIsImRlY2ltYWxQbGFjZXMiOjIsIm5lZ2F0aXZlVmFsdWVzRm9ybWF0IjoiQXV0byIsImRpc3BsYXlVbml0cyI6IkF1dG8iLCJwcmVmaXgiOiIiLCJzdWZmaXgiOiIiLCJpbmNsdWRlVGhvdXNhbmRTZXBhcmF0b3IiOnRydWV9fX19fSwibWFya3MiOnsiQUxMIjp7ImxhYmVsIjp7ImNhbk92ZXJsYXBMYWJlbHMiOmZhbHNlLCJzaG93TWFya0xhYmVscyI6ZmFsc2UsIm1hcmtzVG9MYWJlbCI6eyJ0eXBlIjoiQWxsIn19LCJjb2xvciI6eyJjb2xvciI6IiJ9LCJyYW5nZSI6eyJyZXZlcnNlIjpmYWxzZX19fSwiZmllbGRMYWJlbHMiOnsicm93cyI6eyJzaG93TGFiZWxzIjp0cnVlfSwiY29sdW1ucyI6eyJzaG93TGFiZWxzIjp0cnVlfX0sInJlZmVyZW5jZUxpbmVzIjp7fX0sImxlZ2VuZHMiOnsiRjMiOnsiaXNWaXNpYmxlIjp0cnVlLCJ0aXRsZSI6eyJpc1Zpc2libGUiOnRydWV9LCJwb3NpdGlvbiI6IlJpZ2h0In19LCJtZWFzdXJlVmFsdWVzIjpbXSwicmVmZXJlbmNlTGluZXMiOnt9LCJmb3JlY2FzdHMiOnsiRjMiOnsiZm9yZWNhc3RNb2RlbCI6IkhvbHRXaW50ZXJzIiwiZGltZW5zaW9uRmllbGRzIjpbeyJkYXRlRGltIjp7ImZpZWxkS2V5IjoiRjIiLCJncmFudWxhcml0eSI6IkluZmVyRnJvbURhdGEifX1dLCJtZWFzdXJlRmllbGRLZXkiOiJGMSIsImZyb20iOnsicHJlZGVmaW5lZERhdGUiOiJMYXRlc3REYXRhIn0sInRvIjp7ImZvcmVjYXN0SW50ZXJ2YWwiOnsidmFsdWUiOjMsInRpbWVVbml0IjoiTW9udGhzIn19LCJpbmNsdWRlQm91bmRzIjp0cnVlfX19</visualSpecification>
+    <workspaceAssetRelationships>
+        <asset xsi:nil="true"/>
+        <assetType>AnalyticsVisualization</assetType>
+        <assetUsageType>Created</assetUsageType>
+        <workspace>Digital_Wallet_Consumption_Analytics</workspace>
+    </workspaceAssetRelationships>
+</AnalyticsVisualization>

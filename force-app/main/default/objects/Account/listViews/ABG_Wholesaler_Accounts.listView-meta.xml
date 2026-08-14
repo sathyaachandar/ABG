@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ABG_Wholesaler_Accounts</fullName>
+    <columns>ACCOUNT.NAME</columns>
+    <columns>ACCOUNT.TYPE</columns>
+    <columns>Account_Stage__c</columns>
+    <columns>Branding__c</columns>
+    <columns>Primary_Plant__c</columns>
+    <columns>ACCOUNT.ADDRESS2_CITY</columns>
+    <columns>ACCOUNT.ADDRESS2_STATE</columns>
+    <columns>Regional_Director__c</columns>
+    <columns>Old_Builder_RSM__c</columns>
+    <columns>DPG_RSM__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>ACCOUNT.RECORDTYPE</field>
+        <operation>equals</operation>
+        <value>Account.Distribution</value>
+    </filters>
+    <filters>
+        <field>ACCOUNT.TYPE</field>
+        <operation>equals</operation>
+        <value>WHOLESALER</value>
+    </filters>
+    <filters>
+        <field>Account_Stage__c</field>
+        <operation>equals</operation>
+        <value>ACTIVE/STOCKING</value>
+    </filters>
+    <label>ABG Wholesaler Accounts</label>
+    <sharedTo>
+        <group>Builder_Team</group>
+        <group>Credit_Team</group>
+        <group>Customer_Care</group>
+        <group>DPG_Team</group>
+        <group>Directors</group>
+        <group>MFG_Team</group>
+        <group>MP_Team</group>
+        <group>System_Administrators</group>
+        <group>Technical_Service</group>
+    </sharedTo>
+</ListView>

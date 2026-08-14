@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Source du prospect</label>
+    <name>Lead_Source__c</name>
+    <picklistValues>
+        <masterLabel>ABGH Website - Contact Us Form</masterLabel>
+        <translation><!-- ABGH Website - Contact Us Form --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Arc Interiors</masterLabel>
+        <translation><!-- Arc Interiors --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Balfour Beatty Pipeline</masterLabel>
+        <translation><!-- Balfour Beatty Pipeline --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Best Western Pipeline Report</masterLabel>
+        <translation><!-- Best Western Pipeline Report --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bid/Spec/Lead Program</masterLabel>
+        <translation>Appel d&apos;offres/Cahier des charges/Programme de prospection</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Building Connected</masterLabel>
+        <translation><!-- Building Connected --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CPM</masterLabel>
+        <translation><!-- CPM --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cold Call</masterLabel>
+        <translation><!-- Cold Call --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Construct Connect</masterLabel>
+        <translation><!-- Construct Connect --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Customer/Influencer</masterLabel>
+        <translation>Client/Influenceur</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Event/Trade Show</masterLabel>
+        <translation>Événement/Salon professionnel</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HD Expo</masterLabel>
+        <translation><!-- HD Expo --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hospitality Spec Team</masterLabel>
+        <translation><!-- Hospitality Spec Team --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>IMI Website - Contact Us Form</masterLabel>
+        <translation><!-- IMI Website - Contact Us Form --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Inter-webs</masterLabel>
+        <translation><!-- Inter-webs --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Internal ABG Team</masterLabel>
+        <translation><!-- Internal ABG Team --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>LM Warm Lead</masterLabel>
+        <translation><!-- LM Warm Lead --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>LM Warm Lead Qualified</masterLabel>
+        <translation><!-- LM Warm Lead Qualified --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>LM Website Lead</masterLabel>
+        <translation><!-- LM Website Lead --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Louis Generated</masterLabel>
+        <translation><!-- Louis Generated --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MFPM</masterLabel>
+        <translation><!-- MFPM --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Marriott Pipeline Report</masterLabel>
+        <translation><!-- Marriott Pipeline Report --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Multi Family Exchange</masterLabel>
+        <translation><!-- Multi Family Exchange --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>N/S (non specified)</masterLabel>
+        <translation><!-- N/S (non specified) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other</masterLabel>
+        <translation><!-- Other --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Procore</masterLabel>
+        <translation><!-- Procore --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Quote</masterLabel>
+        <translation><!-- Quote --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Referral</masterLabel>
+        <translation><!-- Referral --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rep Agency</masterLabel>
+        <translation><!-- Rep Agency --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>THD Pro Show</masterLabel>
+        <translation><!-- THD Pro Show --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Warm Lead</masterLabel>
+        <translation><!-- Warm Lead --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Website</masterLabel>
+        <translation><!-- Website --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

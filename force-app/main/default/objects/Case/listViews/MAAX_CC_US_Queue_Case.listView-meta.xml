@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MAAX_CC_US_Queue_Case</fullName>
+    <booleanFilter>1 AND (2 OR 3 OR 4 OR 5 OR 6 OR 7)</booleanFilter>
+    <columns>CASES.CASE_NUMBER</columns>
+    <columns>NAME</columns>
+    <columns>CASES.SUBJECT</columns>
+    <columns>CASES.STATUS</columns>
+    <columns>CASES.PRIORITY</columns>
+    <columns>CASES.CREATED_DATE</columns>
+    <columns>OWNER_NAME</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>CASES.STATUS</field>
+        <operation>notEqual</operation>
+        <value>Closed</value>
+    </filters>
+    <filters>
+        <field>Email_To_Case_Address__c</field>
+        <operation>equals</operation>
+        <value>akercentral@maax.com</value>
+    </filters>
+    <filters>
+        <field>Email_To_Case_Address__c</field>
+        <operation>contains</operation>
+        <value>akereast@maax.com</value>
+    </filters>
+    <filters>
+        <field>Email_To_Case_Address__c</field>
+        <operation>equals</operation>
+        <value>cc.east@maax.com</value>
+    </filters>
+    <filters>
+        <field>Email_To_Case_Address__c</field>
+        <operation>equals</operation>
+        <value>cc.usa@maax.com</value>
+    </filters>
+    <filters>
+        <field>OWNER_NAME</field>
+        <operation>equals</operation>
+        <value>MAAX CC US Queue</value>
+    </filters>
+    <filters>
+        <field>Email_To_Case_Address__c</field>
+        <operation>equals</operation>
+        <value>akersouth@maax.com</value>
+    </filters>
+    <label>MAAX CC US</label>
+    <sharedTo>
+        <allInternalUsers></allInternalUsers>
+    </sharedTo>
+</ListView>

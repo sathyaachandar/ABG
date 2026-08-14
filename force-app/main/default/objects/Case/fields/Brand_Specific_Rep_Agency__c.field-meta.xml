@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Brand_Specific_Rep_Agency__c</fullName>
+    <externalId>false</externalId>
+    <formula>CASE( Division_Brand__c ,
+&apos;AQUATIC&apos; , Account.Aquatic_Rep_Agency__r.Name ,
+&apos;BOOTZ&apos; , Account.Bootz_Rep_Agency__r.Name ,
+&apos;CLARION&apos; , Account.ClarionRepAgency__r.Name ,
+&apos;COMFORT DESIGNS&apos; , Account.CD_Rep_Agency__r.Name ,
+&apos;MAAX&apos; , Account.Maax_Rep_Agency__r.Name ,
+&apos;PRAXIS&apos; , Account.Reps_Look_Up__r.Name ,
+&apos;SALO&apos; , Account.Salo_Rep_Agency__r.Name ,
+&apos;SWAN&apos; , Account.Swan_Rep_Agency__r.Name ,
+&apos;&apos;)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Brand Specific Rep Agency</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

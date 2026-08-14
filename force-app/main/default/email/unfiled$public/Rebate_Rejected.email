@@ -1,0 +1,13 @@
+Hi,
+
+Your Rebate has been Rejected. Below is a link to the Record in Salesforce.
+
+Rebate Owner: {!Rebate__c.OwnerFullName}
+Account: {!Rebate__c.Account__c}
+Account Address: {!Rebate__c.Account_City_State_Zip_Code__c}
+Total: {!Rebate__c.Total__c}
+Rejection Comment: {!ApprovalRequest.Comments}
+Record Link: {!Rebate__c.Link}
+
+Thank you,
+Salesforce

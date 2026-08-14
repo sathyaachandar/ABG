@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Neptune - Rep ventes / Dir. compte</label>
+    <name>Neptune_Sales_Rey_Key_Account_Manager__c</name>
+    <picklistValues>
+        <masterLabel>Alain Cormier</masterLabel>
+        <translation><!-- Alain Cormier --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Antoinette Ippolito</masterLabel>
+        <translation><!-- Antoinette Ippolito --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cynthia Lefebvre</masterLabel>
+        <translation><!-- Cynthia Lefebvre --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lucy Pasqualino</masterLabel>
+        <translation><!-- Lucy Pasqualino --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lyne Morrow</masterLabel>
+        <translation><!-- Lyne Morrow --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Steven O&apos;Connor</masterLabel>
+        <translation><!-- Steven O&apos;Connor --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

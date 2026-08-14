@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Calligraphy Pattern --></label>
+    <name>Calligraphy_Pattern__c</name>
+    <picklistValues>
+        <masterLabel>Brushstroke</masterLabel>
+        <translation><!-- Brushstroke --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Chiseled Slate</masterLabel>
+        <translation><!-- Chiseled Slate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Duskstone</masterLabel>
+        <translation><!-- Duskstone --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Golden Quill</masterLabel>
+        <translation><!-- Golden Quill --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Graystone</masterLabel>
+        <translation><!-- Graystone --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Inkstone</masterLabel>
+        <translation><!-- Inkstone --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ivory Scroll</masterLabel>
+        <translation><!-- Ivory Scroll --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Marble Flourish</masterLabel>
+        <translation><!-- Marble Flourish --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Marbled Accent</masterLabel>
+        <translation><!-- Marbled Accent --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Marbled Feather</masterLabel>
+        <translation><!-- Marbled Feather --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

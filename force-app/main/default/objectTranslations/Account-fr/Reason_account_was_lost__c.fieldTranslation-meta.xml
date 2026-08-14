@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Please choose the reason why this account was lost --></help>
+    <label><!-- Reason account was lost --></label>
+    <name>Reason_account_was_lost__c</name>
+    <picklistValues>
+        <masterLabel>Lead time</masterLabel>
+        <translation><!-- Lead time --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>No equal spec.</masterLabel>
+        <translation><!-- No equal spec. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Non stocking distributor</masterLabel>
+        <translation><!-- Non stocking distributor --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Past Grievance</masterLabel>
+        <translation><!-- Past Grievance --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pricing</masterLabel>
+        <translation><!-- Pricing --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

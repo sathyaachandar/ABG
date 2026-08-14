@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomPermission xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>ABGMSA-255: This custom permission is used in the visibility of &apos;Preview PDF&apos; button in Pricesheet record detail page.</description>
+    <isLicensed>false</isLicensed>
+    <label>Pricesheet PDF Access</label>
+</CustomPermission>

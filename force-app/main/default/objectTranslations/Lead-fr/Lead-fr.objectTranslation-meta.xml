@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <layouts>
+        <layout>ABG Hospitality Leads</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Fields --></label>
+            <section>Fields</section>
+        </sections>
+        <sections>
+            <label><!-- Hubspot Information --></label>
+            <section>Hubspot Information</section>
+        </sections>
+        <sections>
+            <label><!-- System Information --></label>
+            <section>System Information</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Canada Leads</layout>
+        <sections>
+            <label><!-- Hubspot Information --></label>
+            <section>Hubspot Information</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Comm Wholesale Leads</layout>
+        <sections>
+            <label><!-- Quote Wins --></label>
+            <section>Quote Wins</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Hubspot Leads</layout>
+        <sections>
+            <label><!-- Additional Information --></label>
+            <section>Additional Information</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Hubspot Information --></label>
+            <section>Hubspot Information</section>
+        </sections>
+        <sections>
+            <label><!-- Lead Information --></label>
+            <section>Lead Information</section>
+        </sections>
+        <sections>
+            <label><!-- System Information --></label>
+            <section>System Information</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>LM Direct Leads</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Lead Information --></label>
+            <section>Lead Information</section>
+        </sections>
+        <sections>
+            <label><!-- System Information --></label>
+            <section>System Information</section>
+        </sections>
+    </layouts>
+    <recordTypes>
+        <label><!-- ABG Hospitality Leads --></label>
+        <name>ABG_Hospitality_Leads</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- Canada Leads --></label>
+        <name>Canada_Leads</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- Comm Wholesale Leads --></label>
+        <name>Comm_Wholesale_Leads</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- To be used to bring Leads from Hubspot into SF --></description>
+        <label><!-- Hubspot Leads --></label>
+        <name>Hubspot_Leads</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- LM Direct Leads --></label>
+        <name>LM_Direct_Leads</name>
+    </recordTypes>
+    <validationRules>
+        <errorMessage><!-- Change the Lead Source in order to Convert this Lead. --></errorMessage>
+        <name>Is_Converted</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Lead comment required on open and in progress leads --></errorMessage>
+        <name>Lead_Comment_required_on_open_inp_Leads</name>
+    </validationRules>
+    <webLinks>
+        <label><!-- AltavistaNews --></label>
+        <name>AltavistaNews</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- GoogleMaps --></label>
+        <name>GoogleMaps</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- GoogleNews --></label>
+        <name>GoogleNews</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- GoogleSearch --></label>
+        <name>GoogleSearch</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- HooversProfile --></label>
+        <name>HooversProfile</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Mass_Delete_Records --></label>
+        <name>Mass_Delete_Records</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- SendGmail --></label>
+        <name>SendGmail</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- YahooMaps --></label>
+        <name>YahooMaps</name>
+    </webLinks>
+</CustomObjectTranslation>

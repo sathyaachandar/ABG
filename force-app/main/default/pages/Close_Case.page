@@ -1,0 +1,86 @@
+<apex:page standardController="Case">
+    <apex:includeScript value="../../soap/ajax/36.0/connection.js"/>
+	<apex:includeScript value="/support/console/47.0/integration.js"/>
+    <script>
+        sforce.connection.sessionId='{!GETSESSIONID()}';
+    	
+    
+    	var callCloseTab= function callCloseTab(result) {
+        	sforce.console.closeTab(result.id);
+        }
+    
+    	//check popup close without modif
+    	var result = sforce.connection.query("select Id from CaseComment where ParentId = '{!Case.Id}' limit 1");
+    	var	caseComment = result.getArray("records");
+    
+    	result = sforce.connection.query("select Id from EmailMessage where ParentId = '{!Case.Id}' and Incoming = false limit 1");
+    	var	caseOutgoingEmail = result.getArray("records");
+    	
+    	if(caseComment.length === 0 && caseOutgoingEmail.length === 0){
+			var answer = confirm('You are closing a case without an action! Please confirm.');
+            if(answer){
+                closeCase(true);
+            }else{
+                sforce.console.getEnclosingTabId(callCloseTab);
+            }
+        }else{
+        	closeCase(false);    
+        }
+    	
+    	function closeCase(closeAnyway){
+            var c = new sforce.SObject("Case"); 
+            c.id="{!Case.Id}";
+            c.Status = 'Closed';
+            //c.IsClosedOnCreate = closeAnyway;
+            var clist= new Array(); 
+            clist.push(c);
+            var updateResult = sforce.connection.update(clist); 
+            if (updateResult[0].success=="true"){ 
+                if(typeof sforce !== 'undefined') {                    
+                    var refreshPrimaryTab = function refreshPrimaryTab(result) {
+                        //sforce.console.refreshPrimaryTabById(result.id, true);
+                        sforce.console.closeTab(result.id);
+                        var result = sforce.connection.query("select Id from Case where Id != '{!Case.Id}' and OwnerId = '{!$User.Id}' and Status != 'Working' and IsClosed = false limit 1");
+                        var	userOpenCases = result.getArray("records");
+                        if(userOpenCases.length === 0){
+                            var result = sforce.connection.query("select Queues__c from User_Queues__c where OwnerId = '{!$User.Id}'");
+                            var userQueues = result.getArray("records");
+                            if(userQueues.length > 0){
+                                var listQueue = userQueues[0].Queues__c.split(';');
+                                var listRecordType = userQueues[0].Queues__c.replace(/_Queue/g, '').split(';')
+                                var result = sforce.connection.query("Select Id, DeveloperName from RecordType where SobjectType = 'Case' and DeveloperName in (" + "'" + listRecordType.join("','") + "'" + ")");
+                                var recordTypeIdList = result.getArray("records");
+                                
+                                var result = sforce.connection.query("Select Id, DeveloperName from Group where DeveloperName in (" + "'" + listQueue.join("','") + "'" + ")");
+                                var queueIdList = result.getArray("records");
+                                
+                                var result = sforce.connection.query("select Id, CaseNumber from Case where RecordTypeId in (" + recordTypeIdList.map(recordType => `'${recordType.Id}'`).join(',') + ") and OwnerId in (" + queueIdList.map(queue => `'${queue.Id}'`).join(',') + ") and Status != 'Working' and IsClosed = false ORDER BY LastModifiedDate ASC limit 1");
+                                var openCase = result.getArray("records");
+                                if(openCase.length === 1){
+                                    
+                                    var assigedCase = new sforce.SObject("Case"); 
+                                    assigedCase.id = openCase[0].Id;
+                                    assigedCase.OwnerId = "{!$User.Id}";
+                                    assigedCase.Status = 'In Process';
+                                    var clist= new Array(); 
+                                    clist.push(assigedCase);
+                                    var updateResult = sforce.connection.update(clist); 
+                                    
+                                    sforce.one.navigateToSObject(openCase[0].Id);
+                                }
+                            }                        
+                        }
+                    };
+                    
+                    sforce.console.getEnclosingTabId(callCloseTab);
+                    sforce.one.back(true);
+                    sforce.console.getEnclosingPrimaryTabId(refreshPrimaryTab);
+                } else {
+                    window.location.href = document.referrer;
+                }
+            }
+            else
+            alert("Failed to Update ");
+        }
+    </script>
+</apex:page>

@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- MS Sub-Activity --></label>
+    <name>MS_Sub_Activity__c</name>
+    <picklistValues>
+        <masterLabel>ABG Plant/Process Visit</masterLabel>
+        <translation><!-- ABG Plant/Process Visit --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Association Members</masterLabel>
+        <translation><!-- Association Members --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Channel</masterLabel>
+        <translation><!-- Channel --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Competitor News/Pricing</masterLabel>
+        <translation><!-- Competitor News/Pricing --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Contract Initiation</masterLabel>
+        <translation><!-- Contract Initiation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Customer Blitz (email/phone)</masterLabel>
+        <translation><!-- Customer Blitz (email/phone) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Customer Entertainment</masterLabel>
+        <translation><!-- Customer Entertainment --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Email</masterLabel>
+        <translation><!-- Email --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Email Blasts</masterLabel>
+        <translation><!-- Email Blasts --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>First PO Received</masterLabel>
+        <translation><!-- First PO Received --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>General Customer Touchpoint</masterLabel>
+        <translation><!-- General Customer Touchpoint --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>General Industry or Association</masterLabel>
+        <translation><!-- General Industry or Association --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Industry</masterLabel>
+        <translation><!-- Industry --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Leadership</masterLabel>
+        <translation><!-- Leadership --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Net Sheet Additions</masterLabel>
+        <translation><!-- Net Sheet Additions --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Networking Event (Trade show, Industry association, etc)</masterLabel>
+        <translation><!-- Networking Event (Trade show, Industry association, etc) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New Product/Brand</masterLabel>
+        <translation><!-- New Product/Brand --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New Project</masterLabel>
+        <translation><!-- New Project --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Onboarding</masterLabel>
+        <translation><!-- Onboarding --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Onboarding Mtg Held</masterLabel>
+        <translation><!-- Onboarding Mtg Held --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Phone Contact</masterLabel>
+        <translation><!-- Phone Contact --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Planning</masterLabel>
+        <translation><!-- Planning --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Plant Tour (customer or ABG)</masterLabel>
+        <translation><!-- Plant Tour (customer or ABG) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Post Mtg Info Supplied</masterLabel>
+        <translation><!-- Post Mtg Info Supplied --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pricing Accepted</masterLabel>
+        <translation><!-- Pricing Accepted --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Process Related</masterLabel>
+        <translation><!-- Process Related --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Product Related</masterLabel>
+        <translation><!-- Product Related --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Quotation</masterLabel>
+        <translation><!-- Quotation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sales/Marketing Material</masterLabel>
+        <translation><!-- Sales/Marketing Material --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sample Feedback</masterLabel>
+        <translation><!-- Sample Feedback --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sample Submittal</masterLabel>
+        <translation><!-- Sample Submittal --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Site Sales Call</masterLabel>
+        <translation><!-- Site Sales Call --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Social Media</masterLabel>
+        <translation><!-- Social Media --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Spec Recommendation</masterLabel>
+        <translation><!-- Spec Recommendation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sticky Contact</masterLabel>
+        <translation><!-- Sticky Contact --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Supplier Agreement/Contract</masterLabel>
+        <translation><!-- Supplier Agreement/Contract --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Trade Shows</masterLabel>
+        <translation><!-- Trade Shows --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Updates/Reporting</masterLabel>
+        <translation><!-- Updates/Reporting --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Vacation Days</masterLabel>
+        <translation><!-- Vacation Days --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Virtual Meeting</masterLabel>
+        <translation><!-- Virtual Meeting --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

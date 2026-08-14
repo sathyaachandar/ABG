@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Product Brand --></label>
+    <name>Product_Brand__c</name>
+    <picklistValues>
+        <masterLabel>Aquatic</masterLabel>
+        <translation><!-- Aquatic --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bootz</masterLabel>
+        <translation><!-- Bootz --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Clarion</masterLabel>
+        <translation><!-- Clarion --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Florestone</masterLabel>
+        <translation><!-- Florestone --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Maax</masterLabel>
+        <translation><!-- Maax --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Praxis</masterLabel>
+        <translation><!-- Praxis --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Swan</masterLabel>
+        <translation><!-- Swan --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

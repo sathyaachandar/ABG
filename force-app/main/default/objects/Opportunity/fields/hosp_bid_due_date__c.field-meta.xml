@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>hosp_bid_due_date__c</fullName>
+    <description>Hospitality Opps</description>
+    <encryptionScheme>None</encryptionScheme>
+    <inlineHelpText>This is the date when the bid or quote is due to the customer.</inlineHelpText>
+    <label>Bid DUE Date</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Date</type>
+</CustomField>

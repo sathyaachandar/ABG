@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help>
+        <!-- •	Approved Equal – A/E approved
+•	Basis of Design – A/E #1 choice
+•	National – signed contract
+•	Performance – no mfg listed
+•	Proprietary – competition not allowed -->
+    </help>
+    <label><!-- Specification Type --></label>
+    <name>Specification_Type__c</name>
+    <picklistValues>
+        <masterLabel>Approved Equal</masterLabel>
+        <translation><!-- Approved Equal --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Basis of Design</masterLabel>
+        <translation><!-- Basis of Design --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>National</masterLabel>
+        <translation><!-- National --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other</masterLabel>
+        <translation><!-- Other --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Performance</masterLabel>
+        <translation><!-- Performance --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Proprietary</masterLabel>
+        <translation><!-- Proprietary --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Value Engineer</masterLabel>
+        <translation><!-- Value Engineer --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

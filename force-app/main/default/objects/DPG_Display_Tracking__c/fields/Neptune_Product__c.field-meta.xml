@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Neptune_Product__c</fullName>
+    <label>Neptune Product</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <controllingField>Brand__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Bathtub</fullName>
+                <default>false</default>
+                <label>Bathtub</label>
+            </value>
+            <value>
+                <fullName>Shower</fullName>
+                <default>false</default>
+                <label>Shower</label>
+            </value>
+            <value>
+                <fullName>Shower Door</fullName>
+                <default>false</default>
+                <label>Shower Door</label>
+            </value>
+            <value>
+                <fullName>Tub Door</fullName>
+                <default>false</default>
+                <label>Tub Door</label>
+            </value>
+            <value>
+                <fullName>Shower Base</fullName>
+                <default>false</default>
+                <label>Shower Base</label>
+            </value>
+            <value>
+                <fullName>Tub Shower</fullName>
+                <default>false</default>
+                <label>Tub Shower</label>
+            </value>
+            <value>
+                <fullName>Walls</fullName>
+                <default>false</default>
+                <label>Walls</label>
+            </value>
+            <value>
+                <fullName>Accessible &amp; Code Compliant</fullName>
+                <default>false</default>
+                <label>Accessible &amp; Code Compliant</label>
+            </value>
+            <value>
+                <fullName>Toilet</fullName>
+                <default>false</default>
+                <label>Toilet</label>
+            </value>
+            <value>
+                <fullName>Sink</fullName>
+                <default>false</default>
+                <label>Sink</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Produits Neptune</controllingFieldValue>
+            <valueName>Bathtub</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Produits Neptune</controllingFieldValue>
+            <valueName>Shower</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Produits Neptune</controllingFieldValue>
+            <valueName>Shower Door</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Produits Neptune</controllingFieldValue>
+            <valueName>Tub Door</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Produits Neptune</controllingFieldValue>
+            <valueName>Shower Base</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Produits Neptune</controllingFieldValue>
+            <valueName>Tub Shower</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Produits Neptune</controllingFieldValue>
+            <valueName>Walls</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Produits Neptune</controllingFieldValue>
+            <valueName>Accessible &amp; Code Compliant</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Produits Neptune</controllingFieldValue>
+            <valueName>Toilet</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Produits Neptune</controllingFieldValue>
+            <valueName>Sink</valueName>
+        </valueSettings>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

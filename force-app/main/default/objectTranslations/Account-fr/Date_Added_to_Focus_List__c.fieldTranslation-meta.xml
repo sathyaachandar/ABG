@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Date Acct was added to Focus Acct List --></help>
+    <label>Date d&apos;ajout à la liste focus</label>
+    <name>Date_Added_to_Focus_List__c</name>
+</CustomFieldTranslation>

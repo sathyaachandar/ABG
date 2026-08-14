@@ -1,0 +1,12 @@
+<html>
+<head>
+	<title></title>
+</head>
+<body style="height: auto; min-height: auto;">Hello,<br />
+<br />
+Your spec credit form for&nbsp;{{{Spec_Comm_Credit_Form__c.Project_Name__c}}} has been denied.&nbsp;<br />
+<br />
+Reason for denial: {{{Spec_Comm_Credit_Form__c.Reason_Denied__c}}}<br />
+<br />
+For additional information please contact Rita Kuhn.</body>
+</html>

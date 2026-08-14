@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Bath_Type__c</fullName>
+    <label>Bath Type</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>AcrylX</fullName>
+                <default>false</default>
+                <label>AcrylX</label>
+            </value>
+            <value>
+                <fullName>Cast Acrylic</fullName>
+                <default>false</default>
+                <label>Cast Acrylic</label>
+            </value>
+            <value>
+                <fullName>Freestanding</fullName>
+                <default>false</default>
+                <label>Freestanding</label>
+            </value>
+            <value>
+                <fullName>ICON Base</fullName>
+                <default>false</default>
+                <label>ICON Base</label>
+            </value>
+            <value>
+                <fullName>Laundry/Utility Sink</fullName>
+                <default>false</default>
+                <label>Laundry/Utility Sink</label>
+            </value>
+            <value>
+                <fullName>NexTile</fullName>
+                <default>false</default>
+                <label>NexTile</label>
+            </value>
+            <value>
+                <fullName>Porcelain</fullName>
+                <default>false</default>
+                <label>Porcelain</label>
+            </value>
+            <value>
+                <fullName>SMIN</fullName>
+                <default>false</default>
+                <label>SMIN</label>
+            </value>
+            <value>
+                <fullName>Subway Tile</fullName>
+                <default>false</default>
+                <label>Subway Tile</label>
+            </value>
+            <value>
+                <fullName>Swanstone</fullName>
+                <default>false</default>
+                <label>Swanstone</label>
+            </value>
+            <value>
+                <fullName>Utile</fullName>
+                <default>false</default>
+                <label>Utile</label>
+            </value>
+            <value>
+                <fullName>Veritek Base</fullName>
+                <default>false</default>
+                <label>Veritek Base</label>
+            </value>
+            <value>
+                <fullName>Veritek Pro</fullName>
+                <default>false</default>
+                <label>Veritek Pro</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

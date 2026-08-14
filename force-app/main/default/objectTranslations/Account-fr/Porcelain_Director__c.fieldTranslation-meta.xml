@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Porcelain Director --></label>
+    <name>Porcelain_Director__c</name>
+    <picklistValues>
+        <masterLabel>Al Mazzocchi</masterLabel>
+        <translation><!-- Al Mazzocchi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jason Nelson</masterLabel>
+        <translation><!-- Jason Nelson --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Steve Anderson</masterLabel>
+        <translation><!-- Steve Anderson --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tom Schlegel</masterLabel>
+        <translation><!-- Tom Schlegel --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

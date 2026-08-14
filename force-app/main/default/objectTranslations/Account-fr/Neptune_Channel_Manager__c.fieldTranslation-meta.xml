@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Neptune - Gest. canaux distr.</label>
+    <name>Neptune_Channel_Manager__c</name>
+    <picklistValues>
+        <masterLabel>Judy Leboeuf</masterLabel>
+        <translation><!-- Judy Leboeuf --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sarah Bernard</masterLabel>
+        <translation><!-- Sarah Bernard --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

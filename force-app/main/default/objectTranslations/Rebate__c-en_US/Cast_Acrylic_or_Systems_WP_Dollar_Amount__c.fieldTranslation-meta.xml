@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Cast Acrylic or Systems/WP Dollar Amount --></label>
+    <name>Cast_Acrylic_or_Systems_WP_Dollar_Amount__c</name>
+</CustomFieldTranslation>

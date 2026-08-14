@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionCalls>
+        <name>price_level_and_order_needed</name>
+        <label>price level and order# needed</label>
+        <locationX>50</locationX>
+        <locationY>350</locationY>
+        <actionName>Spec_Comm_Credit_Form__c.Spec_Commission_Form_Price_Level_Order_needed</actionName>
+        <actionType>emailAlert</actionType>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>SObjectRowId</name>
+            <value>
+                <elementReference>Opp_Stage.Id</elementReference>
+            </value>
+        </inputParameters>
+        <nameSegment>Spec_Comm_Credit_Form__c.Spec_Commission_Form_Price_Level_Order_needed</nameSegment>
+    </actionCalls>
+    <apiVersion>61.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <decisions>
+        <name>Opp_stage_on_opp</name>
+        <label>Opp stage on opp</label>
+        <locationX>182</locationX>
+        <locationY>242</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Opp_Stage_from_Opp</name>
+            <conditionLogic>or</conditionLogic>
+            <conditions>
+                <leftValueReference>Opp_Stage.Project_Name__r.StageName</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Won - Closed</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>Opp_Stage.Project_Name__r.StageName</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Submitted to SC</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>price_level_and_order_needed</targetReference>
+            </connector>
+            <label>Opp Stage from Opp</label>
+        </rules>
+    </decisions>
+    <environments>Default</environments>
+    <interviewLabel>Spec Form price level &amp; order# needed NEW {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Spec Form price level &amp; order# needed NEW</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordLookups>
+        <name>Opp_Stage</name>
+        <label>Opp Stage</label>
+        <locationX>182</locationX>
+        <locationY>134</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Opp_stage_on_opp</targetReference>
+        </connector>
+        <filterLogic>(1 and 3 and 4) or (2 and 3 and 4)</filterLogic>
+        <filters>
+            <field>Opp_Stage__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Won - Closed</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>Opp_Stage__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Submitted to SC </stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>Price_Level__c</field>
+            <operator>EqualTo</operator>
+        </filters>
+        <filters>
+            <field>Order_Number__c</field>
+            <operator>EqualTo</operator>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>Spec_Comm_Credit_Form__c</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <start>
+        <locationX>56</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Opp_Stage</targetReference>
+        </connector>
+    </start>
+    <status>Active</status>
+</Flow>

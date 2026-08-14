@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Select Yes or No --></help>
+    <label>Est-ce qu&apos;ils ont une salle de montre?</label>
+    <name>Showroom__c</name>
+    <picklistValues>
+        <masterLabel>NO</masterLabel>
+        <translation>Non</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>UNKNOWN</masterLabel>
+        <translation>Inconnu</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>YES</masterLabel>
+        <translation>Oui</translation>
+    </picklistValues>
+</CustomFieldTranslation>

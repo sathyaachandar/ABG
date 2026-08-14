@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QuickAction xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Used to recall approval submissions from the new Flow</description>
+    <flowDefinition>CPS_Rebate_Recall_Screen</flowDefinition>
+    <label>Recall</label>
+    <optionsCreateFeedItem>false</optionsCreateFeedItem>
+    <type>Flow</type>
+</QuickAction>

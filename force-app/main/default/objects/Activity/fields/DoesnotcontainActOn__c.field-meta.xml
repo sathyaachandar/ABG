@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>DoesnotcontainActOn__c</fullName>
+    <formula>NOT(CONTAINS(Subject,&apos;Act-On&apos;))</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Does not contain Act-On</label>
+    <type>Checkbox</type>
+</CustomField>

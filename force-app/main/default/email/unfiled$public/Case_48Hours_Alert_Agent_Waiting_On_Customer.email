@@ -1,0 +1,1 @@
+Dear {!Case.OwnerFullName}, This is a reminder that Case {!Case.CaseNumber} needs your attention. Please ensure the case is either assigned to an agent or appropriate actions are taken within the next 24 hours. Thank you, Support Team

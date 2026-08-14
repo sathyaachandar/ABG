@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SharingRules xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sharingCriteriaRules>
+        <fullName>ABG_Hospitality_Leads</fullName>
+        <accessLevel>Edit</accessLevel>
+        <label>ABG Hospitality Leads</label>
+        <sharedTo>
+            <role>Hospitality_Sales</role>
+        </sharedTo>
+        <criteriaItems>
+            <field>RecordTypeId</field>
+            <operation>equals</operation>
+            <value>ABG Hospitality Leads,Hubspot Leads</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+    <sharingCriteriaRules>
+        <fullName>All_Lead_Record_Types</fullName>
+        <accessLevel>Edit</accessLevel>
+        <description>access to Rita K</description>
+        <label>All Lead Record Types</label>
+        <sharedTo>
+            <role>Praxis_Sales_VP</role>
+        </sharedTo>
+        <criteriaItems>
+            <field>RecordTypeId</field>
+            <operation>equals</operation>
+            <value>ABG Hospitality Leads,Comm Wholesale Leads,LM Direct Leads</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+    <sharingCriteriaRules>
+        <fullName>Comm_Wholesale_Leads</fullName>
+        <accessLevel>Edit</accessLevel>
+        <label>Comm Wholesale Leads</label>
+        <sharedTo>
+            <group>Comm_Wholesale_Team</group>
+        </sharedTo>
+        <criteriaItems>
+            <field>RecordTypeId</field>
+            <operation>equals</operation>
+            <value>Comm Wholesale Leads</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+    <sharingCriteriaRules>
+        <fullName>Comm_Wholesale_and_LM_Leads</fullName>
+        <accessLevel>Edit</accessLevel>
+        <label>Comm Wholesale and LM Leads</label>
+        <sharedTo>
+            <role>American_Bath_Group_HIerarchy</role>
+        </sharedTo>
+        <criteriaItems>
+            <field>RecordTypeId</field>
+            <operation>equals</operation>
+            <value>Comm Wholesale Leads,LM Direct Leads</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+    <sharingCriteriaRules>
+        <fullName>LM_Direct_Sales_Lead_Access</fullName>
+        <accessLevel>Edit</accessLevel>
+        <label>LM Direct Sales Lead Access</label>
+        <sharedTo>
+            <role>LM_Direct_Sales</role>
+        </sharedTo>
+        <criteriaItems>
+            <field>RecordTypeId</field>
+            <operation>equals</operation>
+            <value>Comm Wholesale Leads,LM Direct Leads</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+</SharingRules>

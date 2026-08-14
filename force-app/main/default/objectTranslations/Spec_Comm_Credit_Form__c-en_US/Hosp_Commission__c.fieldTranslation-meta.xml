@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Hosp Commission % --></label>
+    <name>Hosp_Commission__c</name>
+    <picklistValues>
+        <masterLabel>0.5% - After achieving sales of *$2,000,000 (two million dollars) (*material only) generated from your specifications you will be paid 0.5% (half of one percent) commission on specified jobs sold by MPL|IMI sales team</masterLabel>
+        <translation><!-- 0.5% - After achieving sales of *$2,000,000 (two million dollars) (*material only) generated from your specifications you will be paid 0.5% (half of one percent) commission on specified jobs sold by MPL|IMI sales team --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>0.50%-Calligraphy 0.50% commission on any one-time spec encompassing calligraphy shower walls</masterLabel>
+        <translation><!-- 0.50%-Calligraphy 0.50% commission on any one-time spec encompassing calligraphy shower walls --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>2.5% - Gridscape: 2.5% commission on any one-time spec encompassing Gridscape shower glass</masterLabel>
+        <translation><!-- 2.5% - Gridscape: 2.5% commission on any one-time spec encompassing Gridscape shower glass --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Standard_Color__c</fullName>
+    <description>Select on color, this will also contribute to the UPC code</description>
+    <inlineHelpText>Select on color, this will also contribute to the UPC code</inlineHelpText>
+    <label>Product Standard Color</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>White</fullName>
+                <default>false</default>
+                <label>White</label>
+            </value>
+            <value>
+                <fullName>Bone</fullName>
+                <default>false</default>
+                <label>Bone</label>
+            </value>
+            <value>
+                <fullName>Biscuit</fullName>
+                <default>false</default>
+                <label>Biscuit</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>3</visibleLines>
+</CustomField>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Specifier__c</fullName>
+    <inlineHelpText>Use if the Specifier is outside the project territory</inlineHelpText>
+    <label>Specifier</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Andrew Sharpe</fullName>
+                <default>false</default>
+                <label>Andrew Sharpe</label>
+            </value>
+            <value>
+                <fullName>Dan Ford</fullName>
+                <default>false</default>
+                <label>Dan Ford</label>
+            </value>
+            <value>
+                <fullName>Joe Grote</fullName>
+                <default>false</default>
+                <label>Joe Grote</label>
+            </value>
+            <value>
+                <fullName>Jourdan Merritt</fullName>
+                <default>false</default>
+                <label>Jourdan Merritt</label>
+            </value>
+            <value>
+                <fullName>Ray Ferri</fullName>
+                <default>false</default>
+                <label>Ray Ferri</label>
+            </value>
+            <value>
+                <fullName>Richele Smith</fullName>
+                <default>false</default>
+                <label>Richele Smith</label>
+            </value>
+            <value>
+                <fullName>Rita Kuhn</fullName>
+                <default>false</default>
+                <label>Rita Kuhn</label>
+            </value>
+            <value>
+                <fullName>None</fullName>
+                <default>false</default>
+                <label>None</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

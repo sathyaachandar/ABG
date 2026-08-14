@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>BAD FIELD REPAIR</fullName>
+        <default>false</default>
+        <label>BAD FIELD REPAIR</label>
+    </customValue>
+    <customValue>
+        <fullName>BOOTZ GIVE 50</fullName>
+        <default>false</default>
+        <label>BOOTZ GIVE 50</label>
+    </customValue>
+    <customValue>
+        <fullName>INSPECTION ONLY</fullName>
+        <default>false</default>
+        <label>INSPECTION ONLY</label>
+    </customValue>
+    <customValue>
+        <fullName>MANUFACTURING DEFECT</fullName>
+        <default>false</default>
+        <label>MANUFACTURING DEFECT</label>
+    </customValue>
+    <customValue>
+        <fullName>MANUFACTURING ERROR</fullName>
+        <default>false</default>
+        <label>MANUFACTURING ERROR</label>
+    </customValue>
+    <customValue>
+        <fullName>SALES CONCESSION</fullName>
+        <default>false</default>
+        <label>SALES CONCESSION</label>
+    </customValue>
+    <customValue>
+        <fullName>SALES CONCESSION FIELD DESTROY</fullName>
+        <default>false</default>
+        <label>SALES CONCESSION FIELD DESTROY</label>
+    </customValue>
+    <customValue>
+        <fullName>SETTLEMENT</fullName>
+        <default>false</default>
+        <label>SETTLEMENT</label>
+    </customValue>
+    <customValue>
+        <fullName>SHIPPING DAMAGE</fullName>
+        <default>false</default>
+        <label>SHIPPING DAMAGE</label>
+    </customValue>
+    <customValue>
+        <fullName>SHIPPING DAMAGE-FIELD DESTROY</fullName>
+        <default>false</default>
+        <label>SHIPPING DAMAGE-FIELD DESTROY</label>
+    </customValue>
+    <customValue>
+        <fullName>UNDETERMINED</fullName>
+        <default>false</default>
+        <label>UNDETERMINED</label>
+    </customValue>
+    <masterLabel>Warranty Type</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

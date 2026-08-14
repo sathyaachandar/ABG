@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Plant_s_Supplying__c</fullName>
+    <label>Plant(s) Supplying</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>ARMSTRONG (MX)</fullName>
+                <default>false</default>
+                <label>ARMSTRONG (MX)</label>
+            </value>
+            <value>
+                <fullName>BELLINGHAM (MX)</fullName>
+                <default>false</default>
+                <label>BELLINGHAM (MX)</label>
+            </value>
+            <value>
+                <fullName>BOOTZ</fullName>
+                <default>false</default>
+                <label>BOOTZ</label>
+            </value>
+            <value>
+                <fullName>CENTRALIA (SW)</fullName>
+                <default>false</default>
+                <label>CENTRALIA (SW)</label>
+            </value>
+            <value>
+                <fullName>CLARION</fullName>
+                <default>false</default>
+                <label>CLARION</label>
+            </value>
+            <value>
+                <fullName>CLIFTON (PR)</fullName>
+                <default>false</default>
+                <label>CLIFTON (PR)</label>
+            </value>
+            <value>
+                <fullName>CORONA (AQ)</fullName>
+                <default>false</default>
+                <label>CORONA (AQ)</label>
+            </value>
+            <value>
+                <fullName>ENNIS (PR)</fullName>
+                <default>false</default>
+                <label>ENNIS (PR)</label>
+            </value>
+            <value>
+                <fullName>E-TOWN (AQ)</fullName>
+                <default>false</default>
+                <label>E-TOWN (AQ)</label>
+            </value>
+            <value>
+                <fullName>DENNISON FL</fullName>
+                <default>false</default>
+                <label>DENNISON (FL)</label>
+            </value>
+            <value>
+                <fullName>MADERA FL</fullName>
+                <default>false</default>
+                <label>MADERA (FL)</label>
+            </value>
+            <value>
+                <fullName>HAMILTON (PR)</fullName>
+                <default>false</default>
+                <label>HAMILTON (PR)</label>
+            </value>
+            <value>
+                <fullName>LACHINE (MX)</fullName>
+                <default>false</default>
+                <label>LACHINE (MX)</label>
+            </value>
+            <value>
+                <fullName>LANCASTER (AQ)</fullName>
+                <default>false</default>
+                <label>LANCASTER (AQ)</label>
+            </value>
+            <value>
+                <fullName>MARTINSBURG (MX)</fullName>
+                <default>false</default>
+                <label>MARTINSBURG (MX)</label>
+            </value>
+            <value>
+                <fullName>MOAPA (AQ)</fullName>
+                <default>false</default>
+                <label>MOAPA (AQ)</label>
+            </value>
+            <value>
+                <fullName>PLYMOUTH (MX)</fullName>
+                <default>false</default>
+                <label>PLYMOUTH (MX)</label>
+            </value>
+            <value>
+                <fullName>SAINT-MARIE (MX)</fullName>
+                <default>false</default>
+                <label>SAINT-MARIE (MX)</label>
+            </value>
+            <value>
+                <fullName>SAVANNAH (PR)</fullName>
+                <default>false</default>
+                <label>SAVANNAH (PR)</label>
+            </value>
+            <value>
+                <fullName>SOBO (AQ)</fullName>
+                <default>false</default>
+                <label>SOBO (AQ)</label>
+            </value>
+            <value>
+                <fullName>THREE RIVERS (AQ)</fullName>
+                <default>false</default>
+                <label>THREE RIVERS (AQ)</label>
+            </value>
+            <value>
+                <fullName>TRING (MX)</fullName>
+                <default>false</default>
+                <label>TRING (MX)</label>
+            </value>
+            <value>
+                <fullName>VALDOSTA (AQ)</fullName>
+                <default>false</default>
+                <label>VALDOSTA (AQ)</label>
+            </value>
+            <value>
+                <fullName>VALDOSTA (MX)</fullName>
+                <default>false</default>
+                <label>VALDOSTA (MX)</label>
+            </value>
+            <value>
+                <fullName>YELM (AQ)</fullName>
+                <default>false</default>
+                <label>YELM (AQ)</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

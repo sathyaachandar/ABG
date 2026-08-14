@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Bootz/Am.Std Bonus Total $ --></label>
+    <name>Bootz_Am_Std_Bonus_Total__c</name>
+</CustomFieldTranslation>

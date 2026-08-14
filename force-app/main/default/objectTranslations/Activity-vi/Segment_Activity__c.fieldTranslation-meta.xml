@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Segment Activity --></label>
+    <name>Segment_Activity__c</name>
+    <picklistValues>
+        <masterLabel>After Market</masterLabel>
+        <translation><!-- After Market --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Commercial</masterLabel>
+        <translation><!-- Commercial --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hospitality</masterLabel>
+        <translation><!-- Hospitality --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Manuf. Housing</masterLabel>
+        <translation><!-- Manuf. Housing --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Modular</masterLabel>
+        <translation><!-- Modular --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Multi Family</masterLabel>
+        <translation><!-- Multi Family --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Multi Family, Single Family</masterLabel>
+        <translation><!-- Multi Family, Single Family --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other</masterLabel>
+        <translation><!-- Other --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RV</masterLabel>
+        <translation><!-- RV --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Single Family</masterLabel>
+        <translation><!-- Single Family --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tiny Home</masterLabel>
+        <translation><!-- Tiny Home --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

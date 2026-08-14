@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>64.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <environments>Default</environments>
+    <interviewLabel>CPS_Send_Notification_For_Credit_Entitlement {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>[CPS] Send Notification For Credit Entitlement</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>CPS_Send_Notification_to_Supervisor_Group_on_Milestone_Violation</targetReference>
+        </connector>
+    </start>
+    <status>Obsolete</status>
+    <subflows>
+        <name>CPS_Send_Notification_to_Supervisor_Group_on_Milestone_Violation</name>
+        <label>CPS Send Notification to Supervisor Group on Milestone Violation</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <flowName>CPS_Send_Notification_to_Supervisor_Group_on_Milestone_Violation</flowName>
+        <inputAssignments>
+            <name>case_id</name>
+            <value>
+                <elementReference>case_id</elementReference>
+            </value>
+        </inputAssignments>
+    </subflows>
+    <variables>
+        <description>Case Id</description>
+        <name>case_id</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>true</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+</Flow>

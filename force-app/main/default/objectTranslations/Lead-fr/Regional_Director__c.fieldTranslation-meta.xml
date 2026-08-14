@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Regional Director --></label>
+    <name>Regional_Director__c</name>
+    <picklistValues>
+        <masterLabel>Brian Reel</masterLabel>
+        <translation><!-- Brian Reel --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Heath Archer</masterLabel>
+        <translation><!-- Heath Archer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>James Way</masterLabel>
+        <translation><!-- James Way --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jeff Strabala</masterLabel>
+        <translation><!-- Jeff Strabala --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jimmy Profita</masterLabel>
+        <translation><!-- Jimmy Profita --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Joe Fazio</masterLabel>
+        <translation><!-- Joe Fazio --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>John Reynolds</masterLabel>
+        <translation><!-- John Reynolds --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kate Emery</masterLabel>
+        <translation><!-- Kate Emery --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kenny Brooks</masterLabel>
+        <translation><!-- Kenny Brooks --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kevin Brown</masterLabel>
+        <translation><!-- Kevin Brown --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mike Pugh</masterLabel>
+        <translation><!-- Mike Pugh --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tara Voss</masterLabel>
+        <translation><!-- Tara Voss --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

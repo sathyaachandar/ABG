@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Manufactured Structures RSM --></help>
+    <label><!-- MS RSM --></label>
+    <name>MS_RSM__c</name>
+    <picklistValues>
+        <masterLabel>Callan Weakly</masterLabel>
+        <translation><!-- Callan Weakly --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>James Levins</masterLabel>
+        <translation><!-- James Levins --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jordan Schroeder</masterLabel>
+        <translation><!-- Jordan Schroeder --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kenny Brooks</masterLabel>
+        <translation><!-- Kenny Brooks --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kyle Rader</masterLabel>
+        <translation><!-- Kyle Rader --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shane Chastain</masterLabel>
+        <translation><!-- Shane Chastain --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

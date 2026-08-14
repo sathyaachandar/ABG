@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Program_Duration_Months__c</fullName>
+    <label>Program Duration (Months)</label>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>12 Months</fullName>
+                <default>false</default>
+                <label>12 Months</label>
+            </value>
+            <value>
+                <fullName>13 Months</fullName>
+                <default>false</default>
+                <label>13 Months</label>
+            </value>
+            <value>
+                <fullName>14 Months</fullName>
+                <default>false</default>
+                <label>14 Months</label>
+            </value>
+            <value>
+                <fullName>15 Months</fullName>
+                <default>false</default>
+                <label>15 Months</label>
+            </value>
+            <value>
+                <fullName>16 Months</fullName>
+                <default>false</default>
+                <label>16 Months</label>
+            </value>
+            <value>
+                <fullName>17 Months</fullName>
+                <default>false</default>
+                <label>17 Months</label>
+            </value>
+            <value>
+                <fullName>18 Months</fullName>
+                <default>false</default>
+                <label>18 Months</label>
+            </value>
+            <value>
+                <fullName>19 Months</fullName>
+                <default>false</default>
+                <label>19 Months</label>
+            </value>
+            <value>
+                <fullName>20 Months</fullName>
+                <default>false</default>
+                <label>20 Months</label>
+            </value>
+            <value>
+                <fullName>21 Months</fullName>
+                <default>false</default>
+                <label>21 Months</label>
+            </value>
+            <value>
+                <fullName>22 Months</fullName>
+                <default>false</default>
+                <label>22 Months</label>
+            </value>
+            <value>
+                <fullName>23 Months</fullName>
+                <default>false</default>
+                <label>23 Months</label>
+            </value>
+            <value>
+                <fullName>24 Months</fullName>
+                <default>false</default>
+                <label>24 Months</label>
+            </value>
+            <value>
+                <fullName>25 Months</fullName>
+                <default>false</default>
+                <label>25 Months</label>
+            </value>
+            <value>
+                <fullName>26 Months</fullName>
+                <default>false</default>
+                <label>26 Months</label>
+            </value>
+            <value>
+                <fullName>27 Months</fullName>
+                <default>false</default>
+                <label>27 Months</label>
+            </value>
+            <value>
+                <fullName>28 Months</fullName>
+                <default>false</default>
+                <label>28 Months</label>
+            </value>
+            <value>
+                <fullName>29 Months</fullName>
+                <default>false</default>
+                <label>29 Months</label>
+            </value>
+            <value>
+                <fullName>30 Months</fullName>
+                <default>false</default>
+                <label>30 Months</label>
+            </value>
+            <value>
+                <fullName>31 Months</fullName>
+                <default>false</default>
+                <label>31 Months</label>
+            </value>
+            <value>
+                <fullName>32 Months</fullName>
+                <default>false</default>
+                <label>32 Months</label>
+            </value>
+            <value>
+                <fullName>33 Months</fullName>
+                <default>false</default>
+                <label>33 Months</label>
+            </value>
+            <value>
+                <fullName>34 Months</fullName>
+                <default>false</default>
+                <label>34 Months</label>
+            </value>
+            <value>
+                <fullName>35 Months</fullName>
+                <default>false</default>
+                <label>35 Months</label>
+            </value>
+            <value>
+                <fullName>36 Months</fullName>
+                <default>false</default>
+                <label>36 Months</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

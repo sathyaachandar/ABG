@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Bath Type --></label>
+    <name>Bath_Type__c</name>
+    <picklistValues>
+        <masterLabel>AcrylX</masterLabel>
+        <translation><!-- AcrylX --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cast Acrylic</masterLabel>
+        <translation><!-- Cast Acrylic --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Freestanding</masterLabel>
+        <translation><!-- Freestanding --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ICON Base</masterLabel>
+        <translation><!-- ICON Base --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Laundry/Utility Sink</masterLabel>
+        <translation><!-- Laundry/Utility Sink --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NexTile</masterLabel>
+        <translation><!-- NexTile --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Porcelain</masterLabel>
+        <translation><!-- Porcelain --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SMIN</masterLabel>
+        <translation><!-- SMIN --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shower Door</masterLabel>
+        <translation><!-- Shower Door --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Subway Tile</masterLabel>
+        <translation><!-- Subway Tile --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Swanstone</masterLabel>
+        <translation><!-- Swanstone --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Utile</masterLabel>
+        <translation><!-- Utile --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Veritek Base</masterLabel>
+        <translation><!-- Veritek Base --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Veritek Pro</masterLabel>
+        <translation><!-- Veritek Pro --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

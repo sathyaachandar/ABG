@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Channel_Focus__c</fullName>
+    <label>Channel Focus</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>true</sorted>
+            <value>
+                <fullName>AFFORDABLE HOUSING</fullName>
+                <default>false</default>
+                <label>AFFORDABLE HOUSING</label>
+            </value>
+            <value>
+                <fullName>HEALTHCARE</fullName>
+                <default>false</default>
+                <label>HEALTHCARE</label>
+            </value>
+            <value>
+                <fullName>HIGH TRAFFIC</fullName>
+                <default>false</default>
+                <label>HIGH TRAFFIC</label>
+            </value>
+            <value>
+                <fullName>HOSPITALITY</fullName>
+                <default>false</default>
+                <label>HOSPITALITY</label>
+            </value>
+            <value>
+                <fullName>MILITARY HOUSING</fullName>
+                <default>false</default>
+                <label>MILITARY HOUSING</label>
+            </value>
+            <value>
+                <fullName>MODULAR</fullName>
+                <default>false</default>
+                <label>MODULAR</label>
+            </value>
+            <value>
+                <fullName>MULTI-FAMILY HOUSING</fullName>
+                <default>false</default>
+                <label>MULTI-FAMILY HOUSING</label>
+            </value>
+            <value>
+                <fullName>OTHER</fullName>
+                <default>false</default>
+                <label>OTHER</label>
+            </value>
+            <value>
+                <fullName>SENIOR LIVING</fullName>
+                <default>false</default>
+                <label>SENIOR LIVING</label>
+            </value>
+            <value>
+                <fullName>SINGLE RESIDENTIAL</fullName>
+                <default>false</default>
+                <label>SINGLE RESIDENTIAL</label>
+            </value>
+            <value>
+                <fullName>STUDENT HOUSING</fullName>
+                <default>false</default>
+                <label>STUDENT HOUSING</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

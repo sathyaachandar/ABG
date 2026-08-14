@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Hospitality Sales Shared Opp --></label>
+    <name>Hospitality_Sales_Shared_Opp__c</name>
+    <picklistValues>
+        <masterLabel>Alex Robinson</masterLabel>
+        <translation><!-- Alex Robinson --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Clint Hines</masterLabel>
+        <translation><!-- Clint Hines --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jacob Lerman</masterLabel>
+        <translation><!-- Jacob Lerman --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kathryn Perry</masterLabel>
+        <translation><!-- Kathryn Perry --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Raif Sula</masterLabel>
+        <translation><!-- Raif Sula --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Stacy Reardon</masterLabel>
+        <translation><!-- Stacy Reardon --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Steve Norris</masterLabel>
+        <translation><!-- Steve Norris --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

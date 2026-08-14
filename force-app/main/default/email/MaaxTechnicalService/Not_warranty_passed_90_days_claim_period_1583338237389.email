@@ -1,0 +1,82 @@
+<html>
+ <head> 
+  <title></title> 
+ </head> 
+ <body style="height: auto; min-height: auto;">
+  <meta content="text/html; charset=utf-8" /> 
+  <meta name="ProgId" content="Word.Document" /> 
+  <meta name="Generator" content="Microsoft Word 15" /> 
+  <meta name="Originator" content="Microsoft Word 15" /> 
+  <style type="text/css"><!--
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;
+	mso-font-charset:0;
+	mso-generic-font-family:roman;
+	mso-font-pitch:variable;
+	mso-font-signature:3 0 0 0 1 0;}
+@font-face
+	{font-family:Calibri;
+	panose-1:2 15 5 2 2 2 4 3 2 4;
+	mso-font-charset:0;
+	mso-generic-font-family:swiss;
+	mso-font-pitch:variable;
+	mso-font-signature:-536858881 -1073732485 9 0 511 0;}
+@font-face
+	{font-family:"Century Gothic";
+	panose-1:2 11 5 2 2 2 2 2 2 4;
+	mso-font-charset:0;
+	mso-generic-font-family:swiss;
+	mso-font-pitch:variable;
+	mso-font-signature:647 0 0 0 159 0;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-parent:"";
+	margin:0in;
+	margin-bottom:.0001pt;
+	mso-pagination:widow-orphan;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;
+	mso-fareast-font-family:Calibri;
+	mso-fareast-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-ansi-language:FR-CA;
+	mso-fareast-language:FR-CA;}
+.MsoChpDefault
+	{mso-style-type:export-only;
+	mso-default-props:yes;
+	font-family:"Calibri",sans-serif;
+	mso-ascii-font-family:Calibri;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:Calibri;
+	mso-fareast-theme-font:minor-latin;
+	mso-hansi-font-family:Calibri;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:minor-bidi;
+	mso-ansi-language:FR-CA;}
+.MsoPapDefault
+	{mso-style-type:export-only;
+	margin-bottom:8.0pt;
+	line-height:107%;}
+@page WordSection1
+	{size:8.5in 11.0in;
+	margin:1.0in 1.0in 1.0in 1.0in;
+	mso-header-margin:.5in;
+	mso-footer-margin:.5in;
+	mso-paper-source:0;}
+div.WordSection1
+	{page:WordSection1;}
+-->
+
+
+  </style> 
+  <p class="MsoNormal"><span lang="EN-CA">Good morning/ afternoon,&nbsp;<br /> <br /> We acknowledge receiving your request and pictures. However, following the review of the pictures, the damages were determined to be handling issue and not manufacturing defects. </span></p> 
+  <p class="MsoNormal"><span lang="EN-CA">Therefore, we will not be providing a warranty repair for unit with serial#&nbsp;(enter # ).</span></p> 
+  <p class="MsoNormal"><span style="color: black; background: white;">We will then close your file #(enter file#). However, if you have any additional information that would help us revise our decision, it would be our pleasure to update your file accordingly.</span><br /> <br /> <span lang="EN-CA">Thank you for your cooperation and have a great day!&nbsp;</span><span lang="EN-CA" style="font-size:12.0pt;font-family:&quot;Century Gothic&quot;,sans-serif;
+mso-ansi-language:EN-CA"> </span></p>
+ </body>
+</html>

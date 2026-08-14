@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Laurel Mountain Brands --></label>
+    <name>Laurel_Mountain_Brands__c</name>
+    <picklistValues>
+        <masterLabel>Briggs</masterLabel>
+        <translation><!-- Briggs --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dreamline</masterLabel>
+        <translation><!-- Dreamline --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>IMI</masterLabel>
+        <translation><!-- IMI --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Laurel Mountain</masterLabel>
+        <translation><!-- Laurel Mountain --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Laurel Mountain SMC Pro</masterLabel>
+        <translation><!-- Laurel Mountain SMC Pro --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

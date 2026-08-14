@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Take Off Type --></label>
+    <name>Take_Off_Type__c</name>
+    <picklistValues>
+        <masterLabel>Count</masterLabel>
+        <translation><!-- Count --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Full Take Off</masterLabel>
+        <translation><!-- Full Take Off --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NA</masterLabel>
+        <translation><!-- NA --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Review</masterLabel>
+        <translation><!-- Review --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

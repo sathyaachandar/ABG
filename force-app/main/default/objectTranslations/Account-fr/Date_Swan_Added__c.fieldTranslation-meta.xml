@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Date account was added as a Target --></help>
+    <label><!-- Date Swan Added --></label>
+    <name>Date_Swan_Added__c</name>
+</CustomFieldTranslation>

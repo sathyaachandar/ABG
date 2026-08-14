@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- The name of the List View. Enter it exactly as it is displayed when viewing it on the List View itself. Alternatively, you can also enter &quot;All&quot; which will allow the User from the specified profiles to see all List Views. --></help>
+    <label><!-- List View Name --></label>
+    <name>List_View_Name__c</name>
+</CustomFieldTranslation>

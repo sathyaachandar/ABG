@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>IMI_specified_in_the_plans_spec__c</fullName>
+    <label>IMI specified in the plans/spec?</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Basis of design</fullName>
+                <default>false</default>
+                <label>Basis of design</label>
+            </value>
+            <value>
+                <fullName>2nd alternate</fullName>
+                <default>false</default>
+                <label>2nd alternate</label>
+            </value>
+            <value>
+                <fullName>3rd/4th alternate</fullName>
+                <default>false</default>
+                <label>3rd/4th alternate</label>
+            </value>
+            <value>
+                <fullName>IMI not specified in plans/specs</fullName>
+                <default>false</default>
+                <label>IMI not specified in plans/specs</label>
+            </value>
+            <value>
+                <fullName>Spec. N/A in takeoff</fullName>
+                <default>false</default>
+                <label>Spec. N/A in takeoff</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

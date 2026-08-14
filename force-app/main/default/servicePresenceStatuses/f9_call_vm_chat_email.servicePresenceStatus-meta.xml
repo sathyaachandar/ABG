@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ServicePresenceStatus xmlns="http://soap.sforce.com/2006/04/metadata">
+    <channels>
+        <channel>Email_Service</channel>
+        <channel>F9_Custom_CALL</channel>
+        <channel>F9_Custom_VOICE_MAIL</channel>
+    </channels>
+    <label>All</label>
+</ServicePresenceStatus>

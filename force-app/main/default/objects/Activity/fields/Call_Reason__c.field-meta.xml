@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Call_Reason__c</fullName>
+    <label>Call Reason</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Billing questions</fullName>
+                <default>false</default>
+                <label>Billing questions</label>
+            </value>
+            <value>
+                <fullName>Consumers</fullName>
+                <default>false</default>
+                <label>Consumers</label>
+            </value>
+            <value>
+                <fullName>Expedite request</fullName>
+                <default>false</default>
+                <label>Expedite request</label>
+            </value>
+            <value>
+                <fullName>Modify an Order</fullName>
+                <default>false</default>
+                <label>Modify an Order</label>
+            </value>
+            <value>
+                <fullName>Pricing_Product_Info_Price_List</fullName>
+                <default>false</default>
+                <label>Pricing/Product Info/Price List</label>
+            </value>
+            <value>
+                <fullName>Request for contact info</fullName>
+                <default>false</default>
+                <label>Request for contact info</label>
+            </value>
+            <value>
+                <fullName>Returns/Credits</fullName>
+                <default>false</default>
+                <label>Returns/Credits</label>
+            </value>
+            <value>
+                <fullName>Status of Order</fullName>
+                <default>false</default>
+                <label>Status of Order</label>
+            </value>
+            <value>
+                <fullName>Tech support</fullName>
+                <default>false</default>
+                <label>Tech support</label>
+            </value>
+            <value>
+                <fullName>Transferred Calls</fullName>
+                <default>false</default>
+                <label>Transferred Calls</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

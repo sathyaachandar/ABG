@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <description>Start of Job</description>
+    <encodingKey>ISO-8859-1</encodingKey>
+    <name>SOJ</name>
+    <style>none</style>
+    <subject>Thank You~!!~</subject>
+    <textOnly>I wanted to thank you for your using our product on you job. 
+
+Please feel free to contact us for you job needs.  
+
+Melonie Bullman- Commercial Project Manager-  731-438-5137  mbullman@americanbathgroup.com</textOnly>
+    <type>custom</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

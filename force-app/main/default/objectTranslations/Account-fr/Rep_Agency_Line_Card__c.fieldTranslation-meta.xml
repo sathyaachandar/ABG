@@ -1,0 +1,606 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Enter all the line this Rep Agency Represents other than Praxis, Aquatic or Bootz --></help>
+    <label><!-- Rep Agency Line Card --></label>
+    <name>Rep_Agency_Line_Card__c</name>
+    <picklistValues>
+        <masterLabel>ADS</masterLabel>
+        <translation><!-- ADS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AFA Stainless</masterLabel>
+        <translation><!-- AFA Stainless --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Accor Stops</masterLabel>
+        <translation><!-- Accor Stops --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Advance Products</masterLabel>
+        <translation><!-- Advance Products --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Advance Tabco</masterLabel>
+        <translation><!-- Advance Tabco --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Amerec</masterLabel>
+        <translation><!-- Amerec --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>American Plumber</masterLabel>
+        <translation><!-- American Plumber --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>American Standard</masterLabel>
+        <translation><!-- American Standard --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Americh</masterLabel>
+        <translation><!-- Americh --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Anvil</masterLabel>
+        <translation><!-- Anvil --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Apollo Valves</masterLabel>
+        <translation><!-- Apollo Valves --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ArrowHead</masterLabel>
+        <translation><!-- ArrowHead --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Artisan</masterLabel>
+        <translation><!-- Artisan --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Asahi America</masterLabel>
+        <translation><!-- Asahi America --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BK Resources</masterLabel>
+        <translation><!-- BK Resources --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Basco</masterLabel>
+        <translation><!-- Basco --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Blanco</masterLabel>
+        <translation><!-- Blanco --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Blue Angels Pump</masterLabel>
+        <translation><!-- Blue Angels Pump --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bobrick</masterLabel>
+        <translation><!-- Bobrick --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bootz</masterLabel>
+        <translation><!-- Bootz --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Boshart</masterLabel>
+        <translation><!-- Boshart --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bradley Corporation</masterLabel>
+        <translation><!-- Bradley Corporation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BrassCraft</masterLabel>
+        <translation><!-- BrassCraft --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Brizo</masterLabel>
+        <translation><!-- Brizo --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>C&amp;S Mfg</masterLabel>
+        <translation><!-- C&amp;S Mfg --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CSB International</masterLabel>
+        <translation><!-- CSB International --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>California Faucets</masterLabel>
+        <translation><!-- California Faucets --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Canplas</masterLabel>
+        <translation><!-- Canplas --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cash Acme</masterLabel>
+        <translation><!-- Cash Acme --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Charlotte Pipe</masterLabel>
+        <translation><!-- Charlotte Pipe --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Charman Mfg.</masterLabel>
+        <translation><!-- Charman Mfg. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Chicago Faucet</masterLabel>
+        <translation><!-- Chicago Faucet --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Church</masterLabel>
+        <translation><!-- Church --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Commercial Enemeline</masterLabel>
+        <translation><!-- Commercial Enemeline --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Coral</masterLabel>
+        <translation><!-- Coral --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cresline</masterLabel>
+        <translation><!-- Cresline --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dallas Specialty</masterLabel>
+        <translation><!-- Dallas Specialty --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Danze</masterLabel>
+        <translation><!-- Danze --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Decolav</masterLabel>
+        <translation><!-- Decolav --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Delta</masterLabel>
+        <translation><!-- Delta --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Elcoma Metal Fab</masterLabel>
+        <translation><!-- Elcoma Metal Fab --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Elkay</masterLabel>
+        <translation><!-- Elkay --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Elkhart Products</masterLabel>
+        <translation><!-- Elkhart Products --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Empire Industries</masterLabel>
+        <translation><!-- Empire Industries --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Everflux</masterLabel>
+        <translation><!-- Everflux --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Febco</masterLabel>
+        <translation><!-- Febco --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Fernco</masterLabel>
+        <translation><!-- Fernco --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Fiat</masterLabel>
+        <translation><!-- Fiat --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Fisher Faucet Products</masterLabel>
+        <translation><!-- Fisher Faucet Products --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Flint &amp; Walling</masterLabel>
+        <translation><!-- Flint &amp; Walling --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Florestone</masterLabel>
+        <translation><!-- Florestone --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Fluidmaster</masterLabel>
+        <translation><!-- Fluidmaster --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FraJon Air Valves</masterLabel>
+        <translation><!-- FraJon Air Valves --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>GPK</masterLabel>
+        <translation><!-- GPK --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Gerber</masterLabel>
+        <translation><!-- Gerber --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Guardian</masterLabel>
+        <translation><!-- Guardian --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hamilton</masterLabel>
+        <translation><!-- Hamilton --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hansgrohe</masterLabel>
+        <translation><!-- Hansgrohe --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Houzer</masterLabel>
+        <translation><!-- Houzer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hydro Massage</masterLabel>
+        <translation><!-- Hydro Massage --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>IPS</masterLabel>
+        <translation><!-- IPS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Indiana Seal</masterLabel>
+        <translation><!-- Indiana Seal --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Intersan Manufacturing</masterLabel>
+        <translation><!-- Intersan Manufacturing --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ipex</masterLabel>
+        <translation><!-- Ipex --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Irwin</masterLabel>
+        <translation><!-- Irwin --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>J-B Products</masterLabel>
+        <translation><!-- J-B Products --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jacuzzi</masterLabel>
+        <translation><!-- Jacuzzi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jason</masterLabel>
+        <translation><!-- Jason --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jay R. Smith</masterLabel>
+        <translation><!-- Jay R. Smith --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jones Stephens</masterLabel>
+        <translation><!-- Jones Stephens --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Josam</masterLabel>
+        <translation><!-- Josam --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Just Mfg</masterLabel>
+        <translation><!-- Just Mfg --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Just SS Sinks</masterLabel>
+        <translation><!-- Just SS Sinks --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>KR Specialties</masterLabel>
+        <translation><!-- KR Specialties --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Keeney Manufacturing</masterLabel>
+        <translation><!-- Keeney Manufacturing --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kingston Brass</masterLabel>
+        <translation><!-- Kingston Brass --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kitz</masterLabel>
+        <translation><!-- Kitz --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lasco Fittings</masterLabel>
+        <translation><!-- Lasco Fittings --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Legend</masterLabel>
+        <translation><!-- Legend --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Leonard Valve</masterLabel>
+        <translation><!-- Leonard Valve --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Liberty Pumps</masterLabel>
+        <translation><!-- Liberty Pumps --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mansfield</masterLabel>
+        <translation><!-- Mansfield --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Matco-Norca</masterLabel>
+        <translation><!-- Matco-Norca --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Maxx</masterLabel>
+        <translation><!-- Maxx --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>McGuire</masterLabel>
+        <translation><!-- McGuire --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Midland Metal</masterLabel>
+        <translation><!-- Midland Metal --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mifab</masterLabel>
+        <translation><!-- Mifab --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mirolin</masterLabel>
+        <translation><!-- Mirolin --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mr. Steam</masterLabel>
+        <translation><!-- Mr. Steam --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mueller Steam</masterLabel>
+        <translation><!-- Mueller Steam --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mustee</masterLabel>
+        <translation><!-- Mustee --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Naco</masterLabel>
+        <translation><!-- Naco --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Neo</masterLabel>
+        <translation><!-- Neo --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Nibco</masterLabel>
+        <translation><!-- Nibco --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Noble</masterLabel>
+        <translation><!-- Noble --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>North American Pipe</masterLabel>
+        <translation><!-- North American Pipe --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Northern Pipe</masterLabel>
+        <translation><!-- Northern Pipe --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Oasis Ind</masterLabel>
+        <translation><!-- Oasis Ind --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Oatey</masterLabel>
+        <translation><!-- Oatey --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Omni Flow Controls</masterLabel>
+        <translation><!-- Omni Flow Controls --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Orion</masterLabel>
+        <translation><!-- Orion --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PDM Preinsulated Pipes</masterLabel>
+        <translation><!-- PDM Preinsulated Pipes --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PPP</masterLabel>
+        <translation><!-- PPP --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Peerless</masterLabel>
+        <translation><!-- Peerless --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pentair</masterLabel>
+        <translation><!-- Pentair --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pfister</masterLabel>
+        <translation><!-- Pfister --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Plastic Trends</masterLabel>
+        <translation><!-- Plastic Trends --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Plumbtech</masterLabel>
+        <translation><!-- Plumbtech --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Polydrain</masterLabel>
+        <translation><!-- Polydrain --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Powers</masterLabel>
+        <translation><!-- Powers --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Prier</masterLabel>
+        <translation><!-- Prier --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rehau</masterLabel>
+        <translation><!-- Rehau --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rocky Mountain Colby Pipe</masterLabel>
+        <translation><!-- Rocky Mountain Colby Pipe --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Royal Building Products</masterLabel>
+        <translation><!-- Royal Building Products --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shark Bite</masterLabel>
+        <translation><!-- Shark Bite --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sign of the Crab</masterLabel>
+        <translation><!-- Sign of the Crab --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Simmons</masterLabel>
+        <translation><!-- Simmons --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sioux Chief</masterLabel>
+        <translation><!-- Sioux Chief --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sloan</masterLabel>
+        <translation><!-- Sloan --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Solid Cast</masterLabel>
+        <translation><!-- Solid Cast --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Speakman</masterLabel>
+        <translation><!-- Speakman --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SpecSelelect</masterLabel>
+        <translation><!-- SpecSelelect --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Star Shower Doors</masterLabel>
+        <translation><!-- Star Shower Doors --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Steamist</masterLabel>
+        <translation><!-- Steamist --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sterling Shower Doors</masterLabel>
+        <translation><!-- Sterling Shower Doors --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sterling Water Systems</masterLabel>
+        <translation><!-- Sterling Water Systems --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Stern Williams Terrazo</masterLabel>
+        <translation><!-- Stern Williams Terrazo --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Stockham Valves</masterLabel>
+        <translation><!-- Stockham Valves --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Suncraft</masterLabel>
+        <translation><!-- Suncraft --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Swan</masterLabel>
+        <translation><!-- Swan --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>T&amp;S Brass</masterLabel>
+        <translation><!-- T&amp;S Brass --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Taylor Bath Hardware</masterLabel>
+        <translation><!-- Taylor Bath Hardware --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Taymor</masterLabel>
+        <translation><!-- Taymor --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Therapy Tubs</masterLabel>
+        <translation><!-- Therapy Tubs --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Topp</masterLabel>
+        <translation><!-- Topp --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Toto</masterLabel>
+        <translation><!-- Toto --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Trim by Design</masterLabel>
+        <translation><!-- Trim by Design --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Union Brass</masterLabel>
+        <translation><!-- Union Brass --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Uponor</masterLabel>
+        <translation><!-- Uponor --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Viega</masterLabel>
+        <translation><!-- Viega --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Vortens</masterLabel>
+        <translation><!-- Vortens --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Wade</masterLabel>
+        <translation><!-- Wade --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>WaterSaver</masterLabel>
+        <translation><!-- WaterSaver --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Watts</masterLabel>
+        <translation><!-- Watts --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Watts Drainage</masterLabel>
+        <translation><!-- Watts Drainage --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Western Pottery</masterLabel>
+        <translation><!-- Western Pottery --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Willoughby</masterLabel>
+        <translation><!-- Willoughby --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Woodford</masterLabel>
+        <translation><!-- Woodford --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Woody Butts</masterLabel>
+        <translation><!-- Woody Butts --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Zurn</masterLabel>
+        <translation><!-- Zurn --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

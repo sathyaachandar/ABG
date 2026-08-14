@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Defect Location Description --></label>
+    <name>Defect_Location_Description__c</name>
+    <picklistValues>
+        <masterLabel>Air Button</masterLabel>
+        <translation><!-- Air Button --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Air Button Housing</masterLabel>
+        <translation><!-- Air Button Housing --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Air Button Trim</masterLabel>
+        <translation><!-- Air Button Trim --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Air Jet</masterLabel>
+        <translation><!-- Air Jet --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Alignment Pin</masterLabel>
+        <translation><!-- Alignment Pin --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>At Drain</masterLabel>
+        <translation><!-- At Drain --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>At Grabbar</masterLabel>
+        <translation><!-- At Grabbar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Backing Board</masterLabel>
+        <translation><!-- Backing Board --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bar</masterLabel>
+        <translation><!-- Bar --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Blower</masterLabel>
+        <translation><!-- Blower --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Blower Control</masterLabel>
+        <translation><!-- Blower Control --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bottom</masterLabel>
+        <translation><!-- Bottom --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cable Tie</masterLabel>
+        <translation><!-- Cable Tie --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Center</masterLabel>
+        <translation><!-- Center --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Check Valve</masterLabel>
+        <translation><!-- Check Valve --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Control Pad</masterLabel>
+        <translation><!-- Control Pad --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Coupling</masterLabel>
+        <translation><!-- Coupling --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Curtain Rod Cup</masterLabel>
+        <translation><!-- Curtain Rod Cup --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Drain End</masterLabel>
+        <translation><!-- Drain End --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Elbow</masterLabel>
+        <translation><!-- Elbow --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Flex Tubing</masterLabel>
+        <translation><!-- Flex Tubing --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Front</masterLabel>
+        <translation><!-- Front --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Gasket</masterLabel>
+        <translation><!-- Gasket --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Grommet</masterLabel>
+        <translation><!-- Grommet --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hand Held Shower</masterLabel>
+        <translation><!-- Hand Held Shower --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>In Line Heater</masterLabel>
+        <translation><!-- In Line Heater --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Inside</masterLabel>
+        <translation><!-- Inside --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jag4 Switch</masterLabel>
+        <translation><!-- Jag4 Switch --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Left Back Corner</masterLabel>
+        <translation><!-- Left Back Corner --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Left Back Top Corner</masterLabel>
+        <translation><!-- Left Back Top Corner --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Left Bottom Back Corner</masterLabel>
+        <translation><!-- Left Bottom Back Corner --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Left Bottom Front Corner</masterLabel>
+        <translation><!-- Left Bottom Front Corner --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Left Center</masterLabel>
+        <translation><!-- Left Center --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Left Corner</masterLabel>
+        <translation><!-- Left Corner --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Left Front</masterLabel>
+        <translation><!-- Left Front --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Left Front Corner</masterLabel>
+        <translation><!-- Left Front Corner --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Left Top</masterLabel>
+        <translation><!-- Left Top --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Left Top Front Corner</masterLabel>
+        <translation><!-- Left Top Front Corner --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Left Wall</masterLabel>
+        <translation><!-- Left Wall --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Leg</masterLabel>
+        <translation><!-- Leg --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Matrix Jet Face</masterLabel>
+        <translation><!-- Matrix Jet Face --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>N/A</masterLabel>
+        <translation><!-- N/A --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pump</masterLabel>
+        <translation><!-- Pump --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Radius</masterLabel>
+        <translation><!-- Radius --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Radius Back</masterLabel>
+        <translation><!-- Radius Back --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Radius Front</masterLabel>
+        <translation><!-- Radius Front --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Right Back Corner</masterLabel>
+        <translation><!-- Right Back Corner --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Right Back Top Corner</masterLabel>
+        <translation><!-- Right Back Top Corner --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Right Bottom Back Corner</masterLabel>
+        <translation><!-- Right Bottom Back Corner --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Right Bottom Front Corner</masterLabel>
+        <translation><!-- Right Bottom Front Corner --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Right Cener</masterLabel>
+        <translation><!-- Right Cener --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Right Corner</masterLabel>
+        <translation><!-- Right Corner --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Right Front</masterLabel>
+        <translation><!-- Right Front --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Right Front Corner</masterLabel>
+        <translation><!-- Right Front Corner --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Right Top</masterLabel>
+        <translation><!-- Right Top --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Right Top Front Corner</masterLabel>
+        <translation><!-- Right Top Front Corner --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Right Wall</masterLabel>
+        <translation><!-- Right Wall --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Seat</masterLabel>
+        <translation><!-- Seat --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Soap Niche</masterLabel>
+        <translation><!-- Soap Niche --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Suction Return</masterLabel>
+        <translation><!-- Suction Return --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sump End</masterLabel>
+        <translation><!-- Sump End --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Top</masterLabel>
+        <translation><!-- Top --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Top Back Wall</masterLabel>
+        <translation><!-- Top Back Wall --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tubing</masterLabel>
+        <translation><!-- Tubing --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Union</masterLabel>
+        <translation><!-- Union --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>V Jet Face</masterLabel>
+        <translation><!-- V Jet Face --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Vacuum Breaker</masterLabel>
+        <translation><!-- Vacuum Breaker --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Wall</masterLabel>
+        <translation><!-- Wall --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Water Sensor</masterLabel>
+        <translation><!-- Water Sensor --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

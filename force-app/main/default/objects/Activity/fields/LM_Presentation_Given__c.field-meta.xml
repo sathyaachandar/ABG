@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>LM_Presentation_Given__c</fullName>
+    <label>LM Presentation Given</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>LM_Type__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Hospitality Trends</fullName>
+                <default>false</default>
+                <label>Hospitality Trends</label>
+            </value>
+            <value>
+                <fullName>Healthcare</fullName>
+                <default>false</default>
+                <label>Healthcare</label>
+            </value>
+            <value>
+                <fullName>Senior Care</fullName>
+                <default>false</default>
+                <label>Senior Care</label>
+            </value>
+            <value>
+                <fullName>Student Housing</fullName>
+                <default>false</default>
+                <label>Student Housing</label>
+            </value>
+            <value>
+                <fullName>Code</fullName>
+                <default>false</default>
+                <label>Code</label>
+            </value>
+            <value>
+                <fullName>Swan Surfaces</fullName>
+                <default>false</default>
+                <label>Swan Surfaces</label>
+            </value>
+            <value>
+                <fullName>Why ABG</fullName>
+                <default>false</default>
+                <label>Why ABG</label>
+            </value>
+            <value>
+                <fullName>Trailer Review</fullName>
+                <default>false</default>
+                <label>Trailer Review</label>
+            </value>
+            <value>
+                <fullName>New Product Launch</fullName>
+                <default>false</default>
+                <label>New Product Launch</label>
+            </value>
+            <value>
+                <fullName>Not a formal presentation</fullName>
+                <default>false</default>
+                <label>Not a formal presentation</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Meeting/Preso/CEU/Trailer Review</controllingFieldValue>
+            <valueName>Hospitality Trends</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Meeting/Preso/CEU/Trailer Review</controllingFieldValue>
+            <valueName>Healthcare</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Meeting/Preso/CEU/Trailer Review</controllingFieldValue>
+            <valueName>Senior Care</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Meeting/Preso/CEU/Trailer Review</controllingFieldValue>
+            <valueName>Student Housing</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Meeting/Preso/CEU/Trailer Review</controllingFieldValue>
+            <valueName>Code</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Meeting/Preso/CEU/Trailer Review</controllingFieldValue>
+            <valueName>Swan Surfaces</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Meeting/Preso/CEU/Trailer Review</controllingFieldValue>
+            <valueName>Why ABG</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Meeting/Preso/CEU/Trailer Review</controllingFieldValue>
+            <valueName>Trailer Review</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Meeting/Preso/CEU/Trailer Review</controllingFieldValue>
+            <valueName>Not a formal presentation</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

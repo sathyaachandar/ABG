@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Max_records_to_display__c</fullName>
+    <description>Used to indicate what is the max count of records that the component will render. The lower the number, the better performance that the component will have.</description>
+    <externalId>false</externalId>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <inlineHelpText>Used to indicate what is the max count of records that the component will render. The lower the number, the better performance that the component will have.</inlineHelpText>
+    <label>Max records to display</label>
+    <precision>18</precision>
+    <required>true</required>
+    <scale>0</scale>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

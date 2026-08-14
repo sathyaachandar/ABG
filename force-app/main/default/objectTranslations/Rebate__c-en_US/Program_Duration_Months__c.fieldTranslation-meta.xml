@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Program Duration (Months) --></label>
+    <name>Program_Duration_Months__c</name>
+    <picklistValues>
+        <masterLabel>12 Months</masterLabel>
+        <translation><!-- 12 Months --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>13 Months</masterLabel>
+        <translation><!-- 13 Months --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>14 Months</masterLabel>
+        <translation><!-- 14 Months --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>15 Months</masterLabel>
+        <translation><!-- 15 Months --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>16 Months</masterLabel>
+        <translation><!-- 16 Months --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>17 Months</masterLabel>
+        <translation><!-- 17 Months --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>18 Months</masterLabel>
+        <translation><!-- 18 Months --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>19 Months</masterLabel>
+        <translation><!-- 19 Months --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>20 Months</masterLabel>
+        <translation><!-- 20 Months --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>21 Months</masterLabel>
+        <translation><!-- 21 Months --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>22 Months</masterLabel>
+        <translation><!-- 22 Months --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>23 Months</masterLabel>
+        <translation><!-- 23 Months --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>24 Months</masterLabel>
+        <translation><!-- 24 Months --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>25 Months</masterLabel>
+        <translation><!-- 25 Months --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>26 Months</masterLabel>
+        <translation><!-- 26 Months --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>27 Months</masterLabel>
+        <translation><!-- 27 Months --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>28 Months</masterLabel>
+        <translation><!-- 28 Months --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>29 Months</masterLabel>
+        <translation><!-- 29 Months --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>30 Months</masterLabel>
+        <translation><!-- 30 Months --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>31 Months</masterLabel>
+        <translation><!-- 31 Months --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>32 Months</masterLabel>
+        <translation><!-- 32 Months --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>33 Months</masterLabel>
+        <translation><!-- 33 Months --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>34 Months</masterLabel>
+        <translation><!-- 34 Months --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>35 Months</masterLabel>
+        <translation><!-- 35 Months --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>36 Months</masterLabel>
+        <translation><!-- 36 Months --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

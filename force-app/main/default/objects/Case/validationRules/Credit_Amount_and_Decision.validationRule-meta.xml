@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Credit_Amount_and_Decision</fullName>
+    <active>false</active>
+    <description>If Credit Amount is completed, and at some point later the Decision field is completed, then the Credit Amount field needs to be uneditable</description>
+    <errorConditionFormula>AND(
+NOT(ISBLANK(Requested_Credit__c)),
+NOT(ISBLANK(TEXT(Decision__c))),
+ISCHANGED(Requested_Credit__c)
+)</errorConditionFormula>
+    <errorMessage>Once a Credit Amount and Decision have been entered, the Credit Amount cannot be changed.</errorMessage>
+</ValidationRule>

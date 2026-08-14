@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Expanded_Type__c</fullName>
+    <label>Expanded Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>AFTERMARKET</fullName>
+                <default>false</default>
+                <label>AFTERMARKET</label>
+            </value>
+            <value>
+                <fullName>BUNKERS &amp; SHELTERS</fullName>
+                <default>false</default>
+                <label>BUNKERS &amp; SHELTERS</label>
+            </value>
+            <value>
+                <fullName>EMPLOYEE HOUSING</fullName>
+                <default>false</default>
+                <label>EMPLOYEE HOUSING</label>
+            </value>
+            <value>
+                <fullName>HEALTHCARE</fullName>
+                <default>false</default>
+                <label>HEALTHCARE</label>
+            </value>
+            <value>
+                <fullName>HOSPITALITY</fullName>
+                <default>false</default>
+                <label>HOSPITALITY</label>
+            </value>
+            <value>
+                <fullName>MANUFACTURED HOUSING</fullName>
+                <default>false</default>
+                <label>MANUFACTURED HOUSING</label>
+            </value>
+            <value>
+                <fullName>MANUFACTURED STRUCTURES</fullName>
+                <default>false</default>
+                <label>MANUFACTURED STRUCTURES</label>
+            </value>
+            <value>
+                <fullName>MARINE</fullName>
+                <default>false</default>
+                <label>MARINE</label>
+            </value>
+            <value>
+                <fullName>MOBILE SHOWER TRAILERS</fullName>
+                <default>false</default>
+                <label>MOBILE SHOWER TRAILERS</label>
+            </value>
+            <value>
+                <fullName>MODULAR BATH PODS</fullName>
+                <default>false</default>
+                <label>MODULAR BATH PODS</label>
+            </value>
+            <value>
+                <fullName>MODULAR HOUSING</fullName>
+                <default>false</default>
+                <label>MODULAR HOUSING</label>
+            </value>
+            <value>
+                <fullName>MULTI FAMILY</fullName>
+                <default>false</default>
+                <label>MULTI FAMILY</label>
+            </value>
+            <value>
+                <fullName>MULTI FAMILY - 4 FLOORS</fullName>
+                <default>false</default>
+                <label>MULTI FAMILY - 4 FLOORS</label>
+            </value>
+            <value>
+                <fullName>MULTI FAMILY - LESS THAN 10 UNITS</fullName>
+                <default>false</default>
+                <label>MULTI FAMILY - LESS THAN 10 UNITS</label>
+            </value>
+            <value>
+                <fullName>OTHER</fullName>
+                <default>false</default>
+                <label>OTHER</label>
+            </value>
+            <value>
+                <fullName>RV</fullName>
+                <default>false</default>
+                <label>RV</label>
+            </value>
+            <value>
+                <fullName>RV MANUFACTURER</fullName>
+                <default>false</default>
+                <label>RV MANUFACTURER</label>
+            </value>
+            <value>
+                <fullName>SENIOR</fullName>
+                <default>false</default>
+                <label>SENIOR</label>
+            </value>
+            <value>
+                <fullName>SINGLE FAMILY</fullName>
+                <default>false</default>
+                <label>SINGLE FAMILY</label>
+            </value>
+            <value>
+                <fullName>STUDENT HOUSING</fullName>
+                <default>false</default>
+                <label>STUDENT HOUSING</label>
+            </value>
+            <value>
+                <fullName>TINY HOMES</fullName>
+                <default>false</default>
+                <label>TINY HOMES</label>
+            </value>
+            <value>
+                <fullName>TOWNHOME/CONDO</fullName>
+                <default>false</default>
+                <label>TOWNHOME/CONDO</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>6</visibleLines>
+</CustomField>

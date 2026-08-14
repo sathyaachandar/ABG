@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Competitor__c</fullName>
+    <label>Competitor</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>American Standard</fullName>
+                <default>false</default>
+                <label>American Standard</label>
+            </value>
+            <value>
+                <fullName>AquaBath</fullName>
+                <default>false</default>
+                <label>AquaBath</label>
+            </value>
+            <value>
+                <fullName>Baymont</fullName>
+                <default>false</default>
+                <label>Baymont</label>
+            </value>
+            <value>
+                <fullName>Best Bath</fullName>
+                <default>false</default>
+                <label>Best Bath</label>
+            </value>
+            <value>
+                <fullName>Clarke</fullName>
+                <default>false</default>
+                <label>Clarke</label>
+            </value>
+            <value>
+                <fullName>Diamond</fullName>
+                <default>false</default>
+                <label>Diamond</label>
+            </value>
+            <value>
+                <fullName>EverFab</fullName>
+                <default>false</default>
+                <label>EverFab</label>
+            </value>
+            <value>
+                <fullName>FiberCare</fullName>
+                <default>false</default>
+                <label>FiberCare</label>
+            </value>
+            <value>
+                <fullName>Inpro</fullName>
+                <default>false</default>
+                <label>InPro</label>
+            </value>
+            <value>
+                <fullName>Kohler</fullName>
+                <default>false</default>
+                <label>Kohler</label>
+            </value>
+            <value>
+                <fullName>Mansfield</fullName>
+                <default>false</default>
+                <label>Mansfield</label>
+            </value>
+            <value>
+                <fullName>MGroup</fullName>
+                <default>false</default>
+                <label>MGroup</label>
+            </value>
+            <value>
+                <fullName>Mincey</fullName>
+                <default>false</default>
+                <label>Mincey</label>
+            </value>
+            <value>
+                <fullName>MPL</fullName>
+                <default>false</default>
+                <label>MPL</label>
+            </value>
+            <value>
+                <fullName>Mustee</fullName>
+                <default>false</default>
+                <label>Mustee</label>
+            </value>
+            <value>
+                <fullName>Oasis</fullName>
+                <default>false</default>
+                <label>Oasis</label>
+            </value>
+            <value>
+                <fullName>Other ABG Brand</fullName>
+                <default>false</default>
+                <label>Other ABG Brand</label>
+            </value>
+            <value>
+                <fullName>Other Competitor</fullName>
+                <default>false</default>
+                <label>Other Competitor</label>
+            </value>
+            <value>
+                <fullName>Royal Bath</fullName>
+                <default>false</default>
+                <label>Royal Bath</label>
+            </value>
+            <value>
+                <fullName>Sterling Vikrell</fullName>
+                <default>false</default>
+                <label>Sterling Vikrell</label>
+            </value>
+            <value>
+                <fullName>Tile</fullName>
+                <default>false</default>
+                <label>Tile</label>
+            </value>
+            <value>
+                <fullName>Tower Industries</fullName>
+                <default>false</default>
+                <label>Tower Industries</label>
+            </value>
+            <value>
+                <fullName>Unknown</fullName>
+                <default>false</default>
+                <label>Unknown</label>
+            </value>
+            <value>
+                <fullName>Vendura</fullName>
+                <default>false</default>
+                <label>Vendura</label>
+            </value>
+            <value>
+                <fullName>Willoughby</fullName>
+                <default>false</default>
+                <label>Willoughby</label>
+            </value>
+            <value>
+                <fullName>Warm Rain</fullName>
+                <default>false</default>
+                <label>Warm Rain</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

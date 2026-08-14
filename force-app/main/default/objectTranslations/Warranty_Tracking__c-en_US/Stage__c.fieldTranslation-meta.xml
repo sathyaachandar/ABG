@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Stage --></label>
+    <name>Stage__c</name>
+    <picklistValues>
+        <masterLabel>Closed</masterLabel>
+        <translation><!-- Closed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Credit/DBR</masterLabel>
+        <translation><!-- Credit/DBR --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hold</masterLabel>
+        <translation><!-- Hold --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Processed (WO number)</masterLabel>
+        <translation><!-- Processed (WO number) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Repair date set</masterLabel>
+        <translation><!-- Repair date set --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Replacement Processed</masterLabel>
+        <translation><!-- Replacement Processed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Submitted</masterLabel>
+        <translation><!-- Submitted --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Business Unit --></label>
+    <name>Business_Unit__c</name>
+    <picklistValues>
+        <masterLabel>ABG BUILDER GROUP</masterLabel>
+        <translation><!-- ABG BUILDER GROUP --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AKER</masterLabel>
+        <translation><!-- AKER --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AQUARIUS</masterLabel>
+        <translation><!-- AQUARIUS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AQUATIC</masterLabel>
+        <translation><!-- AQUATIC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AWP ONLY</masterLabel>
+        <translation><!-- AWP ONLY --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BATHCRAFT</masterLabel>
+        <translation><!-- BATHCRAFT --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BOOTZ</masterLabel>
+        <translation><!-- BOOTZ --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bootz/Am Std Porcelain</masterLabel>
+        <translation><!-- Bootz/Am Std Porcelain --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CLARION</masterLabel>
+        <translation><!-- CLARION --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>COMFORT DESIGNS</masterLabel>
+        <translation><!-- COMFORT DESIGNS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HAMILTON</masterLabel>
+        <translation><!-- HAMILTON --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>KORAL</masterLabel>
+        <translation><!-- KORAL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MAAX</masterLabel>
+        <translation><!-- MAAX --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Molded Products</masterLabel>
+        <translation><!-- Molded Products --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>N/A</masterLabel>
+        <translation><!-- N/A --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>National Business Development</masterLabel>
+        <translation><!-- National Business Development --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PRAXIS</masterLabel>
+        <translation><!-- PRAXIS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PRIVATE LABEL</masterLabel>
+        <translation><!-- PRIVATE LABEL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RBS</masterLabel>
+        <translation><!-- RBS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SWAN</masterLabel>
+        <translation><!-- SWAN --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>US AcrylX</masterLabel>
+        <translation><!-- US AcrylX --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>WARM RAIN</masterLabel>
+        <translation><!-- WARM RAIN --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

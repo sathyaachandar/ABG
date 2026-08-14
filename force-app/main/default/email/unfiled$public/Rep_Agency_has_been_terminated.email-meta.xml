@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <description>Template for when a rep agency account is terminated</description>
+    <encodingKey>ISO-8859-1</encodingKey>
+    <name>Rep Agency has been terminated</name>
+    <style>none</style>
+    <subject>Rep Agency has been Terminated in Salesforce</subject>
+    <type>text</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

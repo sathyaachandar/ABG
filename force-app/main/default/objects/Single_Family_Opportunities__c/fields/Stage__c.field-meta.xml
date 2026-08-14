@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Stage__c</fullName>
+    <label>Stage</label>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Strategic Target Handoff</fullName>
+                <default>false</default>
+                <label>Strategic Target Handoff</label>
+            </value>
+            <value>
+                <fullName>Discovery</fullName>
+                <default>false</default>
+                <label>Discovery</label>
+            </value>
+            <value>
+                <fullName>Local meeting set</fullName>
+                <default>false</default>
+                <label>Local meeting set</label>
+            </value>
+            <value>
+                <fullName>Local meeting complete</fullName>
+                <default>false</default>
+                <label>Local meeting complete</label>
+            </value>
+            <value>
+                <fullName>Pricing Exercise Initiated</fullName>
+                <default>false</default>
+                <label>Pricing Exercise Initiated</label>
+            </value>
+            <value>
+                <fullName>Pricing delivered</fullName>
+                <default>false</default>
+                <label>Pricing delivered</label>
+            </value>
+            <value>
+                <fullName>Negotiation</fullName>
+                <default>false</default>
+                <label>Negotiation</label>
+            </value>
+            <value>
+                <fullName>Stalled</fullName>
+                <default>false</default>
+                <label>Stalled</label>
+            </value>
+            <value>
+                <fullName>Abandoned</fullName>
+                <default>false</default>
+                <label>Abandoned</label>
+            </value>
+            <value>
+                <fullName>Won - Ordered</fullName>
+                <default>false</default>
+                <label>Won - Ordered</label>
+            </value>
+            <value>
+                <fullName>ABG already owns Division</fullName>
+                <default>false</default>
+                <label>ABG already owns Division</label>
+            </value>
+            <value>
+                <fullName>Optima Revisit w/ Showers</fullName>
+                <default>false</default>
+                <label>Optima Revisit w/ Showers</label>
+            </value>
+            <value>
+                <fullName>Closed – Lost</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Closed – Lost</label>
+            </value>
+            <value>
+                <fullName>Closed – Ordered</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Closed – Ordered</label>
+            </value>
+            <value>
+                <fullName>Lost &amp; Won Back (over 3 Yrs)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Lost &amp; Won Back (over 3 Yrs)</label>
+            </value>
+            <value>
+                <fullName>Lost &amp; Won Back (within 1-3 Yrs)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Lost &amp; Won Back (within 1-3 Yrs)</label>
+            </value>
+            <value>
+                <fullName>Open</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Open</label>
+            </value>
+            <value>
+                <fullName>Specified</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Specified</label>
+            </value>
+            <value>
+                <fullName>Won – Verbal</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Won – Verbal</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

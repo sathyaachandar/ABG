@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>General_Account_Information__c</fullName>
+    <description>The field is provide to allow for free form notes related to this account.</description>
+    <encryptionScheme>None</encryptionScheme>
+    <inlineHelpText>Enter in free form, notes or details related to this account.  This is not for Service Alerts or for any Action based items.  This is intended to allow us to better describe this customer and share general account information.</inlineHelpText>
+    <label>General Account Information</label>
+    <length>32768</length>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>LongTextArea</type>
+    <visibleLines>3</visibleLines>
+</CustomField>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Division__c</fullName>
+    <label>Division</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Aquarius</fullName>
+                <default>false</default>
+                <label>Aquarius</label>
+            </value>
+            <value>
+                <fullName>Aquatic</fullName>
+                <default>false</default>
+                <label>Aquatic</label>
+            </value>
+            <value>
+                <fullName>BathCraft</fullName>
+                <default>false</default>
+                <label>BathCraft</label>
+            </value>
+            <value>
+                <fullName>Praxis</fullName>
+                <default>false</default>
+                <label>Praxis</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

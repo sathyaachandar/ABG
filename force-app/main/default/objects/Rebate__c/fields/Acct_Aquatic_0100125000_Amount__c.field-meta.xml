@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Acct_Aquatic_0100125000_Amount__c</fullName>
+    <formula>AcrylX_Bases_Extended_RebateD__c + Cast_Acrylic_Extended_RebateD__c + Freestanding_Extended_RebateD__c + A2_SMC_Aquatic_Extended_RebateD__c + ADACommercial_Aquatic_Extended_RebateD__c + Darsey_Aquatic_Extended_RebateD__c + System_Aquatic_Extended_RebateD__c + US_AcrylX_Bonus_Amount_D__c +  Shower_Bases_Aquatic_Extended_Rebate__c</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Acct#: 01-00-1250-00: Aquatic: Amount</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Currency</type>
+</CustomField>

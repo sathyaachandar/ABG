@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <classAccesses>
+        <apexClass>GeneratePriceSheetZipController</apexClass>
+        <enabled>true</enabled>
+    </classAccesses>
+    <classAccesses>
+        <apexClass>GeneratePriceSheetZipQueueable</apexClass>
+        <enabled>true</enabled>
+    </classAccesses>
+    <classAccesses>
+        <apexClass>PriceSheetTemplateController</apexClass>
+        <enabled>true</enabled>
+    </classAccesses>
+    <classAccesses>
+        <apexClass>ReportController</apexClass>
+        <enabled>true</enabled>
+    </classAccesses>
+    <customMetadataTypeAccesses>
+        <enabled>true</enabled>
+        <name>Price_Sheet_PDF_Column_Config__mdt</name>
+    </customMetadataTypeAccesses>
+    <customPermissions>
+        <enabled>true</enabled>
+        <name>Pricesheet_PDF_Access</name>
+    </customPermissions>
+    <description>Users assigned to this permission set will have access to generate and download the price sheet PDF.</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>Price Sheet PDF Generation Access</label>
+    <pageAccesses>
+        <apexPage>InitiatePriceSheetZip</apexPage>
+        <enabled>true</enabled>
+    </pageAccesses>
+    <pageAccesses>
+        <apexPage>PriceSheetPDFTemplate</apexPage>
+        <enabled>true</enabled>
+    </pageAccesses>
+</PermissionSet>

@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Buying_Group__c</fullName>
+    <description>List the buying group affiliation</description>
+    <inlineHelpText>Select the buying group(s) this wholesaler is currently a member.</inlineHelpText>
+    <label>Buying Group</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>NONE</fullName>
+                <default>true</default>
+                <label>NONE</label>
+            </value>
+            <value>
+                <fullName>ABS</fullName>
+                <default>false</default>
+                <label>ABS</label>
+            </value>
+            <value>
+                <fullName>ACE</fullName>
+                <default>false</default>
+                <label>ACE</label>
+            </value>
+            <value>
+                <fullName>AD</fullName>
+                <default>false</default>
+                <label>AD</label>
+            </value>
+            <value>
+                <fullName>DO IT BEST</fullName>
+                <default>false</default>
+                <label>DO IT BEST</label>
+            </value>
+            <value>
+                <fullName>EMCO</fullName>
+                <default>false</default>
+                <label>EMCO</label>
+            </value>
+            <value>
+                <fullName>ENAP</fullName>
+                <default>false</default>
+                <label>ENAP</label>
+            </value>
+            <value>
+                <fullName>FERGUSON</fullName>
+                <default>false</default>
+                <label>FERGUSON</label>
+            </value>
+            <value>
+                <fullName>GDI (Groupe Deschênes)</fullName>
+                <default>false</default>
+                <label>GDI (Groupe Deschênes)</label>
+            </value>
+            <value>
+                <fullName>HAJOCA</fullName>
+                <default>false</default>
+                <label>HAJOCA</label>
+            </value>
+            <value>
+                <fullName>IMARK (EQUITY)</fullName>
+                <default>false</default>
+                <label>IMARK (EQUITY)</label>
+            </value>
+            <value>
+                <fullName>IMARK (OMNI)</fullName>
+                <default>false</default>
+                <label>IMARK (OMNI)</label>
+            </value>
+            <value>
+                <fullName>OCTO</fullName>
+                <default>false</default>
+                <label>OCTO</label>
+            </value>
+            <value>
+                <fullName>ORGILL</fullName>
+                <default>false</default>
+                <label>ORGILL</label>
+            </value>
+            <value>
+                <fullName>REECE</fullName>
+                <default>false</default>
+                <label>REECE</label>
+            </value>
+            <value>
+                <fullName>SPANCAN</fullName>
+                <default>false</default>
+                <label>SPANCAN</label>
+            </value>
+            <value>
+                <fullName>SWA</fullName>
+                <default>false</default>
+                <label>SWA</label>
+            </value>
+            <value>
+                <fullName>THE COMMONWEALTH GROUP</fullName>
+                <default>false</default>
+                <label>THE COMMONWEALTH GROUP</label>
+            </value>
+            <value>
+                <fullName>TRUE VALUE</fullName>
+                <default>false</default>
+                <label>TRUE VALUE</label>
+            </value>
+            <value>
+                <fullName>UNKNOWN</fullName>
+                <default>false</default>
+                <label>UNKNOWN</label>
+            </value>
+            <value>
+                <fullName>WINSUPPLY</fullName>
+                <default>false</default>
+                <label>WINSUPPLY</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>3</visibleLines>
+</CustomField>

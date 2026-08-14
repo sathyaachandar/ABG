@@ -1,0 +1,8 @@
+Hello,
+
+A Salesforce Opportunity related to you has been edited and the following General Contractor {!Opportunity.General_Contractor__c} was added. Please review and take action as necessary. You can access the Opportunity Record via the following link: {!Opportunity.Link}
+
+
+Thank you,
+
+Salesforce

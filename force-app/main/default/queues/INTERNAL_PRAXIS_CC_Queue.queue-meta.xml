@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Queue xmlns="http://soap.sforce.com/2006/04/metadata">
+    <doesIncludeBosses>true</doesIncludeBosses>
+    <doesSendEmailToMembers>false</doesSendEmailToMembers>
+    <email>internalpraxiscc@praxiscompanies.com</email>
+    <name>INTERNAL PRAXIS CC Queue</name>
+    <queueMembers>
+        <roles>
+            <role>Praxis_Customer_Care</role>
+            <role>System_Administrator</role>
+        </roles>
+        <users>
+            <user>apainter@americanbathgroup.com</user>
+        </users>
+    </queueMembers>
+    <queueSobject>
+        <sobjectType>Case</sobjectType>
+    </queueSobject>
+</Queue>

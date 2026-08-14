@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Active_Status__c</fullName>
+    <label>Active Status</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Active and Exclusive</fullName>
+                <default>false</default>
+                <label>Active and Exclusive</label>
+            </value>
+            <value>
+                <fullName>Active and Non-Exclusive</fullName>
+                <default>false</default>
+                <label>Active and Non-Exclusive</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

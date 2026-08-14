@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Cubed or Big Rocks --></label>
+    <name>Cubed_or_Big_Rocks__c</name>
+    <picklistValues>
+        <masterLabel>5 Cubed</masterLabel>
+        <translation><!-- 5 Cubed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Big Rocks</masterLabel>
+        <translation><!-- Big Rocks --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

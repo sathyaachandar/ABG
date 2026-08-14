@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Lead_Description_Comment_Change_Date__c</fullName>
+    <description>The last date the Lead Description Comment was changed.</description>
+    <encryptionScheme>None</encryptionScheme>
+    <inlineHelpText>The last date the Lead Description Comment was changed.</inlineHelpText>
+    <label>Lead Description Comment Change Date</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Date</type>
+</CustomField>

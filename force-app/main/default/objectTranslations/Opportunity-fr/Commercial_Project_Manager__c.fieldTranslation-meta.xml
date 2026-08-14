@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Commercial Project Manager --></label>
+    <name>Commercial_Project_Manager__c</name>
+    <picklistValues>
+        <masterLabel>Hadley Lindsey</masterLabel>
+        <translation><!-- Hadley Lindsey --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Melonie Bullman</masterLabel>
+        <translation><!-- Melonie Bullman --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Michelle Navarette</masterLabel>
+        <translation><!-- Michelle Navarette --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>N/A</masterLabel>
+        <translation><!-- N/A --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Paige Ranson</masterLabel>
+        <translation><!-- Paige Ranson --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

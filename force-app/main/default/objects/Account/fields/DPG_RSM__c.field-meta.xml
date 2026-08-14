@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>DPG_RSM__c</fullName>
+    <description>Decorative Products Group</description>
+    <label>DPG RSM</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Abby Bundy</fullName>
+                <default>false</default>
+                <label>Abby Bundy</label>
+            </value>
+            <value>
+                <fullName>Brian Haena</fullName>
+                <default>false</default>
+                <label>Brian Haena</label>
+            </value>
+            <value>
+                <fullName>Casi Adamson</fullName>
+                <default>false</default>
+                <label>Casi Adamson</label>
+            </value>
+            <value>
+                <fullName>Chris Ventura</fullName>
+                <default>false</default>
+                <label>Chris Ventura</label>
+            </value>
+            <value>
+                <fullName>Jess Thomsen</fullName>
+                <default>false</default>
+                <label>Jess Thomsen</label>
+            </value>
+            <value>
+                <fullName>Joe Bisignano</fullName>
+                <default>false</default>
+                <label>Joe Bisignano</label>
+            </value>
+            <value>
+                <fullName>Katie Pomroy</fullName>
+                <default>false</default>
+                <label>Katie Pomroy</label>
+            </value>
+            <value>
+                <fullName>Robbie Del Castillo</fullName>
+                <default>false</default>
+                <label>Robbie Del Castillo</label>
+            </value>
+            <value>
+                <fullName>Sally Kirkland</fullName>
+                <default>false</default>
+                <label>Sally Kirkland</label>
+            </value>
+            <value>
+                <fullName>Whitney Larson</fullName>
+                <default>false</default>
+                <label>Whitney Larson</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

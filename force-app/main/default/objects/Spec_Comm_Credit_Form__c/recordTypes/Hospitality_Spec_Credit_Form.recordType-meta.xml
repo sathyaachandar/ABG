@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Hospitality_Spec_Credit_Form</fullName>
+    <active>true</active>
+    <label>Hospitality Spec Credit Form</label>
+    <picklistValues>
+        <picklist>Hosp_Commission__c</picklist>
+        <values>
+            <fullName>0%2E5%25 - After achieving sales of *%242%2C000%2C000 %28two million dollars%29 %28*material only%29 generated from your specifications you will be paid 0%2E5%25 %28half of one percent%29 commission on specified jobs sold by MPL%7CIMI sales team</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>0%2E50%25-Calligraphy 0%2E50%25 commission on any one-time spec encompassing calligraphy shower walls</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>2%2E5%25 - Gridscape%3A 2%2E5%25 commission on any one-time spec encompassing Gridscape shower glass</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Opportunity_Stage__c</picklist>
+        <values>
+            <fullName>Submitted to SC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Won - Closed</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Price_Level__c</picklist>
+        <values>
+            <fullName>IMI</fullName>
+            <default>true</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Spec_Manager__c</picklist>
+        <values>
+            <fullName>Stacie Rogers</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

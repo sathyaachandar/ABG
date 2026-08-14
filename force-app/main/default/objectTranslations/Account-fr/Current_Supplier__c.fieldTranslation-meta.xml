@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- This is to be used for Target accounts only. Please select the current supplier for this account. --></help>
+    <label><!-- Current Supplier --></label>
+    <name>Current_Supplier__c</name>
+    <picklistValues>
+        <masterLabel>AKER</masterLabel>
+        <translation><!-- AKER --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AMERICAN STANDARD</masterLabel>
+        <translation><!-- AMERICAN STANDARD --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AQUAGLASS/MASCO</masterLabel>
+        <translation><!-- AQUAGLASS/MASCO --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AQUARIUS</masterLabel>
+        <translation><!-- AQUARIUS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AQUATIC</masterLabel>
+        <translation><!-- AQUATIC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BAYMONT</masterLabel>
+        <translation><!-- BAYMONT --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BEST BATH</masterLabel>
+        <translation><!-- BEST BATH --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BOOTZ</masterLabel>
+        <translation><!-- BOOTZ --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CLARION</masterLabel>
+        <translation><!-- CLARION --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DIAMOND</masterLabel>
+        <translation><!-- DIAMOND --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ENNIS</masterLabel>
+        <translation><!-- ENNIS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>EVERFAB</masterLabel>
+        <translation><!-- EVERFAB --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FIBERCARE</masterLabel>
+        <translation><!-- FIBERCARE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FLORESTONE</masterLabel>
+        <translation><!-- FLORESTONE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HAMILTON</masterLabel>
+        <translation><!-- HAMILTON --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>KINRO</masterLabel>
+        <translation><!-- KINRO --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>KOHLER</masterLabel>
+        <translation><!-- KOHLER --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>LYONS</masterLabel>
+        <translation><!-- LYONS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MAAX</masterLabel>
+        <translation><!-- MAAX --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MUSTEE</masterLabel>
+        <translation><!-- MUSTEE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>OASIS</masterLabel>
+        <translation><!-- OASIS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>POSEY</masterLabel>
+        <translation><!-- POSEY --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PRAXIS</masterLabel>
+        <translation><!-- PRAXIS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ROYAL BATHS</masterLabel>
+        <translation><!-- ROYAL BATHS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SALO</masterLabel>
+        <translation><!-- SALO --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>STERLING</masterLabel>
+        <translation><!-- STERLING --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>WARM RAIN</masterLabel>
+        <translation><!-- WARM RAIN --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

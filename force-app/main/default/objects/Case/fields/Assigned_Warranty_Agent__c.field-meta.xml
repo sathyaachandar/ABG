@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Assigned_Warranty_Agent__c</fullName>
+    <label>Assigned Warranty Agent</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Unassigned</fullName>
+                <default>false</default>
+                <label>Unassigned</label>
+            </value>
+            <value>
+                <fullName>Ashley Franks</fullName>
+                <default>false</default>
+                <label>Ashley Franks</label>
+            </value>
+            <value>
+                <fullName>Barbara Price</fullName>
+                <default>false</default>
+                <label>Barbara Price</label>
+            </value>
+            <value>
+                <fullName>Cassie Lupo</fullName>
+                <default>false</default>
+                <label>Cassie Lupo</label>
+            </value>
+            <value>
+                <fullName>Cherish Simmons</fullName>
+                <default>false</default>
+                <label>Cherish Simmons</label>
+            </value>
+            <value>
+                <fullName>Chris Cook</fullName>
+                <default>false</default>
+                <label>Chris Cook</label>
+            </value>
+            <value>
+                <fullName>Cinna Jacobs</fullName>
+                <default>false</default>
+                <label>Cinna Jacobs</label>
+            </value>
+            <value>
+                <fullName>Emily Franks</fullName>
+                <default>false</default>
+                <label>Emily Franks</label>
+            </value>
+            <value>
+                <fullName>Jennifer Hagemeier</fullName>
+                <default>false</default>
+                <label>Jennifer Hagemeier</label>
+            </value>
+            <value>
+                <fullName>Kelsie Moffett</fullName>
+                <default>false</default>
+                <label>Kelsie Moffett</label>
+            </value>
+            <value>
+                <fullName>Kendall Vansickle</fullName>
+                <default>false</default>
+                <label>Kendall Vansickle</label>
+            </value>
+            <value>
+                <fullName>Kristina Gage</fullName>
+                <default>false</default>
+                <label>Kristina Gage</label>
+            </value>
+            <value>
+                <fullName>Laura Ann Hammock</fullName>
+                <default>false</default>
+                <label>Laura Ann Hammock</label>
+            </value>
+            <value>
+                <fullName>Meagan Larson</fullName>
+                <default>false</default>
+                <label>Meagan Larson</label>
+            </value>
+            <value>
+                <fullName>Minnie Lupo</fullName>
+                <default>false</default>
+                <label>Minnie Lupo</label>
+            </value>
+            <value>
+                <fullName>Tera Casteel</fullName>
+                <default>false</default>
+                <label>Tera Casteel</label>
+            </value>
+            <value>
+                <fullName>Wendy Wagoner</fullName>
+                <default>false</default>
+                <label>Wendy Wagoner</label>
+            </value>
+            <value>
+                <fullName>Work Orders</fullName>
+                <default>false</default>
+                <label>Work Orders</label>
+            </value>
+            <value>
+                <fullName>Invoices</fullName>
+                <default>false</default>
+                <label>Invoices</label>
+            </value>
+            <value>
+                <fullName>Laura Majors</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Laura Majors</label>
+            </value>
+            <value>
+                <fullName>Miranda Lambert</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Miranda Lambert</label>
+            </value>
+            <value>
+                <fullName>Misty Moore</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Misty Moore</label>
+            </value>
+            <value>
+                <fullName>Stephanie Scott</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Stephanie Scott</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

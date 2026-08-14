@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Dreamline_CAN_Product__c</fullName>
+    <label>Dreamline CAN - Product</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <controllingField>Brand__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Shower Door</fullName>
+                <default>false</default>
+                <label>Shower Door</label>
+            </value>
+            <value>
+                <fullName>Shower Enclosure</fullName>
+                <default>false</default>
+                <label>Shower Enclosure</label>
+            </value>
+            <value>
+                <fullName>Shower Wall</fullName>
+                <default>false</default>
+                <label>Shower Wall</label>
+            </value>
+            <value>
+                <fullName>Shower Base</fullName>
+                <default>false</default>
+                <label>Shower Base</label>
+            </value>
+            <value>
+                <fullName>Shower Kit</fullName>
+                <default>false</default>
+                <label>Shower Kit</label>
+            </value>
+            <value>
+                <fullName>Shower Faucet</fullName>
+                <default>false</default>
+                <label>Shower Faucet</label>
+            </value>
+            <value>
+                <fullName>Bathtub</fullName>
+                <default>false</default>
+                <label>Bathtub</label>
+            </value>
+            <value>
+                <fullName>Tub Door</fullName>
+                <default>false</default>
+                <label>Tub Door</label>
+            </value>
+            <value>
+                <fullName>Tub Wall</fullName>
+                <default>false</default>
+                <label>Tub Wall</label>
+            </value>
+            <value>
+                <fullName>Tub Kit</fullName>
+                <default>false</default>
+                <label>Tub Kit</label>
+            </value>
+            <value>
+                <fullName>Vanity</fullName>
+                <default>false</default>
+                <label>Vanity</label>
+            </value>
+            <value>
+                <fullName>Sink</fullName>
+                <default>false</default>
+                <label>Sink</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Dreamline CAN</controllingFieldValue>
+            <valueName>Shower Door</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Dreamline CAN</controllingFieldValue>
+            <valueName>Shower Enclosure</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Dreamline CAN</controllingFieldValue>
+            <valueName>Shower Wall</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Dreamline CAN</controllingFieldValue>
+            <valueName>Shower Base</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Dreamline CAN</controllingFieldValue>
+            <valueName>Shower Kit</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Dreamline CAN</controllingFieldValue>
+            <valueName>Shower Faucet</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Dreamline CAN</controllingFieldValue>
+            <valueName>Bathtub</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Dreamline CAN</controllingFieldValue>
+            <valueName>Tub Door</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Dreamline CAN</controllingFieldValue>
+            <valueName>Tub Wall</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Dreamline CAN</controllingFieldValue>
+            <valueName>Tub Kit</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Dreamline CAN</controllingFieldValue>
+            <valueName>Vanity</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Dreamline CAN</controllingFieldValue>
+            <valueName>Sink</valueName>
+        </valueSettings>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

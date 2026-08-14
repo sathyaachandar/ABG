@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CXR_Activity__c</fullName>
+    <label>CXR Activity</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>CXR_Big_Rocks__c</controllingField>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Wholesaler (WTY)</fullName>
+                <default>false</default>
+                <label>Wholesaler (WTY)</label>
+            </value>
+            <value>
+                <fullName>Focus Account Visits</fullName>
+                <default>false</default>
+                <label>Focus Account Visits</label>
+            </value>
+            <value>
+                <fullName>Pre-Plan Activities</fullName>
+                <default>false</default>
+                <label>Pre-Plan Activities</label>
+            </value>
+            <value>
+                <fullName>Investigation Materials</fullName>
+                <default>false</default>
+                <label>Investigation Materials</label>
+            </value>
+            <value>
+                <fullName>Customer Consulting-The Process</fullName>
+                <default>false</default>
+                <label>Customer Consulting-The Process</label>
+            </value>
+            <value>
+                <fullName>Internal Communication-Wolf packing</fullName>
+                <default>false</default>
+                <label>Internal Communication-Wolf packing</label>
+            </value>
+            <value>
+                <fullName>Service Agent Touch Point</fullName>
+                <default>false</default>
+                <label>Service Agent Touch Point</label>
+            </value>
+            <value>
+                <fullName>External Customer Resolution</fullName>
+                <default>false</default>
+                <label>External Customer Resolution</label>
+            </value>
+            <value>
+                <fullName>Internal Team Resolution</fullName>
+                <default>false</default>
+                <label>Internal Team Resolution</label>
+            </value>
+            <value>
+                <fullName>After sale Communication</fullName>
+                <default>false</default>
+                <label>After sale Communication</label>
+            </value>
+            <value>
+                <fullName>Best Practices/Pro-Active Activities</fullName>
+                <default>false</default>
+                <label>Best Practices/Pro-Active Activities</label>
+            </value>
+            <value>
+                <fullName>Collaboration with Production</fullName>
+                <default>false</default>
+                <label>Collaboration with Production</label>
+            </value>
+            <value>
+                <fullName>Collaboration with Warranty</fullName>
+                <default>false</default>
+                <label>Collaboration with Warranty</label>
+            </value>
+            <value>
+                <fullName>Collaboration with In-House Repair Team</fullName>
+                <default>false</default>
+                <label>Collaboration with In-House Repair Team</label>
+            </value>
+            <value>
+                <fullName>Collaboration with Quality Team</fullName>
+                <default>false</default>
+                <label>Collaboration with Quality Team</label>
+            </value>
+            <value>
+                <fullName>Quarterly CXR Plant Scorecard</fullName>
+                <default>false</default>
+                <label>Quarterly CXR Plant Scorecard</label>
+            </value>
+            <value>
+                <fullName>Collaboration with Sales</fullName>
+                <default>false</default>
+                <label>Collaboration with Sales</label>
+            </value>
+            <value>
+                <fullName>Proactive Jobsite Visit</fullName>
+                <default>false</default>
+                <label>Proactive Jobsite Visit</label>
+            </value>
+            <value>
+                <fullName>Commercial Installation Training</fullName>
+                <default>false</default>
+                <label>Commercial Installation Training</label>
+            </value>
+            <value>
+                <fullName>Reactive Jobsite Visit</fullName>
+                <default>false</default>
+                <label>Reactive Jobsite Visit</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Discovery</controllingFieldValue>
+            <valueName>Wholesaler (WTY)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Discovery</controllingFieldValue>
+            <valueName>Pre-Plan Activities</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Discovery</controllingFieldValue>
+            <controllingFieldValue>Prevention</controllingFieldValue>
+            <valueName>Proactive Jobsite Visit</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Consulting</controllingFieldValue>
+            <valueName>Investigation Materials</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Consulting</controllingFieldValue>
+            <valueName>Customer Consulting-The Process</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Consulting</controllingFieldValue>
+            <valueName>Internal Communication-Wolf packing</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Consulting</controllingFieldValue>
+            <valueName>Service Agent Touch Point</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Consulting</controllingFieldValue>
+            <controllingFieldValue>Prevention</controllingFieldValue>
+            <valueName>Commercial Installation Training</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Resolution</controllingFieldValue>
+            <valueName>External Customer Resolution</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Resolution</controllingFieldValue>
+            <valueName>Internal Team Resolution</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Resolution</controllingFieldValue>
+            <valueName>After sale Communication</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Resolution</controllingFieldValue>
+            <valueName>Best Practices/Pro-Active Activities</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Resolution</controllingFieldValue>
+            <valueName>Reactive Jobsite Visit</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Prevention</controllingFieldValue>
+            <valueName>Collaboration with Production</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Prevention</controllingFieldValue>
+            <valueName>Collaboration with Warranty</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Prevention</controllingFieldValue>
+            <valueName>Collaboration with In-House Repair Team</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Prevention</controllingFieldValue>
+            <valueName>Collaboration with Quality Team</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Prevention</controllingFieldValue>
+            <valueName>Quarterly CXR Plant Scorecard</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Prevention</controllingFieldValue>
+            <valueName>Collaboration with Sales</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,16 @@
+Please note:
+
+A new Group Sheet has been added to the following account: {!Group_Price_Sheets__c.Account__c}
+
+{!Group_Price_Sheets__c.Name}
+
+Brand: {!Group_Price_Sheets__c.Brand__c}
+
+This Group Sheet was created by {!Group_Price_Sheets__c.CreatedBy} on 
+{!Group_Price_Sheets__c.CreatedDate}.
+
+You can view the full Group Sheet here:
+
+{!Group_Price_Sheets__c.Link}
+
+You have received this email as part of a Salesforce automated workflow.  Please contact Jay Wilson or Michael D'Orio with any questions.

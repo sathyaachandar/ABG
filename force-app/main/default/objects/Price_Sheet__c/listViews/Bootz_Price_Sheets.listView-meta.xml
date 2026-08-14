@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Bootz_Price_Sheets</fullName>
+    <columns>Rep_Agency__c</columns>
+    <columns>NAME</columns>
+    <columns>Account__c</columns>
+    <columns>Effective_Date__c</columns>
+    <columns>CREATED_DATE</columns>
+    <columns>CREATEDBY_USER</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Brand__c</field>
+        <operation>equals</operation>
+        <value>BOOTZ</value>
+    </filters>
+    <label>Bootz Price Sheets</label>
+    <sharedTo>
+        <group>Quoting_Team</group>
+        <roleAndSubordinatesInternal>Bootz_Customer_Care</roleAndSubordinatesInternal>
+        <roleAndSubordinatesInternal>Bootz_Hierarchy</roleAndSubordinatesInternal>
+    </sharedTo>
+</ListView>

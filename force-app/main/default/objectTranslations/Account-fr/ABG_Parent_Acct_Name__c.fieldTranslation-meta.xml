@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- ABG Parent Acct Name --></label>
+    <name>ABG_Parent_Acct_Name__c</name>
+</CustomFieldTranslation>

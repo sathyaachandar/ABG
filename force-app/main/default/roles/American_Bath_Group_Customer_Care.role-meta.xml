@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Role xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseAccessLevel>Edit</caseAccessLevel>
+    <contactAccessLevel>Edit</contactAccessLevel>
+    <description>American Bath Group Customer Care</description>
+    <mayForecastManagerShare>false</mayForecastManagerShare>
+    <name>American Bath Group Customer Care</name>
+    <opportunityAccessLevel>Edit</opportunityAccessLevel>
+    <parentRole>American_Bath_Group_HIerarchy</parentRole>
+</Role>

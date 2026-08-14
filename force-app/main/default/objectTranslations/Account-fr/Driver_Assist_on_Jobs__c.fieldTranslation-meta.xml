@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Does this customer require driver assist on job site deliveries? --></help>
+    <label><!-- Driver Assist on Jobs? --></label>
+    <name>Driver_Assist_on_Jobs__c</name>
+    <picklistValues>
+        <masterLabel>LIMITED</masterLabel>
+        <translation><!-- LIMITED --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NO</masterLabel>
+        <translation><!-- NO --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>YES</masterLabel>
+        <translation><!-- YES --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

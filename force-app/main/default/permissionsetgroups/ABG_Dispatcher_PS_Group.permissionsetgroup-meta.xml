@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSetGroup xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>PS Group for users who can do dispatching and other FS schedule related work</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>ABG Dispatcher PS Group</label>
+    <permissionSets>ABG_Dispatchers</permissionSets>
+    <permissionSets>FSL_Bundle_License</permissionSets>
+    <permissionSets>FSL_Bundle_Permissions</permissionSets>
+    <permissionSets>FSL_Dispatcher_License</permissionSets>
+    <permissionSets>FSL_Dispatcher_Permissions</permissionSets>
+    <status>Updated</status>
+</PermissionSetGroup>

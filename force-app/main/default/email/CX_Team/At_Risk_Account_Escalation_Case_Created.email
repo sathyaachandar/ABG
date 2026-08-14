@@ -1,0 +1,14 @@
+This is an Account Escalation Alert for {!Account.Name}. This customer has indicated a need for immediate assistance by directly contacting one or more of the following departments: Sales, Customer Service, Operations, Logistics, or Warranty.
+
+Case Created By: {!Case.CreatedBy}
+Date/Time Opened: {!Case.CreatedDate}
+
+Case Description: {!Case.Description}
+
+Plant: {!Case.Plant__c}
+
+
+Contact Person: {!Case.Contact}
+
+
+Please refer to the following link for more details into this occurrence: {!Case.Link}

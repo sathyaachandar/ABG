@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Renewed_by__c</fullName>
+    <label>Renewed by</label>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Tim Muilenberg</fullName>
+                <default>false</default>
+                <label>Tim Muilenberg</label>
+            </value>
+            <value>
+                <fullName>Millie Scott</fullName>
+                <default>false</default>
+                <label>Millie Scott</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

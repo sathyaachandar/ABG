@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Specifier__c</fullName>
+    <label>Specifier</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Andrew Sharpe</fullName>
+                <default>false</default>
+                <label>Andrew Sharpe</label>
+            </value>
+            <value>
+                <fullName>Andy Linaman</fullName>
+                <default>false</default>
+                <label>Andy Linaman</label>
+            </value>
+            <value>
+                <fullName>Dan Ford</fullName>
+                <default>false</default>
+                <label>Dan Ford</label>
+            </value>
+            <value>
+                <fullName>Derrick Frye</fullName>
+                <default>false</default>
+                <label>Derrick Frye</label>
+            </value>
+            <value>
+                <fullName>Matt Lawrence</fullName>
+                <default>false</default>
+                <label>Matt Lawrence</label>
+            </value>
+            <value>
+                <fullName>Ray Ferri</fullName>
+                <default>false</default>
+                <label>Ray Ferri</label>
+            </value>
+            <value>
+                <fullName>Rita Kuhn</fullName>
+                <default>false</default>
+                <label>Rita Kuhn</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

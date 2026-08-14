@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Company Brand that was used for quoting --></help>
+    <label>Compagnie/marque</label>
+    <name>Company_Brand__c</name>
+</CustomFieldTranslation>

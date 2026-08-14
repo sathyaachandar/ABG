@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SubActivity__c</fullName>
+    <description>ABG Task, MF Task</description>
+    <label>Sub Activity</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Activity_Subject__c</controllingField>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>ABG Developer Pitch</fullName>
+                <default>false</default>
+                <label>ABG Developer Pitch</label>
+            </value>
+            <value>
+                <fullName>Logistics Related</fullName>
+                <default>false</default>
+                <label>Logistics Related</label>
+            </value>
+            <value>
+                <fullName>Customer Care Related</fullName>
+                <default>false</default>
+                <label>Customer Care Related</label>
+            </value>
+            <value>
+                <fullName>Warranty Related Recurring</fullName>
+                <default>false</default>
+                <label>Warranty Related Recurring</label>
+            </value>
+            <value>
+                <fullName>Finance Related</fullName>
+                <default>false</default>
+                <label>Finance Related</label>
+            </value>
+            <value>
+                <fullName>Quality Related</fullName>
+                <default>false</default>
+                <label>Quality Related</label>
+            </value>
+            <value>
+                <fullName>Corporate Event</fullName>
+                <default>false</default>
+                <label>Corporate Event</label>
+            </value>
+            <value>
+                <fullName>Plant Tour</fullName>
+                <default>false</default>
+                <label>Plant Tour</label>
+            </value>
+            <value>
+                <fullName>Pricing</fullName>
+                <default>false</default>
+                <label>Pricing</label>
+            </value>
+            <value>
+                <fullName>Cold outreach</fullName>
+                <default>false</default>
+                <label>Cold outreach</label>
+            </value>
+            <value>
+                <fullName>Warm outreach</fullName>
+                <default>false</default>
+                <label>Warm outreach</label>
+            </value>
+            <value>
+                <fullName>Relationship handoff</fullName>
+                <default>false</default>
+                <label>Relationship handoff</label>
+            </value>
+            <value>
+                <fullName>Conference follow up</fullName>
+                <default>false</default>
+                <label>Conference follow up</label>
+            </value>
+            <value>
+                <fullName>Jobsite visit</fullName>
+                <default>false</default>
+                <label>Jobsite visit</label>
+            </value>
+            <value>
+                <fullName>Thank you/recap email sent</fullName>
+                <default>false</default>
+                <label>Thank you/recap email sent</label>
+            </value>
+            <value>
+                <fullName>Spec review</fullName>
+                <default>false</default>
+                <label>Spec review</label>
+            </value>
+            <value>
+                <fullName>Pipeline review</fullName>
+                <default>false</default>
+                <label>Pipeline review</label>
+            </value>
+            <value>
+                <fullName>Check-in</fullName>
+                <default>false</default>
+                <label>Check-in</label>
+            </value>
+            <value>
+                <fullName>Project outreach</fullName>
+                <default>false</default>
+                <label>Project outreach</label>
+            </value>
+            <value>
+                <fullName>New contact outreach</fullName>
+                <default>false</default>
+                <label>New contact outreach</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Service/Quality/Warranty</controllingFieldValue>
+            <valueName>Logistics Related</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Service/Quality/Warranty</controllingFieldValue>
+            <valueName>Customer Care Related</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Service/Quality/Warranty</controllingFieldValue>
+            <valueName>Warranty Related Recurring</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Service/Quality/Warranty</controllingFieldValue>
+            <valueName>Finance Related</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Service/Quality/Warranty</controllingFieldValue>
+            <valueName>Quality Related</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Service/Quality/Warranty</controllingFieldValue>
+            <valueName>Pricing</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Re-engagement</controllingFieldValue>
+            <valueName>Project outreach</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Re-engagement</controllingFieldValue>
+            <valueName>New contact outreach</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Intro Meeting</controllingFieldValue>
+            <valueName>ABG Developer Pitch</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Relationship Development</controllingFieldValue>
+            <valueName>Corporate Event</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Relationship Development</controllingFieldValue>
+            <valueName>Plant Tour</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>New Relationship Outreach</controllingFieldValue>
+            <valueName>Cold outreach</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>New Relationship Outreach</controllingFieldValue>
+            <valueName>Warm outreach</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>New Relationship Outreach</controllingFieldValue>
+            <valueName>Relationship handoff</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>New Relationship Outreach</controllingFieldValue>
+            <valueName>Conference follow up</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Relationship Active</controllingFieldValue>
+            <valueName>Spec review</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Relationship Active</controllingFieldValue>
+            <valueName>Pipeline review</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Relationship Active</controllingFieldValue>
+            <valueName>Check-in</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

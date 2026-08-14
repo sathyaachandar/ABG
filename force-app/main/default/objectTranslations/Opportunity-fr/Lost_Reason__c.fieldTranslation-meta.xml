@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Lost Reason --></label>
+    <name>Lost_Reason__c</name>
+    <picklistValues>
+        <masterLabel>Best Bath</masterLabel>
+        <translation><!-- Best Bath --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Duplicate</masterLabel>
+        <translation><!-- Duplicate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>GC/Dev declined to buy direct</masterLabel>
+        <translation><!-- GC/Dev declined to buy direct --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Job canceled</masterLabel>
+        <translation><!-- Job canceled --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other</masterLabel>
+        <translation><!-- Other --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other ABG Brand</masterLabel>
+        <translation><!-- Other ABG Brand --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other Competitor</masterLabel>
+        <translation><!-- Other Competitor --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pricing</masterLabel>
+        <translation><!-- Pricing --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Takeoff/Quote Lead Time</masterLabel>
+        <translation><!-- Takeoff/Quote Lead Time --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tile Design</masterLabel>
+        <translation><!-- Tile Design --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<StandardValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sorted>false</sorted>
+    <standardValue>
+        <fullName>Call</fullName>
+        <default>true</default>
+        <label>Call</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Email</fullName>
+        <default>false</default>
+        <label>Email</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Follow Up</fullName>
+        <default>false</default>
+        <label>Follow Up</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Service/Quality Issue</fullName>
+        <default>false</default>
+        <label>Service/Quality Issue</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Site Visit</fullName>
+        <default>false</default>
+        <label>Site Visit</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Positive</fullName>
+        <default>false</default>
+        <label>Positive</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Negative</fullName>
+        <default>false</default>
+        <label>Negative</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Neutral</fullName>
+        <default>false</default>
+        <label>Neutral</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Pre Planning</fullName>
+        <default>false</default>
+        <label>Pre Planning</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Proactive Visit</fullName>
+        <default>false</default>
+        <label>Proactive Visit</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Reactive Visit</fullName>
+        <default>false</default>
+        <label>Reactive Visit</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Introductory Call/Meeting</fullName>
+        <default>false</default>
+        <label>Introductory Call/Meeting</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Follow-up / Status Update</fullName>
+        <default>false</default>
+        <label>Follow-up / Status Update</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Relationship Check-In</fullName>
+        <default>false</default>
+        <label>Relationship Check-In</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Product Demo / Training Session</fullName>
+        <default>false</default>
+        <label>Product Demo / Training Session</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Pricing Discussion / Upsell Cross-Sell</fullName>
+        <default>false</default>
+        <label>Pricing Discussion / Upsell Cross-Sell</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Contract/Renewal Negotiation</fullName>
+        <default>false</default>
+        <label>Contract/Renewal Negotiation</label>
+    </standardValue>
+    <standardValue>
+        <fullName>COOP Marketing</fullName>
+        <default>false</default>
+        <label>COOP Marketing</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Onboarding Support</fullName>
+        <default>false</default>
+        <label>Onboarding Support</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Technical/Service/Quality Issue Resolution</fullName>
+        <default>false</default>
+        <label>Technical/Service/Quality Issue Resolution</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Event</fullName>
+        <default>false</default>
+        <label>Event</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Corporate Programs</fullName>
+        <default>false</default>
+        <label>Corporate Programs</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Other</fullName>
+        <default>false</default>
+        <label>Other</label>
+    </standardValue>
+</StandardValueSet>

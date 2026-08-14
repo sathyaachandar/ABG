@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Rebate</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Rebates</value>
+    </caseValues>
+    <layouts>
+        <layout>Commercial Rebates</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Rebate Layout</layout>
+        <sections>
+            <label><!-- ABG Check Request --></label>
+            <section>ABG Check Request</section>
+        </sections>
+        <sections>
+            <label><!-- Approval Process Status --></label>
+            <section>Approval Process Status</section>
+        </sections>
+        <sections>
+            <label><!-- Bootz/AM STD Tubs/Bases --></label>
+            <section>Bootz/AM STD Tubs/Bases</section>
+        </sections>
+        <sections>
+            <label><!-- Bootz/AM STD Wall Sets --></label>
+            <section>Bootz/AM STD Wall Sets</section>
+        </sections>
+        <sections>
+            <label><!-- Cast Acrylic or Systems/WPs --></label>
+            <section>Cast Acrylic or Systems/WPs</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Freestanding All --></label>
+            <section>Freestanding All</section>
+        </sections>
+        <sections>
+            <label><!-- Laundry Sink (Swan) --></label>
+            <section>Laundry Sink (Swan)</section>
+        </sections>
+        <sections>
+            <label><!-- Miscellaneous --></label>
+            <section>Miscellaneous</section>
+        </sections>
+        <sections>
+            <label><!-- Rebate Program Details --></label>
+            <section>Rebate Program Details</section>
+        </sections>
+        <sections>
+            <label><!-- US AcrylX --></label>
+            <section>US AcrylX</section>
+        </sections>
+        <sections>
+            <label><!-- Veritek/V Pro (Swan) --></label>
+            <section>Veritek/V Pro (Swan)</section>
+        </sections>
+    </layouts>
+    <quickActions>
+        <label><!-- Recall --></label>
+        <name>Recall</name>
+    </quickActions>
+    <recordTypes>
+        <label><!-- Builder Team Rebates --></label>
+        <name>Builder_Team_Rebates</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- Commercial Rebates --></label>
+        <name>Commercial_Rebates</name>
+    </recordTypes>
+    <startsWith>Consonant</startsWith>
+    <webLinks>
+        <label><!-- Submit_for_Approval --></label>
+        <name>Submit_for_Approval</name>
+    </webLinks>
+</CustomObjectTranslation>

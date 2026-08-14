@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <encodingKey>UTF-8</encodingKey>
+    <name>Case_18Hours_Alert_Agent_Closed_Case</name>
+    <style>none</style>
+    <subject>Supervisor Attention Needed: Case Escalation Alert</subject>
+    <textOnly>Dear {!Case.OwnerFullName},
+
+Case  {!Case.CaseNumber} has been pending resolution for 18 hours and requires immediate attention.
+
+Please review and provide guidance to the assigned agent.
+
+Thank you,  
+Support Team</textOnly>
+    <type>custom</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>National_BD_Acct_Mgr__c</fullName>
+    <label>National BD Acct Mgr</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Millie Scott</fullName>
+                <default>false</default>
+                <label>Millie Scott</label>
+            </value>
+            <value>
+                <fullName>Michael Payne</fullName>
+                <default>false</default>
+                <label>Michael Payne</label>
+            </value>
+            <value>
+                <fullName>Mike Brisky</fullName>
+                <default>false</default>
+                <label>Mike Brisky</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

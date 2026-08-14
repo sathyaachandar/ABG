@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <description>Please update Division Ownership of Won Account.</description>
+    <encodingKey>ISO-8859-1</encodingKey>
+    <name>Please Update Division Ownership of Won Account</name>
+    <style>none</style>
+    <subject>Please update Division Ownership of Won Account -</subject>
+    <textOnly>{!Account.Name} shows an Accounts Status of {!Account.Account_Stage__c} and Division Ownership is {!Account.Division_Ownership__c}.  Please update the Division Ownership so only appropriate users will have access to this Account information. 
+
+{!Account.Link}</textOnly>
+    <type>custom</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

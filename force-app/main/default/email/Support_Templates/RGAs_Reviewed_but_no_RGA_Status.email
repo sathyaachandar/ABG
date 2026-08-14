@@ -1,0 +1,11 @@
+The RGA case status has been changed to Reviewed but has no RGA Status. Please click on the following link to access the case details {!Case.Link}.
+
+RGA Details:
+
+Account: {!Case.Account}
+Case# {!Case.CaseNumber}
+Return Reason: {!Case.Return_Reason__c}
+Plant: {!Case.Plant__c} 
+Created by: {!Case.CreatedBy}
+Created on: {!Case.CreatedDate}
+Last Modified by: {!Case.LastModifiedBy}

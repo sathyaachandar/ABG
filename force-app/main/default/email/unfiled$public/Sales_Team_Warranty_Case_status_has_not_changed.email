@@ -1,0 +1,5 @@
+Please Note: 
+
+The following Sales Team Warranty Case# {!Case.CaseNumber} related to Account {!Case.Account} is still in either New Status or the Case Owner has not been changed since it was created 3 days ago. 
+
+You can access the case by clicking on the following link {!Case.Link}

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Winning Rep Agency --></label>
+    <name>Winning_Rep_Agency__c</name>
+    <relationshipLabel><!-- Opportunities (Winning Rep Agency) --></relationshipLabel>
+</CustomFieldTranslation>

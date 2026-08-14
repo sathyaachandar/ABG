@@ -1,0 +1,2952 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workflow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <alerts>
+        <fullName>ABG_Quotes_New_Email</fullName>
+        <description>ABG Quotes New Email</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Quote_Department/Notification_regarding_new_email</template>
+    </alerts>
+    <alerts>
+        <fullName>At_Risk_Account_Escalation_Alert_Aquatic_Valdosta</fullName>
+        <ccEmails>kchurch@aquaticbath.com,clupo@americanbathgroup.com,jburdette@americanbathgroup.com,kbrown@aquaticbath.com,ycontreras@aquaticbath.com</ccEmails>
+        <description>At Risk Account Escalation Alert - Aquatic Valdosta</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>CX_Team/At_Risk_Account_Escalation_Case_Created</template>
+    </alerts>
+    <alerts>
+        <fullName>At_Risk_Account_Escalation_Alert_Armstrong</fullName>
+        <ccEmails>shawn.burke@maax.com,jburdette@americanbathgroup.com,mariusadrian.matei@maax.com,mhedlund@americanbathgroup.com,sarah.bernard@maax.com</ccEmails>
+        <description>At Risk Account Escalation Alert - Armstrong</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>CX_Team/At_Risk_Account_Escalation_Case_Created</template>
+    </alerts>
+    <alerts>
+        <fullName>At_Risk_Account_Escalation_Alert_Bellingham</fullName>
+        <ccEmails>jburdette@americanbathgroup.com,mariusadrian.matei@maax.com,mhedlund@americanbathgroup.com,william.chiodo@maax.com,tanya.shinpaugh@maax.com</ccEmails>
+        <description>At Risk Account Escalation Alert - Bellingham</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>CX_Team/At_Risk_Account_Escalation_Case_Created</template>
+    </alerts>
+    <alerts>
+        <fullName>At_Risk_Account_Escalation_Alert_Hamilton</fullName>
+        <ccEmails>sparra@praxiscompanies.com,clupo@americanbathgroup.com,jburdette@americanbathgroup.com,kbrown@aquaticbath.com,tmcdonald@praxiscompanies.com</ccEmails>
+        <description>At Risk Account Escalation Alert - Hamilton</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>CX_Team/At_Risk_Account_Escalation_Case_Created</template>
+    </alerts>
+    <alerts>
+        <fullName>At_Risk_Account_Escalation_Alert_Lancaster</fullName>
+        <ccEmails>tdonoho@aquaticbath.com,jburdette@americanbathgroup.com,ycontreras@aquaticbath.com,afranks@americanbathgroup.com,kemery@swanstone.com</ccEmails>
+        <description>At Risk Account Escalation Alert - Lancaster</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>CX_Team/At_Risk_Account_Escalation_Case_Created</template>
+    </alerts>
+    <alerts>
+        <fullName>At_Risk_Account_Escalation_Alert_Maax_Martinsburg</fullName>
+        <ccEmails>jburdette@americanbathgroup.com,mariusadrian.matei@maax.com,ashley.painter@maax.com,george.hindsley@maax.com</ccEmails>
+        <description>At Risk Account Escalation Alert - Maax Martinsburg</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>CX_Team/At_Risk_Account_Escalation_Case_Created</template>
+    </alerts>
+    <alerts>
+        <fullName>At_Risk_Account_Escalation_Alert_Maax_Plymouth</fullName>
+        <ccEmails>bryan.stroth@maax.com,jburdette@americanbathgroup.com,william.chiodo@maax.com,jstrabala@americanbathgroup.com,emily.hough@maax.com</ccEmails>
+        <description>At Risk Account Escalation Alert - Maax Plymouth</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>CX_Team/At_Risk_Account_Escalation_Case_Created</template>
+    </alerts>
+    <alerts>
+        <fullName>At_Risk_Account_Escalation_Alert_Maax_Valdosta</fullName>
+        <ccEmails>john.rowe@maax.com,clupo@americanbathgroup.com,jburdette@americanbathgroup.com,kbrown@aquaticbath.com,ashley.painter@maax.com</ccEmails>
+        <description>At Risk Account Escalation Alert - Maax Valdosta</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>CX_Team/At_Risk_Account_Escalation_Case_Created</template>
+    </alerts>
+    <alerts>
+        <fullName>At_Risk_Account_Escalation_Alert_Moapa</fullName>
+        <ccEmails>jburdette@americanbathgroup.com,mhedlund@americanbathgroup.com,afranks@americanbathgroup.com,dreed@aquaticbath.com,ycontreras@aquaticbath.com</ccEmails>
+        <description>At Risk Account Escalation Alert - Moapa</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>CX_Team/At_Risk_Account_Escalation_Case_Created</template>
+    </alerts>
+    <alerts>
+        <fullName>At_Risk_Account_Escalation_Alert_Savannah</fullName>
+        <ccEmails>clupo@americanbathgroup.com,jburdette@americanbathgroup.com,kbrown@aquaticbath.com,tmcdonald@praxiscompanies.com,sconquest@praxiscompanies.com</ccEmails>
+        <description>At Risk Account Escalation Alert - Savannah</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>CX_Team/At_Risk_Account_Escalation_Case_Created</template>
+    </alerts>
+    <alerts>
+        <fullName>At_Risk_Account_Escalation_Alert_South_Boston</fullName>
+        <ccEmails>jburdette@americanbathgroup.com,afranks@americanbathgroup.com,jpartain@americanbathgroup.com,john.reynolds@maax.com</ccEmails>
+        <description>At Risk Account Escalation Alert - South Boston</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>CX_Team/At_Risk_Account_Escalation_Case_Created</template>
+    </alerts>
+    <alerts>
+        <fullName>At_Risk_Account_Escalation_Alert_for_E_Town</fullName>
+        <ccEmails>dbuck@aquaticbath.com,jburdette@americanbathgroup.com,afranks@americanbathgroup.com,john.reynolds@maax.com</ccEmails>
+        <description>At Risk Account Escalation Alert for E-Town</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>CX_Team/At_Risk_Account_Escalation_Case_Created</template>
+    </alerts>
+    <alerts>
+        <fullName>At_Risk_Account_Escalation_Alert_for_Ennis</fullName>
+        <ccEmails>jhorn@praxiscompanies.com,jburdette@americanbathgroup.com,tmcdonald@praxiscompanies.com,jklotz@americanbathgroup.com,wwagoner@praxiscompanies.com</ccEmails>
+        <description>At Risk Account Escalation Alert for Ennis</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>CX_Team/At_Risk_Account_Escalation_Case_Created</template>
+    </alerts>
+    <alerts>
+        <fullName>At_Risk_Account_Escalation_Alert_for_Swan_Centralia</fullName>
+        <ccEmails>jburdette@americanbathgroup.com,adillinger@americanbathgroup.com,rtorres@americanbathgroup.com</ccEmails>
+        <description>At Risk Account Escalation Alert for Swan Centralia</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>CX_Team/At_Risk_Account_Escalation_Case_Created</template>
+    </alerts>
+    <alerts>
+        <fullName>At_Risk_Account_Escalation_Alert_for_Three_Rivers</fullName>
+        <ccEmails>jburdette@americanbathgroup.com,ycontreras@aquaticbath.com,william.chiodo@maax.com,afranks@americanbathgroup.com,jhutson@aquaticbath.com</ccEmails>
+        <description>At Risk Account Escalation Alert for Three Rivers</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>CX_Team/At_Risk_Account_Escalation_Case_Created</template>
+    </alerts>
+    <alerts>
+        <fullName>At_Risk_Account_Escalation_Alert_for_Yelm</fullName>
+        <ccEmails>rprince@aquaticbath.com,jburdette@americanbathgroup.com,ycontreras@aquaticbath.com,mhedlund@americanbathgroup.com,afranks@americanbathgroup.com</ccEmails>
+        <description>At Risk Account Escalation Alert for Yelm</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>CX_Team/At_Risk_Account_Escalation_Case_Created</template>
+    </alerts>
+    <alerts>
+        <fullName>At_Risk_Account_Escalation_Case_has_been_Closed_Ennis</fullName>
+        <ccEmails>jhorn@praxiscompanies.com,jburdette@americanbathgroup.com,tmcdonald@praxiscompanies.com,jklotz@americanbathgroup.com,wwagoner@praxiscompanies.com</ccEmails>
+        <description>At Risk Account Escalation Case has been Closed - Ennis</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>CX_Team/At_Risk_Account_Escalation_Case_has_been_Closed</template>
+    </alerts>
+    <alerts>
+        <fullName>At_Risk_Account_Escalation_Case_has_been_Closed_Maax_Martinsburg</fullName>
+        <ccEmails>jburdette@americanbathgroup.com,mariusadrian.matei@maax.com,ashley.painter@maax.com,george.hindsley@maax.com,john.reynolds@maax.com</ccEmails>
+        <description>At Risk Account Escalation Case has been Closed - Maax Martinsburg</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>CX_Team/At_Risk_Account_Escalation_Case_has_been_Closed</template>
+    </alerts>
+    <alerts>
+        <fullName>At_Risk_Account_Escalation_Case_has_been_Closed_Maax_Plymouth</fullName>
+        <ccEmails>bryan.stroth@maax.com,jburdette@americanbathgroup.com,mariusadrian.matei@maax.com,william.chiodo@maax.com,jstrabala@americanbathgroup.com</ccEmails>
+        <description>At Risk Account Escalation Case has been Closed - Maax Plymouth</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>CX_Team/At_Risk_Account_Escalation_Case_has_been_Closed</template>
+    </alerts>
+    <alerts>
+        <fullName>At_Risk_Account_Escalation_Case_has_been_Closed_Maax_Valdosta</fullName>
+        <ccEmails>john.rowe@maax.com,clupo@americanbathgroup.com,jburdette@americanbathgroup.com,kbrown@aquaticbath.com,ashley.painter@maax.com</ccEmails>
+        <description>At Risk Account Escalation Case has been Closed - Maax Valdosta</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>CX_Team/At_Risk_Account_Escalation_Case_has_been_Closed</template>
+    </alerts>
+    <alerts>
+        <fullName>At_Risk_Account_Escalation_Case_has_been_Closed_Swan_Centralia</fullName>
+        <ccEmails>efagan@swanstone.com,jfarmer@swanstone.com,jellis@swanstone.com,jburdette@americanbathgroup.com,adillinger@americanbathgroup.com</ccEmails>
+        <description>At Risk Account Escalation Case has been Closed - Swan Centralia</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>CX_Team/At_Risk_Account_Escalation_Case_has_been_Closed</template>
+    </alerts>
+    <alerts>
+        <fullName>At_Risk_Account_Escalation_Case_has_been_Closed_Three_Rivers</fullName>
+        <ccEmails>jburdette@americanbathgroup.com,william.chiodo@maax.com,afranks@americanbathgroup.com,jhutson@aquaticbath.com,jstrabala@americanbathgroup.com</ccEmails>
+        <description>At Risk Account Escalation Case has been Closed - Three Rivers</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>CX_Team/At_Risk_Account_Escalation_Case_has_been_Closed</template>
+    </alerts>
+    <alerts>
+        <fullName>At_Risk_Account_Escalation_Case_has_been_Closed_Yelm</fullName>
+        <ccEmails>rprince@aquaticbath.com,jburdette@americanbathgroup.com,mhedlund@americanbathgroup.com,afranks@americanbathgroup.com,sbanfield@americanbathgroup.com</ccEmails>
+        <description>At Risk Account Escalation Case has been Closed - Yelm</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>CX_Team/At_Risk_Account_Escalation_Case_has_been_Closed</template>
+    </alerts>
+    <alerts>
+        <fullName>At_Risk_Case_Ownership_Transferred</fullName>
+        <description>At Risk Case Ownership Transferred</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>CX_Team/At_Risk_Case_Ownership_Transferred</template>
+    </alerts>
+    <alerts>
+        <fullName>Case_4Hours_Alert_Supervisor_FirstResponseNotSent</fullName>
+        <description>Case_4Hours_Alert_Supervisor_FirstResponseNotSent</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Case_4Hours_Alert_Supervisor_FirstResponseNotSent</template>
+    </alerts>
+    <alerts>
+        <fullName>Case_Comment_Added</fullName>
+        <description>Case Comment Added</description>
+        <protected>false</protected>
+        <recipients>
+            <type>creator</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>CX_Team/Case_Comment_Added</template>
+    </alerts>
+    <alerts>
+        <fullName>Case_Ownership_Transferred</fullName>
+        <description>Case Ownership Transferred</description>
+        <protected>false</protected>
+        <recipients>
+            <type>creator</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>CX_Team/Case_Ownership_Transferred</template>
+    </alerts>
+    <alerts>
+        <fullName>Confirmation_of_Case_Creation_and_name_of_new_Case_Owner_to_Case_Creator</fullName>
+        <description>Confirmation of Case Creation and name of new Case Owner to Case Creator</description>
+        <protected>false</protected>
+        <recipients>
+            <type>creator</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>CX_Team/New_Case_Created_by_Sales_Directors</template>
+    </alerts>
+    <alerts>
+        <fullName>DBR_email_notification_for_Aquatic_Valdosta</fullName>
+        <ccEmails>nramesh@americanbathgroup.com,rtrimm@aquaticbath.com</ccEmails>
+        <description>DBR email notification for Aquatic Valdosta</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Support_Templates/Warranty_DBR</template>
+    </alerts>
+    <alerts>
+        <fullName>DBR_email_notification_for_Clarion</fullName>
+        <ccEmails>bmilford@clarionbathware.com,rsites@americanbathgroup.com</ccEmails>
+        <description>DBR email notification for Clarion</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Support_Templates/Warranty_DBR</template>
+    </alerts>
+    <alerts>
+        <fullName>DBR_email_notification_for_E_Town</fullName>
+        <ccEmails>rsites@americanbathgroup.com,jpellow@aquaticbath.com</ccEmails>
+        <description>DBR email notification for E-Town</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Support_Templates/Warranty_DBR</template>
+    </alerts>
+    <alerts>
+        <fullName>DBR_email_notification_for_Florestone</fullName>
+        <ccEmails>fsandoval@florestone.com</ccEmails>
+        <description>DBR email notification for Florestone</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Support_Templates/Warranty_DBR</template>
+    </alerts>
+    <alerts>
+        <fullName>DBR_email_notification_for_Hamilton</fullName>
+        <ccEmails>dcornelius@praxiscompanies.com</ccEmails>
+        <description>DBR email notification for Hamilton</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Support_Templates/Warranty_DBR</template>
+    </alerts>
+    <alerts>
+        <fullName>DBR_email_notification_for_Lancaster</fullName>
+        <ccEmails>cmonroe@aquaticbath.com</ccEmails>
+        <description>DBR email notification for Lancaster</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Support_Templates/Warranty_DBR</template>
+    </alerts>
+    <alerts>
+        <fullName>DBR_email_notification_for_Maax_Armstrong</fullName>
+        <ccEmails>shawn.burke@maax.com,randy.relethford@maax.com,rtanner@americanbathgroup.com,mariusadrian.matei@maax.com,dylan.torieri@maax.com</ccEmails>
+        <description>DBR email notification for Maax Armstrong</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Support_Templates/Warranty_DBR</template>
+    </alerts>
+    <alerts>
+        <fullName>DBR_email_notification_for_Maax_Bellingham</fullName>
+        <ccEmails>webster.stumpf@maax.com,edwin.jones@maax.com,randy.relethford@maax.com,rtanner@americanbathgroup.com,mariusadrian.matei@maax.com</ccEmails>
+        <description>DBR email notification for Maax Bellingham</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Support_Templates/Warranty_DBR</template>
+    </alerts>
+    <alerts>
+        <fullName>DBR_email_notification_for_Maax_Martinsburg</fullName>
+        <ccEmails>brian.tress@maax.com,dandrews@americanbathgroup.com,jennifer.knepper@maax.com,jkeith@americanbathgroup.com,marsha.fitzwater@maax.com</ccEmails>
+        <description>DBR email notification for Maax Martinsburg</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Support_Templates/Warranty_DBR</template>
+    </alerts>
+    <alerts>
+        <fullName>DBR_email_notification_for_Maax_Plymouth</fullName>
+        <ccEmails>caleb.andrews@maax.com,dandrews@americanbathgroup.com,grant.milliser@maax.com,paul.haisley@maax.com,mariusadrian.matei@maax.com</ccEmails>
+        <description>DBR email notification for Maax Plymouth</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Support_Templates/Warranty_DBR</template>
+    </alerts>
+    <alerts>
+        <fullName>DBR_email_notification_for_Maax_Ste_Marie</fullName>
+        <ccEmails>diane.landry@maax.com,rtanner@americanbathgroup.com,mariusadrian.matei@maax.com,dylan.torieri@maax.com,jean-yves.auclair@maax.com</ccEmails>
+        <description>DBR email notification for Maax Ste-Marie</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Support_Templates/Warranty_DBR</template>
+    </alerts>
+    <alerts>
+        <fullName>DBR_email_notification_for_Maax_Tring_Jonction</fullName>
+        <ccEmails>nicolas.cloutier@maax.com, rtanner@americanbathgroup.com, annie.caouette@maax.com,mariusadrian.matei@maax.com,dylan.torieri@maax.com</ccEmails>
+        <description>DBR email notification for Maax Tring Jonction</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Support_Templates/Warranty_DBR</template>
+    </alerts>
+    <alerts>
+        <fullName>DBR_email_notification_for_Maax_Valdosta</fullName>
+        <ccEmails>dandrews@americanbathgroup.com,dhitchcox@americanbathgroup.com,paul.torres@maax.com,rhonda.marlin@maax.com,mariusadrian.matei@maax.com</ccEmails>
+        <description>DBR email notification for Maax Valdosta</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Support_Templates/Warranty_DBR</template>
+    </alerts>
+    <alerts>
+        <fullName>DBR_email_notification_for_Moapa</fullName>
+        <ccEmails>kmendoza@aquaticbath.com,satcheson@americanbathgroup.com</ccEmails>
+        <description>DBR email notification for Moapa</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Support_Templates/Warranty_DBR</template>
+    </alerts>
+    <alerts>
+        <fullName>DBR_email_notification_for_Neptune</fullName>
+        <ccEmails>hsy@neptuneb.com,rtanner@americanbathgroup.com,mariusadrian.matei@maax.com,dylan.torieri@maax.com,jean-yves.auclair@maax.com</ccEmails>
+        <description>DBR email notification for Neptune</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Support_Templates/Warranty_DBR</template>
+    </alerts>
+    <alerts>
+        <fullName>DBR_email_notification_for_Praxis_Clifton</fullName>
+        <ccEmails>dcart@praxiscompanies.com</ccEmails>
+        <description>DBR email notification for Praxis Clifton</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Support_Templates/Warranty_DBR</template>
+    </alerts>
+    <alerts>
+        <fullName>DBR_email_notification_for_Praxis_Ennis</fullName>
+        <ccEmails>satcheson@americanbathgroup.com,jstout@praxiscompanies.com</ccEmails>
+        <description>DBR email notification for Praxis Ennis</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Support_Templates/Warranty_DBR</template>
+    </alerts>
+    <alerts>
+        <fullName>DBR_email_notification_for_Praxis_Savannah</fullName>
+        <ccEmails>dcart@praxiscompanies.com</ccEmails>
+        <description>DBR email notification for Praxis Savannah</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Support_Templates/Warranty_DBR</template>
+    </alerts>
+    <alerts>
+        <fullName>DBR_email_notification_for_Praxis_Tennesse</fullName>
+        <ccEmails>dcart@praxiscompanies.com</ccEmails>
+        <description>DBR email notification for Praxis Tennesse</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Support_Templates/Warranty_DBR</template>
+    </alerts>
+    <alerts>
+        <fullName>DBR_email_notification_for_SoBo</fullName>
+        <ccEmails>jpartain@americanbathgroup.com,jshort@aquaticbath.com,mvinnacombe@americanbathgroup.com,rsites@americanbathgroup.com</ccEmails>
+        <description>DBR email notification for SoBo</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Support_Templates/Warranty_DBR</template>
+    </alerts>
+    <alerts>
+        <fullName>DBR_email_notification_for_Swan</fullName>
+        <ccEmails>fbirmingham@americanbathgroup.com</ccEmails>
+        <description>DBR email notification for Swan</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Support_Templates/Warranty_DBR</template>
+    </alerts>
+    <alerts>
+        <fullName>DBR_email_notification_for_Three_Rivers</fullName>
+        <ccEmails>choyt@aquaticbath.com,mwhaley@aquaticbath.com</ccEmails>
+        <description>DBR email notification for Three Rivers</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Support_Templates/Warranty_DBR</template>
+    </alerts>
+    <alerts>
+        <fullName>DBR_email_notification_for_Yelm</fullName>
+        <ccEmails>whoefs@aquaticbath.com</ccEmails>
+        <description>DBR email notification for Yelm</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Support_Templates/Warranty_DBR</template>
+    </alerts>
+    <alerts>
+        <fullName>Demo</fullName>
+        <description>Demo</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>admin+abg2@crosspeaksolutions.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Case_Escalation_No_Response_Within_24_Hours</template>
+    </alerts>
+    <alerts>
+        <fullName>Demo_Email_Alert</fullName>
+        <description>Demo Email Alert</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>admin+abg2@crosspeaksolutions.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>DefaultWorkflowUser</senderType>
+        <template>unfiled$public/Case_Escalation_No_Response_Within_24_Hours</template>
+    </alerts>
+    <alerts>
+        <fullName>Email_notification_for_Warranty_DBR_s</fullName>
+        <ccEmails>sstonecipher@americanbathgroup.com,satcheson@americanbathgroup.com,afranks@americanbathgroup.com,jean-yves.auclair@maax.com,scorkren@praxiscompanies.com</ccEmails>
+        <description>Email notification for Warranty DBR&apos;s</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Support_Templates/Warranty_DBR</template>
+    </alerts>
+    <alerts>
+        <fullName>Email_notification_for_new_Aquatic_Director_Priority_Case_Creation</fullName>
+        <ccEmails>jluevano@americanbathgroup.com,jstelwagen@aquaticbath.com,mcarter@americanbathgroup.com</ccEmails>
+        <description>Email notification for new Aquatic Director Priority Case Creation</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Email_notification_to_Aquatic_CC_Managers</template>
+    </alerts>
+    <alerts>
+        <fullName>Email_notification_on_new_Aquatic_CICs_that_are_closed_right_away</fullName>
+        <description>Email notification on new Aquatic CICs that are closed right away</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>jquintana@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <recipients>
+            <recipient>jstelwagen@aquaticbath.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Support_Templates/Closed_Customer_Issue_Case</template>
+    </alerts>
+    <alerts>
+        <fullName>Email_notification_on_new_Maax_CICs_that_are_closed_right_away</fullName>
+        <ccEmails>ashley.painter@maax.com,sylviane.drapeau@maax.com</ccEmails>
+        <description>Email notification on new Maax CICs that are closed right away</description>
+        <protected>false</protected>
+        <senderType>CurrentUser</senderType>
+        <template>Support_Templates/Closed_Customer_Issue_Case</template>
+    </alerts>
+    <alerts>
+        <fullName>Email_notification_on_new_Praxis_CICs_that_are_closed_right_away</fullName>
+        <ccEmails>ashley.painter@maax.com</ccEmails>
+        <description>Email notification on new Praxis CICs that are closed right away</description>
+        <protected>false</protected>
+        <senderType>CurrentUser</senderType>
+        <template>Support_Templates/Closed_Customer_Issue_Case</template>
+    </alerts>
+    <alerts>
+        <fullName>Email_notification_on_new_Swan_customer_issue_cases</fullName>
+        <description>Email notification on new Swan customer issue cases</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>hbaine@swanstone.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Support_Templates/New_CIC_Focus_Acct_Case_Created</template>
+    </alerts>
+    <alerts>
+        <fullName>Email_notification_on_new_cic_that_are_closed_right_away_Swan_and_Florestone</fullName>
+        <ccEmails>hbaine@swanstone.com,sstonecipher@americanbathgroup.com</ccEmails>
+        <description>Email notification on new cic that are closed right away Swan and Florestone</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Support_Templates/Closed_Customer_Issue_Case</template>
+    </alerts>
+    <alerts>
+        <fullName>Email_notification_on_new_customer_issue_cases</fullName>
+        <ccEmails>sstonecipher@americanbathgroup.com,michele.thompson@maax.com</ccEmails>
+        <description>Email notification on new customer issue cases</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Support_Templates/New_CIC_Focus_Acct_Case_Created</template>
+    </alerts>
+    <alerts>
+        <fullName>Email_notification_on_new_customer_issue_cases_that_are_closed_right_away</fullName>
+        <ccEmails>scorkren@praxiscompanies.com</ccEmails>
+        <description>Email notification on new customer issue cases that are closed right away</description>
+        <protected>false</protected>
+        <senderType>CurrentUser</senderType>
+        <template>Support_Templates/Closed_Customer_Issue_Case</template>
+    </alerts>
+    <alerts>
+        <fullName>Email_notification_regarding_Accts_that_could_possibly_become_At_Risk</fullName>
+        <ccEmails>bkahn@americanbathgroup.com,karun@americanbathgroup.com,snuwar@americanbathgroup.com</ccEmails>
+        <description>Email notification regarding Accts that could possibly become At Risk</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>CX_Team/Possible_At_Risk_Account_Escalation_Alert</template>
+    </alerts>
+    <alerts>
+        <fullName>Email_notification_to_Aquatic_CC_Manager_regarding_order_entry_error_return</fullName>
+        <ccEmails>sbanfield@americanbathgroup.com</ccEmails>
+        <description>Email notification to Aquatic CC Manager regarding order entry error return</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Support_Templates/Order_Entry_Error_Return</template>
+    </alerts>
+    <alerts>
+        <fullName>Email_notification_to_Clarion_CC_Manager_regarding_order_entry_error_return</fullName>
+        <ccEmails>pmchenry@clarionbathware.com</ccEmails>
+        <description>Email notification to Clarion CC Manager regarding order entry error return</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Support_Templates/Order_Entry_Error_Return</template>
+    </alerts>
+    <alerts>
+        <fullName>Email_notification_to_Praxis_CC_Manager_regarding_order_entry_error_return</fullName>
+        <ccEmails>lpayne@americanbathgroup.com,mbullman@praxiscompanies.com</ccEmails>
+        <description>Email notification to Praxis CC Manager regarding order entry error return</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Support_Templates/Order_Entry_Error_Return</template>
+    </alerts>
+    <alerts>
+        <fullName>Email_notification_to_parcel_swanstone_com_whenever_an_amazon_seller_notificatio</fullName>
+        <ccEmails>parcel@swanstone.com</ccEmails>
+        <description>Email notification to parcel@swanstone.com whenever an amazon seller notification email is received</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Swan_Customer_Care/Amazon_Seller_Notification</template>
+    </alerts>
+    <alerts>
+        <fullName>Empowerment_Notification_for_Aquatic</fullName>
+        <ccEmails>sbanfield@americanbathgroup.com</ccEmails>
+        <description>Empowerment Notification for Aquatic</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Support_Templates/Empowerment_Case</template>
+    </alerts>
+    <alerts>
+        <fullName>Empowerment_Notification_for_Bootz</fullName>
+        <ccEmails>michele.thompson@maax.com</ccEmails>
+        <description>Empowerment Notification for Bootz</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Support_Templates/Empowerment_Case</template>
+    </alerts>
+    <alerts>
+        <fullName>Empowerment_Notification_for_Bootz_Swan</fullName>
+        <ccEmails>michele.thompson@maax.com</ccEmails>
+        <description>Empowerment Notification for Bootz &amp; Swan</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Support_Templates/Empowerment_Case</template>
+    </alerts>
+    <alerts>
+        <fullName>Empowerment_Notification_for_Praxis</fullName>
+        <ccEmails>tmcdonald@praxiscompanies.com</ccEmails>
+        <description>Empowerment Notification for Praxis</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Support_Templates/Empowerment_Case</template>
+    </alerts>
+    <alerts>
+        <fullName>Final_solution_has_been_added_to_case</fullName>
+        <description>Final solution has been added to case</description>
+        <protected>false</protected>
+        <recipients>
+            <type>creator</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Support_Templates/Final_Solution_added_to_closed_case</template>
+    </alerts>
+    <alerts>
+        <fullName>Final_solution_has_been_added_to_closed_case</fullName>
+        <description>Final solution has been added to closed case</description>
+        <protected>false</protected>
+        <recipients>
+            <type>creator</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Support_Templates/Final_Solution_added_to_closed_case</template>
+    </alerts>
+    <alerts>
+        <fullName>In_Process_Notes_has_been_added_changed_on_Case</fullName>
+        <description>In Process Notes has been added/changed on Case</description>
+        <protected>false</protected>
+        <recipients>
+            <type>creator</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Support_Templates/In_Process_Notes_added_changed</template>
+    </alerts>
+    <alerts>
+        <fullName>In_Process_Notes_has_been_added_on_Case</fullName>
+        <description>In Process Notes has been added on Case</description>
+        <protected>false</protected>
+        <recipients>
+            <type>creator</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Support_Templates/In_Process_Notes_added_changed</template>
+    </alerts>
+    <alerts>
+        <fullName>New_Case_Created_by_Sales_Directors</fullName>
+        <description>New Case Created by Sales Directors</description>
+        <protected>false</protected>
+        <recipients>
+            <type>creator</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>CX_Team/New_Case_Created_by_Sales_Directors</template>
+    </alerts>
+    <alerts>
+        <fullName>New_Email_notification_for_abqa_aquaticbath_com_non_quote_case</fullName>
+        <description>New Email notification for abqa@aquaticbath.com - non quote case</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Quote_Department/Notification_regarding_new_email</template>
+    </alerts>
+    <alerts>
+        <fullName>New_Escalation_Case</fullName>
+        <description>New Escalation Case</description>
+        <protected>false</protected>
+        <recipients>
+            <field>ContactEmail</field>
+            <type>email</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>CX_Team/New_Case_Created_by_Sales_Team</template>
+    </alerts>
+    <alerts>
+        <fullName>New_Sales_Team_Warranty_Case_email_notification</fullName>
+        <ccEmails>afranks@americanbathgroup.com,slayton@americanbathgroup.com,whorowitz@americanbathgroup.com</ccEmails>
+        <description>New Sales Team Warranty Case email notification</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Support_Templates/New_Sales_Team_Warranty_Case</template>
+    </alerts>
+    <alerts>
+        <fullName>Notification_to_Adrian_and_Ashley_if_Sales_Team_Warranty_Case_Status_is_not_chan</fullName>
+        <ccEmails>mariusadrian.matei@maax.com,afranks@americanbathgroup.com</ccEmails>
+        <description>Notification to Adrian and Ashley if Sales Team Warranty Case Status is not changed from New or case owner is not changed within 3 days after creation</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Sales_Team_Warranty_Case_status_has_not_changed</template>
+    </alerts>
+    <alerts>
+        <fullName>Notification_to_Case_Creator_when_a_comment_is_added_to_a_Sales_Team_Warranty_Ca</fullName>
+        <description>2 Notification to Case Creator when a comment is added to a Sales Team Warranty Case 2</description>
+        <protected>false</protected>
+        <recipients>
+            <type>creator</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Sales_Team_Warranty_Case_Comment_Added</template>
+    </alerts>
+    <alerts>
+        <fullName>Notification_to_Sales_Team_Warranty_Case_Creator_when_status_changes</fullName>
+        <description>Notification to Sales Team Warranty Case Creator when status changes</description>
+        <protected>false</protected>
+        <recipients>
+            <type>creator</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Sales_Team_Warranty_Case_Status_Change</template>
+    </alerts>
+    <alerts>
+        <fullName>Notify_case_owner_last_modified_by_when_a_new_email_arrives</fullName>
+        <description>Notify case owner/last modified by when a new email arrives</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Standard/New_Case_Email_Notification</template>
+    </alerts>
+    <alerts>
+        <fullName>Praxis_Missing_Accessories_Cases_Alert</fullName>
+        <ccEmails>aweirich@praxiscompanies.com,sbearden@praxiscompanies.com</ccEmails>
+        <description>Praxis Missing Accessories Cases Alert</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Support_Templates/Closed_Customer_Issue_Case</template>
+    </alerts>
+    <alerts>
+        <fullName>Quality_Alert_Issue_for_Bootz</fullName>
+        <ccEmails>dcart@praxiscompanies.com,scrane@bootz.com</ccEmails>
+        <description>Quality Alert Issue for Bootz</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Sales_Quality_Alert</template>
+    </alerts>
+    <alerts>
+        <fullName>Quality_Alert_Issue_for_Clarion</fullName>
+        <ccEmails>tbeichner@clarionbathware.com,dcart@praxiscompanies.com,stephanie.eddington@maax.com</ccEmails>
+        <description>Quality Alert Issue for Clarion</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Sales_Quality_Alert</template>
+    </alerts>
+    <alerts>
+        <fullName>Quality_Alert_Issue_for_E_Town</fullName>
+        <ccEmails>dcart@praxiscompanies.com,stephanie.eddington@maax.com,nmagrowski@aquaticbath.com</ccEmails>
+        <description>Quality Alert Issue for E-Town</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Sales_Quality_Alert</template>
+    </alerts>
+    <alerts>
+        <fullName>Quality_Alert_Issue_for_Hamilton</fullName>
+        <ccEmails>jbrown@praxiscompanies.com,dcart@praxiscompanies.com,stephanie.eddington@maax.com</ccEmails>
+        <description>Quality Alert Issue for Hamilton</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Sales_Quality_Alert</template>
+    </alerts>
+    <alerts>
+        <fullName>Quality_Alert_Issue_for_Lachine</fullName>
+        <ccEmails>dcart@praxiscompanies.com</ccEmails>
+        <description>Quality Alert Issue for Lachine</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Sales_Quality_Alert</template>
+    </alerts>
+    <alerts>
+        <fullName>Quality_Alert_Issue_for_Lancaster</fullName>
+        <ccEmails>dcart@praxiscompanies.com,cmonroe@aquaticbath.com,emaxwell@aquaticbath.com</ccEmails>
+        <description>Quality Alert Issue for Lancaster</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Sales_Quality_Alert</template>
+    </alerts>
+    <alerts>
+        <fullName>Quality_Alert_Issue_for_Martinsburg</fullName>
+        <ccEmails>dcart@praxiscompanies.com,stephanie.eddington@maax.com,susan.boggs@maax.com</ccEmails>
+        <description>Quality Alert Issue for Martinsburg</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Sales_Quality_Alert</template>
+    </alerts>
+    <alerts>
+        <fullName>Quality_Alert_Issue_for_Moapa</fullName>
+        <ccEmails>dcart@praxiscompanies.com,cmonroe@aquaticbath.com,kmendoza@aquaticbath.com</ccEmails>
+        <description>Quality Alert Issue for Moapa</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Sales_Quality_Alert</template>
+    </alerts>
+    <alerts>
+        <fullName>Quality_Alert_Issue_for_Plymouth</fullName>
+        <ccEmails>dcart@praxiscompanies.com,stephanie.eddington@maax.com,luke.botset@maax.com</ccEmails>
+        <description>Quality Alert Issue for Plymouth</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Sales_Quality_Alert</template>
+    </alerts>
+    <alerts>
+        <fullName>Quality_Alert_Issue_for_Salo</fullName>
+        <ccEmails>edith@salomfg.com,dcart@praxiscompanies.com,stephanie.eddington@maax.com</ccEmails>
+        <description>Quality Alert Issue for Salo</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Sales_Quality_Alert</template>
+    </alerts>
+    <alerts>
+        <fullName>Quality_Alert_Issue_for_SoBo</fullName>
+        <ccEmails>dcart@praxiscompanies.com,stephanie.eddington@maax.com,jshort@aquaticbath.com</ccEmails>
+        <description>Quality Alert Issue for SoBo</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Sales_Quality_Alert</template>
+    </alerts>
+    <alerts>
+        <fullName>Quality_Alert_Issue_for_Ste_Marie</fullName>
+        <ccEmails>dcart@praxiscompanies.com,noah.kucharczkyk@maax.com</ccEmails>
+        <description>Quality Alert Issue for Ste Marie</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Sales_Quality_Alert</template>
+    </alerts>
+    <alerts>
+        <fullName>Quality_Alert_Issue_for_Tring</fullName>
+        <ccEmails>dcart@praxiscompanies.com</ccEmails>
+        <description>Quality Alert Issue for Tring</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Sales_Quality_Alert</template>
+    </alerts>
+    <alerts>
+        <fullName>Quality_Alert_Issue_for_Valdosta_MX</fullName>
+        <ccEmails>dcart@praxiscompanies.com,stephanie.eddington@maax.com,daniel.smith@maax.com</ccEmails>
+        <description>Quality Alert Issue for Valdosta MX</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Sales_Quality_Alert</template>
+    </alerts>
+    <alerts>
+        <fullName>Quality_Alert_Issue_for_Yelm</fullName>
+        <ccEmails>dcart@praxiscompanies.com,cmonroe@aquaticbath.com,jlane@aquaticbath.com</ccEmails>
+        <description>Quality Alert Issue for Yelm</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Sales_Quality_Alert</template>
+    </alerts>
+    <alerts>
+        <fullName>Quality_Alert_for_Armstrong</fullName>
+        <ccEmails>donnie.bennett@maax.com,cmonroe@aquaticbath.com,dcart@americanbathgroup.com</ccEmails>
+        <description>Quality Alert for Armstrong</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Sales_Quality_Alert</template>
+    </alerts>
+    <alerts>
+        <fullName>Quality_Alert_for_Bellingham</fullName>
+        <ccEmails>dcart@praxiscompanies.com,cmonroe@aquaticbath.com,webster.stumpf@maax.com</ccEmails>
+        <description>Quality Alert for Bellingham</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Sales_Quality_Alert</template>
+    </alerts>
+    <alerts>
+        <fullName>Quality_Alert_for_Centralia</fullName>
+        <ccEmails>dtowler@swanstone.com,dcart@praxiscompanies.com,cmonroe@aquaticbath.com,bkatsahnias@americanbathgroup.com</ccEmails>
+        <description>Quality Alert for Centralia</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Sales_Quality_Alert</template>
+    </alerts>
+    <alerts>
+        <fullName>Quality_Alert_for_Clifton</fullName>
+        <ccEmails>aweirich@praxiscompanies.com,dcart@praxiscompanies.com,cmonroe@aquaticbath.com</ccEmails>
+        <description>Quality Alert for Clifton</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Sales_Quality_Alert</template>
+    </alerts>
+    <alerts>
+        <fullName>Quality_Alert_for_Denison_Florestone</fullName>
+        <ccEmails>kevin@florestone.com,dcart@praxiscompanies.com,cmonroe@aquaticbath.com,bkatsahnias@americanbathgroup.com</ccEmails>
+        <description>Quality Alert for Denison (Florestone)</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Sales_Quality_Alert</template>
+    </alerts>
+    <alerts>
+        <fullName>Quality_Alert_for_Ennis</fullName>
+        <ccEmails>dcart@praxiscompanies.com,cmonroe@aquaticbath.com,jstout@praxiscompanies.com</ccEmails>
+        <description>Quality Alert for Ennis</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Sales_Quality_Alert</template>
+    </alerts>
+    <alerts>
+        <fullName>Quality_Alert_for_Madera_Florestone</fullName>
+        <ccEmails>dcart@praxiscompanies.com,cmonroe@aquaticbath.com,bkatsahnias@americanbathgroup.com,krivera@florestone.com</ccEmails>
+        <description>Quality Alert for Madera (Florestone)</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Sales_Quality_Alert</template>
+    </alerts>
+    <alerts>
+        <fullName>Quality_Alert_for_Savannah</fullName>
+        <ccEmails>tlamberth@praxiscompanies.com,dcart@praxiscompanies.com,cmonroe@aquaticbath.com</ccEmails>
+        <description>Quality Alert for Savannah</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Sales_Templates/Sales_Quality_Alert</template>
+    </alerts>
+    <alerts>
+        <fullName>RED_backorder_Email_Notification</fullName>
+        <description>RED backorder Email Notification</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Support_Templates/RED_backorder_notification</template>
+    </alerts>
+    <alerts>
+        <fullName>RGA_Acknowledgment</fullName>
+        <ccEmails>returns@aquaticbath.com</ccEmails>
+        <description>RGA Acknowledgment</description>
+        <protected>false</protected>
+        <recipients>
+            <field>SuppliedEmail</field>
+            <type>email</type>
+        </recipients>
+        <senderType>DefaultWorkflowUser</senderType>
+        <template>unfiled$public/RGA_Acknowledgment</template>
+    </alerts>
+    <alerts>
+        <fullName>RGA_Question_Update</fullName>
+        <description>RGA Question Update</description>
+        <protected>false</protected>
+        <recipients>
+            <field>SuppliedEmail</field>
+            <type>email</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>RGA_Templates/RGA_Question_Update</template>
+    </alerts>
+    <alerts>
+        <fullName>RGA_case_status_equals_Warranty</fullName>
+        <ccEmails>lmajors@americanbathgroup.com</ccEmails>
+        <description>RGA case status equals Warranty</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/RGA_case_status_Warranty</template>
+    </alerts>
+    <alerts>
+        <fullName>Sales_User_Created_Case</fullName>
+        <ccEmails>sbanfield@americanbathgroup.com,michele.thompson@maax.com,cdavis@bootz.com,mbullman@praxiscompanies.com,mtucker@swanstone.com</ccEmails>
+        <description>Sales User Created Case</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>CX_Team/New_Case_Created_by_Sales_Team</template>
+    </alerts>
+    <alerts>
+        <fullName>Sends_notification_email_to_new_case_owner</fullName>
+        <description>Sends notification email to new case owner</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Support_Templates/New_Case_Owner_Assigned</template>
+    </alerts>
+    <alerts>
+        <fullName>Special_Escalation_Case_has_been_resolved_and_closed</fullName>
+        <description>Special Escalation Case has been resolved and closed</description>
+        <protected>false</protected>
+        <recipients>
+            <type>creator</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Support_Templates/Customer_Issue_Case_has_been_closed</template>
+    </alerts>
+    <alerts>
+        <fullName>X12_hours_Alert_Supervisor_For_Response_Received</fullName>
+        <description>12 hours Alert Supervisor For Response Received</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Case_12Hours_Alert_Supervisor_Response_Received</template>
+    </alerts>
+    <alerts>
+        <fullName>X12_hours_alert_Agent_for_Closed_Case</fullName>
+        <description>12 hours alert Agent for Closed Case</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Case_12Hours_Alert_Agent_Closed_Case</template>
+    </alerts>
+    <alerts>
+        <fullName>X12_hours_alert_Agent_for_Waiting_on_Customer</fullName>
+        <description>12 hours alert Agent for Waiting on Customer</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Case_12Hours_Alert_Agent_Waiting_On_Customer</template>
+    </alerts>
+    <alerts>
+        <fullName>X12_hours_alert_to_Associate_for_Approval</fullName>
+        <description>12 hours alert to Associate for Approval</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Case_12Hours_Alert_Associate_For_Approval</template>
+    </alerts>
+    <alerts>
+        <fullName>X16_hours_Alert_Supervisor_For_Response_Received</fullName>
+        <description>16_hours_Alert_Supervisor_For_Response_Received</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Case_16Hours_Alert_Supervisor_Response_Received</template>
+    </alerts>
+    <alerts>
+        <fullName>X16_hours_alert_Supervisor_for_First_Response</fullName>
+        <description>16 hours alert Supervisor for First Response</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Case_16Hours_Alert_Supervisor_First_Response</template>
+    </alerts>
+    <alerts>
+        <fullName>X18_hours_alert_Supervisor_for_Closed_Case</fullName>
+        <description>18 hours alert Supervisor for Closed Case</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Case_18Hours_Alert_Agent_Closed_Case</template>
+    </alerts>
+    <alerts>
+        <fullName>X1_5_hours_alert_team_lead_for_First_Response</fullName>
+        <description>1.5 hours alert team lead for First Response</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Case_1_5_Hours_Alert_Agent_First_Response</template>
+    </alerts>
+    <alerts>
+        <fullName>X1_5_hours_alert_to_Supervisor_for_First_Response</fullName>
+        <description>1_5_hours_alert_to_Supervisor_for_First_Response</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Case_1_5_Hours_Alert_Supervisor_First_Response</template>
+    </alerts>
+    <alerts>
+        <fullName>X1_hour_alert_agent_for_First_Response</fullName>
+        <description>1 hour alert agent for First Response</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Case_1Hours_Alert_Agent_First_Response</template>
+    </alerts>
+    <alerts>
+        <fullName>X1_hours_alert_Supervisor_for_First_Response</fullName>
+        <description>1 hours alert Supervisor for First Response</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Case_1Hour_Alert_Supervisor_First_Response</template>
+    </alerts>
+    <alerts>
+        <fullName>X1_hours_alert_to_Case_Owner_for_First_Response</fullName>
+        <description>1_hours_alert_to_Case_Owner_for_First_Response</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Case_1Hours_Alert_Case_Owner_First_Response</template>
+    </alerts>
+    <alerts>
+        <fullName>X24_hours_Alert_Supervisor_and_Manager_For_Response_Received</fullName>
+        <description>24 hours Alert Supervisor and Manager For Response Received</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Case_24Hours_Alert_Supervisor_Manager_Response_Received</template>
+    </alerts>
+    <alerts>
+        <fullName>X24_hours_Alert_Supervisor_and_Manager_for_Closed_Case</fullName>
+        <description>24 hours Alert Supervisor and Manager for Closed Case</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Case_24Hours_Alert_Supervisor_Manager_Closed_Case</template>
+    </alerts>
+    <alerts>
+        <fullName>X24_hours_Alert_Supervisor_and_Manager_for_First_Response</fullName>
+        <description>24 hours Alert Supervisor and Manager for First Response</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Case24Hours_Alert_Supervisor_Manager_First_Response</template>
+    </alerts>
+    <alerts>
+        <fullName>X24_hours_alert_Agent_for_Waiting_on_Customer1</fullName>
+        <description>24 hours alert Agent for Waiting on Customer</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Case_24Hours_Alert_Agent_Waiting_On_Customer</template>
+    </alerts>
+    <alerts>
+        <fullName>X24_hours_alert_to_Case_Owner_for_Recommendation_Sent_To_Rick</fullName>
+        <description>24_hours_alert_to_Case_Owner_for_Recommendation_Sent_To _Rick</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Case_24Hours_Alert_Case_Owner_Recommendation_Sent_To_Rick</template>
+    </alerts>
+    <alerts>
+        <fullName>X24_hours_alert_to_agent_for_Credit_Issued</fullName>
+        <description>24_hours_alert_to_agent_for_Credit_Issued</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Case_24Hours_Alert_Agent_Credit_Issued</template>
+    </alerts>
+    <alerts>
+        <fullName>X24_hours_alert_to_agent_for_Waiting_on_Service_Provider</fullName>
+        <description>24_hours_alert_to_agent_for_Waiting_on_Service_Provider</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Case_24Hours_Alert_Agent_Waiting_On_Service_Provider</template>
+    </alerts>
+    <alerts>
+        <fullName>X2_hours_Alert_Agent_For_Response_Received</fullName>
+        <description>2 hours Alert Agent For Response Received</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Case_2Hours_Alert_Agent_Response_Received</template>
+    </alerts>
+    <alerts>
+        <fullName>X2_hours_alert_Supervisor_for_First_Response</fullName>
+        <description>2 hours alert Supervisor for First Response</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Case_2Hours_Alert_Supervisor_First_Response</template>
+    </alerts>
+    <alerts>
+        <fullName>X30_minutes_alert_to_agent_for_First_Response</fullName>
+        <description>30 minutes alert to agent for First Response</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Case_30minutes_Alert_Agent_First_Response</template>
+    </alerts>
+    <alerts>
+        <fullName>X36_hours_alert_to_Supervisor_for_Recommendation_Sent_To_Rick</fullName>
+        <description>36_hours_alert_to_Supervisor_for_Recommendation_Sent_To _Rick</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Case_36Hours_Alert_Supervisor_Recommendation_Sent_To_Rick</template>
+    </alerts>
+    <alerts>
+        <fullName>X36_hours_alert_to_Supervisor_for_Response_Received</fullName>
+        <description>36_hours_alert_to_Supervisor_for_Response_Received</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Case_36Hours_Alert_Supervisor_Response_Received</template>
+    </alerts>
+    <alerts>
+        <fullName>X48_hours_alert_Agent_for_Waiting_on_Customer</fullName>
+        <description>48 hours alert Agent for Waiting on Customer</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Case_48Hours_Alert_Agent_Waiting_On_Customer</template>
+    </alerts>
+    <alerts>
+        <fullName>X48_hours_alert_to_Agent_for_Waiting_on_Service_Provider</fullName>
+        <description>48_hours_alert_to_Agent_for_Waiting_on_Service_Provider</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Case_48Hours_Alert_Agent_Waiting_On_Service_Provider</template>
+    </alerts>
+    <alerts>
+        <fullName>X48_hours_alert_to_Supervisor_for_Response_to_Customer_with_terms</fullName>
+        <description>48_hours_alert_to_Supervisor_for_Response_to_Customer_with_terms</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Case_48Hours_Alert_Supervisor_Response_to_Customer_with_terms</template>
+    </alerts>
+    <alerts>
+        <fullName>X4_hours_Alert_Supervisor_For_Response_Received</fullName>
+        <description>4_hours_Alert_Supervisor_For_Response_Received</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Case_4Hours_Alert_Supervisor_Response_Received</template>
+    </alerts>
+    <alerts>
+        <fullName>X4_hours_alert_to_Associate_for_Approval</fullName>
+        <description>4 hours alert to Associate for Approval</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Case_4Hours_Alert_Associate_For_Approval</template>
+    </alerts>
+    <alerts>
+        <fullName>X5_hours_alert_to_Associate_for_Approval</fullName>
+        <description>5 hours alert to Associate for Approval</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Case_5Hours_Alert_Associate_For_Approval</template>
+    </alerts>
+    <alerts>
+        <fullName>X7_hours_Alert_Agent_For_Response_Received</fullName>
+        <description>7 hours Alert Agent For Response Received</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Case_7Hours_Alert_Agent_Response_Received</template>
+    </alerts>
+    <alerts>
+        <fullName>X8_hours_Alert_Agent_For_Response_Received</fullName>
+        <description>8 hours Alert Agent For Response Received</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Case_8Hours_Alert_Agent_Response_Received</template>
+    </alerts>
+    <alerts>
+        <fullName>X8_hours_alert_Agent_for_First_Response</fullName>
+        <description>8 hours alert Agent for First Response</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Case_8Hours_Alert_Agent_First_Response</template>
+    </alerts>
+    <alerts>
+        <fullName>email_notice_when_case_is_closed</fullName>
+        <description>email notice when case is closed</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Support_Templates/Closed_Customer_Issue_Case</template>
+    </alerts>
+    <fieldUpdates>
+        <fullName>Aquatic_RGA_Case_update_Brand</fullName>
+        <field>Division_Brand__c</field>
+        <literalValue>AQUATIC</literalValue>
+        <name>Aquatic RGA Case update Brand</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>ChangePriorityToHigh</fullName>
+        <field>Priority</field>
+        <literalValue>High</literalValue>
+        <name>Changes the case priority to high.</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Change_Case_Record_Type_to_St_Marie</fullName>
+        <description>@wolseleyinc.ca</description>
+        <field>RecordTypeId</field>
+        <lookupValue>Customer_Service</lookupValue>
+        <lookupValueType>RecordType</lookupValueType>
+        <name>Change Case Record Type to St Marie</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>LookupValue</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Change_Case_Type_to_RGA</fullName>
+        <field>RecordTypeId</field>
+        <lookupValue>RGA</lookupValue>
+        <lookupValueType>RecordType</lookupValueType>
+        <name>Change Case Type to RGA</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>LookupValue</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>true</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Change_Case_priority_if_acct_at_risk</fullName>
+        <field>Priority</field>
+        <literalValue>High/Urgent</literalValue>
+        <name>Change Case priority if acct at risk</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Incoming_Commerce_Emails_send_to_Mx_RGA</fullName>
+        <description>Purchase Order(s) in CommerceHub require your action</description>
+        <field>RecordTypeId</field>
+        <lookupValue>RGA</lookupValue>
+        <lookupValueType>RecordType</lookupValueType>
+        <name>Incoming Commerce Emails send to Mx RGA</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>LookupValue</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Incoming_Emails_send_to_Maax_CC_Ecom_que</fullName>
+        <description>noreply@commercehub.com AND no-reply@commercehub.com AND  Ecom_VendorPrograms@homedepot.com</description>
+        <field>RecordTypeId</field>
+        <lookupValue>Customer_Service</lookupValue>
+        <lookupValueType>RecordType</lookupValueType>
+        <name>Incoming Emails send to Maax CC Ecom que</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>LookupValue</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Mr_Steam_MB_Help_update_priority</fullName>
+        <description>update priority to High/urgent</description>
+        <field>Priority</field>
+        <literalValue>High/Urgent</literalValue>
+        <name>Mr Steam MB Help update priority</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Praxis_RGA_Case_update_Brand</fullName>
+        <field>Division_Brand__c</field>
+        <literalValue>PRAXIS</literalValue>
+        <name>Praxis RGA Case update Brand</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>true</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>RGA_approvals_update_approved_by_field</fullName>
+        <field>Approved_by__c</field>
+        <formula>Owner:User.FirstName + Owner:User.LastName</formula>
+        <name>RGA approvals update approved by field</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Reset_decision_to_null_if_not_shortage_o</fullName>
+        <field>Decision__c</field>
+        <name>Reset decision to null if not shortage o</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Set_Priority_to_High_for_incoming_Larisa</fullName>
+        <field>Priority</field>
+        <literalValue>High/Urgent</literalValue>
+        <name>Set Priority to High for incoming Larisa</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Set_Priority_to_High_for_incoming_Menard</fullName>
+        <field>Priority</field>
+        <literalValue>High/Urgent</literalValue>
+        <name>Set Priority to High for incoming Menard</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Swan_RGA_Case_update_Brand</fullName>
+        <field>Division_Brand__c</field>
+        <literalValue>SWAN</literalValue>
+        <name>Swan RGA Case update Brand</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Brand_on_CIC_Case_to_Maax</fullName>
+        <field>Division_Brand__c</field>
+        <literalValue>MAAX</literalValue>
+        <name>Update Brand on CIC Case to Maax</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Brand_on_RGA_Case_for_Maax</fullName>
+        <field>Division_Brand__c</field>
+        <literalValue>MAAX</literalValue>
+        <name>Update Brand on RGA Case for Maax</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Brand_on_Swan_Warranty_Cases</fullName>
+        <field>Division_Brand__c</field>
+        <literalValue>SWAN</literalValue>
+        <name>Update Brand on Swan Warranty Cases</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>true</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Brand_to_Florestone</fullName>
+        <field>Division_Brand__c</field>
+        <literalValue>FLORESTONE</literalValue>
+        <name>Update Brand to Florestone</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Brand_to_Praxis_based_on_Plant</fullName>
+        <field>Division_Brand__c</field>
+        <literalValue>PRAXIS</literalValue>
+        <name>Update Brand to Praxis based on Plant</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_CaseStatus_Waiting_On_Customer</fullName>
+        <field>Status</field>
+        <literalValue>Waiting for Response</literalValue>
+        <name>Update CaseStatus Waiting On Customer</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_CaseStatus_to_Case_Close</fullName>
+        <field>Status</field>
+        <literalValue>Closed</literalValue>
+        <name>Update CaseStatus to Case Close</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_CaseStatus_to_Reply</fullName>
+        <field>Status</field>
+        <literalValue>Reply</literalValue>
+        <name>Update CaseStatus to Reply</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_CaseStatus_to_Waiting_On_Customer</fullName>
+        <field>Status</field>
+        <literalValue>Waiting for Response</literalValue>
+        <name>Update CaseStatus to Waiting On Customer</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_CaseStatus_to_Waiting_On_Response</fullName>
+        <field>Status</field>
+        <literalValue>Waiting for Response</literalValue>
+        <name>Update CaseStatus to Waiting On Response</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Case_Opened_Last_12_Mths_NO</fullName>
+        <field>Case_Opened_in_Last_12_Months__c</field>
+        <literalValue>No</literalValue>
+        <name>Update Case Opened Last 12 Mths - NO</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>true</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Case_Opened_Last_12_Mths_YES</fullName>
+        <field>Case_Opened_in_Last_12_Months__c</field>
+        <literalValue>Yes</literalValue>
+        <name>Update Case Opened Last 12 Mths - YES</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>true</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Case_Owner</fullName>
+        <field>RecordTypeId</field>
+        <lookupValue>Customer_Service</lookupValue>
+        <lookupValueType>RecordType</lookupValueType>
+        <name>Update Case Owner</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>LookupValue</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Case_Owner_Queue</fullName>
+        <description>update case owner to Sainte Marie</description>
+        <field>OwnerId</field>
+        <lookupValue>MAAX_CC_Sainte_Marie_Queue</lookupValue>
+        <lookupValueType>Queue</lookupValueType>
+        <name>Update Case Owner to Queue</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>LookupValue</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Case_Record_Type_to_St_Marie</fullName>
+        <description>update case record type to St Marie if acct is in Canada</description>
+        <field>RecordTypeId</field>
+        <lookupValue>Customer_Service</lookupValue>
+        <lookupValueType>RecordType</lookupValueType>
+        <name>Update Case Record Type to St Marie</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>LookupValue</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Date_To_Follow_Up_on_ABG_Jobsite</fullName>
+        <field>Follow_Up_Date__c</field>
+        <formula>NOW()</formula>
+        <name>Update Date To Follow Up on ABG Jobsite</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Decision_to_Approved_when_shortag</fullName>
+        <field>Decision__c</field>
+        <literalValue>Approved</literalValue>
+        <name>Update Decision to Approved when shortag</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Decision_to_Apprvd_when_shortage</fullName>
+        <field>Decision__c</field>
+        <literalValue>Approved</literalValue>
+        <name>Update Decision to Apprvd when shortage</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_New_Time_Stamp_on_cases</fullName>
+        <field>New_Time_Stamp__c</field>
+        <formula>NOW()</formula>
+        <name>Update New Time Stamp on cases</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>true</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_New_Total_Days</fullName>
+        <field>New_Total_Days__c</field>
+        <formula>IF( ISBLANK ( PRIORVALUE( New_Total_Days__c )),0,PRIORVALUE(New_Total_Days__c))+  (NOW() - New_Time_Stamp__c)</formula>
+        <name>Update New Total Days</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>true</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Plant</fullName>
+        <field>Plant__c</field>
+        <literalValue>Centralia</literalValue>
+        <name>Update Plant</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Praxis_queue_for_Laurel_Mountain</fullName>
+        <description>update queue to Praxis Jobsites for all Laurel Mountain orders</description>
+        <field>RecordTypeId</field>
+        <lookupValue>Customer_Service</lookupValue>
+        <lookupValueType>RecordType</lookupValueType>
+        <name>Update Praxis queue for Laurel Mountain</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>LookupValue</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Previous_Case_Owner</fullName>
+        <field>Previous_Case_Owner__c</field>
+        <formula>Case_Owner_Name__c</formula>
+        <name>Update Previous Case Owner</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>true</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Previous_Case_Owner_if_changed</fullName>
+        <field>Previous_Case_Owner__c</field>
+        <formula>Case_Owner_Name__c</formula>
+        <name>Update Previous Case Owner when changed</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>true</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Previous_Case_Owner_once_changed</fullName>
+        <field>Previous_Case_Owner__c</field>
+        <formula>PRIORVALUE (Case_Owner_Name__c)</formula>
+        <name>Update Previous Case Owner</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Previous_Case_Owner_when_changed</fullName>
+        <field>Previous_Case_Owner__c</field>
+        <formula>PRIORVALUE(   Case_Owner_Name__c  )</formula>
+        <name>Update Previous Case Owner when changed</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>true</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Priority_to_Invoice</fullName>
+        <description>whenever an email is sent to repairman@americanbathgroup.com with the word « Invoice » in the subject, the priority is automatically set to “Invoice”</description>
+        <field>Priority</field>
+        <literalValue>Invoice</literalValue>
+        <name>Update Priority to Invoice</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_RGA_Status_to_Closed_when_case_is</fullName>
+        <field>Status</field>
+        <literalValue>Closed</literalValue>
+        <name>Update RGA Status to Closed when case is</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>true</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Swan_Case_with_Brand</fullName>
+        <field>Division_Brand__c</field>
+        <literalValue>SWAN</literalValue>
+        <name>Update Swan Case with Brand</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Swan_Cases_with_Plant</fullName>
+        <field>Plant__c</field>
+        <literalValue>Centralia</literalValue>
+        <name>Update Swan Cases with Plant</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Warranty_Assigned_Agent_for_Invoi</fullName>
+        <description>ServiceInvoice@americanbathgroup.com</description>
+        <field>Assigned_Warranty_Agent__c</field>
+        <literalValue>Invoices</literalValue>
+        <name>Update Warranty Assigned Agent for Invoi</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Warranty_Assigned_Agent_for_Work</fullName>
+        <description>ServiceWorkOrders@AmericanBathGroup.com</description>
+        <field>Assigned_Warranty_Agent__c</field>
+        <literalValue>Work Orders</literalValue>
+        <name>Update Warranty Assigned Agent for Work</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>true</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_case_record_type_Praxis_jobsite</fullName>
+        <field>RecordTypeId</field>
+        <lookupValue>Customer_Service</lookupValue>
+        <lookupValueType>RecordType</lookupValueType>
+        <name>Update case record type - Praxis jobsite</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>LookupValue</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_email_address_based_on_webemail</fullName>
+        <field>Email__c</field>
+        <formula>SuppliedEmail</formula>
+        <name>Update email address based on webemail</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_email_queue_for_All_Aker_Emails</fullName>
+        <field>Email_Queue__c</field>
+        <literalValue>All Aker Email</literalValue>
+        <name>Update email queue for All Aker Emails</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_email_queue_for_All_Canada_Emails</fullName>
+        <field>Email_Queue__c</field>
+        <literalValue>All Canada Email</literalValue>
+        <name>Update email queue for All Canada Emails</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_email_queue_for_All_Minneapolis_E</fullName>
+        <field>Email_Queue__c</field>
+        <literalValue>All Minneapolis Email</literalValue>
+        <name>Update email queue for All Minneapolis E</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_email_queue_for_Barton_Emails</fullName>
+        <field>Email_Queue__c</field>
+        <literalValue>Barton Email</literalValue>
+        <name>Update email queue for Barton Emails</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_email_queue_for_Costco_CA_Emails</fullName>
+        <field>Email_Queue__c</field>
+        <literalValue>Costco CA Email</literalValue>
+        <name>Update email queue for Costco CA Emails</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_email_queue_for_Lowes_Emails</fullName>
+        <field>Email_Queue__c</field>
+        <literalValue>Lowes Email</literalValue>
+        <name>Update email queue for Lowes Emails</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_email_queue_for_Menards_Emails</fullName>
+        <field>Email_Queue__c</field>
+        <literalValue>Menards Email</literalValue>
+        <name>Update email queue for Menards Emails</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_email_queue_for_Minneapolis_Displ</fullName>
+        <field>Email_Queue__c</field>
+        <literalValue>Minneapolis Display Email</literalValue>
+        <name>Update email queue for Minneapolis Displ</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_email_queue_for_Sales_Coordinator</fullName>
+        <field>Email_Queue__c</field>
+        <literalValue>Sales Coordinator Email</literalValue>
+        <name>Update email queue for Sales Coordinator</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <rules>
+        <fullName>All Closed Cases</fullName>
+        <actions>
+            <name>Email_notification_on_new_customer_issue_cases_that_are_closed_right_away</name>
+            <type>Alert</type>
+        </actions>
+        <active>false</active>
+        <booleanFilter>(1 AND 2 AND 3 AND 4 AND 5 and 6 and 8 and 9) or (1 AND 2 AND 3 and 5 AND 6 and 7 and 8 and 9)</booleanFilter>
+        <criteriaItems>
+            <field>Case.RecordTypeId</field>
+            <operation>equals</operation>
+            <value>Customer Issue Case</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.Status</field>
+            <operation>equals</operation>
+            <value>Closed</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.CreatedById</field>
+            <operation>notEqual</operation>
+            <value>claudia pop,bob kahn,Clientaccess Virsys12</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.Case_Subject__c</field>
+            <operation>notEqual</operation>
+            <value>Warranty</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.Case_Opened_in_Last_12_Months__c</field>
+            <operation>equals</operation>
+            <value>Yes</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.LastModifiedById</field>
+            <operation>notEqual</operation>
+            <value>claudia pop</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.Case_Subject__c</field>
+            <operation>notEqual</operation>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.Case_Subject__c</field>
+            <operation>notEqual</operation>
+            <value>Backorder Notification</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.Division_Brand__c</field>
+            <operation>notEqual</operation>
+            <value>FLORESTONE,SWAN</value>
+        </criteriaItems>
+        <description>Email notification to Scott S and Shelly T, anytime a new customer issue or focus account case is created and closed right away</description>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>All Closed Cases Swan %26 Florestone</fullName>
+        <actions>
+            <name>Email_notification_on_new_cic_that_are_closed_right_away_Swan_and_Florestone</name>
+            <type>Alert</type>
+        </actions>
+        <active>false</active>
+        <booleanFilter>(1 AND 2 AND 3 AND 4 AND 5 and 6 and 8 and 9) or (1 AND 2 AND 3 and 5 AND 6 and 7 and 8 and 9)</booleanFilter>
+        <criteriaItems>
+            <field>Case.RecordTypeId</field>
+            <operation>equals</operation>
+            <value>Customer Issue Case</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.Status</field>
+            <operation>equals</operation>
+            <value>Closed</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.CreatedById</field>
+            <operation>notEqual</operation>
+            <value>claudia pop,bob kahn,Clientaccess Virsys12</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.Case_Subject__c</field>
+            <operation>notEqual</operation>
+            <value>Warranty</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.Case_Opened_in_Last_12_Months__c</field>
+            <operation>equals</operation>
+            <value>Yes</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.LastModifiedById</field>
+            <operation>notEqual</operation>
+            <value>claudia pop</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.Case_Subject__c</field>
+            <operation>notEqual</operation>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.Case_Subject__c</field>
+            <operation>notEqual</operation>
+            <value>Backorder Notification</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.Division_Brand__c</field>
+            <operation>equals</operation>
+            <value>FLORESTONE,SWAN</value>
+        </criteriaItems>
+        <description>Email notification to Scott S and Heather B, anytime a new customer issue or focus account case is created and closed right away</description>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>All Praxis Missing Accessories Closed Cases</fullName>
+        <actions>
+            <name>Praxis_Missing_Accessories_Cases_Alert</name>
+            <type>Alert</type>
+        </actions>
+        <active>false</active>
+        <criteriaItems>
+            <field>Case.RecordTypeId</field>
+            <operation>equals</operation>
+            <value>Customer Issue Case</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.Status</field>
+            <operation>equals</operation>
+            <value>Closed</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.CreatedById</field>
+            <operation>notEqual</operation>
+            <value>claudia pop,bob kahn,Clientaccess Virsys12</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.Case_Subject__c</field>
+            <operation>equals</operation>
+            <value>Missing Accessories</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.Case_Opened_in_Last_12_Months__c</field>
+            <operation>equals</operation>
+            <value>Yes</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.Division_Brand__c</field>
+            <operation>equals</operation>
+            <value>PRAXIS</value>
+        </criteriaItems>
+        <description>Email notification to Terry Smith, Andrew Weirich, Samantha Bearden, Art Washington of all Praxis cases that show Missing Accessories in Case Subject</description>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Amazon Seller Notification</fullName>
+        <actions>
+            <name>Email_notification_to_parcel_swanstone_com_whenever_an_amazon_seller_notificatio</name>
+            <type>Alert</type>
+        </actions>
+        <active>false</active>
+        <criteriaItems>
+            <field>EmailMessage.FromAddress</field>
+            <operation>equals</operation>
+            <value>seller-notification@amazon.com</value>
+        </criteriaItems>
+        <description>send notification to parcel@swanstone.com whenever a new email from seller-notification@amazon.com is received</description>
+        <failedMigrationToolVersion>238.10.2</failedMigrationToolVersion>
+        <triggerType>onCreateOnly</triggerType>
+    </rules>
+    <rules>
+        <fullName>Aquatic Closed Cases</fullName>
+        <actions>
+            <name>Email_notification_on_new_Aquatic_CICs_that_are_closed_right_away</name>
+            <type>Alert</type>
+        </actions>
+        <active>false</active>
+        <booleanFilter>(1 AND 2 AND 3 AND 4 AND 5 and 6 and 8 and 9) or (1 AND 2 AND 3 and 5 AND 6 and 7 and 8 and 9)</booleanFilter>
+        <criteriaItems>
+            <field>Case.RecordTypeId</field>
+            <operation>equals</operation>
+            <value>Customer Issue Case</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.Status</field>
+            <operation>equals</operation>
+            <value>Closed</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.CreatedById</field>
+            <operation>notEqual</operation>
+            <value>claudia pop,bob kahn,Clientaccess Virsys12</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.Case_Subject__c</field>
+            <operation>notEqual</operation>
+            <value>Warranty</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.Case_Opened_in_Last_12_Months__c</field>
+            <operation>equals</operation>
+            <value>Yes</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.LastModifiedById</field>
+            <operation>notEqual</operation>
+            <value>claudia pop</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.Case_Subject__c</field>
+            <operation>notEqual</operation>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.Case_Subject__c</field>
+            <operation>notEqual</operation>
+            <value>Backorder Notification</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.Division_Brand__c</field>
+            <operation>equals</operation>
+            <value>AQUATIC</value>
+        </criteriaItems>
+        <description>Email notification to Jackie L, Scott S and Shelly T, anytime a new customer issue or focus account case is created and closed right away</description>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Aquatic Director Priority Case Created</fullName>
+        <actions>
+            <name>Email_notification_for_new_Aquatic_Director_Priority_Case_Creation</name>
+            <type>Alert</type>
+        </actions>
+        <active>false</active>
+        <criteriaItems>
+            <field>Case.RecordTypeId</field>
+            <operation>equals</operation>
+            <value>Sales Team CC Case</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.Status</field>
+            <operation>notEqual</operation>
+            <value>Closed</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.Division_Brand__c</field>
+            <operation>equals</operation>
+            <value>AQUATIC</value>
+        </criteriaItems>
+        <description>email notification to Jackie, Mike and Joe when a new Aquatic director priority case is created</description>
+        <triggerType>onCreateOnly</triggerType>
+    </rules>
+    <rules>
+        <fullName>Aquatic RGA Case update Brand</fullName>
+        <actions>
+            <name>Aquatic_RGA_Case_update_Brand</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>true</active>
+        <criteriaItems>
+            <field>Case.Plant__c</field>
+            <operation>equals</operation>
+            <value>Corona,Elizabethtown,Lancaster,Moapa,South Boston,Three Rivers,Yelm</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.RecordTypeId</field>
+            <operation>equals</operation>
+            <value>RGA Cases</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.Division_Brand__c</field>
+            <operation>equals</operation>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.Status</field>
+            <operation>equals</operation>
+            <value>New</value>
+        </criteriaItems>
+        <description>update Brand to Aquatic on new RGA Cases</description>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>At Risk Case assigned to new case owner</fullName>
+        <actions>
+            <name>At_Risk_Case_Ownership_Transferred</name>
+            <type>Alert</type>
+        </actions>
+        <active>false</active>
+        <booleanFilter>1 AND 2 AND 3</booleanFilter>
+        <criteriaItems>
+            <field>Case.At_Risk__c</field>
+            <operation>equals</operation>
+            <value>True</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.OwnerId</field>
+            <operation>notEqual</operation>
+            <value>Case: Created By</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.RecordTypeId</field>
+            <operation>equals</operation>
+            <value>CSL Interaction Case</value>
+        </criteriaItems>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Change Case priority if subject contains ESA</fullName>
+        <actions>
+            <name>Change_Case_priority_if_acct_at_risk</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>false</active>
+        <formula>AND(FIND(&quot;ESA &quot;, Subject) &gt; 0, RecordType.Name = &quot;ABG TS&quot;)</formula>
+        <triggerType>onCreateOnly</triggerType>
+    </rules>
+    <rules>
+        <fullName>Maax Closed Cases</fullName>
+        <actions>
+            <name>Email_notification_on_new_Maax_CICs_that_are_closed_right_away</name>
+            <type>Alert</type>
+        </actions>
+        <active>false</active>
+        <booleanFilter>(1 AND 2 AND 3 AND 4 AND 5 and 6 and 8 and 9) or (1 AND 2 AND 3 and 5 AND 6 and 7 and 8 and 9)</booleanFilter>
+        <criteriaItems>
+            <field>Case.RecordTypeId</field>
+            <operation>equals</operation>
+            <value>Customer Issue Case</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.Status</field>
+            <operation>equals</operation>
+            <value>Closed</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.CreatedById</field>
+            <operation>notEqual</operation>
+            <value>claudia pop,bob kahn,Clientaccess Virsys12</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.Case_Subject__c</field>
+            <operation>notEqual</operation>
+            <value>Warranty</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.Case_Opened_in_Last_12_Months__c</field>
+            <operation>equals</operation>
+            <value>Yes</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.LastModifiedById</field>
+            <operation>notEqual</operation>
+            <value>claudia pop</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.Case_Subject__c</field>
+            <operation>notEqual</operation>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.Case_Subject__c</field>
+            <operation>notEqual</operation>
+            <value>Backorder Notification</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.Division_Brand__c</field>
+            <operation>equals</operation>
+            <value>MAAX</value>
+        </criteriaItems>
+        <description>Email notification to Ashley P, Sylviane D, Scott S and Shelly T, anytime a new customer issue or focus account case is created and closed right away</description>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Mr Steam MB Help</fullName>
+        <actions>
+            <name>Mr_Steam_MB_Help_update_priority</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>true</active>
+        <criteriaItems>
+            <field>Case.RecordTypeId</field>
+            <operation>equals</operation>
+            <value>MR STEAM MB HELP</value>
+        </criteriaItems>
+        <description>Update case priority to High/urgent</description>
+        <triggerType>onCreateOnly</triggerType>
+    </rules>
+    <rules>
+        <fullName>Praxis Closed Cases</fullName>
+        <actions>
+            <name>Email_notification_on_new_Praxis_CICs_that_are_closed_right_away</name>
+            <type>Alert</type>
+        </actions>
+        <active>false</active>
+        <booleanFilter>(1 AND 2 AND 3 AND 4 AND 5 and 6 and 8 and 9) or (1 AND 2 AND 3 and 5 AND 6 and 7 and 8 and 9)</booleanFilter>
+        <criteriaItems>
+            <field>Case.RecordTypeId</field>
+            <operation>equals</operation>
+            <value>Customer Issue Case</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.Status</field>
+            <operation>equals</operation>
+            <value>Closed</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.CreatedById</field>
+            <operation>notEqual</operation>
+            <value>claudia pop,bob kahn,Clientaccess Virsys12</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.Case_Subject__c</field>
+            <operation>notEqual</operation>
+            <value>Warranty</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.Case_Opened_in_Last_12_Months__c</field>
+            <operation>equals</operation>
+            <value>Yes</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.LastModifiedById</field>
+            <operation>notEqual</operation>
+            <value>claudia pop</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.Case_Subject__c</field>
+            <operation>notEqual</operation>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.Case_Subject__c</field>
+            <operation>notEqual</operation>
+            <value>Backorder Notification</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.Division_Brand__c</field>
+            <operation>equals</operation>
+            <value>PRAXIS</value>
+        </criteriaItems>
+        <description>Email notification to Ashley P, Scott S and Shelly T, anytime a new customer issue or focus account case is created and closed right away</description>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>RGA Question Update</fullName>
+        <actions>
+            <name>RGA_Question_Update</name>
+            <type>Alert</type>
+        </actions>
+        <active>false</active>
+        <criteriaItems>
+            <field>Case.RecordTypeId</field>
+            <operation>equals</operation>
+            <value>RGA Question Case</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.Status</field>
+            <operation>equals</operation>
+            <value>In Process</value>
+        </criteriaItems>
+        <triggerType>onCreateOrTriggeringUpdate</triggerType>
+    </rules>
+    <rules>
+        <fullName>Set Priority to High for incoming Menards Emails %26 Larisa S%2E</fullName>
+        <actions>
+            <name>Set_Priority_to_High_for_incoming_Menard</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>false</active>
+        <criteriaItems>
+            <field>Case.SuppliedEmail</field>
+            <operation>equals</operation>
+            <value>brneary@menard-inc.com,khartley@menard-inc.com,doehmich@menard-inc.com,lsanford@americanbathgroup.com</value>
+        </criteriaItems>
+        <description>brneary@menard-inc.com,khartley@menard-inc.com,doehmich@menard-inc.com,lsanford@americanbathgroup.com</description>
+        <triggerType>onCreateOnly</triggerType>
+    </rules>
+    <rules>
+        <fullName>Transfer Canada Cases to St Marie</fullName>
+        <actions>
+            <name>Update_Case_Owner_Queue</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <actions>
+            <name>Update_Case_Record_Type_to_St_Marie</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>false</active>
+        <criteriaItems>
+            <field>Case.Country__c</field>
+            <operation>equals</operation>
+            <value>CANADA</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.RecordTypeId</field>
+            <operation>equals</operation>
+            <value>MAAX CC US</value>
+        </criteriaItems>
+        <description>If a case comes in for an account that is in Canada the case should go to the St Marie queue</description>
+        <triggerType>onCreateOnly</triggerType>
+    </rules>
+    <rules>
+        <fullName>Update Brand on Swan Warranty Cases</fullName>
+        <actions>
+            <name>Update_Brand_on_Swan_Warranty_Cases</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>false</active>
+        <criteriaItems>
+            <field>Case.RecordTypeId</field>
+            <operation>equals</operation>
+            <value>Swan Warranty Cases</value>
+        </criteriaItems>
+        <triggerType>onCreateOnly</triggerType>
+    </rules>
+    <rules>
+        <fullName>Update Case Opened in Last 12 Months%3F  - NO TIME TRIGGER</fullName>
+        <active>false</active>
+        <criteriaItems>
+            <field>Case.Case_Opened_in_Last_12_Months__c</field>
+            <operation>equals</operation>
+            <value>Yes</value>
+        </criteriaItems>
+        <triggerType>onCreateOrTriggeringUpdate</triggerType>
+        <workflowTimeTriggers>
+            <actions>
+                <name>Update_Case_Opened_Last_12_Mths_NO</name>
+                <type>FieldUpdate</type>
+            </actions>
+            <offsetFromField>Case.CreatedDate</offsetFromField>
+            <timeLength>365</timeLength>
+            <workflowTimeTriggerUnit>Days</workflowTimeTriggerUnit>
+        </workflowTimeTriggers>
+    </rules>
+    <rules>
+        <fullName>Update Case Opened in Last 12 Months%3F  - YES</fullName>
+        <actions>
+            <name>Update_Case_Opened_Last_12_Mths_YES</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>true</active>
+        <formula>AND(TODAY()-DATEVALUE(CreatedDate) &lt;365,  NOT(CONTAINS(RecordType.Name, &apos;Purchase Order&apos;)) )</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Update Date To Follow Up on ABG Jobsite Queue</fullName>
+        <actions>
+            <name>Update_Date_To_Follow_Up_on_ABG_Jobsite</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>false</active>
+        <criteriaItems>
+            <field>Case.RecordTypeId</field>
+            <operation>equals</operation>
+            <value>ABG JOBSITE SERVICE</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.Status</field>
+            <operation>equals</operation>
+            <value>New</value>
+        </criteriaItems>
+        <description>update date to current date on new abg jobsite cases</description>
+        <triggerType>onCreateOnly</triggerType>
+    </rules>
+    <rules>
+        <fullName>Update Decision to Approved when shortage is selected for RGA</fullName>
+        <actions>
+            <name>Update_Decision_to_Apprvd_when_shortage</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>true</active>
+        <booleanFilter>1 AND 2 AND 3</booleanFilter>
+        <criteriaItems>
+            <field>Case.RecordTypeId</field>
+            <operation>equals</operation>
+            <value>RGA Cases</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.POD_Signed_Short__c</field>
+            <operation>equals</operation>
+            <value>True</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.Return_Reason__c</field>
+            <operation>equals</operation>
+            <value>INVENTORY ADJ/SHORTAGE</value>
+        </criteriaItems>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Update Previous Case Owner when changed</fullName>
+        <actions>
+            <name>Update_Previous_Case_Owner_once_changed</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>true</active>
+        <formula>IF( (ISCHANGED(  Case_Owner_Name__c  )) , true, false)</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Update RGA %26 Warranty Status to Closed when case is closed</fullName>
+        <actions>
+            <name>Update_RGA_Status_to_Closed_when_case_is</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>false</active>
+        <criteriaItems>
+            <field>Case.RecordTypeId</field>
+            <operation>equals</operation>
+            <value>RGA Cases,Warranty Cases</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.IsClosed</field>
+            <operation>equals</operation>
+            <value>True</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.Status</field>
+            <operation>notEqual</operation>
+            <value>Closed</value>
+        </criteriaItems>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Update Warranty Assigned Agent for Invoices emails</fullName>
+        <actions>
+            <name>Update_Warranty_Assigned_Agent_for_Invoi</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>false</active>
+        <criteriaItems>
+            <field>EmailMessage.ToAddress</field>
+            <operation>equals</operation>
+            <value>ServiceInvoice@AmericanBathGroup.com</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.RecordTypeId</field>
+            <operation>equals</operation>
+            <value>Warranty Emails</value>
+        </criteriaItems>
+        <triggerType>onCreateOnly</triggerType>
+    </rules>
+    <rules>
+        <fullName>Update Warranty Assigned Agent for Work Orders emails</fullName>
+        <actions>
+            <name>Update_Warranty_Assigned_Agent_for_Work</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>false</active>
+        <criteriaItems>
+            <field>EmailMessage.ToAddress</field>
+            <operation>equals</operation>
+            <value>ServiceWorkOrders@AmericanBathGroup.com</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.RecordTypeId</field>
+            <operation>equals</operation>
+            <value>Warranty Emails</value>
+        </criteriaItems>
+        <triggerType>onCreateOnly</triggerType>
+    </rules>
+    <rules>
+        <fullName>Update brand to Florestone</fullName>
+        <actions>
+            <name>Update_Brand_to_Florestone</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>false</active>
+        <criteriaItems>
+            <field>EmailMessage.ToAddress</field>
+            <operation>contains</operation>
+            <value>warranty@florestone.com,returns@florestone.com</value>
+        </criteriaItems>
+        <description>update incoming cases for warranty@florestone.com &amp; returns@florestone.com to Brand = Florestone</description>
+        <triggerType>onCreateOnly</triggerType>
+    </rules>
+    <rules>
+        <fullName>Update email to webemail</fullName>
+        <actions>
+            <name>Update_email_address_based_on_webemail</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>true</active>
+        <criteriaItems>
+            <field>Case.RecordTypeId</field>
+            <operation>equals</operation>
+            <value>Swan CC Emails</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.Email__c</field>
+            <operation>equals</operation>
+        </criteriaItems>
+        <triggerType>onCreateOnly</triggerType>
+    </rules>
+</Workflow>

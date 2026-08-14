@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Unloading --></label>
+    <name>Unloading__c</name>
+    <picklistValues>
+        <masterLabel>Dock</masterLabel>
+        <translation><!-- Dock --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Forklift</masterLabel>
+        <translation><!-- Forklift --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>N/A</masterLabel>
+        <translation><!-- N/A --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

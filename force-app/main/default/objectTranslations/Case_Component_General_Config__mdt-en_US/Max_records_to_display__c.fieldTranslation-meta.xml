@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Used to indicate what is the max count of records that the component will render. The lower the number, the better performance that the component will have. --></help>
+    <label><!-- Max records to display --></label>
+    <name>Max_records_to_display__c</name>
+</CustomFieldTranslation>

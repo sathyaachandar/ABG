@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SF_Plumber_Total_Worth_ABG_Owns__c</fullName>
+    <inlineHelpText>The Total amount of this plumber’s worth ABG owns - including NEW this quarter worth below</inlineHelpText>
+    <label>SF Plumber Total Worth ABG Owns</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Currency</type>
+</CustomField>

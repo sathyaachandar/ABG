@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>FK_$Account.Old_Builder_RSM__c</field>
+    </columns>
+    <columns>
+        <field>FK_NAME</field>
+    </columns>
+    <columns>
+        <field>SF_Plumber_Closings__c.Bath_Type__c</field>
+    </columns>
+    <columns>
+        <field>SF_Plumber_Closings__c.units_annually__c</field>
+    </columns>
+    <columns>
+        <field>SF_Plumber_Closings__c.Builder_1__c</field>
+    </columns>
+    <columns>
+        <field>SF_Plumber_Closings__c.Builder_2__c</field>
+    </columns>
+    <columns>
+        <field>SF_Plumber_Closings__c.Builder_3__c</field>
+    </columns>
+    <columns>
+        <field>SF_Plumber_Closings__c.Builder_4__c</field>
+    </columns>
+    <filter>
+        <criteriaItems>
+            <column>SF_Plumber_Closings__c.Bath_Type__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>includes</operator>
+            <value>SMIN,Subway Tile,ICON Base</value>
+        </criteriaItems>
+        <language>en_US</language>
+    </filter>
+    <format>Tabular</format>
+    <name>Plumber Cross Brand Spec Report</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>CustomEntity$SF_Plumber_Closings__c@SF_Plumber_Closings__c.Account__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>SF_Plumber_Closings__c.Date_Closed__c</dateColumn>
+        <interval>INTERVAL_CURY</interval>
+    </timeFrameFilter>
+</Report>

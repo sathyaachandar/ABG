@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Maidstone_Category__c</fullName>
+    <label>Maidstone Category</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>FS Tub</fullName>
+                <default>false</default>
+                <label>FS Tub</label>
+            </value>
+            <value>
+                <fullName>Drop-In Tub</fullName>
+                <default>false</default>
+                <label>Drop-In Tub</label>
+            </value>
+            <value>
+                <fullName>Alcove Tub</fullName>
+                <default>false</default>
+                <label>Alcove Tub</label>
+            </value>
+            <value>
+                <fullName>Shower Base</fullName>
+                <default>false</default>
+                <label>Shower Base</label>
+            </value>
+            <value>
+                <fullName>Shower Drain</fullName>
+                <default>false</default>
+                <label>Shower Drain</label>
+            </value>
+            <value>
+                <fullName>Vanity</fullName>
+                <default>false</default>
+                <label>Vanity</label>
+            </value>
+            <value>
+                <fullName>Vessel Sink</fullName>
+                <default>false</default>
+                <label>Vessel Sink</label>
+            </value>
+            <value>
+                <fullName>Kitchen Sink</fullName>
+                <default>false</default>
+                <label>Kitchen Sink</label>
+            </value>
+            <value>
+                <fullName>Laundry Sink</fullName>
+                <default>false</default>
+                <label>Laundry Sink</label>
+            </value>
+            <value>
+                <fullName>Tub Faucet</fullName>
+                <default>false</default>
+                <label>Tub Faucet</label>
+            </value>
+            <value>
+                <fullName>Lav Faucet</fullName>
+                <default>false</default>
+                <label>Lav Faucet</label>
+            </value>
+            <value>
+                <fullName>Shower Faucet</fullName>
+                <default>false</default>
+                <label>Shower Faucet</label>
+            </value>
+            <value>
+                <fullName>T/S Faucet</fullName>
+                <default>false</default>
+                <label>T/S Faucet</label>
+            </value>
+            <value>
+                <fullName>Kitchen Faucet</fullName>
+                <default>false</default>
+                <label>Kitchen Faucet</label>
+            </value>
+            <value>
+                <fullName>Mirror</fullName>
+                <default>false</default>
+                <label>Mirror</label>
+            </value>
+            <value>
+                <fullName>Lighting</fullName>
+                <default>false</default>
+                <label>Lighting</label>
+            </value>
+            <value>
+                <fullName>Accessories</fullName>
+                <default>false</default>
+                <label>Accessories</label>
+            </value>
+            <value>
+                <fullName>In House Foam / Custom Paint</fullName>
+                <default>false</default>
+                <label>In House Foam / Custom Paint</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

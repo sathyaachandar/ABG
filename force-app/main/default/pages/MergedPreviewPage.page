@@ -1,0 +1,128 @@
+<apex:page controller="PreviewDocController" showHeader="false" sidebar="false" applyHtmlTag="false">
+    <style>
+        body { margin: 0; padding: 0; }
+        img {
+            max-width: 100%;
+            max-height: 100vh;
+            display: block;
+            margin: 0 auto;
+            page-break-after: always;
+        }
+        img:last-child {
+            page-break-after: auto;
+        }
+        .document-container {
+            page-break-after: always;
+        }
+        .document-container:last-child {
+            page-break-after: auto;
+        }
+    </style>
+
+    <script>
+        (function() {
+            const isMulti = {!$CurrentPage.parameters.isMulti == 'true'};
+            const jobId = '{!$CurrentPage.parameters.jobId}';
+            let loadedCount = 0;
+            let totalToLoad = 1;
+            const loadedImages = [];
+            
+            if (isMulti) {
+                const filesData = JSON.parse(decodeURIComponent('{!$CurrentPage.parameters.filesData}'));
+                totalToLoad = filesData.length;
+                
+                filesData.forEach(fileData => {
+                    loadFile(fileData);
+                });
+            } else {
+                // Original single file logic
+                const isPdf = {!isDoc};
+                const baseUrl = '{!JSENCODE(baseUrl)}';
+                loadDocument(isPdf, baseUrl);
+            }
+            
+            function loadFile(fileData) {
+                const isPdf = fileData.ext === 'pdf' || fileData.ext === 'docx';
+                const baseUrl = '/sfc/servlet.shepherd/version/renditionDownload?' +
+                               'rendition=' + (isPdf ? 'JPGZ' : 'ORIGINAL_JPG_PNG_PDF') +
+                               '&versionId=' + fileData.versionId;
+                
+                loadDocument(isPdf, baseUrl, fileData.ext);
+            }
+            
+            function loadDocument(isPdf, baseUrl, ext) {
+                const maxPages = 100;
+                let currentPage = 0;
+                
+                // Create container for multi-doc
+                if (isMulti) {
+                    const container = document.createElement('div');
+                    container.className = 'document-container';
+                    document.body.appendChild(container);
+                }
+                
+                function loadNextPage() {
+                    if (currentPage >= maxPages) {
+                        documentComplete();
+                        return;
+                    }
+                    
+                    const img = new Image();
+                    img.src = isPdf ? `${baseUrl}&page=${currentPage}` : baseUrl;
+                    
+                    img.onload = function() {
+                        if (isMulti) {
+                            document.querySelector('.document-container:last-child').appendChild(img);
+                        } else {
+                            loadedImages.push(img);
+                        }
+                        
+                        currentPage++;
+                        
+                        if (isPdf) {
+                            loadNextPage();
+                        } else {
+                            documentComplete();
+                        }
+                    };
+                    
+                    img.onerror = function() {
+                        documentComplete();
+                    };
+                }
+                
+                loadNextPage();
+            }
+            
+            function documentComplete() {
+                loadedCount++;
+                
+                if (!isMulti) {
+                    // Original single file rendering
+                    for (let i = 0; i < loadedImages.length; i++) {
+                        const img = loadedImages[i];
+                        if (i < loadedImages.length - 1) {
+                            img.style.pageBreakAfter = 'always';
+                        }
+                        document.body.appendChild(img);
+                    }
+                }
+                
+                if (loadedCount >= totalToLoad) {
+                    parent.postMessage({
+                        status: 'readyToPrint',
+                        jobId: jobId,
+                        html: document.body.innerHTML
+                    }, '*');
+                }
+            }
+            
+            window.addEventListener("message", function(event) {
+                if (event.data && event.data.action === 'print' && 
+                    event.data.jobId === jobId) {
+                    window.print();
+                }
+            });
+        })();
+    </script>
+</apex:page>

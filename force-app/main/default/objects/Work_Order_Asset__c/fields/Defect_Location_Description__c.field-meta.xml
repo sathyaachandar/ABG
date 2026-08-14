@@ -1,0 +1,670 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Defect_Location_Description__c</fullName>
+    <label>Defect Location Description</label>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Defect_Location__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>At Grabbar</fullName>
+                <default>false</default>
+                <label>At Grabbar</label>
+            </value>
+            <value>
+                <fullName>Center</fullName>
+                <default>false</default>
+                <label>Center</label>
+            </value>
+            <value>
+                <fullName>Left Bottom Back Corner</fullName>
+                <default>false</default>
+                <label>Left Bottom Back Corner</label>
+            </value>
+            <value>
+                <fullName>Left Bottom Front Corner</fullName>
+                <default>false</default>
+                <label>Left Bottom Front Corner</label>
+            </value>
+            <value>
+                <fullName>Left Back Top Corner</fullName>
+                <default>false</default>
+                <label>Left Back Top Corner</label>
+            </value>
+            <value>
+                <fullName>Left Top Front Corner</fullName>
+                <default>false</default>
+                <label>Left Top Front Corner</label>
+            </value>
+            <value>
+                <fullName>Right Bottom Back Corner</fullName>
+                <default>false</default>
+                <label>Right Bottom Back Corner</label>
+            </value>
+            <value>
+                <fullName>Right Bottom Front Corner</fullName>
+                <default>false</default>
+                <label>Right Bottom Front Corner</label>
+            </value>
+            <value>
+                <fullName>Right Back Top Corner</fullName>
+                <default>false</default>
+                <label>Right Back Top Corner</label>
+            </value>
+            <value>
+                <fullName>Right Top Front Corner</fullName>
+                <default>false</default>
+                <label>Right Top Front Corner</label>
+            </value>
+            <value>
+                <fullName>Wall</fullName>
+                <default>false</default>
+                <label>Wall</label>
+            </value>
+            <value>
+                <fullName>Inside</fullName>
+                <default>false</default>
+                <label>Inside</label>
+            </value>
+            <value>
+                <fullName>Left Corner</fullName>
+                <default>false</default>
+                <label>Left Corner</label>
+            </value>
+            <value>
+                <fullName>Right Corner</fullName>
+                <default>false</default>
+                <label>Right Corner</label>
+            </value>
+            <value>
+                <fullName>Top</fullName>
+                <default>false</default>
+                <label>Top</label>
+            </value>
+            <value>
+                <fullName>Left Back Corner</fullName>
+                <default>false</default>
+                <label>Left Back Corner</label>
+            </value>
+            <value>
+                <fullName>Left Front</fullName>
+                <default>false</default>
+                <label>Left Front</label>
+            </value>
+            <value>
+                <fullName>Left Top</fullName>
+                <default>false</default>
+                <label>Left Top</label>
+            </value>
+            <value>
+                <fullName>Right Back Corner</fullName>
+                <default>false</default>
+                <label>Right Back Corner</label>
+            </value>
+            <value>
+                <fullName>Right Front</fullName>
+                <default>false</default>
+                <label>Right Front</label>
+            </value>
+            <value>
+                <fullName>Right Top</fullName>
+                <default>false</default>
+                <label>Right Top</label>
+            </value>
+            <value>
+                <fullName>Top Back Wall</fullName>
+                <default>false</default>
+                <label>Top Back Wall</label>
+            </value>
+            <value>
+                <fullName>At Drain</fullName>
+                <default>false</default>
+                <label>At Drain</label>
+            </value>
+            <value>
+                <fullName>Bottom</fullName>
+                <default>false</default>
+                <label>Bottom</label>
+            </value>
+            <value>
+                <fullName>Left Front Corner</fullName>
+                <default>false</default>
+                <label>Left Front Corner</label>
+            </value>
+            <value>
+                <fullName>Radius Back</fullName>
+                <default>false</default>
+                <label>Radius Back</label>
+            </value>
+            <value>
+                <fullName>Radius Front</fullName>
+                <default>false</default>
+                <label>Radius Front</label>
+            </value>
+            <value>
+                <fullName>Radius</fullName>
+                <default>false</default>
+                <label>Radius</label>
+            </value>
+            <value>
+                <fullName>Right Front Corner</fullName>
+                <default>false</default>
+                <label>Right Front Corner</label>
+            </value>
+            <value>
+                <fullName>N/A</fullName>
+                <default>false</default>
+                <label>N/A</label>
+            </value>
+            <value>
+                <fullName>Left Center</fullName>
+                <default>false</default>
+                <label>Left Center</label>
+            </value>
+            <value>
+                <fullName>Left Wall</fullName>
+                <default>false</default>
+                <label>Left Wall</label>
+            </value>
+            <value>
+                <fullName>Right Cener</fullName>
+                <default>false</default>
+                <label>Right Cener</label>
+            </value>
+            <value>
+                <fullName>Right Wall</fullName>
+                <default>false</default>
+                <label>Right Wall</label>
+            </value>
+            <value>
+                <fullName>Leg</fullName>
+                <default>false</default>
+                <label>Leg</label>
+            </value>
+            <value>
+                <fullName>Backing Board</fullName>
+                <default>false</default>
+                <label>Backing Board</label>
+            </value>
+            <value>
+                <fullName>Alignment Pin</fullName>
+                <default>false</default>
+                <label>Alignment Pin</label>
+            </value>
+            <value>
+                <fullName>Curtain Rod Cup</fullName>
+                <default>false</default>
+                <label>Curtain Rod Cup</label>
+            </value>
+            <value>
+                <fullName>Bar</fullName>
+                <default>false</default>
+                <label>Bar</label>
+            </value>
+            <value>
+                <fullName>Seat</fullName>
+                <default>false</default>
+                <label>Seat</label>
+            </value>
+            <value>
+                <fullName>Hand Held Shower</fullName>
+                <default>false</default>
+                <label>Hand Held Shower</label>
+            </value>
+            <value>
+                <fullName>Soap Niche</fullName>
+                <default>false</default>
+                <label>Soap Niche</label>
+            </value>
+            <value>
+                <fullName>Front</fullName>
+                <default>false</default>
+                <label>Front</label>
+            </value>
+            <value>
+                <fullName>Drain End</fullName>
+                <default>false</default>
+                <label>Drain End</label>
+            </value>
+            <value>
+                <fullName>Sump End</fullName>
+                <default>false</default>
+                <label>Sump End</label>
+            </value>
+            <value>
+                <fullName>Air Button</fullName>
+                <default>false</default>
+                <label>Air Button</label>
+            </value>
+            <value>
+                <fullName>Air Button Housing</fullName>
+                <default>false</default>
+                <label>Air Button Housing</label>
+            </value>
+            <value>
+                <fullName>Air Button Trim</fullName>
+                <default>false</default>
+                <label>Air Button Trim</label>
+            </value>
+            <value>
+                <fullName>Cable Tie</fullName>
+                <default>false</default>
+                <label>Cable Tie</label>
+            </value>
+            <value>
+                <fullName>Check Valve</fullName>
+                <default>false</default>
+                <label>Check Valve</label>
+            </value>
+            <value>
+                <fullName>Control Pad</fullName>
+                <default>false</default>
+                <label>Control Pad</label>
+            </value>
+            <value>
+                <fullName>Coupling</fullName>
+                <default>false</default>
+                <label>Coupling</label>
+            </value>
+            <value>
+                <fullName>Elbow</fullName>
+                <default>false</default>
+                <label>Elbow</label>
+            </value>
+            <value>
+                <fullName>Matrix Jet Face</fullName>
+                <default>false</default>
+                <label>Matrix Jet Face</label>
+            </value>
+            <value>
+                <fullName>V Jet Face</fullName>
+                <default>false</default>
+                <label>V Jet Face</label>
+            </value>
+            <value>
+                <fullName>Pump</fullName>
+                <default>false</default>
+                <label>Pump</label>
+            </value>
+            <value>
+                <fullName>In Line Heater</fullName>
+                <default>false</default>
+                <label>In Line Heater</label>
+            </value>
+            <value>
+                <fullName>Flex Tubing</fullName>
+                <default>false</default>
+                <label>Flex Tubing</label>
+            </value>
+            <value>
+                <fullName>Gasket</fullName>
+                <default>false</default>
+                <label>Gasket</label>
+            </value>
+            <value>
+                <fullName>Grommet</fullName>
+                <default>false</default>
+                <label>Grommet</label>
+            </value>
+            <value>
+                <fullName>Jag4 Switch</fullName>
+                <default>false</default>
+                <label>Jag4 Switch</label>
+            </value>
+            <value>
+                <fullName>Suction Return</fullName>
+                <default>false</default>
+                <label>Suction Return</label>
+            </value>
+            <value>
+                <fullName>Union</fullName>
+                <default>false</default>
+                <label>Union</label>
+            </value>
+            <value>
+                <fullName>Vacuum Breaker</fullName>
+                <default>false</default>
+                <label>Vacuum Breaker</label>
+            </value>
+            <value>
+                <fullName>Water Sensor</fullName>
+                <default>false</default>
+                <label>Water Sensor</label>
+            </value>
+            <value>
+                <fullName>Air Jet</fullName>
+                <default>false</default>
+                <label>Air Jet</label>
+            </value>
+            <value>
+                <fullName>Blower</fullName>
+                <default>false</default>
+                <label>Blower</label>
+            </value>
+            <value>
+                <fullName>Blower Control</fullName>
+                <default>false</default>
+                <label>Blower Control</label>
+            </value>
+            <value>
+                <fullName>Tubing</fullName>
+                <default>false</default>
+                <label>Tubing</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Bowl</controllingFieldValue>
+            <controllingFieldValue>Ceiling</controllingFieldValue>
+            <controllingFieldValue>Flange</controllingFieldValue>
+            <controllingFieldValue>Floor</controllingFieldValue>
+            <controllingFieldValue>Manufactured Soap Dish</controllingFieldValue>
+            <valueName>Left Back Corner</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Bowl</controllingFieldValue>
+            <controllingFieldValue>Ceiling</controllingFieldValue>
+            <controllingFieldValue>Flange</controllingFieldValue>
+            <controllingFieldValue>Floor</controllingFieldValue>
+            <controllingFieldValue>Manufactured Soap Dish</controllingFieldValue>
+            <valueName>Right Back Corner</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Bowl</controllingFieldValue>
+            <controllingFieldValue>Floor</controllingFieldValue>
+            <controllingFieldValue>Apron</controllingFieldValue>
+            <valueName>Bottom</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Bowl</controllingFieldValue>
+            <controllingFieldValue>Floor</controllingFieldValue>
+            <valueName>Radius Back</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Bowl</controllingFieldValue>
+            <controllingFieldValue>Floor</controllingFieldValue>
+            <valueName>Radius Front</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Bowl</controllingFieldValue>
+            <valueName>Drain End</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Bowl</controllingFieldValue>
+            <valueName>Sump End</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Overflow</controllingFieldValue>
+            <controllingFieldValue>Requested</controllingFieldValue>
+            <valueName>N/A</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Ceiling</controllingFieldValue>
+            <controllingFieldValue>Backwall</controllingFieldValue>
+            <controllingFieldValue>Floor</controllingFieldValue>
+            <valueName>Center</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Ceiling</controllingFieldValue>
+            <controllingFieldValue>Floor</controllingFieldValue>
+            <controllingFieldValue>Manufactured Soap Dish</controllingFieldValue>
+            <valueName>Left Front Corner</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Ceiling</controllingFieldValue>
+            <controllingFieldValue>Floor</controllingFieldValue>
+            <controllingFieldValue>Manufactured Soap Dish</controllingFieldValue>
+            <valueName>Right Front Corner</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Backwall</controllingFieldValue>
+            <controllingFieldValue>Side Wall</controllingFieldValue>
+            <valueName>At Grabbar</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Backwall</controllingFieldValue>
+            <controllingFieldValue>Side Wall</controllingFieldValue>
+            <valueName>Left Bottom Back Corner</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Backwall</controllingFieldValue>
+            <controllingFieldValue>Side Wall</controllingFieldValue>
+            <valueName>Left Bottom Front Corner</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Backwall</controllingFieldValue>
+            <controllingFieldValue>Side Wall</controllingFieldValue>
+            <valueName>Left Back Top Corner</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Backwall</controllingFieldValue>
+            <controllingFieldValue>Side Wall</controllingFieldValue>
+            <valueName>Left Top Front Corner</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Backwall</controllingFieldValue>
+            <controllingFieldValue>Side Wall</controllingFieldValue>
+            <valueName>Right Bottom Back Corner</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Backwall</controllingFieldValue>
+            <controllingFieldValue>Side Wall</controllingFieldValue>
+            <valueName>Right Bottom Front Corner</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Backwall</controllingFieldValue>
+            <controllingFieldValue>Side Wall</controllingFieldValue>
+            <valueName>Right Back Top Corner</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Backwall</controllingFieldValue>
+            <controllingFieldValue>Side Wall</controllingFieldValue>
+            <valueName>Right Top Front Corner</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Backwall</controllingFieldValue>
+            <valueName>Wall</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Dam</controllingFieldValue>
+            <valueName>Inside</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Dam</controllingFieldValue>
+            <controllingFieldValue>Apron</controllingFieldValue>
+            <valueName>Left Corner</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Dam</controllingFieldValue>
+            <controllingFieldValue>Apron</controllingFieldValue>
+            <valueName>Right Corner</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Dam</controllingFieldValue>
+            <controllingFieldValue>Manufactured Soap Dish</controllingFieldValue>
+            <controllingFieldValue>Apron</controllingFieldValue>
+            <valueName>Top</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Flange</controllingFieldValue>
+            <valueName>Left Front</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Flange</controllingFieldValue>
+            <valueName>Left Top</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Flange</controllingFieldValue>
+            <valueName>Right Front</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Flange</controllingFieldValue>
+            <valueName>Right Top</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Flange</controllingFieldValue>
+            <valueName>Top Back Wall</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Floor</controllingFieldValue>
+            <valueName>At Drain</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufactured Soap Dish</controllingFieldValue>
+            <controllingFieldValue>Apron</controllingFieldValue>
+            <valueName>Radius</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Side Wall</controllingFieldValue>
+            <valueName>Left Center</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Side Wall</controllingFieldValue>
+            <valueName>Left Wall</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Side Wall</controllingFieldValue>
+            <valueName>Right Cener</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Side Wall</controllingFieldValue>
+            <valueName>Right Wall</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Support</controllingFieldValue>
+            <valueName>Leg</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Support</controllingFieldValue>
+            <valueName>Backing Board</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Accessory</controllingFieldValue>
+            <valueName>Alignment Pin</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Accessory</controllingFieldValue>
+            <valueName>Curtain Rod Cup</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Accessory</controllingFieldValue>
+            <valueName>Bar</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Accessory</controllingFieldValue>
+            <valueName>Seat</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Accessory</controllingFieldValue>
+            <valueName>Hand Held Shower</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Accessory</controllingFieldValue>
+            <valueName>Soap Niche</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Accessory</controllingFieldValue>
+            <valueName>Air Button</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Accessory</controllingFieldValue>
+            <valueName>Air Button Housing</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Accessory</controllingFieldValue>
+            <valueName>Air Button Trim</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Accessory</controllingFieldValue>
+            <valueName>Cable Tie</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Accessory</controllingFieldValue>
+            <valueName>Check Valve</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Accessory</controllingFieldValue>
+            <valueName>Control Pad</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Accessory</controllingFieldValue>
+            <valueName>Coupling</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Accessory</controllingFieldValue>
+            <valueName>Elbow</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Accessory</controllingFieldValue>
+            <valueName>Matrix Jet Face</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Accessory</controllingFieldValue>
+            <valueName>V Jet Face</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Accessory</controllingFieldValue>
+            <valueName>Pump</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Accessory</controllingFieldValue>
+            <valueName>In Line Heater</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Accessory</controllingFieldValue>
+            <valueName>Flex Tubing</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Accessory</controllingFieldValue>
+            <valueName>Gasket</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Accessory</controllingFieldValue>
+            <valueName>Grommet</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Accessory</controllingFieldValue>
+            <valueName>Jag4 Switch</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Accessory</controllingFieldValue>
+            <valueName>Suction Return</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Accessory</controllingFieldValue>
+            <valueName>Union</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Accessory</controllingFieldValue>
+            <valueName>Vacuum Breaker</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Accessory</controllingFieldValue>
+            <valueName>Water Sensor</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Accessory</controllingFieldValue>
+            <valueName>Air Jet</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Accessory</controllingFieldValue>
+            <valueName>Blower</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Accessory</controllingFieldValue>
+            <valueName>Blower Control</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Accessory</controllingFieldValue>
+            <valueName>Tubing</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Apron</controllingFieldValue>
+            <valueName>Front</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

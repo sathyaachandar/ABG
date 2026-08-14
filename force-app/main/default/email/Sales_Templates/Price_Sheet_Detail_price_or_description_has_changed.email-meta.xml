@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <description>Price Sheet Detail price or description has changed</description>
+    <encodingKey>ISO-8859-1</encodingKey>
+    <name>Price Sheet Detail price or description has changed</name>
+    <style>none</style>
+    <subject>Price Sheet Detail price or description has changed</subject>
+    <type>text</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

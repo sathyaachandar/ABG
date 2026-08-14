@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Hospitality Lead Source --></label>
+    <name>Hospitality_Lead_Source__c</name>
+    <picklistValues>
+        <masterLabel>AAHOA – Local Show</masterLabel>
+        <translation><!-- AAHOA – Local Show --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AAHOA – National</masterLabel>
+        <translation><!-- AAHOA – National --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BDNY 2018</masterLabel>
+        <translation><!-- BDNY 2018 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BDNY 2019</masterLabel>
+        <translation><!-- BDNY 2019 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Construct Connect</masterLabel>
+        <translation><!-- Construct Connect --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FW Webb Hospitality</masterLabel>
+        <translation><!-- FW Webb Hospitality --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ferguson Hospitality</masterLabel>
+        <translation><!-- Ferguson Hospitality --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>G6 Show</masterLabel>
+        <translation><!-- G6 Show --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HD Expo 2019</masterLabel>
+        <translation><!-- HD Expo 2019 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HD Supply</masterLabel>
+        <translation><!-- HD Supply --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hajoca</masterLabel>
+        <translation><!-- Hajoca --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Home Depot Pro</masterLabel>
+        <translation><!-- Home Depot Pro --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>IMI</masterLabel>
+        <translation><!-- IMI --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Morsco</masterLabel>
+        <translation><!-- Morsco --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Referral</masterLabel>
+        <translation><!-- Referral --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

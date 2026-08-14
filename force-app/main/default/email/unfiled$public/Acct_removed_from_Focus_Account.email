@@ -1,0 +1,5 @@
+The following account has been removed from the Focus Account list {!Account.Name}
+
+Regional Director: {!Account.Regional_Director__c}
+
+To view the account details you may click on the following link {!Account.Link}.

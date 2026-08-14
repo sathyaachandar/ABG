@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Marque principale de stockage</label>
+    <name>Branding__c</name>
+    <picklistValues>
+        <masterLabel>AKER</masterLabel>
+        <translation><!-- AKER --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AMERICAN STANDARD</masterLabel>
+        <translation><!-- AMERICAN STANDARD --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AMERICAN STANDARD CAN</masterLabel>
+        <translation><!-- AMERICAN STANDARD CAN --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AQUARIUS</masterLabel>
+        <translation><!-- AQUARIUS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AQUATIC</masterLabel>
+        <translation><!-- AQUATIC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BOOTZ</masterLabel>
+        <translation><!-- BOOTZ --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BRIGGS</masterLabel>
+        <translation><!-- BRIGGS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CALIFORNIA FAUCETS</masterLabel>
+        <translation><!-- CALIFORNIA FAUCETS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CLARION</masterLabel>
+        <translation><!-- CLARION --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>COASTAL</masterLabel>
+        <translation><!-- COASTAL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>COMFORT DESIGNS</masterLabel>
+        <translation><!-- COMFORT DESIGNS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DREAMLINE CAN</masterLabel>
+        <translation><!-- DREAMLINE CAN --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FLORESTONE</masterLabel>
+        <translation><!-- FLORESTONE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HAMILTON</masterLabel>
+        <translation><!-- HAMILTON --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>IMI</masterLabel>
+        <translation><!-- IMI --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MAAX</masterLabel>
+        <translation><!-- MAAX --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MAIDSTONE</masterLabel>
+        <translation><!-- MAIDSTONE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MR STEAM</masterLabel>
+        <translation><!-- MR STEAM --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>N/A</masterLabel>
+        <translation><!-- N/A --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NEPTUNE</masterLabel>
+        <translation><!-- NEPTUNE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PRIVATE LABEL</masterLabel>
+        <translation><!-- PRIVATE LABEL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PRODUITS NEPTUNE</masterLabel>
+        <translation><!-- PRODUITS NEPTUNE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RBS</masterLabel>
+        <translation><!-- RBS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SALO</masterLabel>
+        <translation><!-- SALO --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SWAN</masterLabel>
+        <translation><!-- SWAN --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>VINTAGE</masterLabel>
+        <translation><!-- VINTAGE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>VINTAGE CAN</masterLabel>
+        <translation><!-- VINTAGE CAN --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

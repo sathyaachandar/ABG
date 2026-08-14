@@ -1,0 +1,6 @@
+The following case {!Case.CaseNumber} for account {!Case.Account} has been assigned/transferred to you.
+
+This assignment/transfer was done by {!Case.CreatedBy}.
+
+
+Please contact the original case owner if you have any questions.

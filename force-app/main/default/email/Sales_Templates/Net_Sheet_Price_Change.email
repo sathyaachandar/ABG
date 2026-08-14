@@ -1,0 +1,11 @@
+The Net Sheet for {!Price_Sheet_Details__c.Account__c} has changed.  The price for:
+   {!Price_Sheet_Details__c.Part_Number__c}
+   {!Price_Sheet_Details__c.Description_del__c} 
+is now 
+   {!Price_Sheet_Details__c.Net_Price__c}.  
+
+Brand: {!Price_Sheet_Details__c.Brand__c}
+
+The change was made by  {!Price_Sheet_Details__c.LastModifiedBy}.  
+
+You can access the record here: {!Price_Sheet_Details__c.Link}

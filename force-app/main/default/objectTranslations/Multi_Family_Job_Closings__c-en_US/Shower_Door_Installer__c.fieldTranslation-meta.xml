@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Shower Door Installer --></label>
+    <name>Shower_Door_Installer__c</name>
+    <picklistValues>
+        <masterLabel>Builder</masterLabel>
+        <translation><!-- Builder --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Division X Installer</masterLabel>
+        <translation><!-- Division X Installer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Glass Shop</masterLabel>
+        <translation><!-- Glass Shop --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other</masterLabel>
+        <translation><!-- Other --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

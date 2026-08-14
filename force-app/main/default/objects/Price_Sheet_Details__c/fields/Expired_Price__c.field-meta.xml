@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Expired_Price__c</fullName>
+    <description>Pricing that expired as of December 6, 2015 End of Business</description>
+    <inlineHelpText>Pricing that expired as of December 6, 2015 End of Business</inlineHelpText>
+    <label>Expired Price</label>
+    <precision>10</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Currency</type>
+</CustomField>

@@ -1,0 +1,333 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Related Activity --></label>
+    <name>Related_Activity__c</name>
+    <picklistValues>
+        <masterLabel>&quot;Why&quot; Presentation</masterLabel>
+        <translation><!-- &quot;Why&quot; Presentation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ABG Configurator</masterLabel>
+        <translation><!-- ABG Configurator --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>After Hours/Social</masterLabel>
+        <translation><!-- After Hours/Social --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Agency Event</masterLabel>
+        <translation><!-- Agency Event --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bi-weekly</masterLabel>
+        <translation><!-- Bi-weekly --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Brand Pipeline Discussion</masterLabel>
+        <translation><!-- Brand Pipeline Discussion --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Buying Group Show</masterLabel>
+        <translation><!-- Buying Group Show --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CEU</masterLabel>
+        <translation><!-- CEU --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Camp Feel Good</masterLabel>
+        <translation><!-- Camp Feel Good --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Co-Op Opportunity</masterLabel>
+        <translation><!-- Co-Op Opportunity --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Communication</masterLabel>
+        <translation><!-- Communication --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Competitor Displacement</masterLabel>
+        <translation><!-- Competitor Displacement --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Competitor News</masterLabel>
+        <translation><!-- Competitor News --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Current Week</masterLabel>
+        <translation><!-- Current Week --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Display / Training / Stocking Opportunity</masterLabel>
+        <translation><!-- Display / Training / Stocking Opportunity --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Display Opportunity</masterLabel>
+        <translation><!-- Display Opportunity --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Eco</masterLabel>
+        <translation><!-- Eco --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Existing Account / Opened with New Brand</masterLabel>
+        <translation><!-- Existing Account / Opened with New Brand --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Existing Products / Features &amp; Benefits</masterLabel>
+        <translation><!-- Existing Products / Features &amp; Benefits --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Features &amp; Benefits</masterLabel>
+        <translation><!-- Features &amp; Benefits --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Follow-up Emails / Phone Calls/ Planning</masterLabel>
+        <translation><!-- Follow-up Emails / Phone Calls/ Planning --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>General ABG Consultation</masterLabel>
+        <translation><!-- General ABG Consultation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>General Industry News</masterLabel>
+        <translation><!-- General Industry News --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Gift Basket</masterLabel>
+        <translation><!-- Gift Basket --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Goals/Objectives/Sales Reviews</masterLabel>
+        <translation><!-- Goals/Objectives/Sales Reviews --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Growing Relationship</masterLabel>
+        <translation><!-- Growing Relationship --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Industry Event</masterLabel>
+        <translation><!-- Industry Event --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Installation</masterLabel>
+        <translation><!-- Installation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Job Quote Opportunity</masterLabel>
+        <translation><!-- Job Quote Opportunity --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Job Tracking</masterLabel>
+        <translation><!-- Job Tracking --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Leadership Modules</masterLabel>
+        <translation><!-- Leadership Modules --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lunch &amp; Learn</masterLabel>
+        <translation><!-- Lunch &amp; Learn --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Maax OPP FS Tubs</masterLabel>
+        <translation><!-- Maax OPP FS Tubs --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Maax Xpress</masterLabel>
+        <translation><!-- Maax Xpress --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Maidstone OPP FS Tubs</masterLabel>
+        <translation><!-- Maidstone OPP FS Tubs --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Miscellaneous</masterLabel>
+        <translation><!-- Miscellaneous --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Monthly Financials</masterLabel>
+        <translation><!-- Monthly Financials --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>National Sales Meeting</masterLabel>
+        <translation><!-- National Sales Meeting --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New Buy-Sell Rep</masterLabel>
+        <translation><!-- New Buy-Sell Rep --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New Display Placement</masterLabel>
+        <translation><!-- New Display Placement --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New Job Order</masterLabel>
+        <translation><!-- New Job Order --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New Opening Order</masterLabel>
+        <translation><!-- New Opening Order --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New Product R.O. Display</masterLabel>
+        <translation><!-- New Product R.O. Display --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New Product R.O. Forecasting</masterLabel>
+        <translation><!-- New Product R.O. Forecasting --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New Product R.O. Job Order</masterLabel>
+        <translation><!-- New Product R.O. Job Order --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New Product R.O. Stocking Order</masterLabel>
+        <translation><!-- New Product R.O. Stocking Order --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New Product R.O. Tracking</masterLabel>
+        <translation><!-- New Product R.O. Tracking --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New Product Rollout</masterLabel>
+        <translation><!-- New Product Rollout --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New Product Trend</masterLabel>
+        <translation><!-- New Product Trend --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New Products</masterLabel>
+        <translation><!-- New Products --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New Promo Order</masterLabel>
+        <translation><!-- New Promo Order --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New Rebate Program</masterLabel>
+        <translation><!-- New Rebate Program --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New Rep Onboarding</masterLabel>
+        <translation><!-- New Rep Onboarding --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New Stocking Order</masterLabel>
+        <translation><!-- New Stocking Order --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Not reflected on weekly report</masterLabel>
+        <translation><!-- Not reflected on weekly report --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Opened New Account</masterLabel>
+        <translation><!-- Opened New Account --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Organizing CEU</masterLabel>
+        <translation><!-- Organizing CEU --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Organizing Camp Feel Good</masterLabel>
+        <translation><!-- Organizing Camp Feel Good --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Partner Portal</masterLabel>
+        <translation><!-- Partner Portal --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Phone/Email/Text</masterLabel>
+        <translation><!-- Phone/Email/Text --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Plant Tour</masterLabel>
+        <translation><!-- Plant Tour --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Prior Week</masterLabel>
+        <translation><!-- Prior Week --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Promo Opportunity</masterLabel>
+        <translation><!-- Promo Opportunity --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rebate Program</masterLabel>
+        <translation><!-- Rebate Program --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rep Agency New Product R.O Training</masterLabel>
+        <translation><!-- Rep Agency New Product R.O Training --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rep Strategic Planning</masterLabel>
+        <translation><!-- Rep Strategic Planning --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rep/RSM to Customer New Product R.O. Training</masterLabel>
+        <translation><!-- Rep/RSM to Customer New Product R.O. Training --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rewards Program</masterLabel>
+        <translation><!-- Rewards Program --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Roundtable</masterLabel>
+        <translation><!-- Roundtable --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Scheduling Travel</masterLabel>
+        <translation><!-- Scheduling Travel --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Spiff Opportunity</masterLabel>
+        <translation><!-- Spiff Opportunity --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sticky Contact</masterLabel>
+        <translation><!-- Sticky Contact --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Stock Replenishment</masterLabel>
+        <translation><!-- Stock Replenishment --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Stocking Opportunity</masterLabel>
+        <translation><!-- Stocking Opportunity --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Swan Premier Showroom Program</masterLabel>
+        <translation><!-- Swan Premier Showroom Program --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Swan Xpress</masterLabel>
+        <translation><!-- Swan Xpress --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Thank You Note</masterLabel>
+        <translation><!-- Thank You Note --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Trade Show</masterLabel>
+        <translation><!-- Trade Show --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Updates</masterLabel>
+        <translation><!-- Updates --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Warranty</masterLabel>
+        <translation><!-- Warranty --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Wolf Pack</masterLabel>
+        <translation><!-- Wolf Pack --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Wolf Pack Opportunity</masterLabel>
+        <translation><!-- Wolf Pack Opportunity --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

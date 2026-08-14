@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Select the Developer associated with this opportunity --></help>
+    <label>Promoteur immobilier</label>
+    <name>Developer__c</name>
+    <relationshipLabel><!-- Opportunities (Developer) --></relationshipLabel>
+</CustomFieldTranslation>

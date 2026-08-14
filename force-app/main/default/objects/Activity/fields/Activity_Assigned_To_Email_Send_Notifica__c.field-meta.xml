@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Activity_Assigned_To_Email_Send_Notifica__c</fullName>
+    <description>When this email is populated with a workflow rule, a second workflow rule will send an email notification to the User that was assigned the Task.</description>
+    <encryptionScheme>None</encryptionScheme>
+    <externalId>false</externalId>
+    <inlineHelpText>When this email is populated with a workflow rule, a second workflow rule will send an email notification to the User that was assigned the Task.</inlineHelpText>
+    <label>Activity Assigned To Email - Send Notifi</label>
+    <required>false</required>
+    <type>Email</type>
+    <unique>false</unique>
+</CustomField>

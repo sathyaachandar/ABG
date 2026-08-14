@@ -1,0 +1,13 @@
+<html>
+<head>
+	<title></title>
+</head>
+<body style="height: auto; min-height: auto;">Greeting [Name]<br />
+<br />
+<span style="font-size:12pt"><span style="line-height:115%"><span style="font-family:Aptos,sans-serif">Per your request <strong>[insert model #]</strong> has been added to PO# [insert PO#].&nbsp; Your cost for this item is $ <strong>[$ amt]</strong>.&nbsp; To release the line, I’ll need your approval on the cost.</span></span></span><br />
+<br />
+<span style="font-size:12pt"><span style="line-height:115%"><span style="font-family:Aptos,sans-serif">I appreciate your help with this order, please let me know if you have any questions.</span></span></span><br />
+<br />
+<span style="font-size:12pt"><span style="line-height:115%"><span style="font-family:Aptos,sans-serif">Thank you</span></span></span><br />
+&nbsp;</body>
+</html>

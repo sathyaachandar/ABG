@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>LEAD_TIME_ALERTS__c</fullName>
+    <description>Enter all non-STANDARD lead time information related to this account</description>
+    <encryptionScheme>None</encryptionScheme>
+    <inlineHelpText>Enter all non-STANDARD lead time information related to this account</inlineHelpText>
+    <label>Lead Time Alerts!</label>
+    <length>32768</length>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Html</type>
+    <visibleLines>25</visibleLines>
+</CustomField>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailFolder xmlns="http://soap.sforce.com/2006/04/metadata">
+    <accessType>Shared</accessType>
+    <name>CX Team</name>
+    <publicFolderAccess>ReadOnly</publicFolderAccess>
+    <sharedTo>
+        <roleAndSubordinatesInternal>American_Bath_Group_HIerarchy</roleAndSubordinatesInternal>
+        <roleAndSubordinatesInternal>System_Administrator</roleAndSubordinatesInternal>
+    </sharedTo>
+</EmailFolder>

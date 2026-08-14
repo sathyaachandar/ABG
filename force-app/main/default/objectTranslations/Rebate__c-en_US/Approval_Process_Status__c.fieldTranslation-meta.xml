@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Approval Process Status --></label>
+    <name>Approval_Process_Status__c</name>
+    <picklistValues>
+        <masterLabel>Step 0 (Rejected)</masterLabel>
+        <translation><!-- Step 0 (Rejected) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Step 0 (Submitted)</masterLabel>
+        <translation><!-- Step 0 (Submitted) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Step 1 (Builder Senior Director Approved)</masterLabel>
+        <translation><!-- Step 1 (Builder Senior Director Approved) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Step 1 - Rejected</masterLabel>
+        <translation><!-- Step 1 - Rejected --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Step 1 - Submitted</masterLabel>
+        <translation><!-- Step 1 - Submitted --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Step 2 (Millie Approved)</masterLabel>
+        <translation><!-- Step 2 (Millie Approved) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Step 2 - Approved (VP of Sales)</masterLabel>
+        <translation><!-- Step 2 - Approved (VP of Sales) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Step 3 (AP Approved)</masterLabel>
+        <translation><!-- Step 3 (AP Approved) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Step 3 - AP Approved</masterLabel>
+        <translation><!-- Step 3 - AP Approved --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

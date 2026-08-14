@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Business_Unit__c</fullName>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <label>Business Unit</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>AM STAND CAN</fullName>
+                <default>false</default>
+                <label>AM STAND CAN</label>
+            </value>
+            <value>
+                <fullName>AM STAND US</fullName>
+                <default>false</default>
+                <label>AM STAND US</label>
+            </value>
+            <value>
+                <fullName>AQUATIC</fullName>
+                <default>true</default>
+                <label>AQUATIC</label>
+            </value>
+            <value>
+                <fullName>BOOTZ</fullName>
+                <default>false</default>
+                <label>BOOTZ</label>
+            </value>
+            <value>
+                <fullName>CLARION</fullName>
+                <default>false</default>
+                <label>CLARION</label>
+            </value>
+            <value>
+                <fullName>COASTAL</fullName>
+                <default>false</default>
+                <label>COASTAL</label>
+            </value>
+            <value>
+                <fullName>DREAMLINE</fullName>
+                <default>false</default>
+                <label>DREAMLINE</label>
+            </value>
+            <value>
+                <fullName>FLORESTONE</fullName>
+                <default>false</default>
+                <label>FLORESTONE</label>
+            </value>
+            <value>
+                <fullName>IMI</fullName>
+                <default>false</default>
+                <label>IMI</label>
+            </value>
+            <value>
+                <fullName>MAAX</fullName>
+                <default>false</default>
+                <label>MAAX</label>
+            </value>
+            <value>
+                <fullName>MAAX US</fullName>
+                <default>false</default>
+                <label>MAAX US</label>
+            </value>
+            <value>
+                <fullName>MR STEAM</fullName>
+                <default>false</default>
+                <label>MR STEAM</label>
+            </value>
+            <value>
+                <fullName>NEPTUNE</fullName>
+                <default>false</default>
+                <label>NEPTUNE</label>
+            </value>
+            <value>
+                <fullName>PRAXIS</fullName>
+                <default>false</default>
+                <label>PRAXIS</label>
+            </value>
+            <value>
+                <fullName>SWAN</fullName>
+                <default>false</default>
+                <label>SWAN</label>
+            </value>
+            <value>
+                <fullName>VINTAGE</fullName>
+                <default>false</default>
+                <label>VINTAGE</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

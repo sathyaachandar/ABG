@@ -1,0 +1,8 @@
+An Account record has been created or its status has been activated
+and is missing the Warranty Team assignment. Please review and update.
+
+Account Name:    {!Account.Name}
+Created By:      {!Account.CreatedBy}
+Created Date:    {!Account.CreatedDate}
+
+View Record: {!Account.Link}

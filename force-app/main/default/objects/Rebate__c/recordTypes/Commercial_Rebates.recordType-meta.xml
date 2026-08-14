@@ -1,0 +1,409 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Commercial_Rebates</fullName>
+    <active>true</active>
+    <label>Commercial Rebates</label>
+    <picklistValues>
+        <picklist>ABG_Exclusive__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Accounting_Status__c</picklist>
+        <values>
+            <fullName>Approved</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Check Sent</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>In Process</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not Started</fullName>
+            <default>true</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Agreement_attached_in_Salesforce__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Approval_Process_Status__c</picklist>
+        <values>
+            <fullName>Step 0 %28Rejected%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Step 0 %28Submitted%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Step 1 %28Builder Senior Director Approved%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Step 1 - Rejected</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Step 1 - Submitted</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Step 2 %28Millie Approved%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Step 2 - Approved %28VP of Sales%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Step 3 %28AP Approved%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Step 3 - AP Approved</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Business_Unit__c</picklist>
+        <values>
+            <fullName>ABG BUILDER GROUP</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>AKER</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>AQUARIUS</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>AQUATIC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>AWP ONLY</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BATHCRAFT</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BOOTZ</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CLARION</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>COMFORT DESIGNS</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>HAMILTON</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>KORAL</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MAAX</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>N%2FA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PRAXIS</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PRIVATE LABEL</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RBS</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SWAN</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>WARM RAIN</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Claim_Period_QTR__c</picklist>
+        <values>
+            <fullName>Q1</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Q2</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Q3</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Q4</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Competitor_Lost_To__c</picklist>
+        <values>
+            <fullName>American Standard</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Kohler</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Oasis</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ove</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>NDA_Signed__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Payment_Sent_Via__c</picklist>
+        <values>
+            <fullName>Pay Via ACH</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Price_Protection__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Program_Duration_Months__c</picklist>
+        <values>
+            <fullName>12 Months</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>13 Months</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>14 Months</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>15 Months</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>16 Months</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>17 Months</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>18 Months</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>19 Months</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>20 Months</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>21 Months</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>22 Months</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>23 Months</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>24 Months</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>25 Months</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>26 Months</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>27 Months</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>28 Months</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>29 Months</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>30 Months</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>31 Months</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>32 Months</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>33 Months</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>34 Months</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>35 Months</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>36 Months</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Received_Annual_Job_Schedule__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Renewal__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Renewed_by__c</picklist>
+        <values>
+            <fullName>Millie Scott</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tim Muilenberg</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Signed_Status__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pending</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes - DNQ</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Status__c</picklist>
+        <values>
+            <fullName>Complete</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pending Contract</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Work in Progress</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>W9_on_File__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

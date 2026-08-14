@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Mr Steam Categories --></label>
+    <name>Mr_Steam_Categories__c</name>
+    <picklistValues>
+        <masterLabel>A La Cart Items for Steam</masterLabel>
+        <translation><!-- A La Cart Items for Steam --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Accessories</masterLabel>
+        <translation><!-- Accessories --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Controller</masterLabel>
+        <translation><!-- Controller --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Generator</masterLabel>
+        <translation><!-- Generator --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Package</masterLabel>
+        <translation><!-- Package --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

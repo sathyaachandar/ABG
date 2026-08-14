@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <encodingKey>UTF-8</encodingKey>
+    <name>Case_16Hours_Alert_Supervisor_Response_Received</name>
+    <style>none</style>
+    <subject>Escalation for {!Case.CaseNumber}</subject>
+    <textOnly>Hello {!Case.OwnerFullName},
+
+The case {!Case.CaseNumber} is nearing its SLA milestone target and requires your attention. Please review the case to ensure compliance.
+
+Thank you,  
+Support Team</textOnly>
+    <type>custom</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

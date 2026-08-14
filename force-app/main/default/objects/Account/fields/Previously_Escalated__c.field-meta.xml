@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Previously_Escalated__c</fullName>
+    <encryptionScheme>None</encryptionScheme>
+    <inlineHelpText>Date and level of previous escalation/s</inlineHelpText>
+    <label>Previously Escalated</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>TextArea</type>
+</CustomField>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Is_Default__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Indicates if the specified List View will be the default one for the profiles specified below. If so, the Users will always see this when the component loads.</description>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <inlineHelpText>Indicates if the specified List View will be the default one for the profiles specified below. If so, the Users will always see this when the component loads.</inlineHelpText>
+    <label>Is Default</label>
+    <type>Checkbox</type>
+</CustomField>

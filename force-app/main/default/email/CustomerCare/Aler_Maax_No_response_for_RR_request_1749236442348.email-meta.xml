@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <description>No response order will be terminated</description>
+    <encodingKey>ISO-8859-1</encodingKey>
+    <name>Aler/Maax No response for RR request</name>
+    <relatedEntityType>Case</relatedEntityType>
+    <style>none</style>
+    <subject>Shipping Requirements Not Met – PO# [Insert PO]</subject>
+    <type>custom</type>
+    <uiType>SFX</uiType>
+</EmailTemplate>

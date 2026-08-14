@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- IMI specified in the plans/spec? --></label>
+    <name>IMI_specified_in_the_plans_spec__c</name>
+    <picklistValues>
+        <masterLabel>2nd alternate</masterLabel>
+        <translation><!-- 2nd alternate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>3rd/4th alternate</masterLabel>
+        <translation><!-- 3rd/4th alternate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Basis of design</masterLabel>
+        <translation><!-- Basis of design --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>IMI not specified in plans/specs</masterLabel>
+        <translation><!-- IMI not specified in plans/specs --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Spec. N/A in takeoff</masterLabel>
+        <translation><!-- Spec. N/A in takeoff --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

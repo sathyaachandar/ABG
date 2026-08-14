@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Call_Sub_Category__c</fullName>
+    <label>Call Sub Category</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Call_Category__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Black Specks</fullName>
+                <default>false</default>
+                <label>Black Specks</label>
+            </value>
+            <value>
+                <fullName>Cleaning</fullName>
+                <default>false</default>
+                <label>Cleaning</label>
+            </value>
+            <value>
+                <fullName>Enamel Lumps</fullName>
+                <default>false</default>
+                <label>Enamel Lumps</label>
+            </value>
+            <value>
+                <fullName>Installation</fullName>
+                <default>false</default>
+                <label>Installation</label>
+            </value>
+            <value>
+                <fullName>Light Spray</fullName>
+                <default>false</default>
+                <label>Light Spray</label>
+            </value>
+            <value>
+                <fullName>Non slip verification</fullName>
+                <default>false</default>
+                <label>Non slip verification</label>
+            </value>
+            <value>
+                <fullName>Press Defect</fullName>
+                <default>false</default>
+                <label>Press Defect</label>
+            </value>
+            <value>
+                <fullName>Product questions</fullName>
+                <default>false</default>
+                <label>Product questions</label>
+            </value>
+            <value>
+                <fullName>Rough Spray</fullName>
+                <default>false</default>
+                <label>Rough Spray</label>
+            </value>
+            <value>
+                <fullName>Slip resistant</fullName>
+                <default>false</default>
+                <label>Slip resistant</label>
+            </value>
+            <value>
+                <fullName>Strain line</fullName>
+                <default>false</default>
+                <label>Strain line</label>
+            </value>
+            <value>
+                <fullName>None</fullName>
+                <default>false</default>
+                <label>None</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Installation issue</controllingFieldValue>
+            <controllingFieldValue>Customer Education</controllingFieldValue>
+            <controllingFieldValue>Missing tooling</controllingFieldValue>
+            <controllingFieldValue>Other</controllingFieldValue>
+            <valueName>None</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer Education</controllingFieldValue>
+            <valueName>Cleaning</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer Education</controllingFieldValue>
+            <valueName>Installation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer Education</controllingFieldValue>
+            <valueName>Non slip verification</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer Education</controllingFieldValue>
+            <valueName>Product questions</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <valueName>Black Specks</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <valueName>Enamel Lumps</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <valueName>Light Spray</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <valueName>Press Defect</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <valueName>Rough Spray</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <valueName>Slip resistant</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <valueName>Strain line</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <valueName>Other</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

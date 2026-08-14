@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Bath_Space_Closed__c</fullName>
+    <label>Bath Space Closed</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Master Bath</fullName>
+                <default>false</default>
+                <label>Master Bath</label>
+            </value>
+            <value>
+                <fullName>Master Bath Upgrade</fullName>
+                <default>false</default>
+                <label>Master Bath Upgrade</label>
+            </value>
+            <value>
+                <fullName>Master Shower</fullName>
+                <default>false</default>
+                <label>Master Shower</label>
+            </value>
+            <value>
+                <fullName>Secondary Bath</fullName>
+                <default>false</default>
+                <label>Secondary Bath</label>
+            </value>
+            <value>
+                <fullName>Laundry/Utility Sink</fullName>
+                <default>false</default>
+                <label>Laundry/Utility Sink</label>
+            </value>
+            <value>
+                <fullName>Kitchen Sink</fullName>
+                <default>false</default>
+                <label>Kitchen Sink</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

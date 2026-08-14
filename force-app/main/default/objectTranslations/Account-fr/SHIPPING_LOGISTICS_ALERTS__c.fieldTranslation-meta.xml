@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Add any shipping or logistics alerts or specific information related to shipping, loading, freight, etc. for this account.  An example might be a available times for delivery. --></help>
+    <label>Alertes de livraison/logistique</label>
+    <name>SHIPPING_LOGISTICS_ALERTS__c</name>
+</CustomFieldTranslation>

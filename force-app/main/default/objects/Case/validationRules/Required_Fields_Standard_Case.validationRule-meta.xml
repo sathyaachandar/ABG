@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Required_Fields_Standard_Case</fullName>
+    <active>false</active>
+    <description>Change required fields dependent on Record Type and &apos;Who does this contact work for fields.</description>
+    <errorConditionFormula>AND (
+   RecordType.Name = &quot;Standard Case&quot; || RecordType.Name = &quot;Warranty Ext Repair&quot;|| RecordType.Name = &quot;CCM CASE&quot;,
+   TEXT(Who_does_this_contact_work_for__c) = &quot;Customer Account&quot; ,
+   OR(
+       ISBLANK( AccountId ),
+       ISBLANK(ContactId)
+     )
+)</errorConditionFormula>
+    <errorMessage>Account Name and Contact Name are required!</errorMessage>
+</ValidationRule>

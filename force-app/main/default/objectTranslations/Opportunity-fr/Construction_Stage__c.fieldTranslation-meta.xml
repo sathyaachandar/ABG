@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Construction Stage --></label>
+    <name>Construction_Stage__c</name>
+    <picklistValues>
+        <masterLabel>Building</masterLabel>
+        <translation><!-- Building --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Design/Development</masterLabel>
+        <translation><!-- Design/Development --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Owner Occupancy</masterLabel>
+        <translation><!-- Owner Occupancy --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pre-Construction/Bidding</masterLabel>
+        <translation><!-- Pre-Construction/Bidding --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Procurement/Negotiation</masterLabel>
+        <translation><!-- Procurement/Negotiation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Schematic Design</masterLabel>
+        <translation><!-- Schematic Design --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Value Engineering</masterLabel>
+        <translation><!-- Value Engineering --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

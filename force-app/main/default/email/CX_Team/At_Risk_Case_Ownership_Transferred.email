@@ -1,0 +1,4 @@
+The following At Risk Case {!Case.CaseNumber} for account {!Case.Account} has been transferred to you by {!Case.CreatedBy}.
+
+
+You may access the case details by clicking on the following link {!Case.Link}

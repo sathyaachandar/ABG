@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- MF Project Manager --></label>
+    <name>MF_Project_Manager__c</name>
+    <picklistValues>
+        <masterLabel>Brooks Plunkett</masterLabel>
+        <translation><!-- Brooks Plunkett --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kayla Harris</masterLabel>
+        <translation><!-- Kayla Harris --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kristen Cherry</masterLabel>
+        <translation><!-- Kristen Cherry --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>N/A</masterLabel>
+        <translation><!-- N/A --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

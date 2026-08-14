@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Finish Type --></label>
+    <name>Finish_Type__c</name>
+    <picklistValues>
+        <masterLabel>AcrylX</masterLabel>
+        <translation><!-- AcrylX --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Acrylic</masterLabel>
+        <translation><!-- Acrylic --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Solid Surface</masterLabel>
+        <translation><!-- Solid Surface --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Swan Solid Surface</masterLabel>
+        <translation><!-- Swan Solid Surface --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Unknown</masterLabel>
+        <translation><!-- Unknown --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

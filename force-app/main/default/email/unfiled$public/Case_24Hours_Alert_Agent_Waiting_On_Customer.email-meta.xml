@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <encodingKey>UTF-8</encodingKey>
+    <name>Case_24Hours_Alert_Agent_Waiting_On_Customer</name>
+    <style>none</style>
+    <subject>Case Resolved or Waiting for Customer on {!Case.CaseNumber}</subject>
+    <textOnly>Dear {!Case.OwnerFullName}, 
+This is a reminder that Case {!Case.CaseNumber} needs your attention. Please ensure the case is either assigned to an agent or appropriate actions are taken within the next 24 hours. 
+Thank you, 
+Support Team</textOnly>
+    <type>custom</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

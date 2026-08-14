@@ -1,0 +1,7 @@
+The price or description has been changed on Price Sheet Detail {!Price_Sheet_Details__c.Name} on the {!Price_Sheet_Details__c.Net_Sheet__c}. 
+
+The updated details are as follows:
+Price: {!Price_Sheet_Details__c.Net_Price__c}
+Description: {!Price_Sheet_Details__c.Product_Description__c}
+
+Brand: {!Price_Sheet_Details__c.Brand__c}

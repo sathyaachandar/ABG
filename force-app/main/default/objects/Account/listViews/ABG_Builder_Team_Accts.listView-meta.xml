@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ABG_Builder_Team_Accts</fullName>
+    <columns>ACCOUNT.NAME</columns>
+    <columns>ACCOUNT.TYPE</columns>
+    <columns>Old_Builder_RSM__c</columns>
+    <columns>ACCOUNT.ADDRESS2_CITY</columns>
+    <columns>ACCOUNT.ADDRESS2_STATE</columns>
+    <columns>ACCOUNT.PHONE1</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>ACCOUNT.RECORDTYPE</field>
+        <operation>equals</operation>
+        <value>Account.Trade</value>
+    </filters>
+    <label>ABG Builder Team Accts</label>
+    <sharedTo>
+        <group>Accounting</group>
+        <group>Builder_Team</group>
+        <group>DPG_Team</group>
+        <group>Directors</group>
+        <group>MP_Team</group>
+        <group>System_Administrators</group>
+    </sharedTo>
+</ListView>

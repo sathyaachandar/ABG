@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Product Category --></label>
+    <name>Product_Category__c</name>
+    <picklistValues>
+        <masterLabel>12’ Premium Bath Wall</masterLabel>
+        <translation><!-- 12’ Premium Bath Wall --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>12’ Standard Bath Wall</masterLabel>
+        <translation><!-- 12’ Standard Bath Wall --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>4’ Kitchen Tower</masterLabel>
+        <translation><!-- 4’ Kitchen Tower --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>4’ Premium Bath Wall</masterLabel>
+        <translation><!-- 4’ Premium Bath Wall --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>4’ Standard Bath Wall</masterLabel>
+        <translation><!-- 4’ Standard Bath Wall --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>8’ Premium Bath Wall</masterLabel>
+        <translation><!-- 8’ Premium Bath Wall --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>8’ Standard Bath Wall</masterLabel>
+        <translation><!-- 8’ Standard Bath Wall --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Accessories</masterLabel>
+        <translation><!-- Accessories --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Alcove Tub</masterLabel>
+        <translation><!-- Alcove Tub --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bar Sink</masterLabel>
+        <translation><!-- Bar Sink --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Base</masterLabel>
+        <translation><!-- Base --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bases</masterLabel>
+        <translation><!-- Bases --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Body Spray</masterLabel>
+        <translation><!-- Body Spray --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cast Acrylic Shower Base</masterLabel>
+        <translation><!-- Cast Acrylic Shower Base --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Console Sink</masterLabel>
+        <translation><!-- Console Sink --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Controller</masterLabel>
+        <translation><!-- Controller --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Deck or Wall Mount Roman Tub Filler</masterLabel>
+        <translation><!-- Deck or Wall Mount Roman Tub Filler --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Door</masterLabel>
+        <translation><!-- Door --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Drop In</masterLabel>
+        <translation><!-- Drop In --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FS Tub</masterLabel>
+        <translation><!-- FS Tub --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Filter / Hot Water Faucet</masterLabel>
+        <translation><!-- Filter / Hot Water Faucet --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Freestanding</masterLabel>
+        <translation><!-- Freestanding --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Freestanding Tub</masterLabel>
+        <translation><!-- Freestanding Tub --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Freestanding Tub Filler</masterLabel>
+        <translation><!-- Freestanding Tub Filler --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Generator</masterLabel>
+        <translation><!-- Generator --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hand Shower</masterLabel>
+        <translation><!-- Hand Shower --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hardware</masterLabel>
+        <translation><!-- Hardware --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>In House Foam / Custom Paint</masterLabel>
+        <translation><!-- In House Foam / Custom Paint --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kiosk</masterLabel>
+        <translation><!-- Kiosk --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kitchen Accessories</masterLabel>
+        <translation><!-- Kitchen Accessories --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kitchen Faucet</masterLabel>
+        <translation><!-- Kitchen Faucet --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kitchen Sink</masterLabel>
+        <translation><!-- Kitchen Sink --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Laundry Sink</masterLabel>
+        <translation><!-- Laundry Sink --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lav Faucet</masterLabel>
+        <translation><!-- Lav Faucet --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lavatory Faucet</masterLabel>
+        <translation><!-- Lavatory Faucet --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lighting</masterLabel>
+        <translation><!-- Lighting --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Maidstone | DXV Freestanding Tub</masterLabel>
+        <translation><!-- Maidstone | DXV Freestanding Tub --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Maidstone | DXV Shower Base</masterLabel>
+        <translation><!-- Maidstone | DXV Shower Base --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Manhattan Wall Tiles</masterLabel>
+        <translation><!-- Manhattan Wall Tiles --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Medicine Cabinet</masterLabel>
+        <translation><!-- Medicine Cabinet --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mirror</masterLabel>
+        <translation><!-- Mirror --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Package</masterLabel>
+        <translation><!-- Package --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pedestal Sinks</masterLabel>
+        <translation><!-- Pedestal Sinks --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Polar Plunge</masterLabel>
+        <translation><!-- Polar Plunge --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sauna</masterLabel>
+        <translation><!-- Sauna --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shower Accessories</masterLabel>
+        <translation><!-- Shower Accessories --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shower Base</masterLabel>
+        <translation><!-- Shower Base --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shower Door</masterLabel>
+        <translation><!-- Shower Door --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shower Drain</masterLabel>
+        <translation><!-- Shower Drain --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shower Faucet</masterLabel>
+        <translation><!-- Shower Faucet --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shower Head</masterLabel>
+        <translation><!-- Shower Head --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shower Panel</masterLabel>
+        <translation><!-- Shower Panel --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shower Unit</masterLabel>
+        <translation><!-- Shower Unit --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sinks</masterLabel>
+        <translation><!-- Sinks --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Skirted</masterLabel>
+        <translation><!-- Skirted --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Solid Surface Shower Base</masterLabel>
+        <translation><!-- Solid Surface Shower Base --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Steam A La Cart Items</masterLabel>
+        <translation><!-- Steam A La Cart Items --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Steam Package</masterLabel>
+        <translation><!-- Steam Package --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Steam Pod</masterLabel>
+        <translation><!-- Steam Pod --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>T/S Faucet</masterLabel>
+        <translation><!-- T/S Faucet --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Toilets</masterLabel>
+        <translation><!-- Toilets --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tub Faucet/Filler</masterLabel>
+        <translation><!-- Tub Faucet/Filler --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tub/Shower Unit</masterLabel>
+        <translation><!-- Tub/Shower Unit --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Utile</masterLabel>
+        <translation><!-- Utile --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Valves</masterLabel>
+        <translation><!-- Valves --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Vanity</masterLabel>
+        <translation><!-- Vanity --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Vanity Top</masterLabel>
+        <translation><!-- Vanity Top --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Vessel Sink</masterLabel>
+        <translation><!-- Vessel Sink --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Walls</masterLabel>
+        <translation><!-- Walls --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Working Shower</masterLabel>
+        <translation><!-- Working Shower --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Zero Drain / Luxury Drain</masterLabel>
+        <translation><!-- Zero Drain / Luxury Drain --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Canada_Lead_Name__c</fullName>
+    <encryptionScheme>None</encryptionScheme>
+    <inlineHelpText>Note: Name of a trade show or the program/website that the lead was coming from</inlineHelpText>
+    <label>Canada Lead Name</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>TextArea</type>
+</CustomField>

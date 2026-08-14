@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Neptune_Rep_Agency__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <label>Neptune - Rep Agency</label>
+    <referenceTo>Account</referenceTo>
+    <relationshipLabel>Leads (Neptune - Rep Agency)</relationshipLabel>
+    <relationshipName>Leads7</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Lookup</type>
+</CustomField>

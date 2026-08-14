@@ -1,0 +1,647 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Cause_Detail__c</fullName>
+    <description>for swan and florestone complaints case</description>
+    <label>Cause Detail</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Cause__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Wrong Multiplier</fullName>
+                <default>false</default>
+                <label>Wrong Multiplier</label>
+            </value>
+            <value>
+                <fullName>Air Bubbles</fullName>
+                <default>false</default>
+                <label>Air Bubbles</label>
+            </value>
+            <value>
+                <fullName>Bad Repair</fullName>
+                <default>false</default>
+                <label>Bad Repair</label>
+            </value>
+            <value>
+                <fullName>Black Mark or Speck</fullName>
+                <default>false</default>
+                <label>Black Mark or Speck</label>
+            </value>
+            <value>
+                <fullName>Blisters</fullName>
+                <default>false</default>
+                <label>Blisters</label>
+            </value>
+            <value>
+                <fullName>Bowed</fullName>
+                <default>false</default>
+                <label>Bowed</label>
+            </value>
+            <value>
+                <fullName>Broken</fullName>
+                <default>false</default>
+                <label>Broken</label>
+            </value>
+            <value>
+                <fullName>Busted</fullName>
+                <default>false</default>
+                <label>Busted</label>
+            </value>
+            <value>
+                <fullName>Catalyst Spots</fullName>
+                <default>false</default>
+                <label>Catalyst Spots</label>
+            </value>
+            <value>
+                <fullName>Chipped</fullName>
+                <default>false</default>
+                <label>Chipped</label>
+            </value>
+            <value>
+                <fullName>Crackling Sound</fullName>
+                <default>false</default>
+                <label>Crackling Sound</label>
+            </value>
+            <value>
+                <fullName>Cracks</fullName>
+                <default>false</default>
+                <label>Cracks</label>
+            </value>
+            <value>
+                <fullName>Cut Incorrectly</fullName>
+                <default>false</default>
+                <label>Cut Incorrectly</label>
+            </value>
+            <value>
+                <fullName>Delamination/Separation</fullName>
+                <default>false</default>
+                <label>Delamination/Separation</label>
+            </value>
+            <value>
+                <fullName>Dent</fullName>
+                <default>false</default>
+                <label>Dent</label>
+            </value>
+            <value>
+                <fullName>Discolored</fullName>
+                <default>false</default>
+                <label>Discolored</label>
+            </value>
+            <value>
+                <fullName>Dry Glass</fullName>
+                <default>false</default>
+                <label>Dry Glass</label>
+            </value>
+            <value>
+                <fullName>Dull Finish</fullName>
+                <default>false</default>
+                <label>Dull Finish</label>
+            </value>
+            <value>
+                <fullName>Enamel Lump</fullName>
+                <default>false</default>
+                <label>Enamel Lump</label>
+            </value>
+            <value>
+                <fullName>Excessive Fiberglass Build-Up</fullName>
+                <default>false</default>
+                <label>Excessive Fiberglass Build-Up</label>
+            </value>
+            <value>
+                <fullName>Gouge</fullName>
+                <default>false</default>
+                <label>Gouge</label>
+            </value>
+            <value>
+                <fullName>Green Spots</fullName>
+                <default>false</default>
+                <label>Green Spots</label>
+            </value>
+            <value>
+                <fullName>Hairline Crack</fullName>
+                <default>false</default>
+                <label>Hairline Crack</label>
+            </value>
+            <value>
+                <fullName>Holds Water</fullName>
+                <default>false</default>
+                <label>Holds Water</label>
+            </value>
+            <value>
+                <fullName>Hole</fullName>
+                <default>false</default>
+                <label>Hole</label>
+            </value>
+            <value>
+                <fullName>Imprint</fullName>
+                <default>false</default>
+                <label>Imprint</label>
+            </value>
+            <value>
+                <fullName>Incorrect Part</fullName>
+                <default>false</default>
+                <label>Incorrect Part</label>
+            </value>
+            <value>
+                <fullName>Incorrect Pin Placement</fullName>
+                <default>false</default>
+                <label>Incorrect Pin Placement</label>
+            </value>
+            <value>
+                <fullName>Laking</fullName>
+                <default>false</default>
+                <label>Laking</label>
+            </value>
+            <value>
+                <fullName>Leaking</fullName>
+                <default>false</default>
+                <label>Leaking</label>
+            </value>
+            <value>
+                <fullName>Light Spray</fullName>
+                <default>false</default>
+                <label>Light Spray</label>
+            </value>
+            <value>
+                <fullName>Missing</fullName>
+                <default>false</default>
+                <label>Missing</label>
+            </value>
+            <value>
+                <fullName>Mold Marks</fullName>
+                <default>false</default>
+                <label>Mold Marks</label>
+            </value>
+            <value>
+                <fullName>Not Drilled</fullName>
+                <default>false</default>
+                <label>Not Drilled</label>
+            </value>
+            <value>
+                <fullName>Not Sanded</fullName>
+                <default>false</default>
+                <label>Not Sanded</label>
+            </value>
+            <value>
+                <fullName>Orange Peel</fullName>
+                <default>false</default>
+                <label>Orange Peel</label>
+            </value>
+            <value>
+                <fullName>Overspray</fullName>
+                <default>false</default>
+                <label>Overspray</label>
+            </value>
+            <value>
+                <fullName>Pin Hole</fullName>
+                <default>false</default>
+                <label>Pin Hole</label>
+            </value>
+            <value>
+                <fullName>Pitting</fullName>
+                <default>false</default>
+                <label>Pitting</label>
+            </value>
+            <value>
+                <fullName>Porosity</fullName>
+                <default>false</default>
+                <label>Porosity</label>
+            </value>
+            <value>
+                <fullName>Pre-Release</fullName>
+                <default>false</default>
+                <label>Pre-Release</label>
+            </value>
+            <value>
+                <fullName>Pull Marks</fullName>
+                <default>false</default>
+                <label>Pull Marks</label>
+            </value>
+            <value>
+                <fullName>Requested</fullName>
+                <default>false</default>
+                <label>Requested</label>
+            </value>
+            <value>
+                <fullName>Reverse Impact</fullName>
+                <default>false</default>
+                <label>Reverse Impact</label>
+            </value>
+            <value>
+                <fullName>Rough Finish</fullName>
+                <default>false</default>
+                <label>Rough Finish</label>
+            </value>
+            <value>
+                <fullName>Rough Pull</fullName>
+                <default>false</default>
+                <label>Rough Pull</label>
+            </value>
+            <value>
+                <fullName>Rub Marks</fullName>
+                <default>false</default>
+                <label>Rub Marks</label>
+            </value>
+            <value>
+                <fullName>Scratches</fullName>
+                <default>false</default>
+                <label>Scratches</label>
+            </value>
+            <value>
+                <fullName>Service Call</fullName>
+                <default>false</default>
+                <label>Service Call</label>
+            </value>
+            <value>
+                <fullName>Soft Bottom</fullName>
+                <default>false</default>
+                <label>Soft Bottom</label>
+            </value>
+            <value>
+                <fullName>Spider Cracks</fullName>
+                <default>false</default>
+                <label>Spider Cracks</label>
+            </value>
+            <value>
+                <fullName>Squeaking Sound</fullName>
+                <default>false</default>
+                <label>Squeaking Sound</label>
+            </value>
+            <value>
+                <fullName>Staples</fullName>
+                <default>false</default>
+                <label>Staples</label>
+            </value>
+            <value>
+                <fullName>Thin</fullName>
+                <default>false</default>
+                <label>Thin</label>
+            </value>
+            <value>
+                <fullName>Trash</fullName>
+                <default>false</default>
+                <label>Trash</label>
+            </value>
+            <value>
+                <fullName>Uneven</fullName>
+                <default>false</default>
+                <label>Uneven</label>
+            </value>
+            <value>
+                <fullName>Unlevel</fullName>
+                <default>false</default>
+                <label>Unlevel</label>
+            </value>
+            <value>
+                <fullName>Warped</fullName>
+                <default>false</default>
+                <label>Warped</label>
+            </value>
+            <value>
+                <fullName>Wax Hole</fullName>
+                <default>false</default>
+                <label>Wax Hole</label>
+            </value>
+            <value>
+                <fullName>Weak</fullName>
+                <default>false</default>
+                <label>Weak</label>
+            </value>
+            <value>
+                <fullName>Wet Glass</fullName>
+                <default>false</default>
+                <label>Wet Glass</label>
+            </value>
+            <value>
+                <fullName>Wrinkle Press</fullName>
+                <default>false</default>
+                <label>Wrinkle Press</label>
+            </value>
+            <value>
+                <fullName>Wrong Drilling</fullName>
+                <default>false</default>
+                <label>Wrong Drilling</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Pricing</controllingFieldValue>
+            <valueName>Wrong Multiplier</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Air Bubbles</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Bad Repair</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Black Mark or Speck</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Blisters</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Bowed</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Broken</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Busted</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Catalyst Spots</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Chipped</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Crackling Sound</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Cracks</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Cut Incorrectly</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Delamination/Separation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Dent</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Discolored</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Dry Glass</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Dull Finish</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Enamel Lump</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Excessive Fiberglass Build-Up</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Gouge</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Green Spots</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Hairline Crack</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Holds Water</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Hole</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Imprint</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Incorrect Part</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Incorrect Pin Placement</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Laking</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Leaking</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Light Spray</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Missing</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Mold Marks</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Not Drilled</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Not Sanded</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Orange Peel</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Overspray</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Pin Hole</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Pitting</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Porosity</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Pre-Release</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Pull Marks</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Requested</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Reverse Impact</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Rough Finish</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Rough Pull</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Rub Marks</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Scratches</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Service Call</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Soft Bottom</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Spider Cracks</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Squeaking Sound</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Staples</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Thin</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Trash</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Uneven</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Unlevel</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Warped</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Wax Hole</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Weak</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Wet Glass</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Wrinkle Press</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Manufacturing Defect</controllingFieldValue>
+            <controllingFieldValue>Manufacturing - Field Destroy</controllingFieldValue>
+            <valueName>Wrong Drilling</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

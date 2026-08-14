@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Logements par année précédente</label>
+    <name>Homes_Per_Prior_Year__c</name>
+</CustomFieldTranslation>

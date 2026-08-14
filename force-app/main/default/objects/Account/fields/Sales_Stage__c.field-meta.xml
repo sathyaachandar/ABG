@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Sales_Stage__c</fullName>
+    <description>This field helps us to understand where we are within the sales process.  We can also have an understanding of the next step needed to close the sale.</description>
+    <inlineHelpText>Step 1 -Qualify and Identifying Goals and Objectives
+Step 2 - Presented/Presenting
+Step 3 - Program Delivered
+Step 4 - Customer is considering program
+Step 5 - Disqualified</inlineHelpText>
+    <label>Current Sales Process Step</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Account_Stage__c</controllingField>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>STEP 1 (QUALIFIYING AND POGO)</fullName>
+                <default>false</default>
+                <label>STEP 1 (QUALIFIYING AND POGO)</label>
+            </value>
+            <value>
+                <fullName>STEP 2 (PRESENTED/PRESENTING)</fullName>
+                <default>false</default>
+                <label>STEP 2 (PRESENTED/PRESENTING)</label>
+            </value>
+            <value>
+                <fullName>STEP 3 (PROGRAM DELIVERED)</fullName>
+                <default>false</default>
+                <label>STEP 3 (PROGRAM DELIVERED)</label>
+            </value>
+            <value>
+                <fullName>STEP 4 (CONSIDERING/OBJECTIVES)</fullName>
+                <default>false</default>
+                <label>STEP 4 (CONSIDERING/OBJECTIVES)</label>
+            </value>
+            <value>
+                <fullName>STEP 5 (DISQUALIFIED)</fullName>
+                <default>false</default>
+                <label>STEP 5 (DISQUALIFIED)</label>
+            </value>
+            <value>
+                <fullName>STEP 6 (REVISIT AT LATER DATE)</fullName>
+                <default>false</default>
+                <label>STEP 6 (REVISIT AT LATER DATE)</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>TARGET</controllingFieldValue>
+            <controllingFieldValue>PROSPECT</controllingFieldValue>
+            <controllingFieldValue>ACTIVE-SISTER DIV</controllingFieldValue>
+            <valueName>STEP 1 (QUALIFIYING AND POGO)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>TARGET</controllingFieldValue>
+            <controllingFieldValue>PROSPECT</controllingFieldValue>
+            <controllingFieldValue>ACTIVE-SISTER DIV</controllingFieldValue>
+            <valueName>STEP 2 (PRESENTED/PRESENTING)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>TARGET</controllingFieldValue>
+            <controllingFieldValue>PROSPECT</controllingFieldValue>
+            <controllingFieldValue>ACTIVE-SISTER DIV</controllingFieldValue>
+            <valueName>STEP 3 (PROGRAM DELIVERED)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>TARGET</controllingFieldValue>
+            <controllingFieldValue>PROSPECT</controllingFieldValue>
+            <controllingFieldValue>ACTIVE-SISTER DIV</controllingFieldValue>
+            <valueName>STEP 4 (CONSIDERING/OBJECTIVES)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>TARGET</controllingFieldValue>
+            <controllingFieldValue>PROSPECT</controllingFieldValue>
+            <controllingFieldValue>ACTIVE-SISTER DIV</controllingFieldValue>
+            <valueName>STEP 5 (DISQUALIFIED)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>TARGET</controllingFieldValue>
+            <controllingFieldValue>PROSPECT</controllingFieldValue>
+            <controllingFieldValue>ACTIVE-SISTER DIV</controllingFieldValue>
+            <valueName>STEP 6 (REVISIT AT LATER DATE)</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

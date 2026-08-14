@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- US AcrylX/Cast/FS Dollar Total --></label>
+    <name>US_AcrylX_Cast_FS_Dollar_Total__c</name>
+</CustomFieldTranslation>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <description>Sends email to new case owner for At Risk Accounts</description>
+    <encodingKey>ISO-8859-1</encodingKey>
+    <name>At Risk Case Ownership Transferred</name>
+    <style>none</style>
+    <subject>AT RISK CASE# {!Case.CaseNumber} HAS BEEN ASSIGNED TO YOU</subject>
+    <type>text</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

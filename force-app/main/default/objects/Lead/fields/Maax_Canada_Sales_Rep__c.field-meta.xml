@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Maax_Canada_Sales_Rep__c</fullName>
+    <label>Maax Canada Sales Rep</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Savoie Dufresne Benoit</fullName>
+                <default>false</default>
+                <label>Savoie Dufresne Benoit</label>
+            </value>
+            <value>
+                <fullName>Baker Steve</fullName>
+                <default>false</default>
+                <label>Baker Steve</label>
+            </value>
+            <value>
+                <fullName>DeLong Robert</fullName>
+                <default>false</default>
+                <label>DeLong Robert</label>
+            </value>
+            <value>
+                <fullName>Storrs Jeremy</fullName>
+                <default>false</default>
+                <label>Storrs Jeremy</label>
+            </value>
+            <value>
+                <fullName>Byron Matt</fullName>
+                <default>false</default>
+                <label>Byron Matt</label>
+            </value>
+            <value>
+                <fullName>Fortin Stephane</fullName>
+                <default>false</default>
+                <label>Fortin Stephane</label>
+            </value>
+            <value>
+                <fullName>Keating Matt</fullName>
+                <default>false</default>
+                <label>Keating Matt</label>
+            </value>
+            <value>
+                <fullName>Goodridge Brad</fullName>
+                <default>false</default>
+                <label>Goodridge Brad</label>
+            </value>
+            <value>
+                <fullName>Wurst Nathan</fullName>
+                <default>false</default>
+                <label>Wurst Nathan</label>
+            </value>
+            <value>
+                <fullName>Sciulli Livio</fullName>
+                <default>false</default>
+                <label>Sciulli Livio</label>
+            </value>
+            <value>
+                <fullName>Pontarini Susie</fullName>
+                <default>false</default>
+                <label>Pontarini Susie</label>
+            </value>
+            <value>
+                <fullName>Montreuil Chantal</fullName>
+                <default>false</default>
+                <label>Montreuil Chantal</label>
+            </value>
+            <value>
+                <fullName>Martin Natacha</fullName>
+                <default>false</default>
+                <label>Martin Natacha</label>
+            </value>
+            <value>
+                <fullName>Pelley Gabriel</fullName>
+                <default>false</default>
+                <label>Pelley Gabriel</label>
+            </value>
+            <value>
+                <fullName>Babin Richard</fullName>
+                <default>false</default>
+                <label>Babin Richard</label>
+            </value>
+            <value>
+                <fullName>Poulin-Champoux Gabrielle</fullName>
+                <default>false</default>
+                <label>Poulin-Champoux Gabrielle</label>
+            </value>
+            <value>
+                <fullName>Tardif Guylaine</fullName>
+                <default>false</default>
+                <label>Tardif Guylaine</label>
+            </value>
+            <value>
+                <fullName>Trepanier Pascal</fullName>
+                <default>false</default>
+                <label>Trepanier Pascal</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

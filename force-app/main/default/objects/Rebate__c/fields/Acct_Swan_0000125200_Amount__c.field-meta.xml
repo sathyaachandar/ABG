@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Acct_Swan_0000125200_Amount__c</fullName>
+    <formula>Veritek_VPro_Swan_Extended_RebateD__c + Kitchen_Sink_Swan_Extended_RebateD__c + Laundry_Sink_Swan_Extended_RebateD__c + Bootz_AmStd_Bonus_Amount_D__c</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Acct#: 00-00-1252-00: Swan: Amount</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Currency</type>
+</CustomField>

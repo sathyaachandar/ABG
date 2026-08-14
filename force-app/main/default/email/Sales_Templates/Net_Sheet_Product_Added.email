@@ -1,0 +1,11 @@
+A new Net Sheet product has been added for   {!Price_Sheet__c.Account__c}:
+
+   {!Price_Sheet_Details__c.Part_Number__c}
+   {!Price_Sheet_Details__c.Description_del__c} 
+   {!Price_Sheet_Details__c.Net_Price__c}
+
+Brand: {!Price_Sheet_Details__c.Brand__c}
+
+The change was made by  {!Price_Sheet_Details__c.LastModifiedBy}.  
+
+You can access the record here: {!Price_Sheet_Details__c.Link}

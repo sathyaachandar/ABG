@@ -1,0 +1,453 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>LM_Type__c</fullName>
+    <label>LM Type</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Four_Rocks__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Account Development</fullName>
+                <default>false</default>
+                <label>Account Development</label>
+            </value>
+            <value>
+                <fullName>Calligraphy Opportunity</fullName>
+                <default>false</default>
+                <label>Calligraphy Opportunity</label>
+            </value>
+            <value>
+                <fullName>Cold Call</fullName>
+                <default>false</default>
+                <label>Cold Call</label>
+            </value>
+            <value>
+                <fullName>Confirmed Appt.</fullName>
+                <default>false</default>
+                <label>Confirmed Appt.</label>
+            </value>
+            <value>
+                <fullName>Customer Quote Review</fullName>
+                <default>false</default>
+                <label>Customer Quote Review</label>
+            </value>
+            <value>
+                <fullName>Entertainment</fullName>
+                <default>false</default>
+                <label>Entertainment</label>
+            </value>
+            <value>
+                <fullName>Gift / Gift Basket</fullName>
+                <default>false</default>
+                <label>Gift / Gift Basket</label>
+            </value>
+            <value>
+                <fullName>Industry Event</fullName>
+                <default>false</default>
+                <label>Industry Event</label>
+            </value>
+            <value>
+                <fullName>Job/Spec Tracking</fullName>
+                <default>false</default>
+                <label>Job/Spec Tracking</label>
+            </value>
+            <value>
+                <fullName>Job Completion Follow Up</fullName>
+                <default>false</default>
+                <label>Job Completion Follow Up</label>
+            </value>
+            <value>
+                <fullName>Material Bank Lead</fullName>
+                <default>false</default>
+                <label>Material Bank Lead</label>
+            </value>
+            <value>
+                <fullName>Meeting/Preso/CEU/Trailer Review</fullName>
+                <default>false</default>
+                <label>Meeting/Preso/CEU/Trailer Review</label>
+            </value>
+            <value>
+                <fullName>National Sales Support</fullName>
+                <default>false</default>
+                <label>National Sales Support</label>
+            </value>
+            <value>
+                <fullName>Negotiation/Selling Activity</fullName>
+                <default>false</default>
+                <label>Negotiation/Selling Activity</label>
+            </value>
+            <value>
+                <fullName>Networking/Trade Shows/Events</fullName>
+                <default>false</default>
+                <label>Networking/Trade Shows/Events</label>
+            </value>
+            <value>
+                <fullName>New Account</fullName>
+                <default>false</default>
+                <label>New Account</label>
+            </value>
+            <value>
+                <fullName>New Product Launch Training</fullName>
+                <default>false</default>
+                <label>New Product Launch Training</label>
+            </value>
+            <value>
+                <fullName>New Product Specification</fullName>
+                <default>false</default>
+                <label>New Product Specification</label>
+            </value>
+            <value>
+                <fullName>Office Work</fullName>
+                <default>false</default>
+                <label>Office Work</label>
+            </value>
+            <value>
+                <fullName>Order in House/Deposit Received</fullName>
+                <default>false</default>
+                <label>Order in House/Deposit Received</label>
+            </value>
+            <value>
+                <fullName>Quarterly Follow Up</fullName>
+                <default>false</default>
+                <label>Quarterly Follow Up</label>
+            </value>
+            <value>
+                <fullName>Referrals/Warm Calls</fullName>
+                <default>false</default>
+                <label>Referrals/Warm Calls</label>
+            </value>
+            <value>
+                <fullName>Rep Quote Tracking Calls</fullName>
+                <default>false</default>
+                <label>Rep Quote Tracking Calls</label>
+            </value>
+            <value>
+                <fullName>Research</fullName>
+                <default>false</default>
+                <label>Research</label>
+            </value>
+            <value>
+                <fullName>Specification Consultation</fullName>
+                <default>false</default>
+                <label>Specification Consultation</label>
+            </value>
+            <value>
+                <fullName>Specification Won</fullName>
+                <default>false</default>
+                <label>Specification Won</label>
+            </value>
+            <value>
+                <fullName>Touch Point</fullName>
+                <default>false</default>
+                <label>Touch Point</label>
+            </value>
+            <value>
+                <fullName>Tradeshow Pre-Selling</fullName>
+                <default>false</default>
+                <label>Tradeshow Pre-Selling</label>
+            </value>
+            <value>
+                <fullName>Assign to CPM</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Assign to CPM</label>
+            </value>
+            <value>
+                <fullName>Assigned</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Assigned</label>
+            </value>
+            <value>
+                <fullName>At Risk / Solution</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>At Risk / Solution</label>
+            </value>
+            <value>
+                <fullName>At Risk/Solution</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>At Risk/Solution</label>
+            </value>
+            <value>
+                <fullName>Confirmed Appt for LNL/CEU/Trailer/Presentation</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Confirmed Appt for LNL/CEU/Trailer/Presentation</label>
+            </value>
+            <value>
+                <fullName>Construct Connect/Trade publications</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Construct Connect/Trade publications</label>
+            </value>
+            <value>
+                <fullName>Customer Care</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Customer Care</label>
+            </value>
+            <value>
+                <fullName>Documentation Only</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Documentation Only</label>
+            </value>
+            <value>
+                <fullName>EFA Pre-sell</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>EFA Pre-sell</label>
+            </value>
+            <value>
+                <fullName>General Office Work</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>General Office Work</label>
+            </value>
+            <value>
+                <fullName>Grow Wallet Share</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Grow Wallet Share</label>
+            </value>
+            <value>
+                <fullName>Job tracking calls</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Job tracking calls</label>
+            </value>
+            <value>
+                <fullName>Job tracking/Quote leads</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Job tracking/Quote leads</label>
+            </value>
+            <value>
+                <fullName>Jobsite Installation Mtg</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Jobsite Installation Mtg</label>
+            </value>
+            <value>
+                <fullName>LNL &amp; Trailer Review</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>LNL &amp; Trailer Review</label>
+            </value>
+            <value>
+                <fullName>Lunch and Learn/CEU</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Lunch and Learn/CEU</label>
+            </value>
+            <value>
+                <fullName>Networking Events</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Networking Events</label>
+            </value>
+            <value>
+                <fullName>Plant Tours</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Plant Tours</label>
+            </value>
+            <value>
+                <fullName>Product Knowledge</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Product Knowledge</label>
+            </value>
+            <value>
+                <fullName>Production</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Production</label>
+            </value>
+            <value>
+                <fullName>Project Updates/Timeframe</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Project Updates/Timeframe</label>
+            </value>
+            <value>
+                <fullName>Project bidding</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Project bidding</label>
+            </value>
+            <value>
+                <fullName>Quote Consultation</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Quote Consultation</label>
+            </value>
+            <value>
+                <fullName>Quote Follow Up</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Quote Follow Up</label>
+            </value>
+            <value>
+                <fullName>Team targeting calls</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Team targeting calls</label>
+            </value>
+            <value>
+                <fullName>Trade Shows</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Trade Shows</label>
+            </value>
+            <value>
+                <fullName>Trailer Review</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Trailer Review</label>
+            </value>
+            <value>
+                <fullName>Training</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Training</label>
+            </value>
+            <value>
+                <fullName>Vacation Days</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Vacation Days</label>
+            </value>
+            <value>
+                <fullName>Virtual Lunch and Learn/CEU</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Virtual Lunch and Learn/CEU</label>
+            </value>
+            <value>
+                <fullName>Why ABG Presentation</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Why ABG Presentation</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Prospect</controllingFieldValue>
+            <valueName>Cold Call</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Prospect</controllingFieldValue>
+            <valueName>Confirmed Appt.</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Prospect</controllingFieldValue>
+            <valueName>Material Bank Lead</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Prospect</controllingFieldValue>
+            <valueName>Networking/Trade Shows/Events</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Prospect</controllingFieldValue>
+            <valueName>New Account</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Prospect</controllingFieldValue>
+            <valueName>Referrals/Warm Calls</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Prospect</controllingFieldValue>
+            <valueName>Research</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Consult</controllingFieldValue>
+            <valueName>Calligraphy Opportunity</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Consult</controllingFieldValue>
+            <valueName>Customer Quote Review</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Consult</controllingFieldValue>
+            <valueName>Meeting/Preso/CEU/Trailer Review</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Consult</controllingFieldValue>
+            <valueName>Negotiation/Selling Activity</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Consult</controllingFieldValue>
+            <controllingFieldValue>Grow</controllingFieldValue>
+            <valueName>New Product Launch Training</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Consult</controllingFieldValue>
+            <valueName>New Product Specification</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Consult</controllingFieldValue>
+            <valueName>Specification Consultation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Consult</controllingFieldValue>
+            <valueName>Touch Point</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Close</controllingFieldValue>
+            <valueName>Job/Spec Tracking</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Close</controllingFieldValue>
+            <valueName>Order in House/Deposit Received</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Close</controllingFieldValue>
+            <valueName>Rep Quote Tracking Calls</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Close</controllingFieldValue>
+            <valueName>Specification Won</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Grow</controllingFieldValue>
+            <valueName>Account Development</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Grow</controllingFieldValue>
+            <valueName>Entertainment</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Grow</controllingFieldValue>
+            <valueName>Gift / Gift Basket</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Grow</controllingFieldValue>
+            <valueName>Industry Event</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Grow</controllingFieldValue>
+            <valueName>Job Completion Follow Up</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Grow</controllingFieldValue>
+            <valueName>National Sales Support</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Grow</controllingFieldValue>
+            <valueName>Office Work</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Grow</controllingFieldValue>
+            <valueName>Quarterly Follow Up</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Grow</controllingFieldValue>
+            <valueName>Tradeshow Pre-Selling</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

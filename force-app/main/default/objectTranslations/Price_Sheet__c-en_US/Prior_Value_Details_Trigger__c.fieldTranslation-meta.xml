@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Prior Value # Details (Trigger) --></label>
+    <name>Prior_Value_Details_Trigger__c</name>
+</CustomFieldTranslation>

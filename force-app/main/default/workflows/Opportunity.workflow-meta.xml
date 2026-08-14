@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workflow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <alerts>
+        <fullName>Opportunity_General_Contractor</fullName>
+        <description>Opportunity General Contractor</description>
+        <protected>false</protected>
+        <recipients>
+            <field>Builder_RSM_Email__c</field>
+            <type>email</type>
+        </recipients>
+        <senderType>DefaultWorkflowUser</senderType>
+        <template>unfiled$public/Opportunity_General_Contractor</template>
+    </alerts>
+    <alerts>
+        <fullName>Opportunity_Mechanical_Contractor</fullName>
+        <description>Opportunity Mechanical Contractor</description>
+        <protected>false</protected>
+        <recipients>
+            <field>Builder_RSM_Email__c</field>
+            <type>email</type>
+        </recipients>
+        <senderType>DefaultWorkflowUser</senderType>
+        <template>unfiled$public/Opportunity_Mechanical_Contractor</template>
+    </alerts>
+    <fieldUpdates>
+        <fullName>Assign_Midwest_Owner</fullName>
+        <description>Assign RPN Opportunity to Midwest owner</description>
+        <field>OwnerId</field>
+        <lookupValue>cpop@americanbathgroup.com</lookupValue>
+        <lookupValueType>User</lookupValueType>
+        <name>Assign Midwest Owner</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>LookupValue</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Assign_N_TX_Owner</fullName>
+        <description>Assign RPN Opportunity to N. TX owner</description>
+        <field>OwnerId</field>
+        <lookupValue>cpop@americanbathgroup.com</lookupValue>
+        <lookupValueType>User</lookupValueType>
+        <name>Assign N. TX Owner</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>LookupValue</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+</Workflow>

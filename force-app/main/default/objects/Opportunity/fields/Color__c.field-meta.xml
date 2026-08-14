@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Color__c</fullName>
+    <label>Color</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>WHITE</fullName>
+                <default>false</default>
+                <label>WHITE</label>
+            </value>
+            <value>
+                <fullName>IVORY</fullName>
+                <default>false</default>
+                <label>IVORY</label>
+            </value>
+            <value>
+                <fullName>CREAM</fullName>
+                <default>false</default>
+                <label>CREAM</label>
+            </value>
+            <value>
+                <fullName>WARM WHITE</fullName>
+                <default>false</default>
+                <label>WARM WHITE</label>
+            </value>
+            <value>
+                <fullName>COLUMBIA GREY</fullName>
+                <default>false</default>
+                <label>COLUMBIA GREY</label>
+            </value>
+            <value>
+                <fullName>BISCUIT</fullName>
+                <default>false</default>
+                <label>BISCUIT</label>
+            </value>
+            <value>
+                <fullName>ALMOND</fullName>
+                <default>false</default>
+                <label>ALMOND</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

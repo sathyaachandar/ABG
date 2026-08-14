@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Driver_Assist_on_Jobs__c</fullName>
+    <description>Does this customer require driver assist on job site deliveries?</description>
+    <inlineHelpText>Does this customer require driver assist on job site deliveries?</inlineHelpText>
+    <label>Driver Assist on Jobs?</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>YES</fullName>
+                <default>false</default>
+                <label>YES</label>
+            </value>
+            <value>
+                <fullName>NO</fullName>
+                <default>false</default>
+                <label>NO</label>
+            </value>
+            <value>
+                <fullName>LIMITED</fullName>
+                <default>false</default>
+                <label>LIMITED</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

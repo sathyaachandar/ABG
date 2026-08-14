@@ -1,0 +1,16 @@
+<html style="overflow-y: hidden;">
+<head>
+	<title></title>
+</head>
+<body style="height: auto; min-height: auto;">The RGA case status has been changed to Reviewed but has no RGA Status. Please click on the following link to access the case details {{{Case.Link}}}.<br />
+<br />
+RGA Details:<br />
+<br />
+Account: {{{Case.Account}}}<br />
+Case# {{{Case.CaseNumber}}}<br />
+Return Reason: {{{Case.Return_Reason__c}}}<br />
+Plant: {{{Case.Plant__c}}}<br />
+Created by: {{{Case.CreatedBy}}}<br />
+Created on: {{{Case.CreatedDate}}}<br />
+Last Modified by: {{{Case.LastModifiedBy}}}</body>
+</html>

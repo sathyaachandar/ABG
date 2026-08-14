@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>JobStatus__c</fullName>
+    <label>Job Status</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Job Announced</fullName>
+                <default>false</default>
+                <label>Job Announced</label>
+            </value>
+            <value>
+                <fullName>Job Quoted</fullName>
+                <default>false</default>
+                <label>Job Quoted</label>
+            </value>
+            <value>
+                <fullName>Job Commited</fullName>
+                <default>false</default>
+                <label>Job Commited</label>
+            </value>
+            <value>
+                <fullName>Job Lost</fullName>
+                <default>false</default>
+                <label>Job Lost</label>
+            </value>
+            <value>
+                <fullName>Job Closed</fullName>
+                <default>false</default>
+                <label>Job Closed</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

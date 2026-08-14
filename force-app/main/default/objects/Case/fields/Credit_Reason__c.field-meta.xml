@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Credit_Reason__c</fullName>
+    <label>Credit Reason</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Billing Adjustment</fullName>
+                <default>false</default>
+                <label>Billing Adjustment</label>
+            </value>
+            <value>
+                <fullName>Debited on Check</fullName>
+                <default>false</default>
+                <label>Debited on Check</label>
+            </value>
+            <value>
+                <fullName>Inquiry Only</fullName>
+                <default>false</default>
+                <label>Inquiry Only</label>
+            </value>
+            <value>
+                <fullName>Lixil</fullName>
+                <default>false</default>
+                <label>Lixil</label>
+            </value>
+            <value>
+                <fullName>Misrouted RGA</fullName>
+                <default>false</default>
+                <label>Misrouted RGA</label>
+            </value>
+            <value>
+                <fullName>Misrouted Warranty</fullName>
+                <default>false</default>
+                <label>Misrouted Warranty</label>
+            </value>
+            <value>
+                <fullName>N/A</fullName>
+                <default>false</default>
+                <label>N/A</label>
+            </value>
+            <value>
+                <fullName>Refused for Damage</fullName>
+                <default>false</default>
+                <label>Refused for Damage</label>
+            </value>
+            <value>
+                <fullName>Refused Other</fullName>
+                <default>false</default>
+                <label>Refused Other</label>
+            </value>
+            <value>
+                <fullName>RGA</fullName>
+                <default>false</default>
+                <label>RGA</label>
+            </value>
+            <value>
+                <fullName>Sales Concession</fullName>
+                <default>false</default>
+                <label>Sales Concession</label>
+            </value>
+            <value>
+                <fullName>Shortage on Load</fullName>
+                <default>false</default>
+                <label>Shortage on Load</label>
+            </value>
+            <value>
+                <fullName>Warranty</fullName>
+                <default>false</default>
+                <label>Warranty</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,7 @@
+A new warranty case has been created for {!Case.Account}
+
+Case Number: {!Case.CaseNumber}
+Case Status: {!Case.Status}
+Claim Type: {!Case.Claim_Type__c}
+
+Additional information can be viewed by clicking on the following link {!Case.Link}

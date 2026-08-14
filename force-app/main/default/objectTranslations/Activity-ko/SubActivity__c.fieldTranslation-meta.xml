@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Sub Activity --></label>
+    <name>SubActivity__c</name>
+    <picklistValues>
+        <masterLabel>ABG Developer Pitch</masterLabel>
+        <translation><!-- ABG Developer Pitch --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Check-in</masterLabel>
+        <translation><!-- Check-in --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cold outreach</masterLabel>
+        <translation><!-- Cold outreach --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Conference follow up</masterLabel>
+        <translation><!-- Conference follow up --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Corporate Event</masterLabel>
+        <translation><!-- Corporate Event --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Customer Care Related</masterLabel>
+        <translation><!-- Customer Care Related --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Finance Related</masterLabel>
+        <translation><!-- Finance Related --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jobsite visit</masterLabel>
+        <translation><!-- Jobsite visit --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Logistics Related</masterLabel>
+        <translation><!-- Logistics Related --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New contact outreach</masterLabel>
+        <translation><!-- New contact outreach --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pipeline review</masterLabel>
+        <translation><!-- Pipeline review --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Plant Tour</masterLabel>
+        <translation><!-- Plant Tour --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pricing</masterLabel>
+        <translation><!-- Pricing --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Project outreach</masterLabel>
+        <translation><!-- Project outreach --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Quality Related</masterLabel>
+        <translation><!-- Quality Related --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Relationship handoff</masterLabel>
+        <translation><!-- Relationship handoff --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Spec review</masterLabel>
+        <translation><!-- Spec review --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Thank you/recap email sent</masterLabel>
+        <translation><!-- Thank you/recap email sent --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Warm outreach</masterLabel>
+        <translation><!-- Warm outreach --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Warranty Related Recurring</masterLabel>
+        <translation><!-- Warranty Related Recurring --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

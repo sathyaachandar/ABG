@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>East_Q4_Total_Units_Sold__c</fullName>
+    <externalId>false</externalId>
+    <formula>JP_Q4_Units_Sold__c + JR_Q4_Units_Sold__c + JS_Q4_Units_Sold__c + JF_Q4_Units_Sold__c +  KB_Q4_Units_Sold__c +  PO_Q4_Units_Sold__c</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>East Q4 Total Units Sold</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

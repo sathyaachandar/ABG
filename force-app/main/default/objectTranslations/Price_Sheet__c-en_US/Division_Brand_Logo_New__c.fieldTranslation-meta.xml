@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Division Brand Logo New --></label>
+    <name>Division_Brand_Logo_New__c</name>
+</CustomFieldTranslation>

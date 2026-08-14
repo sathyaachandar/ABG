@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Issue__c</fullName>
+    <label>Issue</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>SubActivity__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Delayed Repair</fullName>
+                <default>false</default>
+                <label>Delayed Repair</label>
+            </value>
+            <value>
+                <fullName>Poor Repair</fullName>
+                <default>false</default>
+                <label>Poor Repair</label>
+            </value>
+            <value>
+                <fullName>Late Truck</fullName>
+                <default>false</default>
+                <label>Late Truck</label>
+            </value>
+            <value>
+                <fullName>No Show</fullName>
+                <default>false</default>
+                <label>No Show</label>
+            </value>
+            <value>
+                <fullName>No Notice</fullName>
+                <default>false</default>
+                <label>No Notice</label>
+            </value>
+            <value>
+                <fullName>Multiplier Confusion</fullName>
+                <default>false</default>
+                <label>Multiplier Confusion</label>
+            </value>
+            <value>
+                <fullName>Net Sheet Item Missing</fullName>
+                <default>false</default>
+                <label>Net Sheet Item Missing</label>
+            </value>
+            <value>
+                <fullName>Bottom</fullName>
+                <default>false</default>
+                <label>Bottom</label>
+            </value>
+            <value>
+                <fullName>Flange</fullName>
+                <default>false</default>
+                <label>Flange</label>
+            </value>
+            <value>
+                <fullName>Skirt</fullName>
+                <default>false</default>
+                <label>Skirt</label>
+            </value>
+            <value>
+                <fullName>Feet/Level</fullName>
+                <default>false</default>
+                <label>Feet/Level</label>
+            </value>
+            <value>
+                <fullName>Delamination</fullName>
+                <default>false</default>
+                <label>Delamination</label>
+            </value>
+            <value>
+                <fullName>Print Through</fullName>
+                <default>false</default>
+                <label>Print Through</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Logistics Related</controllingFieldValue>
+            <valueName>Late Truck</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Logistics Related</controllingFieldValue>
+            <valueName>No Show</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Logistics Related</controllingFieldValue>
+            <valueName>No Notice</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Warranty Related Recurring</controllingFieldValue>
+            <valueName>Delayed Repair</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Warranty Related Recurring</controllingFieldValue>
+            <valueName>Poor Repair</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Quality Related</controllingFieldValue>
+            <valueName>Bottom</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Quality Related</controllingFieldValue>
+            <valueName>Flange</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Quality Related</controllingFieldValue>
+            <valueName>Skirt</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Quality Related</controllingFieldValue>
+            <valueName>Feet/Level</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Quality Related</controllingFieldValue>
+            <valueName>Delamination</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Quality Related</controllingFieldValue>
+            <valueName>Print Through</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Pricing</controllingFieldValue>
+            <valueName>Multiplier Confusion</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Pricing</controllingFieldValue>
+            <valueName>Net Sheet Item Missing</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

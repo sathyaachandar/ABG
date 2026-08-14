@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <description>Item added to order need approval on price</description>
+    <encodingKey>ISO-8859-1</encodingKey>
+    <name>Aker/Maax line added need price approval</name>
+    <relatedEntityType>Case</relatedEntityType>
+    <style>none</style>
+    <subject>Addition to PO# [insert PO#]</subject>
+    <type>custom</type>
+    <uiType>SFX</uiType>
+</EmailTemplate>

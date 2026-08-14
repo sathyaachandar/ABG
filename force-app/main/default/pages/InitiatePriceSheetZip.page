@@ -1,0 +1,23 @@
+<!--**********************************************************************************************************
+* Purpose        : This VF page is the container for LWC responsible for mass generating pricesheet PDFs
+* Created        : ABGMSA-255 | Rohith Kumar, CPS | 2025-11-05
+***********************************************************************************************************-->
+<apex:page standardController="Price_Sheet__c" recordSetVar="priceSheets" extensions="GeneratePriceSheetZipController" showHeader="true" sidebar="false" standardStylesheets="false">
+    
+    <apex:includeLightning />
+
+    <div id="lwcContainer" style="min-height: 600px;"></div>
+
+    <script>
+        $Lightning.use("c:GeneratePriceSheetApp", function() {
+            $Lightning.createComponent("c:generatePriceSheetPdfFromReport",
+            { 
+                // Pass attributes to LWC if needed in future
+            },
+            "lwcContainer",
+            function(cmp) {
+                console.log("LWC Component Created");
+            });
+        });
+    </script>
+</apex:page>

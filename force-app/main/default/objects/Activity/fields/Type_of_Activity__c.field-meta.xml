@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Type_of_Activity__c</fullName>
+    <description>for neptune sales</description>
+    <label>Type of Activity</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Call/Video Call</fullName>
+                <default>false</default>
+                <label>Call/Video Call</label>
+            </value>
+            <value>
+                <fullName>Email</fullName>
+                <default>false</default>
+                <label>Email</label>
+            </value>
+            <value>
+                <fullName>Meeting</fullName>
+                <default>false</default>
+                <label>Meeting</label>
+            </value>
+            <value>
+                <fullName>Visit</fullName>
+                <default>false</default>
+                <label>Visit</label>
+            </value>
+            <value>
+                <fullName>SMS</fullName>
+                <default>false</default>
+                <label>SMS</label>
+            </value>
+            <value>
+                <fullName>Social Media Interaction</fullName>
+                <default>false</default>
+                <label>Social Media Interaction</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+            <value>
+                <fullName>Call</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Call</label>
+            </value>
+            <value>
+                <fullName>Conversation</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Conversation</label>
+            </value>
+            <value>
+                <fullName>Demo</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Demo</label>
+            </value>
+            <value>
+                <fullName>Event</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Event</label>
+            </value>
+            <value>
+                <fullName>Office Work</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Office Work</label>
+            </value>
+            <value>
+                <fullName>Sales Presentation</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Sales Presentation</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

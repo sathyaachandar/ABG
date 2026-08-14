@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workflow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <alerts>
+        <fullName>Hosp_Spec_Credit_Form_Denied</fullName>
+        <description>Hosp Spec Credit Form Denied</description>
+        <protected>false</protected>
+        <recipients>
+            <type>creator</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>RitaKuhn/Hosp_Spec_Credit_Form_Denied_1773336727306</template>
+    </alerts>
+    <alerts>
+        <fullName>New_Spec_Com_Form_for_HDS_HOTEL_DESIGN_SERVICES_created</fullName>
+        <ccEmails>mdrach@americanbathgroup.com,rkuhn@americanbathgroup.com</ccEmails>
+        <description>New Spec Com Form for HDS HOTEL DESIGN SERVICES created</description>
+        <protected>false</protected>
+        <senderType>CurrentUser</senderType>
+        <template>Rita_Kuhn/Specification_Commision_Form_Created</template>
+    </alerts>
+    <alerts>
+        <fullName>New_Specification_Commission_Form_created</fullName>
+        <description>New Specification Commission Form created</description>
+        <protected>false</protected>
+        <recipients>
+            <type>creator</type>
+        </recipients>
+        <recipients>
+            <recipient>rkuhn@cdbathware.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Rita_Kuhn/Specification_Commision_Form_Created</template>
+    </alerts>
+    <alerts>
+        <fullName>Notify_Hospitality_Spec_Credit_Form_Opp_Stage_Update</fullName>
+        <ccEmails>kim@imitoday.com</ccEmails>
+        <description>Notify Hospitality Spec Credit Form Opp Stage Update</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>amontgomery@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <recipients>
+            <recipient>rkuhn@cdbathware.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>RitaKuhn/Opp_Stage_changed_on_Hospitality_Credit_Form_1771540038390</template>
+    </alerts>
+    <alerts>
+        <fullName>Spec_Commission_Form_Approved</fullName>
+        <ccEmails>rkuhn@americanbathgroup.com</ccEmails>
+        <description>Spec Commission Form Approved</description>
+        <protected>false</protected>
+        <recipients>
+            <type>creator</type>
+        </recipients>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Rita_Kuhn/Spec_Commission_Form_has_been_approved</template>
+    </alerts>
+    <alerts>
+        <fullName>Spec_Commission_Form_Price_Level_Order_added</fullName>
+        <description>Spec Commission Form Price Level &amp; Order# added</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>rkuhn@cdbathware.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Rita_Kuhn/Spec_Commission_Form_Price_Level_Order_added</template>
+    </alerts>
+    <alerts>
+        <fullName>Spec_Commission_Form_Price_Level_Order_needed</fullName>
+        <ccEmails>rkuhn@americanbathgroup.com</ccEmails>
+        <description>Spec Commission Form Price Level &amp; Order# needed</description>
+        <protected>false</protected>
+        <recipients>
+            <type>creator</type>
+        </recipients>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Rita_Kuhn/Spec_Commission_Form_won_closed_or_submitted_to_SC</template>
+    </alerts>
+    <alerts>
+        <fullName>Spec_Credit_form_has_been_submitted_to_HR</fullName>
+        <description>Spec Credit form has been submitted to HR</description>
+        <protected>false</protected>
+        <recipients>
+            <type>creator</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>RitaKuhn/Spec_Credit_form_Submitted_to_HR_1773337352806</template>
+    </alerts>
+</Workflow>

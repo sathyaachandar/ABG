@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Neptune - Vice-président des ventes</label>
+    <name>Neptune_Sales_Vice_President__c</name>
+    <picklistValues>
+        <masterLabel>Jean-Sebastien Champagne</masterLabel>
+        <translation><!-- Jean-Sebastien Champagne --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

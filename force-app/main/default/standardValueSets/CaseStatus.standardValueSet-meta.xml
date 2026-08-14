@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<StandardValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sorted>false</sorted>
+    <standardValue>
+        <fullName>New</fullName>
+        <default>true</default>
+        <label>New</label>
+        <closed>false</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>Waiting for Response</fullName>
+        <default>false</default>
+        <label>Waiting for Response</label>
+        <closed>false</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>Response Received</fullName>
+        <default>false</default>
+        <label>Response Received</label>
+        <closed>false</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>Working</fullName>
+        <default>false</default>
+        <label>Working</label>
+        <closed>false</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>Set for payment</fullName>
+        <default>false</default>
+        <label>Set for payment</label>
+        <closed>false</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>Closed</fullName>
+        <default>false</default>
+        <label>Closed</label>
+        <closed>true</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>Attention</fullName>
+        <default>false</default>
+        <label>Attention</label>
+        <closed>false</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>Completed</fullName>
+        <default>false</default>
+        <label>Completed</label>
+        <closed>false</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>Credits Issued</fullName>
+        <default>false</default>
+        <label>Credits Issued</label>
+        <closed>false</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>Credits Pending</fullName>
+        <default>false</default>
+        <label>Credits Pending</label>
+        <closed>false</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>In Process</fullName>
+        <default>false</default>
+        <label>In Process</label>
+        <closed>false</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>Processed</fullName>
+        <default>false</default>
+        <label>Processed</label>
+        <closed>true</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>Repeat Issue</fullName>
+        <default>false</default>
+        <label>Repeat Issue</label>
+        <closed>false</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>Resolved</fullName>
+        <default>false</default>
+        <label>Resolved</label>
+        <closed>false</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>Return to RGA queue</fullName>
+        <default>false</default>
+        <label>Return to RGA queue</label>
+        <closed>false</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>Return to Warranty</fullName>
+        <default>false</default>
+        <label>Return to Warranty</label>
+        <closed>false</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>Reviewed</fullName>
+        <default>false</default>
+        <label>Reviewed</label>
+        <closed>false</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>Waiting for Approval</fullName>
+        <default>false</default>
+        <label>Waiting for Approval</label>
+        <closed>false</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>Waiting on ABG</fullName>
+        <default>false</default>
+        <label>Waiting on ABG</label>
+        <closed>false</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>Waiting on Customer</fullName>
+        <default>false</default>
+        <label>Waiting on Customer</label>
+        <closed>false</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>Waiting on POD</fullName>
+        <default>false</default>
+        <label>Waiting on POD</label>
+        <closed>false</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>Reply</fullName>
+        <default>false</default>
+        <label>Reply</label>
+        <closed>false</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>Proofing</fullName>
+        <default>false</default>
+        <label>Proofing</label>
+        <closed>false</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>Key Replacement</fullName>
+        <default>false</default>
+        <label>Key Replacement</label>
+        <closed>false</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>No Replacement Needed</fullName>
+        <default>false</default>
+        <label>No Replacement Needed</label>
+        <closed>false</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>Submittal</fullName>
+        <default>false</default>
+        <label>Submittal</label>
+        <closed>false</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>Awaiting Recovery</fullName>
+        <default>false</default>
+        <label>Awaiting Recovery</label>
+        <closed>false</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>1st Escalation</fullName>
+        <default>false</default>
+        <label>1st Escalation</label>
+        <closed>false</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>2nd Escalation</fullName>
+        <default>false</default>
+        <label>2nd Escalation</label>
+        <closed>false</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>Final Resolution (Closed)</fullName>
+        <default>false</default>
+        <label>Final Resolution (Closed)</label>
+        <closed>true</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>TS Resolution</fullName>
+        <default>false</default>
+        <label>TS Resolution</label>
+        <closed>false</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>Revisit</fullName>
+        <default>false</default>
+        <label>Revisit</label>
+        <closed>false</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>Entry Hold</fullName>
+        <default>false</default>
+        <label>Entry Hold</label>
+        <closed>false</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>Solution Identified</fullName>
+        <default>false</default>
+        <label>Solution Identified</label>
+        <closed>false</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>Solution Implemented</fullName>
+        <default>false</default>
+        <label>Solution Implemented</label>
+        <closed>false</closed>
+    </standardValue>
+    <standardValue>
+        <fullName>Closed Customer Interaction</fullName>
+        <default>false</default>
+        <label>Closed Customer Interaction</label>
+        <closed>true</closed>
+    </standardValue>
+</StandardValueSet>

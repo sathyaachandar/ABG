@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Rep_Agency__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF(ISPICKVAL(Brand__c,&quot;AQUATIC&quot;),Account__r.Aquatic_Rep_Agency__r.Name,
+IF(ISPICKVAL(Brand__c,&quot;BOOTZ&quot;),Account__r.Bootz_Rep_Agency__r.Name,
+IF(ISPICKVAL(Brand__c,&quot;CLARION&quot;),Account__r.ClarionRepAgency__r.Name,
+IF(ISPICKVAL(Brand__c,&quot;MAAX&quot;),Account__r.Maax_Rep_Agency__r.Name,
+IF(Parent_Brand__c=&quot;PRAXIS&quot;,Account__r.Reps_Look_Up__r.Name,
+IF(ISPICKVAL(Brand__c,&quot;SWAN&quot;),Account__r.Swan_Rep_Agency__r.Name,
+IF(ISPICKVAL(Brand__c,&quot;SALO&quot;),Account__r.Salo_Rep_Agency__r.Name,
+IF(ISPICKVAL(Brand__c,&quot;MAAX AKER&quot;),Account__r.Maax_Rep_Agency__r.Name,
+IF(ISPICKVAL(Brand__c,&quot;MAAX PROFESSIONAL&quot;),Account__r.Maax_Rep_Agency__r.Name,
+IF(ISPICKVAL(Brand__c,&quot;FLORESTONE&quot;),Account__r.Florestone_Rep_Agency__r.Name,
+&quot;&quot;))))))))))</formula>
+    <label>Rep Agency</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

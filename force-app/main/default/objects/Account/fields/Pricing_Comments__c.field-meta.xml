@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Pricing_Comments__c</fullName>
+    <description>Use this field to add any special pricing comments needed</description>
+    <encryptionScheme>None</encryptionScheme>
+    <inlineHelpText>Use this field to add any special pricing comments needed</inlineHelpText>
+    <label>Pricing Alerts!</label>
+    <length>10000</length>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>Html</type>
+    <visibleLines>20</visibleLines>
+</CustomField>

@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Surround_Pattern__c</fullName>
+    <label>Surround Pattern</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>10X20 VERTICAL CONTEMPORARY WS-CS-VC10X20</fullName>
+                <default>false</default>
+                <label>10X20 VERTICAL CONTEMPORARY WS-CS-VC10X20</label>
+            </value>
+            <value>
+                <fullName>6X12 TEXTURED VISION WS-TV6x12</fullName>
+                <default>false</default>
+                <label>6X12 TEXTURED VISION WS-TV6x12</label>
+            </value>
+            <value>
+                <fullName>6x24 TEXTURED STACKED LISTELLO WS-TX-TSL6X24</fullName>
+                <default>false</default>
+                <label>6x24 TEXTURED STACKED LISTELLO WS-TX-TSL6X24</label>
+            </value>
+            <value>
+                <fullName>6x24 TEXTURED STACKED LISTELLO WS-TX-TSL6X24SW</fullName>
+                <default>false</default>
+                <label>6x24 TEXTURED STACKED LISTELLO WS-TX-TSL6X24SW</label>
+            </value>
+            <value>
+                <fullName>6x24 TEXTURED WS-TX-TT6X24</fullName>
+                <default>false</default>
+                <label>6x24 TEXTURED WS-TX-TT6X24</label>
+            </value>
+            <value>
+                <fullName>VERTICAL TEXTURED WS-TX-VT</fullName>
+                <default>false</default>
+                <label>VERTICAL TEXTURED WS-TX-VT</label>
+            </value>
+            <value>
+                <fullName>THEOREM MULTI-DIMENSIONAL WALL SURROUND - WS-TX-TH</fullName>
+                <default>false</default>
+                <label>THEOREM MULTI-DIMENSIONAL WALL SURROUND - WS-TX-TH</label>
+            </value>
+            <value>
+                <fullName>12X24 TEXTURED WALL SURROUND WS-TX-TT12x24</fullName>
+                <default>false</default>
+                <label>12X24 TEXTURED WALL SURROUND WS-TX-TT12x24</label>
+            </value>
+            <value>
+                <fullName>VERTICAL TEXTURED W VERTICAL LISTELLO WALL SURROUND – WS-TX-VTVL</fullName>
+                <default>false</default>
+                <label>VERTICAL TEXTURED W VERTICAL LISTELLO WALL SURROUND – WS-TX-VTVL</label>
+            </value>
+            <value>
+                <fullName>6x24 TEXTURED LINEAR LISTELLO WS-TX-LL6x24</fullName>
+                <default>false</default>
+                <label>6x24 TEXTURED LINEAR LISTELLO WS-TX-LL6x24</label>
+            </value>
+            <value>
+                <fullName>3x6 SUBWAY BN 48in–WS-CS-VC-3x6 SUBWAY TRIM</fullName>
+                <default>false</default>
+                <label>3x6 SUBWAY BN 48in–WS-CS-VC-3x6 SUBWAY TRIM</label>
+            </value>
+            <value>
+                <fullName>3x6 SUBWAY BN 62in–WS-CS-VC-3x6 SUBWAY TRIM</fullName>
+                <default>false</default>
+                <label>3x6 SUBWAY BN 62in–WS-CS-VC-3x6 SUBWAY TRIM</label>
+            </value>
+            <value>
+                <fullName>SERENITY STACKED TILE WS-CS-ST</fullName>
+                <default>false</default>
+                <label>SERENITY STACKED TILE WS-CS-ST</label>
+            </value>
+            <value>
+                <fullName>3x6 SUBWAY BN WS-CS-VC-3x6 SUBWAY TRIM – 32 INCH sidewall SET</fullName>
+                <default>false</default>
+                <label>3x6 SUBWAY BN WS-CS-VC-3x6 SUBWAY TRIM – 32 INCH sidewall SET</label>
+            </value>
+            <value>
+                <fullName>36 INCH sidewall SET – 3x6 SUBWAY BN WS-CS-VC-3x6 SUBWAY TRIM</fullName>
+                <default>false</default>
+                <label>36 INCH sidewall SET – 3x6 SUBWAY BN WS-CS-VC-3x6 SUBWAY TRIM</label>
+            </value>
+            <value>
+                <fullName>4X15 CHEVRON WS-CS-CH4X15</fullName>
+                <default>false</default>
+                <label>4X15 CHEVRON WS-CS-CH4X15</label>
+            </value>
+            <value>
+                <fullName>INTERVAL CONTEMPORARY WS-CS-IC</fullName>
+                <default>false</default>
+                <label>INTERVAL CONTEMPORARY WS-CS-IC</label>
+            </value>
+            <value>
+                <fullName>6x24 HORIZONTAL TILE WS-ST-HT6x24</fullName>
+                <default>false</default>
+                <label>6x24 HORIZONTAL TILE WS-ST-HT6x24</label>
+            </value>
+            <value>
+                <fullName>6x24 CONTEMPORARY WS-CS-HC6X24</fullName>
+                <default>false</default>
+                <label>6x24 CONTEMPORARY WS-CS-HC6X24</label>
+            </value>
+            <value>
+                <fullName>3x12 HERRINGBONE WS-ST-SU-HB3X12</fullName>
+                <default>false</default>
+                <label>3x12 HERRINGBONE WS-ST-SU-HB3X12</label>
+            </value>
+            <value>
+                <fullName>3X12 CHEVRON WS-CS-CH3X8</fullName>
+                <default>false</default>
+                <label>3X12 CHEVRON WS-CS-CH3X8</label>
+            </value>
+            <value>
+                <fullName>4X12 VERTICAL CONTEMPORARY WS-CS-VC-4X12</fullName>
+                <default>false</default>
+                <label>4X12 VERTICAL CONTEMPORARY WS-CS-VC-4X12</label>
+            </value>
+            <value>
+                <fullName>4 X 15 CONFETTI WALL SURROUND – WS-CS-CQ4x15</fullName>
+                <default>false</default>
+                <label>4 X 15 CONFETTI WALL SURROUND – WS-CS-CQ4x15</label>
+            </value>
+            <value>
+                <fullName>3X6 SUBWAY CONT WS-ST-SU-3x6C</fullName>
+                <default>false</default>
+                <label>3X6 SUBWAY CONT WS-ST-SU-3x6C</label>
+            </value>
+            <value>
+                <fullName>VERTICAL INTERVAL CONTEMPORARY WS-CS-VIC</fullName>
+                <default>false</default>
+                <label>VERTICAL INTERVAL CONTEMPORARY WS-CS-VIC</label>
+            </value>
+            <value>
+                <fullName>3x6 SUBWAY BN 72in–WS-ST-SU-C-IBNT3x6</fullName>
+                <default>false</default>
+                <label>3x6 SUBWAY BN 72in–WS-ST-SU-C-IBNT3x6</label>
+            </value>
+            <value>
+                <fullName>3x6 VISION PANEL SYSTEM WS-TV3x6</fullName>
+                <default>false</default>
+                <label>3x6 VISION PANEL SYSTEM WS-TV3x6</label>
+            </value>
+            <value>
+                <fullName>3x12 HERRINGBONE WS-ST-SU-HBL3X12</fullName>
+                <default>false</default>
+                <label>3x12 HERRINGBONE WS-ST-SU-HBL3X12</label>
+            </value>
+            <value>
+                <fullName>4X15 STACKED TILE WS-CS-ST4X15</fullName>
+                <default>false</default>
+                <label>4X15 STACKED TILE WS-CS-ST4X15</label>
+            </value>
+            <value>
+                <fullName>12x24 HORIZONTAL TILE WS-ST-HT12X24</fullName>
+                <default>false</default>
+                <label>12x24 HORIZONTAL TILE WS-ST-HT12X24</label>
+            </value>
+            <value>
+                <fullName>OTHER</fullName>
+                <default>false</default>
+                <label>OTHER</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

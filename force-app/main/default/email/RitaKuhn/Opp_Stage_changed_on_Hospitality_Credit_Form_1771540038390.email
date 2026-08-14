@@ -1,0 +1,10 @@
+<html>
+<head>
+	<title></title>
+</head>
+<body style="height: auto; min-height: auto;">The Opportunity Stage for {{{Spec_Comm_Credit_Form__c.Project_Name__c}}} has changed to&nbsp;{{{Spec_Comm_Credit_Form__c.Opp_Stage__c}}} on {{{Spec_Comm_Credit_Form__c.LastModifiedDate}}}.<br />
+<br />
+Commission %&nbsp;{{{Spec_Comm_Credit_Form__c.Hosp_Commission__c}}}<br />
+<br />
+Please click on the following link to access the record: https://americanbathgroupllc.lightning.force.com/lightning/r/Spec_Comm_Credit_Form__c/{{{Spec_Comm_Credit_Form__c.Id}}}/view</body>
+</html>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Commercial_Sales_Manager__c</fullName>
+    <description>This is the RSM responsible for the commercial sales management of this Rep Agency</description>
+    <inlineHelpText>Select the Commercial RSM</inlineHelpText>
+    <label>Commercial Spec Manager</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Andrew Sharpe</fullName>
+                <default>false</default>
+                <label>Andrew Sharpe</label>
+            </value>
+            <value>
+                <fullName>Christina Kirby</fullName>
+                <default>false</default>
+                <label>Christina Kirby</label>
+            </value>
+            <value>
+                <fullName>Dan Ford</fullName>
+                <default>false</default>
+                <label>Dan Ford</label>
+            </value>
+            <value>
+                <fullName>Jourdan Merritt</fullName>
+                <default>false</default>
+                <label>Jourdan Merritt</label>
+            </value>
+            <value>
+                <fullName>Matt Lawerence</fullName>
+                <default>false</default>
+                <label>Matt Lawerence</label>
+            </value>
+            <value>
+                <fullName>Ray Ferri</fullName>
+                <default>false</default>
+                <label>Ray Ferri</label>
+            </value>
+            <value>
+                <fullName>Rita Kuhn</fullName>
+                <default>false</default>
+                <label>Rita Kuhn</label>
+            </value>
+            <value>
+                <fullName>None</fullName>
+                <default>true</default>
+                <label>None</label>
+            </value>
+            <value>
+                <fullName>Open</fullName>
+                <default>false</default>
+                <label>Open</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

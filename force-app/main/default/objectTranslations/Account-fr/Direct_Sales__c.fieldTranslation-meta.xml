@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Direct Sales --></label>
+    <name>Direct_Sales__c</name>
+    <picklistValues>
+        <masterLabel>Andy Linaman</masterLabel>
+        <translation><!-- Andy Linaman --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Clint Hines</masterLabel>
+        <translation><!-- Clint Hines --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Eryka Turner</masterLabel>
+        <translation><!-- Eryka Turner --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Gayle Harrison</masterLabel>
+        <translation><!-- Gayle Harrison --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Josh Smith</masterLabel>
+        <translation><!-- Josh Smith --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Karen Tasman</masterLabel>
+        <translation><!-- Karen Tasman --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Meredith Kim</masterLabel>
+        <translation><!-- Meredith Kim --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Raif Sula</masterLabel>
+        <translation><!-- Raif Sula --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ryan Sak</masterLabel>
+        <translation><!-- Ryan Sak --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

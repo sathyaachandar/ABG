@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MF_Project_Manager__c</fullName>
+    <label>MF Project Manager</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Brooks Plunkett</fullName>
+                <default>false</default>
+                <label>Brooks Plunkett</label>
+            </value>
+            <value>
+                <fullName>Kayla Harris</fullName>
+                <default>false</default>
+                <label>Kayla Harris</label>
+            </value>
+            <value>
+                <fullName>Kristen Cherry</fullName>
+                <default>false</default>
+                <label>Kristen Cherry</label>
+            </value>
+            <value>
+                <fullName>N/A</fullName>
+                <default>false</default>
+                <label>N/A</label>
+            </value>
+            <value>
+                <fullName>Derrick Frye</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Derrick Frye</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

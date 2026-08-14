@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MS_Activity__c</fullName>
+    <label>MS Activity</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>MS_Big_Rocks__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Research &amp; Investigate</fullName>
+                <default>false</default>
+                <label>Research &amp; Investigate</label>
+            </value>
+            <value>
+                <fullName>Make Contact</fullName>
+                <default>false</default>
+                <label>Make Contact</label>
+            </value>
+            <value>
+                <fullName>Prepare</fullName>
+                <default>false</default>
+                <label>Prepare</label>
+            </value>
+            <value>
+                <fullName>Selling Activities</fullName>
+                <default>false</default>
+                <label>Selling Activities</label>
+            </value>
+            <value>
+                <fullName>Follow Up</fullName>
+                <default>false</default>
+                <label>Follow Up</label>
+            </value>
+            <value>
+                <fullName>Customer Commitment</fullName>
+                <default>false</default>
+                <label>Customer Commitment</label>
+            </value>
+            <value>
+                <fullName>Customer Onboarding Training</fullName>
+                <default>false</default>
+                <label>Customer Onboarding Training</label>
+            </value>
+            <value>
+                <fullName>Grow Wallet Share</fullName>
+                <default>false</default>
+                <label>Grow Wallet Share</label>
+            </value>
+            <value>
+                <fullName>Grow Relationships</fullName>
+                <default>false</default>
+                <label>Grow Relationships</label>
+            </value>
+            <value>
+                <fullName>Grow Awareness</fullName>
+                <default>false</default>
+                <label>Grow Awareness</label>
+            </value>
+            <value>
+                <fullName>Industry/Competitor New</fullName>
+                <default>false</default>
+                <label>Industry/Competitor New</label>
+            </value>
+            <value>
+                <fullName>Office Work</fullName>
+                <default>false</default>
+                <label>Office Work</label>
+            </value>
+            <value>
+                <fullName>Vacation</fullName>
+                <default>false</default>
+                <label>Vacation</label>
+            </value>
+            <value>
+                <fullName>Training</fullName>
+                <default>false</default>
+                <label>Training</label>
+            </value>
+            <value>
+                <fullName>Service/Quality/Warranty</fullName>
+                <default>false</default>
+                <label>Service/Quality/Warranty</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>PROSPECT</controllingFieldValue>
+            <valueName>Research &amp; Investigate</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PROSPECT</controllingFieldValue>
+            <valueName>Make Contact</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CONSULT</controllingFieldValue>
+            <valueName>Prepare</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CONSULT</controllingFieldValue>
+            <valueName>Selling Activities</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CONSULT</controllingFieldValue>
+            <valueName>Follow Up</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CLOSE</controllingFieldValue>
+            <valueName>Customer Commitment</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CLOSE</controllingFieldValue>
+            <valueName>Customer Onboarding Training</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>GROW</controllingFieldValue>
+            <valueName>Grow Wallet Share</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>GROW</controllingFieldValue>
+            <valueName>Grow Relationships</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>GROW</controllingFieldValue>
+            <valueName>Grow Awareness</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>MISCELLANEOUS</controllingFieldValue>
+            <valueName>Industry/Competitor New</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>MISCELLANEOUS</controllingFieldValue>
+            <valueName>Office Work</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>MISCELLANEOUS</controllingFieldValue>
+            <valueName>Vacation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>MISCELLANEOUS</controllingFieldValue>
+            <valueName>Training</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>MISCELLANEOUS</controllingFieldValue>
+            <valueName>Service/Quality/Warranty</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

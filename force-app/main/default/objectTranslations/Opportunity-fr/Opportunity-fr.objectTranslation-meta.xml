@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <layouts>
+        <layout>ABG Hospitality Opportunity Layout</layout>
+        <sections>
+            <label><!-- LEAD INFO --></label>
+            <section>LEAD INFO</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Canada Opportunities</layout>
+        <sections>
+            <label><!-- CONTACT INFORMATION --></label>
+            <section>CONTACT INFORMATION</section>
+        </sections>
+        <sections>
+            <label><!-- QUOTE INFORMATION --></label>
+            <section>QUOTE INFORMATION</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Comm Wholesale Opps</layout>
+        <sections>
+            <label><!-- JOBSITE INFORMATION --></label>
+            <section>JOBSITE INFORMATION</section>
+        </sections>
+        <sections>
+            <label><!-- MOCK UPS --></label>
+            <section>MOCK UPS</section>
+        </sections>
+        <sections>
+            <label><!-- OPPORTUNITY CLOSEOUT --></label>
+            <section>OPPORTUNITY CLOSEOUT</section>
+        </sections>
+        <sections>
+            <label><!-- ORDER INFORMATION --></label>
+            <section>ORDER INFORMATION</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Drop Ship Opps</layout>
+        <sections>
+            <label><!-- COMMISSION INFO --></label>
+            <section>COMMISSION INFO</section>
+        </sections>
+        <sections>
+            <label><!-- JOBSITE INFORMATION --></label>
+            <section>JOBSITE INFORMATION</section>
+        </sections>
+        <sections>
+            <label><!-- MOCK UPS --></label>
+            <section>MOCK UPS</section>
+        </sections>
+        <sections>
+            <label><!-- OPPORTUNITY CLOSEOUT --></label>
+            <section>OPPORTUNITY CLOSEOUT</section>
+        </sections>
+        <sections>
+            <label><!-- ORDER INFORMATION --></label>
+            <section>ORDER INFORMATION</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>LM Direct Opps</layout>
+        <sections>
+            <label><!-- COMMISSION INFO --></label>
+            <section>COMMISSION INFO</section>
+        </sections>
+        <sections>
+            <label><!-- JOBSITE INFORMATION --></label>
+            <section>JOBSITE INFORMATION</section>
+        </sections>
+        <sections>
+            <label><!-- MOCK UPS --></label>
+            <section>MOCK UPS</section>
+        </sections>
+        <sections>
+            <label><!-- OPPORTUNITY CLOSEOUT --></label>
+            <section>OPPORTUNITY CLOSEOUT</section>
+        </sections>
+        <sections>
+            <label><!-- ORDER INFO --></label>
+            <section>ORDER INFO</section>
+        </sections>
+    </layouts>
+    <recordTypes>
+        <label><!-- ABG HOSPITALITY OPPS --></label>
+        <name>ABG_HOSPITALITY_OPPS</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- Canada Opportunities --></label>
+        <name>Canada_Opportunities</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- Comm Wholesale Opps --></label>
+        <name>Comm_Wholesale_Opps</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- Drop Ship Opportunity --></label>
+        <name>Drop_Ship_Opportunity</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- LM Direct Opps --></label>
+        <name>LM_Direct_Opps</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- Retail Opportunities --></label>
+        <name>Retail_Opportunities</name>
+    </recordTypes>
+    <webLinks>
+        <label><!-- Mass_Delete_Records --></label>
+        <name>Mass_Delete_Records</name>
+    </webLinks>
+</CustomObjectTranslation>

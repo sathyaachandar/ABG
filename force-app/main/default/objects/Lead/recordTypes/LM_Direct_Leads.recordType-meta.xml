@@ -1,0 +1,2701 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>LM_Direct_Leads</fullName>
+    <active>true</active>
+    <businessProcess>Commercial Leads</businessProcess>
+    <label>LM Direct Leads</label>
+    <picklistValues>
+        <picklist>Am_Standard_CAN_Sales_Rep_Key_Acct_Mgr__c</picklist>
+        <values>
+            <fullName>Ashley Brown</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Brad Goodridge</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Daniel Raschella</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Elsa Assouline</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Gabriel Pelley</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Geneviève  Bolduc</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Jeremy Storrs</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Johanne Normandeau</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Karine Genest</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Kevin Provencher</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lucia Cieza</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Marc Saintenoy</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Matt Byron</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Matt Keating</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Natacha Martin</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Nathan Wurst</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Richard Babin</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Robert DeLong</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sarah Hargrove</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Stephane Fortin</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Susie Pontarini</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>ArchState__c</picklist>
+        <values>
+            <fullName>AK</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>AL</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>AR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>AZ</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CO</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CT</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>DE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>FL</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>GA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>HI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ID</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IL</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IN</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>KS</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>KY</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ME</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MN</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MO</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MS</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MT</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ND</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NH</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NJ</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NM</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NV</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NY</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>OH</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>OK</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>OR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TN</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TX</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>UT</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>VA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>VT</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>WA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>WI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>WV</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>WY</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Build_Type__c</picklist>
+        <values>
+            <fullName>Conversion</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Build</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Renovation</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Builder_RSM__c</picklist>
+        <values>
+            <fullName>George Stewart</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Jimmy Profita</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lenny Davis</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Merv Barcellos</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mike Brisky</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mike Pugh</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rob Jones</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Steve Simon</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Canada_Territory__c</picklist>
+        <values>
+            <fullName>Atlantic%3A PE%2C NB%2C NS%2C NL</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ontario</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Quebec</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Territories%3A NU%2C YT%2C NT</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>West%3A BC%2C AB%2C SK%2C MB</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Category__c</picklist>
+        <values>
+            <fullName>2-Commercial</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>3-Institutional</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>4-Residential</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Channel_Type_of_Industry__c</picklist>
+        <values>
+            <fullName>Hospitality</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Student Housing</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Classification__c</picklist>
+        <values>
+            <fullName>COLD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>HOT</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>WARM</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Commercial_Spec_Manager__c</picklist>
+        <values>
+            <fullName>Christina Kirby</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Dan Ford</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Jourdan Merritt</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ray Ferri</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Company_Brand__c</picklist>
+        <values>
+            <fullName>AQUARIUS</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>AQUATIC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BATHCRAFT</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BOOTZ</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CDI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>HAMILTON</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IMI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MP</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RBS</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SWAN</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>DS_Regional__c</picklist>
+        <values>
+            <fullName>Andy Linaman</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Terri Killion</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>DevState__c</picklist>
+        <values>
+            <fullName>AK</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>AL</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>AR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>AZ</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CO</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CT</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>DE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>FL</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>GA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>HI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ID</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IL</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IN</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>KS</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>KY</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ME</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MN</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MO</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MS</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MT</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ND</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NH</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NJ</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NM</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NV</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NY</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>OH</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>OK</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>OR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TN</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TX</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>UT</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>VA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>VT</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>WA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>WI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>WV</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>WY</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Direct_Sales__c</picklist>
+        <values>
+            <fullName>Clint Hines</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Raif Sula</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Dreamline_CAN_Sales_Rep_Key_Account__c</picklist>
+        <values>
+            <fullName>Ashley Brown</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Daniel Raschella</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Elsa Assouline</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Geneviève  Bolduc</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lucia Cieza</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sarah Hardgrove</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Flag_Name__c</picklist>
+        <values>
+            <fullName>%40Home</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>AC Hotels by Marriott</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Aiden</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Aloft Hotels</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Andaz</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ascend Hotels</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Atwell Suites</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Autograph Hotels</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Avid Hotels</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Best Western</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Best Western Plus</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Best Western Premier</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CONRAD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cambria Hotels</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Candlewood Suites</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Canopy by Hilton</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Clarion</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Clarion Point</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Comfort</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Country Inn and Suites</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Courtyard by Marriott</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Crowne Plaza Hotel</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Curio</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Delta Hotels</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Doubletree by Hilton</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ES Suites</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Econolodge</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Element Hotel</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Embassy Suites by Hilton</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Even Hotels</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Everhome Suites</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Extended Stay America</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fairfield Inn %26 Suites</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fairfield Inn %26 Towne Place Suites</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Four Points by Sheraton</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Gaylord Hotels</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Glo</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hampton Inn</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hilton</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hilton Garden Inn</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Holiday Inn</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Holiday Inn Express</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Home2 Suites</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Home2 Suites %26 TRU by Hilton</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Homewood Suites</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Homewood Suites %26 TRU by Hilton</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hotel Indigo</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hualuxe</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Intercontinental</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>JW Marriott</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Kimpton</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LXR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Le Meridien</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Main Stay Suites</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Marriott Hotels</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Motto by Hilton</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Moxy Hotels</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Park Inn</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Park Plaza</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Quality Inn</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Radisson</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Radisson Blu</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Radisson Collection</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Radisson Red</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Regent</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Renaissance Hotels</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Residence Inn by Marriott</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ritz Carlton</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Roadway Inn</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Royal Sonesta</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sadie</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Select</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sheraton</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Signia by Hilton</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Simply Suites</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Six Senses</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sleep Inn</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sonesta Essential</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sonesta Hotels %26 Resorts</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Spark by Hilton</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Springhill Suites</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>St%2E Regis</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Staybridge Suites</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>StudioRes by Marriott</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Suburban Studios</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SureStay Suites</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TRU by Hilton</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tapestry by Hilton</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tempo by Hilton</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Towne Place Suites</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tribute Hotels</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tribute Portfolio</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Vib</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Vignette Collection</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Voco</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Waldorf Astoria</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Westin Hotels %26 Resorts</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Woodspring Suites</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>World Resorts</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>GenderIdentity</picklist>
+        <values>
+            <fullName>Female</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Male</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Nonbinary</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not Listed</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Hospitality_Sales__c</picklist>
+        <values>
+            <fullName>Louis Cox</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Hotel_Brands__c</picklist>
+        <values>
+            <fullName>4 Seasons</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ALF</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Apartment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Best Western</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bluegreen Vacations</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Carlson</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Choice</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Disney Resorts</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Disney Vacation Club</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Extended Stay America</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Healthcare</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hilton</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hilton Grand Vacations</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Holiday Inn Vacation Club</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hyatt</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hyatt Vacation Club</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IHG</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ILF</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Independent</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MGM Hotels %26 Resorts</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Marriott</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Marriott Vacation Club</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Multi family</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Omni Hotels %26 Resorts</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SLF</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Senior living</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sonesta</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Student housing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Universal-Loews</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wyndham Hotels %26 Resorts</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wyndham Travel %26 Leisure</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Industry</picklist>
+        <values>
+            <fullName>Apparel</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Banking</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Biotechnology</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Chemicals</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Communications</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Construction</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Consulting</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Education</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Electronics</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Energy</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Engineering</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Entertainment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Environmental</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Finance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Food %26 Beverage</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Government</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Healthcare</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hospitality</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Insurance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Machinery</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Manufacturing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Media</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not For Profit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Recreation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Retail</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Shipping</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Technology</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Telecommunications</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Transportation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Utilities</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>LM_Direct_Sales__c</picklist>
+        <values>
+            <fullName>Andrew Sharpe</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Andy Linaman</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Josh Smith</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Karen Tasman</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Laurel_Mountain_MF_Sales__c</picklist>
+        <values>
+            <fullName>Derrick Frye</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Matt Lawrence</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>LeadSource</picklist>
+        <values>
+            <fullName>Architect</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Email</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Employee Referral</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Event%2FTrade Show</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Inter-webs</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LM Warm Lead</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LM Warm Lead Qualified</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mailer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Self Generated</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Visit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Website</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Lead_Name__c</picklist>
+        <values>
+            <fullName>Architect</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BITAC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Building Connected</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Construct Connect</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Dreamline Self Generated</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Email</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Employee Referral</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>HD Expo</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IMI Self Generated</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IMI Website - Contact Us Form</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IMI Website - Get a Quote Form</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LM Advertisement</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LM Self Generated</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LM Website - Contact us form</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LM Website - Get a Quote</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MF Exchange</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mailer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Procore</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SF Stagnant Lead</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tradetapp</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Visit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Website</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MAAX_Sales_Rep_Key_Account_Manager__c</picklist>
+        <values>
+            <fullName>Ashley Brown</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Brad Goodridge</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Daniel Raschella</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Elsa Assouline</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Gabriel Pelley</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Geneviève  Bolduc</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Jeremy Storrs</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Johanne Normandeau</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Karine Genest</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Kevin Provencher</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lucia Cieza</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Marc Saintenoy</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Matt Byron</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Matt Keating</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Natacha Martin</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Nathan Wurst</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Richard Babin</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Robert DeLong</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sarah Hargrove</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Stephane Fortin</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Susie Pontarini</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MP_Regional_Director__c</picklist>
+        <values>
+            <fullName>Nick Kline</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Randy Bezon</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Steve Milosev</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tom Smith</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Maax_Canada_Sales_Rep__c</picklist>
+        <values>
+            <fullName>Babin Richard</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Baker Steve</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Byron Matt</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>DeLong Robert</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fortin Stephane</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Goodridge Brad</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Keating Matt</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Martin Natacha</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Montreuil Chantal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pelley Gabriel</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pontarini Susie</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Poulin-Champoux Gabrielle</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Savoie Dufresne Benoit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sciulli Livio</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Storrs Jeremy</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tardif Guylaine</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Trepanier Pascal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wurst Nathan</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Name</picklist>
+        <values>
+            <fullName>Dr%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mr%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mrs%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ms%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Prof%2E</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Neptune_Sales_Rep_Key_Account_Manage__c</picklist>
+        <values>
+            <fullName>Alain Cormier</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Antoinette Ippolito</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cynthia Lefebvre</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lucy Pasqualino</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lyne Morrow</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Steven O%27Connor</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Neptune_Sales_Rep__c</picklist>
+        <values>
+            <fullName>Alain Cormier</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Antoinette Ippolito</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cynthia Lefebvre</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Frank Magliocca</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lucy Pasqualino</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Phil Agostino</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Steven O%E2%80%99Connor</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Parity__c</picklist>
+        <values>
+            <fullName>NO</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>YES</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Profile__c</picklist>
+        <values>
+            <fullName>Architect</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Building Manager</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Designer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Developer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>E-commerce</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>General Contractor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hospitality</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MRO</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Owner</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Plumber</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Plumbing Engineer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Retail</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Showroom - Independent</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Showroom - Wholesaler</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wholesale</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>ProjProvince__c</picklist>
+        <values>
+            <fullName>Alberta</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>British Columbia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Manitoba</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Brunswick</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Newfoundland and Labrador</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Northwest Territories</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Nova Scotia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Nunavut</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ontario</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Prince Edward Island</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Quebec</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Saskatchewan</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yukon</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>ProjRegion__c</picklist>
+        <values>
+            <fullName>Bas-St-Laurent</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Centre-du-Quebec</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Chaudiere-Appalaches</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cote-Nord</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Estrie</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Gaspesie</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lanaudiere</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Laurentides</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Laval</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mauricie</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Monteregie</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Montreal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Nord-du-Quebec</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Outaouais</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Quebec</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Saguenay%2FLac-St-Jean</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>ProjState__c</picklist>
+        <values>
+            <fullName>AK</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>AL</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>AR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>AZ</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CO</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CT</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>DC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>DE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>FL</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>GA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>HI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ID</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IL</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IN</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>KS</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>KY</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ME</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MN</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MO</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MS</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MT</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ND</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NH</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NJ</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NM</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NV</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NY</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>OH</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>OK</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>OR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TN</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TX</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>UT</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>VA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>VT</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>WA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>WI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>WV</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>WY</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Project_Type__c</picklist>
+        <values>
+            <fullName>Conversion</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Build</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Renovation</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Pronouns</picklist>
+        <values>
+            <fullName>He%2FHim</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>He%2FThey</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not Listed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>She%2FHer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>She%2FThey</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>They%2FThem</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Quote_Status__c</picklist>
+        <values>
+            <fullName>Closed lost</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Closed won</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Open shipping</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Open tracking</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Rating</picklist>
+        <values>
+            <fullName>Cold</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hot</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Warm</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Regional_Director__c</picklist>
+        <values>
+            <fullName>Brian Reel</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Jeff Strabala</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>John Reynolds</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Kenny Brooks</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Kevin Brown</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mike Pugh</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Specified__c</picklist>
+        <values>
+            <fullName>ACCESSIBILITY PROFESSIONAL</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ACRYLINE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>AQUA BATH</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>AQUA GLASS</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>AQUARIUS</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BAYMONT</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BEST BATH</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BRIGGS</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CDI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CLARION</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CRANE-FIAT</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>DREAMLINE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>FLORESTONE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>GENERIC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>HAMILTON</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IMI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>KOHLER</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LASCO</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LAUREL MOUNTAIN</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LAUREL MOUTAIN SMC PRO</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MAAX AKER</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MINCEY MARBLE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>OASIS</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SPURLIN</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>WILLOUGHBY</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>State__c</picklist>
+        <values>
+            <fullName>AK</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>AL</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>AR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>AZ</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CO</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CT</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>DE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>FL</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>GA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>HI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ID</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IL</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IN</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>KS</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>KY</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ME</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MN</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MO</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MS</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MT</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ND</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NH</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NJ</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NM</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NV</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NY</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>OH</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>OK</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>OR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TN</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TX</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>UT</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>VA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>VT</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>WA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>WI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>WV</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>WY</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Sub_Category__c</picklist>
+        <values>
+            <fullName>2E - Hotels and Accommodation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>2F - Recreation%2C Sports and Entertainment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>2G - Restaurants</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>3F - Health and Social Services</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>4A - Condominiums</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>4B - Residential Development</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>4C - Multi-Unit Dwellings</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>4D - Senior and Specialized Residences</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

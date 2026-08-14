@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Salo_Rep_Agency__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <label>Salo Rep Agency</label>
+    <referenceTo>Account</referenceTo>
+    <relationshipLabel>Accounts (Salo Rep Agency)</relationshipLabel>
+    <relationshipName>AccountsWWPs</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Lookup</type>
+</CustomField>

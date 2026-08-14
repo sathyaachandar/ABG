@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Material__c</fullName>
+    <label>Material</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Brand__c</controllingField>
+        <valueSetDefinition>
+            <sorted>true</sorted>
+            <value>
+                <fullName>ACRYLX</fullName>
+                <default>false</default>
+                <label>ACRYLX</label>
+            </value>
+            <value>
+                <fullName>ALL</fullName>
+                <default>false</default>
+                <label>ALL</label>
+            </value>
+            <value>
+                <fullName>BMC</fullName>
+                <default>false</default>
+                <label>BMC</label>
+            </value>
+            <value>
+                <fullName>CALLIGRAPHY WALLS</fullName>
+                <default>false</default>
+                <label>CALLIGRAPHY WALLS</label>
+            </value>
+            <value>
+                <fullName>CAST ACRYLIC</fullName>
+                <default>false</default>
+                <label>CAST ACRYLIC</label>
+            </value>
+            <value>
+                <fullName>CAST MARBLE</fullName>
+                <default>false</default>
+                <label>CAST MARBLE</label>
+            </value>
+            <value>
+                <fullName>CAST MARBLE BASES</fullName>
+                <default>false</default>
+                <label>CAST MARBLE BASES</label>
+            </value>
+            <value>
+                <fullName>CAST MARBLE WALLS</fullName>
+                <default>false</default>
+                <label>CAST MARBLE WALLS</label>
+            </value>
+            <value>
+                <fullName>GLASS</fullName>
+                <default>false</default>
+                <label>GLASS</label>
+            </value>
+            <value>
+                <fullName>IMI ACCESSORIES</fullName>
+                <default>false</default>
+                <label>IMI ACCESSORIES</label>
+            </value>
+            <value>
+                <fullName>LRTM</fullName>
+                <default>false</default>
+                <label>LRTM</label>
+            </value>
+            <value>
+                <fullName>PORCELAIN / SMC</fullName>
+                <default>false</default>
+                <label>PORCELAIN / SMC</label>
+            </value>
+            <value>
+                <fullName>SMC</fullName>
+                <default>false</default>
+                <label>SMC</label>
+            </value>
+            <value>
+                <fullName>SOLID SURFACE (APPLIED,SMC,BMC)</fullName>
+                <default>false</default>
+                <label>SOLID SURFACE (APPLIED,SMC,BMC)</label>
+            </value>
+            <value>
+                <fullName>SOLID SURFACE BASES</fullName>
+                <default>false</default>
+                <label>SOLID SURFACE BASES</label>
+            </value>
+            <value>
+                <fullName>STEAM</fullName>
+                <default>false</default>
+                <label>STEAM</label>
+            </value>
+            <value>
+                <fullName>WOOD</fullName>
+                <default>false</default>
+                <label>WOOD</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>COASTAL</controllingFieldValue>
+            <controllingFieldValue>DREAMLINE</controllingFieldValue>
+            <controllingFieldValue>MAAX</controllingFieldValue>
+            <controllingFieldValue>IMI</controllingFieldValue>
+            <controllingFieldValue>AZ SHOWER</controllingFieldValue>
+            <valueName>GLASS</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ABG</controllingFieldValue>
+            <valueName>ALL</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CD</controllingFieldValue>
+            <controllingFieldValue>AQUATIC</controllingFieldValue>
+            <controllingFieldValue>FLORESTONE</controllingFieldValue>
+            <controllingFieldValue>CLARION</controllingFieldValue>
+            <controllingFieldValue>HAMILTON</controllingFieldValue>
+            <controllingFieldValue>MAAX</controllingFieldValue>
+            <controllingFieldValue>SALO</controllingFieldValue>
+            <controllingFieldValue>AKER</controllingFieldValue>
+            <controllingFieldValue>AQUARIUS</controllingFieldValue>
+            <valueName>ACRYLX</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CD</controllingFieldValue>
+            <controllingFieldValue>AQUATIC</controllingFieldValue>
+            <controllingFieldValue>DREAMLINE</controllingFieldValue>
+            <controllingFieldValue>CLARION</controllingFieldValue>
+            <controllingFieldValue>HAMILTON</controllingFieldValue>
+            <controllingFieldValue>MAAX</controllingFieldValue>
+            <controllingFieldValue>AKER</controllingFieldValue>
+            <controllingFieldValue>AQUARIUS</controllingFieldValue>
+            <valueName>CAST ACRYLIC</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CD</controllingFieldValue>
+            <controllingFieldValue>HAMILTON</controllingFieldValue>
+            <controllingFieldValue>SWAN</controllingFieldValue>
+            <controllingFieldValue>AQUARIUS</controllingFieldValue>
+            <valueName>SOLID SURFACE (APPLIED,SMC,BMC)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>BOOTZ</controllingFieldValue>
+            <controllingFieldValue>AMERICAN STANDARD</controllingFieldValue>
+            <valueName>PORCELAIN / SMC</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>FLORESTONE</controllingFieldValue>
+            <valueName>LRTM</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>MR STEAM</controllingFieldValue>
+            <valueName>STEAM</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SWAN</controllingFieldValue>
+            <valueName>BMC</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SWAN</controllingFieldValue>
+            <valueName>SMC</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>IMI</controllingFieldValue>
+            <valueName>CALLIGRAPHY WALLS</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>IMI</controllingFieldValue>
+            <valueName>CAST MARBLE</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>IMI</controllingFieldValue>
+            <valueName>CAST MARBLE BASES</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>IMI</controllingFieldValue>
+            <valueName>CAST MARBLE WALLS</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>IMI</controllingFieldValue>
+            <valueName>IMI ACCESSORIES</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>IMI</controllingFieldValue>
+            <valueName>SOLID SURFACE BASES</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>IMI</controllingFieldValue>
+            <valueName>WOOD</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Quote_Type__c</fullName>
+    <description>for Hospitality Team</description>
+    <label>Quote Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>GC</fullName>
+                <default>false</default>
+                <label>GC</label>
+            </value>
+            <value>
+                <fullName>Wholesale</fullName>
+                <default>false</default>
+                <label>Wholesale</label>
+            </value>
+            <value>
+                <fullName>Procurement group</fullName>
+                <default>false</default>
+                <label>Procurement group</label>
+            </value>
+            <value>
+                <fullName>Buy Sell Rep</fullName>
+                <default>false</default>
+                <label>Buy Sell Rep</label>
+            </value>
+            <value>
+                <fullName>Owners</fullName>
+                <default>false</default>
+                <label>Owners</label>
+            </value>
+            <value>
+                <fullName>Brands</fullName>
+                <default>false</default>
+                <label>Brands</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

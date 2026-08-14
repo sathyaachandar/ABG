@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Acct_Maax_0000125400_Amount__c</fullName>
+    <formula>AcrylX_Extended_RebateD__c + Any_Systems_WP_Extended_RebateD__c + MAAX_Freestanding_Extended_RebateD__c + MAAX_Utile_Extended_RebateD__c + Molded_Products_Bonus_Amount_D__c + System_MAAX_Extended_RebateD__c +  Shower_Bases_Maax_Extended_Rebate__c</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Acct#: 00-00-1254-00: Maax: Amount</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Currency</type>
+</CustomField>

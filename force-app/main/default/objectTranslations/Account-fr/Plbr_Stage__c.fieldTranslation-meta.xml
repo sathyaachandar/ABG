@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Plbr Stage --></label>
+    <name>Plbr_Stage__c</name>
+    <picklistValues>
+        <masterLabel>Closed/Implementation</masterLabel>
+        <translation><!-- Closed/Implementation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Homework/Preparation</masterLabel>
+        <translation><!-- Homework/Preparation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Presenting/Negotiating</masterLabel>
+        <translation><!-- Presenting/Negotiating --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

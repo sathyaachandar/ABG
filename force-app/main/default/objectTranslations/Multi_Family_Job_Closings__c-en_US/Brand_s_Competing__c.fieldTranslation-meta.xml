@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Brand(s) Competing --></label>
+    <name>Brand_s_Competing__c</name>
+    <picklistValues>
+        <masterLabel>American Standard</masterLabel>
+        <translation><!-- American Standard --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Baymont</masterLabel>
+        <translation><!-- Baymont --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Best Bath</masterLabel>
+        <translation><!-- Best Bath --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dadi (Standard Plumbing)</masterLabel>
+        <translation><!-- Dadi (Standard Plumbing) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Diamond</masterLabel>
+        <translation><!-- Diamond --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Everfab</masterLabel>
+        <translation><!-- Everfab --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Fiat</masterLabel>
+        <translation><!-- Fiat --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Fibercare</masterLabel>
+        <translation><!-- Fibercare --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Florestone</masterLabel>
+        <translation><!-- Florestone --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Frontline</masterLabel>
+        <translation><!-- Frontline --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jacuzzi</masterLabel>
+        <translation><!-- Jacuzzi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jason</masterLabel>
+        <translation><!-- Jason --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jetta</masterLabel>
+        <translation><!-- Jetta --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kohler</masterLabel>
+        <translation><!-- Kohler --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kohler Vikrell</masterLabel>
+        <translation><!-- Kohler Vikrell --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MTI</masterLabel>
+        <translation><!-- MTI --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mansfield</masterLabel>
+        <translation><!-- Mansfield --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mirabelle</masterLabel>
+        <translation><!-- Mirabelle --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mustee</masterLabel>
+        <translation><!-- Mustee --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Oasis</masterLabel>
+        <translation><!-- Oasis --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other</masterLabel>
+        <translation><!-- Other --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Posey</masterLabel>
+        <translation><!-- Posey --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Premier</masterLabel>
+        <translation><!-- Premier --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ProFlo</masterLabel>
+        <translation><!-- ProFlo --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Royal</masterLabel>
+        <translation><!-- Royal --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Salo</masterLabel>
+        <translation><!-- Salo --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Warm Rain</masterLabel>
+        <translation><!-- Warm Rain --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

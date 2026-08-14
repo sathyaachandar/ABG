@@ -1,0 +1,3 @@
+Rebate {!Rebate__c.Name}, Payable To {!Rebate__c.Payable_To__c} was deleted by 
+
+{!Rebate__c.LastModifiedBy}.

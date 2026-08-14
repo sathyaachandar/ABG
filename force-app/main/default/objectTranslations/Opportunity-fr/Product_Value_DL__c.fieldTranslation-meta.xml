@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- DL SG --></label>
+    <name>Product_Value_DL__c</name>
+</CustomFieldTranslation>

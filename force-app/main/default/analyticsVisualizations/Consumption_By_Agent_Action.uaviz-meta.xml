@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AnalyticsVisualization xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <analyticsWorkspace>Digital_Wallet_Consumption_Analytics</analyticsWorkspace>
+    <dataSource>ConsumptionInsightsSDM_sfdw</dataSource>
+    <fields>
+        <displayCategory>Discrete</displayCategory>
+        <fieldKey>F5</fieldKey>
+        <fieldName>Resource_Id_Or_Api_Name</fieldName>
+        <function>Count</function>
+        <objectName>ConsumptionInsightsDMO_sfdw</objectName>
+        <role>Dimension</role>
+        <type>Field</type>
+    </fields>
+    <fields>
+        <displayCategory>Discrete</displayCategory>
+        <fieldKey>F9</fieldKey>
+        <fieldName>Resource_Type</fieldName>
+        <objectName>ConsumptionInsightsDMO_sfdw</objectName>
+        <role>Dimension</role>
+        <type>Field</type>
+    </fields>
+    <fields>
+        <displayCategory>Discrete</displayCategory>
+        <fieldKey>F10</fieldKey>
+        <fieldName>Resource_Id_Or_Api_Name</fieldName>
+        <label>Action</label>
+        <objectName>ConsumptionInsightsDMO_sfdw</objectName>
+        <role>Dimension</role>
+        <type>Field</type>
+    </fields>
+    <fields>
+        <displayCategory>Continuous</displayCategory>
+        <fieldKey>F11</fieldKey>
+        <fieldName>Units_Consumed</fieldName>
+        <function>Sum</function>
+        <label>Credits Consumed</label>
+        <objectName>ConsumptionInsightsDMO_sfdw</objectName>
+        <role>Measure</role>
+        <type>Field</type>
+    </fields>
+    <fields>
+        <displayCategory>Discrete</displayCategory>
+        <fieldKey>F14</fieldKey>
+        <fieldName>Resource_Id_Or_Api_Name</fieldName>
+        <function>Count</function>
+        <objectName>ConsumptionInsightsDMO_sfdw</objectName>
+        <role>Dimension</role>
+        <type>Field</type>
+    </fields>
+    <fields>
+        <displayCategory>Discrete</displayCategory>
+        <fieldKey>F16</fieldKey>
+        <fieldName>Entitlement_Org_Id</fieldName>
+        <objectName>ConsumptionInsightsDMO_sfdw</objectName>
+        <role>Dimension</role>
+        <type>Field</type>
+    </fields>
+    <masterLabel>Flex Credits Consumption by Agent Action</masterLabel>
+    <templateAssetSourceName>Consumption_By_Agent_Action</templateAssetSourceName>
+    <templateSource>sfdc_internal__DigitalWalletConsumptionTagging</templateSource>
+    <version>65.0</version>
+    <views>
+        <fullName>Consumption_By_Agent_Action_default</fullName>
+        <isOriginal>true</isOriginal>
+        <masterLabel>default</masterLabel>
+        <version>65.0</version>
+        <viewSpecification>{&quot;filters&quot;:[{&quot;fieldKey&quot;:&quot;F9&quot;,&quot;isContext&quot;:false,&quot;filterInfos&quot;:[{&quot;type&quot;:&quot;In&quot;,&quot;useAll&quot;:false,&quot;isCustom&quot;:false,&quot;values&quot;:[&quot;GenAiFunctionDefinition&quot;],&quot;isExcludes&quot;:false},{&quot;type&quot;:&quot;WildCard&quot;,&quot;value&quot;:&quot;&quot;,&quot;operator&quot;:&quot;Contains&quot;,&quot;isExcludes&quot;:false,&quot;includeAllValuesWhenEmpty&quot;:true},{&quot;type&quot;:&quot;TopN&quot;,&quot;direction&quot;:&quot;Top&quot;,&quot;count&quot;:10,&quot;byField&quot;:&quot;F14&quot;}]},{&quot;fieldKey&quot;:&quot;F16&quot;,&quot;isContext&quot;:false,&quot;filterInfos&quot;:[{&quot;type&quot;:&quot;In&quot;,&quot;useAll&quot;:true,&quot;isCustom&quot;:false,&quot;values&quot;:[],&quot;isExcludes&quot;:false},{&quot;type&quot;:&quot;WildCard&quot;,&quot;value&quot;:&quot;00DHp000002LWlC&quot;,&quot;operator&quot;:&quot;Contains&quot;,&quot;isExcludes&quot;:false,&quot;includeAllValuesWhenEmpty&quot;:true}]}],&quot;sortOrders&quot;:{&quot;fields&quot;:{},&quot;rows&quot;:[],&quot;columns&quot;:[]}}</viewSpecification>
+    </views>
+    <visualSpecification>eyJtb2RlIjoiVmlzdWFsaXphdGlvbiIsInJvd3MiOlsiRjEwIl0sImNvbHVtbnMiOlsiRjExIl0sIm1hcmtzIjp7IkFMTCI6eyJ0eXBlIjoiQmFyIiwiaXNBdXRvbWF0aWMiOmZhbHNlLCJzdGFjayI6eyJpc0F1dG9tYXRpYyI6dHJ1ZSwiaXNTdGFja2VkIjp0cnVlfSwiZW5jb2RpbmdzIjpbXX19LCJzdHlsZSI6eyJmaXQiOiJTdGFuZGFyZCIsInRpdGxlIjp7ImlzVmlzaWJsZSI6dHJ1ZX0sInNob3dEYXRhUGxhY2Vob2xkZXIiOmZhbHNlLCJoZWFkZXJzIjp7IkYxMCI6eyJpc1Zpc2libGUiOnRydWUsImhpZGRlblZhbHVlcyI6W10sInNob3dNaXNzaW5nVmFsdWVzIjpmYWxzZX19LCJheGlzIjp7IkYxMSI6eyJpc1Zpc2libGUiOnRydWUsInJhbmdlIjp7InR5cGUiOiJBdXRvIiwiaW5jbHVkZVplcm8iOnRydWV9LCJ0aXRsZVRleHQiOiJDcmVkaXRzIENvbnN1bWVkIiwic2NhbGUiOnsiZm9ybWF0Ijp7Im51bWJlckZvcm1hdEluZm8iOnsidHlwZSI6Ik51bWJlclNob3J0IiwiZGVjaW1hbFBsYWNlcyI6MiwibmVnYXRpdmVWYWx1ZXNGb3JtYXQiOiJBdXRvIiwiZGlzcGxheVVuaXRzIjoiQXV0byIsInByZWZpeCI6IiIsInN1ZmZpeCI6IiIsImluY2x1ZGVUaG91c2FuZFNlcGFyYXRvciI6dHJ1ZX19fSwidGlja3MiOnsibWFqb3JUaWNrcyI6eyJ0eXBlIjoiQXV0byJ9LCJtaW5vclRpY2tzIjp7InR5cGUiOiJBdXRvIn19fX0sInBhbmVzIjp7IkYxMSI6eyJkZWZhdWx0cyI6eyJmb3JtYXQiOnsibnVtYmVyRm9ybWF0SW5mbyI6eyJ0eXBlIjoiTnVtYmVyIiwiZGVjaW1hbFBsYWNlcyI6MiwibmVnYXRpdmVWYWx1ZXNGb3JtYXQiOiJBdXRvIiwiZGlzcGxheVVuaXRzIjoiQXV0byIsInByZWZpeCI6IiIsInN1ZmZpeCI6IiIsImluY2x1ZGVUaG91c2FuZFNlcGFyYXRvciI6dHJ1ZX19fX19LCJtYXJrcyI6eyJBTEwiOnsibGFiZWwiOnsiY2FuT3ZlcmxhcExhYmVscyI6ZmFsc2UsInNob3dNYXJrTGFiZWxzIjpmYWxzZSwibWFya3NUb0xhYmVsIjp7InR5cGUiOiJBbGwifX0sImNvbG9yIjp7ImNvbG9yIjoiIn0sInJhbmdlIjp7InJldmVyc2UiOmZhbHNlfX19LCJmaWVsZExhYmVscyI6eyJyb3dzIjp7InNob3dMYWJlbHMiOnRydWV9LCJjb2x1bW5zIjp7InNob3dMYWJlbHMiOnRydWV9fSwicmVmZXJlbmNlTGluZXMiOnt9fSwibGVnZW5kcyI6e30sIm1lYXN1cmVWYWx1ZXMiOltdLCJyZWZlcmVuY2VMaW5lcyI6e30sImZvcmVjYXN0cyI6e319</visualSpecification>
+    <workspaceAssetRelationships>
+        <asset xsi:nil="true"/>
+        <assetType>AnalyticsVisualization</assetType>
+        <assetUsageType>Created</assetUsageType>
+        <workspace>Digital_Wallet_Consumption_Analytics</workspace>
+    </workspaceAssetRelationships>
+</AnalyticsVisualization>

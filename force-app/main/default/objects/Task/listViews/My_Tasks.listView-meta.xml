@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>My_Tasks</fullName>
+    <columns>WHAT_NAME</columns>
+    <columns>SUBJECT</columns>
+    <columns>Warehouse__c</columns>
+    <columns>CREATED_DATE</columns>
+    <columns>DUE_DATE</columns>
+    <columns>Assigned_Full_Name__c</columns>
+    <filterScope>Mine</filterScope>
+    <filters>
+        <field>CREATED_DATE</field>
+        <operation>equals</operation>
+        <value>THIS_YEAR</value>
+    </filters>
+    <label>My Tasks</label>
+</ListView>

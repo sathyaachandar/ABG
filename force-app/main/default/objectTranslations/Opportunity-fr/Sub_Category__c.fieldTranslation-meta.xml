@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Sub Category --></label>
+    <name>Sub_Category__c</name>
+    <picklistValues>
+        <masterLabel>Condominiums</masterLabel>
+        <translation><!-- Condominiums --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Health and Social Services</masterLabel>
+        <translation><!-- Health and Social Services --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hotel and Accommodation</masterLabel>
+        <translation><!-- Hotel and Accommodation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Multiple Apartments</masterLabel>
+        <translation><!-- Multiple Apartments --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>N/A</masterLabel>
+        <translation><!-- N/A --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other</masterLabel>
+        <translation><!-- Other --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Recreational, Sports and Entertainment</masterLabel>
+        <translation><!-- Recreational, Sports and Entertainment --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Residential Development</masterLabel>
+        <translation><!-- Residential Development --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Seniors and Specialized Residences</masterLabel>
+        <translation><!-- Seniors and Specialized Residences --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

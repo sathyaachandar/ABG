@@ -1,0 +1,1330 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Flag_Name__c</fullName>
+    <label>Flag Name</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Hotel_Brands__c</controllingField>
+        <valueSetDefinition>
+            <sorted>true</sorted>
+            <value>
+                <fullName>@Home</fullName>
+                <default>false</default>
+                <label>@Home</label>
+            </value>
+            <value>
+                <fullName>AC Hotels by Marriott</fullName>
+                <default>false</default>
+                <label>AC Hotels by Marriott</label>
+            </value>
+            <value>
+                <fullName>Aiden</fullName>
+                <default>false</default>
+                <label>Aiden</label>
+            </value>
+            <value>
+                <fullName>Aloft Hotels</fullName>
+                <default>false</default>
+                <label>Aloft Hotels</label>
+            </value>
+            <value>
+                <fullName>Americas Best Value Inn</fullName>
+                <default>false</default>
+                <label>Americas Best Value Inn</label>
+            </value>
+            <value>
+                <fullName>AmericInn</fullName>
+                <default>false</default>
+                <label>AmericInn</label>
+            </value>
+            <value>
+                <fullName>Andaz</fullName>
+                <default>false</default>
+                <label>Andaz</label>
+            </value>
+            <value>
+                <fullName>Ascend Hotels</fullName>
+                <default>false</default>
+                <label>Ascend Hotels</label>
+            </value>
+            <value>
+                <fullName>Atwell Suites</fullName>
+                <default>false</default>
+                <label>Atwell Suites</label>
+            </value>
+            <value>
+                <fullName>Autograph Hotels</fullName>
+                <default>false</default>
+                <label>Autograph Hotels</label>
+            </value>
+            <value>
+                <fullName>Avid Hotels</fullName>
+                <default>false</default>
+                <label>Avid Hotels</label>
+            </value>
+            <value>
+                <fullName>Baymont Inn &amp; Suites</fullName>
+                <default>false</default>
+                <label>Baymont Inn &amp; Suites</label>
+            </value>
+            <value>
+                <fullName>Best Western</fullName>
+                <default>false</default>
+                <label>Best Western</label>
+            </value>
+            <value>
+                <fullName>Best Western Plus</fullName>
+                <default>false</default>
+                <label>Best Western Plus</label>
+            </value>
+            <value>
+                <fullName>Best Western Premier</fullName>
+                <default>false</default>
+                <label>Best Western Premier</label>
+            </value>
+            <value>
+                <fullName>Breathless Resorts &amp; Spas</fullName>
+                <default>false</default>
+                <label>Breathless Resorts &amp; Spas</label>
+            </value>
+            <value>
+                <fullName>Bunkhouse Hotels</fullName>
+                <default>false</default>
+                <label>Bunkhouse Hotels</label>
+            </value>
+            <value>
+                <fullName>Cambria Hotels</fullName>
+                <default>false</default>
+                <label>Cambria Hotels</label>
+            </value>
+            <value>
+                <fullName>Candlewood Suites</fullName>
+                <default>false</default>
+                <label>Candlewood Suites</label>
+            </value>
+            <value>
+                <fullName>Canopy by Hilton</fullName>
+                <default>false</default>
+                <label>Canopy by Hilton</label>
+            </value>
+            <value>
+                <fullName>Caption by Hyatt</fullName>
+                <default>false</default>
+                <label>Caption by Hyatt</label>
+            </value>
+            <value>
+                <fullName>City Express</fullName>
+                <default>false</default>
+                <label>City Express</label>
+            </value>
+            <value>
+                <fullName>Clarion</fullName>
+                <default>false</default>
+                <label>Clarion</label>
+            </value>
+            <value>
+                <fullName>Clarion Point</fullName>
+                <default>false</default>
+                <label>Clarion Point</label>
+            </value>
+            <value>
+                <fullName>Club Wyndham</fullName>
+                <default>false</default>
+                <label>Club Wyndham</label>
+            </value>
+            <value>
+                <fullName>Comfort</fullName>
+                <default>false</default>
+                <label>Comfort</label>
+            </value>
+            <value>
+                <fullName>CONRAD</fullName>
+                <default>false</default>
+                <label>CONRAD</label>
+            </value>
+            <value>
+                <fullName>Country Inn and Suites</fullName>
+                <default>false</default>
+                <label>Country Inn and Suites</label>
+            </value>
+            <value>
+                <fullName>Courtyard by Marriott</fullName>
+                <default>false</default>
+                <label>Courtyard by Marriott</label>
+            </value>
+            <value>
+                <fullName>Crowne Plaza Hotel</fullName>
+                <default>false</default>
+                <label>Crowne Plaza Hotel</label>
+            </value>
+            <value>
+                <fullName>Curio</fullName>
+                <default>false</default>
+                <label>Curio</label>
+            </value>
+            <value>
+                <fullName>Days Inn</fullName>
+                <default>false</default>
+                <label>Days Inn</label>
+            </value>
+            <value>
+                <fullName>Delta Hotels</fullName>
+                <default>false</default>
+                <label>Delta Hotels</label>
+            </value>
+            <value>
+                <fullName>Destination by Hyatt</fullName>
+                <default>false</default>
+                <label>Destination by Hyatt</label>
+            </value>
+            <value>
+                <fullName>Dolce</fullName>
+                <default>false</default>
+                <label>Dolce</label>
+            </value>
+            <value>
+                <fullName>Doubletree by Hilton</fullName>
+                <default>false</default>
+                <label>Doubletree by Hilton</label>
+            </value>
+            <value>
+                <fullName>Dream Hotels</fullName>
+                <default>false</default>
+                <label>Dream Hotels</label>
+            </value>
+            <value>
+                <fullName>Echo Suites</fullName>
+                <default>false</default>
+                <label>Echo Suites</label>
+            </value>
+            <value>
+                <fullName>Econolodge</fullName>
+                <default>false</default>
+                <label>Econolodge</label>
+            </value>
+            <value>
+                <fullName>Element Hotel</fullName>
+                <default>false</default>
+                <label>Element Hotel</label>
+            </value>
+            <value>
+                <fullName>Embassy Suites by Hilton</fullName>
+                <default>false</default>
+                <label>Embassy Suites by Hilton</label>
+            </value>
+            <value>
+                <fullName>ES Suites</fullName>
+                <default>false</default>
+                <label>ES Suites</label>
+            </value>
+            <value>
+                <fullName>Even Hotels</fullName>
+                <default>false</default>
+                <label>Even Hotels</label>
+            </value>
+            <value>
+                <fullName>Everhome Suites</fullName>
+                <default>false</default>
+                <label>Everhome Suites</label>
+            </value>
+            <value>
+                <fullName>Extended Stay America</fullName>
+                <default>false</default>
+                <label>Extended Stay America</label>
+            </value>
+            <value>
+                <fullName>Fairfield Inn &amp; Suites</fullName>
+                <default>false</default>
+                <label>Fairfield Inn &amp; Suites</label>
+            </value>
+            <value>
+                <fullName>Fairfield Inn &amp; Towne Place Suites</fullName>
+                <default>false</default>
+                <label>Fairfield Inn &amp; Towne Place Suites</label>
+            </value>
+            <value>
+                <fullName>Four Points by Sheraton</fullName>
+                <default>false</default>
+                <label>Four Points by Sheraton</label>
+            </value>
+            <value>
+                <fullName>Gaylord Hotels</fullName>
+                <default>false</default>
+                <label>Gaylord Hotels</label>
+            </value>
+            <value>
+                <fullName>Glo</fullName>
+                <default>false</default>
+                <label>Glo</label>
+            </value>
+            <value>
+                <fullName>Grand Hyatt</fullName>
+                <default>false</default>
+                <label>Grand Hyatt</label>
+            </value>
+            <value>
+                <fullName>Hampton Inn</fullName>
+                <default>false</default>
+                <label>Hampton Inn</label>
+            </value>
+            <value>
+                <fullName>Hawthorn</fullName>
+                <default>false</default>
+                <label>Hawthorn</label>
+            </value>
+            <value>
+                <fullName>Hilton</fullName>
+                <default>false</default>
+                <label>Hilton</label>
+            </value>
+            <value>
+                <fullName>Hilton Garden Inn</fullName>
+                <default>false</default>
+                <label>Hilton Garden Inn</label>
+            </value>
+            <value>
+                <fullName>Holiday Inn</fullName>
+                <default>false</default>
+                <label>Holiday Inn</label>
+            </value>
+            <value>
+                <fullName>Holiday Inn Express</fullName>
+                <default>false</default>
+                <label>Holiday Inn Express</label>
+            </value>
+            <value>
+                <fullName>Home2 Suites</fullName>
+                <default>false</default>
+                <label>Home2 Suites</label>
+            </value>
+            <value>
+                <fullName>Home2 Suites &amp; TRU by Hilton</fullName>
+                <default>false</default>
+                <label>Home2 Suites &amp; TRU by Hilton</label>
+            </value>
+            <value>
+                <fullName>Homewood Suites</fullName>
+                <default>false</default>
+                <label>Homewood Suites</label>
+            </value>
+            <value>
+                <fullName>Homewood Suites &amp; TRU by Hilton</fullName>
+                <default>false</default>
+                <label>Homewood Suites &amp; TRU by Hilton</label>
+            </value>
+            <value>
+                <fullName>Hotel Indigo</fullName>
+                <default>false</default>
+                <label>Hotel Indigo</label>
+            </value>
+            <value>
+                <fullName>Howard Johnson</fullName>
+                <default>false</default>
+                <label>Howard Johnson</label>
+            </value>
+            <value>
+                <fullName>Hualuxe</fullName>
+                <default>false</default>
+                <label>Hualuxe</label>
+            </value>
+            <value>
+                <fullName>Hyatt</fullName>
+                <default>false</default>
+                <label>Hyatt</label>
+            </value>
+            <value>
+                <fullName>Hyatt Centric</fullName>
+                <default>false</default>
+                <label>Hyatt Centric</label>
+            </value>
+            <value>
+                <fullName>Hyatt House</fullName>
+                <default>false</default>
+                <label>Hyatt House</label>
+            </value>
+            <value>
+                <fullName>Hyatt Place</fullName>
+                <default>false</default>
+                <label>Hyatt Place</label>
+            </value>
+            <value>
+                <fullName>Hyatt Regency</fullName>
+                <default>false</default>
+                <label>Hyatt Regency</label>
+            </value>
+            <value>
+                <fullName>Hyatt Select</fullName>
+                <default>false</default>
+                <label>Hyatt Select</label>
+            </value>
+            <value>
+                <fullName>Hyatt Studios</fullName>
+                <default>false</default>
+                <label>Hyatt Studios</label>
+            </value>
+            <value>
+                <fullName>Hyatt Vacation Club</fullName>
+                <default>false</default>
+                <label>Hyatt Vacation Club</label>
+            </value>
+            <value>
+                <fullName>Intercontinental</fullName>
+                <default>false</default>
+                <label>Intercontinental</label>
+            </value>
+            <value>
+                <fullName>JdV by Hyatt</fullName>
+                <default>false</default>
+                <label>JdV by Hyatt</label>
+            </value>
+            <value>
+                <fullName>JW Marriott</fullName>
+                <default>false</default>
+                <label>JW Marriott</label>
+            </value>
+            <value>
+                <fullName>Kimpton</fullName>
+                <default>false</default>
+                <label>Kimpton</label>
+            </value>
+            <value>
+                <fullName>La Quinta Hotel</fullName>
+                <default>false</default>
+                <label>La Quinta Hotel</label>
+            </value>
+            <value>
+                <fullName>Le Meridien</fullName>
+                <default>false</default>
+                <label>Le Meridien</label>
+            </value>
+            <value>
+                <fullName>LXR</fullName>
+                <default>false</default>
+                <label>LXR</label>
+            </value>
+            <value>
+                <fullName>Main Stay Suites</fullName>
+                <default>false</default>
+                <label>Main Stay Suites</label>
+            </value>
+            <value>
+                <fullName>Margaritaville</fullName>
+                <default>false</default>
+                <label>Margaritaville</label>
+            </value>
+            <value>
+                <fullName>Marriott Hotels</fullName>
+                <default>false</default>
+                <label>Marriott Hotels</label>
+            </value>
+            <value>
+                <fullName>me and all hotels</fullName>
+                <default>false</default>
+                <label>me and all hotels</label>
+            </value>
+            <value>
+                <fullName>Microtel</fullName>
+                <default>false</default>
+                <label>Microtel</label>
+            </value>
+            <value>
+                <fullName>Motto by Hilton</fullName>
+                <default>false</default>
+                <label>Motto by Hilton</label>
+            </value>
+            <value>
+                <fullName>Moxy Hotels</fullName>
+                <default>false</default>
+                <label>Moxy Hotels</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+            <value>
+                <fullName>Other (Sales team can fill in)</fullName>
+                <default>false</default>
+                <label>Other (Sales team can fill in)</label>
+            </value>
+            <value>
+                <fullName>Park Inn</fullName>
+                <default>false</default>
+                <label>Park Inn</label>
+            </value>
+            <value>
+                <fullName>Park Plaza</fullName>
+                <default>false</default>
+                <label>Park Plaza</label>
+            </value>
+            <value>
+                <fullName>Quality Inn</fullName>
+                <default>false</default>
+                <label>Quality Inn</label>
+            </value>
+            <value>
+                <fullName>Radisson</fullName>
+                <default>false</default>
+                <label>Radisson</label>
+            </value>
+            <value>
+                <fullName>Radisson Blu</fullName>
+                <default>false</default>
+                <label>Radisson Blu</label>
+            </value>
+            <value>
+                <fullName>Radisson Collection</fullName>
+                <default>false</default>
+                <label>Radisson Collection</label>
+            </value>
+            <value>
+                <fullName>Radisson Red</fullName>
+                <default>false</default>
+                <label>Radisson Red</label>
+            </value>
+            <value>
+                <fullName>Ramada</fullName>
+                <default>false</default>
+                <label>Ramada</label>
+            </value>
+            <value>
+                <fullName>Regent</fullName>
+                <default>false</default>
+                <label>Regent</label>
+            </value>
+            <value>
+                <fullName>Registry</fullName>
+                <default>false</default>
+                <label>Registry</label>
+            </value>
+            <value>
+                <fullName>Renaissance Hotels</fullName>
+                <default>false</default>
+                <label>Renaissance Hotels</label>
+            </value>
+            <value>
+                <fullName>Residence Inn by Marriott</fullName>
+                <default>false</default>
+                <label>Residence Inn by Marriott</label>
+            </value>
+            <value>
+                <fullName>Ritz Carlton</fullName>
+                <default>false</default>
+                <label>Ritz Carlton</label>
+            </value>
+            <value>
+                <fullName>Roadway Inn</fullName>
+                <default>false</default>
+                <label>Roadway Inn</label>
+            </value>
+            <value>
+                <fullName>Royal Sonesta</fullName>
+                <default>false</default>
+                <label>Royal Sonesta</label>
+            </value>
+            <value>
+                <fullName>Sadie</fullName>
+                <default>false</default>
+                <label>Sadie</label>
+            </value>
+            <value>
+                <fullName>Select</fullName>
+                <default>false</default>
+                <label>Select</label>
+            </value>
+            <value>
+                <fullName>Sheraton</fullName>
+                <default>false</default>
+                <label>Sheraton</label>
+            </value>
+            <value>
+                <fullName>Signia by Hilton</fullName>
+                <default>false</default>
+                <label>Signia by Hilton</label>
+            </value>
+            <value>
+                <fullName>Simply Suites</fullName>
+                <default>false</default>
+                <label>Simply Suites</label>
+            </value>
+            <value>
+                <fullName>Six Senses</fullName>
+                <default>false</default>
+                <label>Six Senses</label>
+            </value>
+            <value>
+                <fullName>Sleep Inn</fullName>
+                <default>false</default>
+                <label>Sleep Inn</label>
+            </value>
+            <value>
+                <fullName>Sonesta Essential</fullName>
+                <default>false</default>
+                <label>Sonesta Essential</label>
+            </value>
+            <value>
+                <fullName>Sonesta Hotels &amp; Resorts</fullName>
+                <default>false</default>
+                <label>Sonesta Hotels &amp; Resorts</label>
+            </value>
+            <value>
+                <fullName>Spark by Hilton</fullName>
+                <default>false</default>
+                <label>Spark by Hilton</label>
+            </value>
+            <value>
+                <fullName>Springhill Suites</fullName>
+                <default>false</default>
+                <label>Springhill Suites</label>
+            </value>
+            <value>
+                <fullName>St. Regis</fullName>
+                <default>false</default>
+                <label>St. Regis</label>
+            </value>
+            <value>
+                <fullName>Staybridge Suites</fullName>
+                <default>false</default>
+                <label>Staybridge Suites</label>
+            </value>
+            <value>
+                <fullName>StudioRes by Marriott</fullName>
+                <default>false</default>
+                <label>StudioRes by Marriott</label>
+            </value>
+            <value>
+                <fullName>Suburban Studios</fullName>
+                <default>false</default>
+                <label>Suburban Studios</label>
+            </value>
+            <value>
+                <fullName>Super 8</fullName>
+                <default>false</default>
+                <label>Super 8</label>
+            </value>
+            <value>
+                <fullName>SureStay Suites</fullName>
+                <default>false</default>
+                <label>SureStay Suites</label>
+            </value>
+            <value>
+                <fullName>Tapestry by Hilton</fullName>
+                <default>false</default>
+                <label>Tapestry by Hilton</label>
+            </value>
+            <value>
+                <fullName>Tempo by Hilton</fullName>
+                <default>false</default>
+                <label>Tempo by Hilton</label>
+            </value>
+            <value>
+                <fullName>The Standard</fullName>
+                <default>false</default>
+                <label>The Standard</label>
+            </value>
+            <value>
+                <fullName>Thompson Hotels</fullName>
+                <default>false</default>
+                <label>Thompson Hotels</label>
+            </value>
+            <value>
+                <fullName>Towne Place Suites</fullName>
+                <default>false</default>
+                <label>Towne Place Suites</label>
+            </value>
+            <value>
+                <fullName>Travelodge</fullName>
+                <default>false</default>
+                <label>Travelodge</label>
+            </value>
+            <value>
+                <fullName>Tribute Hotels</fullName>
+                <default>false</default>
+                <label>Tribute Hotels</label>
+            </value>
+            <value>
+                <fullName>Tribute Portfolio</fullName>
+                <default>false</default>
+                <label>Tribute Portfolio</label>
+            </value>
+            <value>
+                <fullName>TRU by Hilton</fullName>
+                <default>false</default>
+                <label>TRU by Hilton</label>
+            </value>
+            <value>
+                <fullName>Unscripted by Hyatt</fullName>
+                <default>false</default>
+                <label>Unscripted by Hyatt</label>
+            </value>
+            <value>
+                <fullName>UrCove by Hyatt</fullName>
+                <default>false</default>
+                <label>UrCove by Hyatt</label>
+            </value>
+            <value>
+                <fullName>Vib</fullName>
+                <default>false</default>
+                <label>Vib</label>
+            </value>
+            <value>
+                <fullName>Vignette Collection</fullName>
+                <default>false</default>
+                <label>Vignette Collection</label>
+            </value>
+            <value>
+                <fullName>Virgin Hotels</fullName>
+                <default>false</default>
+                <label>Virgin Hotels</label>
+            </value>
+            <value>
+                <fullName>Virgin Limited Edition</fullName>
+                <default>false</default>
+                <label>Virgin Limited Edition</label>
+            </value>
+            <value>
+                <fullName>Voco</fullName>
+                <default>false</default>
+                <label>Voco</label>
+            </value>
+            <value>
+                <fullName>Waldorf Astoria</fullName>
+                <default>false</default>
+                <label>Waldorf Astoria</label>
+            </value>
+            <value>
+                <fullName>Waterwalk</fullName>
+                <default>false</default>
+                <label>Waterwalk</label>
+            </value>
+            <value>
+                <fullName>Westin Hotels &amp; Resorts</fullName>
+                <default>false</default>
+                <label>Westin Hotels &amp; Resorts</label>
+            </value>
+            <value>
+                <fullName>Wingate</fullName>
+                <default>false</default>
+                <label>Wingate</label>
+            </value>
+            <value>
+                <fullName>Woodspring Suites</fullName>
+                <default>false</default>
+                <label>Woodspring Suites</label>
+            </value>
+            <value>
+                <fullName>Worldmark</fullName>
+                <default>false</default>
+                <label>Worldmark</label>
+            </value>
+            <value>
+                <fullName>World Resorts</fullName>
+                <default>false</default>
+                <label>World Resorts</label>
+            </value>
+            <value>
+                <fullName>Wyndham Garden</fullName>
+                <default>false</default>
+                <label>Wyndham Garden</label>
+            </value>
+            <value>
+                <fullName>Wyndham Grand</fullName>
+                <default>false</default>
+                <label>Wyndham Grand</label>
+            </value>
+            <value>
+                <fullName>Wyndham Hotel</fullName>
+                <default>false</default>
+                <label>Wyndham Hotel</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Wyndham_Hotels_Resorts</controllingFieldValue>
+            <valueName>AmericInn</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Wyndham_Hotels_Resorts</controllingFieldValue>
+            <valueName>Baymont Inn &amp; Suites</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Wyndham_Hotels_Resorts</controllingFieldValue>
+            <valueName>Club Wyndham</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Wyndham_Hotels_Resorts</controllingFieldValue>
+            <valueName>Days Inn</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Wyndham_Hotels_Resorts</controllingFieldValue>
+            <valueName>Dolce</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Wyndham_Hotels_Resorts</controllingFieldValue>
+            <valueName>Echo Suites</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Wyndham_Hotels_Resorts</controllingFieldValue>
+            <valueName>Hawthorn</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Wyndham_Hotels_Resorts</controllingFieldValue>
+            <valueName>Howard Johnson</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Wyndham_Hotels_Resorts</controllingFieldValue>
+            <valueName>La Quinta Hotel</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Wyndham_Hotels_Resorts</controllingFieldValue>
+            <valueName>Margaritaville</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Wyndham_Hotels_Resorts</controllingFieldValue>
+            <valueName>Microtel</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Wyndham_Hotels_Resorts</controllingFieldValue>
+            <valueName>Ramada</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Wyndham_Hotels_Resorts</controllingFieldValue>
+            <valueName>Registry</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Wyndham_Hotels_Resorts</controllingFieldValue>
+            <valueName>Super 8</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Wyndham_Hotels_Resorts</controllingFieldValue>
+            <valueName>Travelodge</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Wyndham_Hotels_Resorts</controllingFieldValue>
+            <valueName>Waterwalk</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Wyndham_Hotels_Resorts</controllingFieldValue>
+            <valueName>Wingate</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Wyndham_Hotels_Resorts</controllingFieldValue>
+            <valueName>Worldmark</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Wyndham_Hotels_Resorts</controllingFieldValue>
+            <valueName>Wyndham Garden</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Wyndham_Hotels_Resorts</controllingFieldValue>
+            <valueName>Wyndham Grand</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Wyndham_Hotels_Resorts</controllingFieldValue>
+            <valueName>Wyndham Hotel</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Extended Stay America</controllingFieldValue>
+            <valueName>Extended Stay America</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Hilton</controllingFieldValue>
+            <valueName>Canopy by Hilton</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Hilton</controllingFieldValue>
+            <valueName>CONRAD</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Hilton</controllingFieldValue>
+            <valueName>Curio</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Hilton</controllingFieldValue>
+            <valueName>Doubletree by Hilton</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Hilton</controllingFieldValue>
+            <valueName>Embassy Suites by Hilton</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Hilton</controllingFieldValue>
+            <valueName>Hampton Inn</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Hilton</controllingFieldValue>
+            <valueName>Hilton</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Hilton</controllingFieldValue>
+            <valueName>Hilton Garden Inn</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Hilton</controllingFieldValue>
+            <valueName>Home2 Suites</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Hilton</controllingFieldValue>
+            <valueName>Home2 Suites &amp; TRU by Hilton</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Hilton</controllingFieldValue>
+            <valueName>Homewood Suites</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Hilton</controllingFieldValue>
+            <valueName>Homewood Suites &amp; TRU by Hilton</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Hilton</controllingFieldValue>
+            <valueName>LXR</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Hilton</controllingFieldValue>
+            <valueName>Motto by Hilton</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Hilton</controllingFieldValue>
+            <controllingFieldValue>IHG</controllingFieldValue>
+            <controllingFieldValue>Marriott</controllingFieldValue>
+            <controllingFieldValue>Best Western</controllingFieldValue>
+            <valueName>Other</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Hilton</controllingFieldValue>
+            <valueName>Signia by Hilton</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Hilton</controllingFieldValue>
+            <valueName>Spark by Hilton</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Hilton</controllingFieldValue>
+            <valueName>Tapestry by Hilton</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Hilton</controllingFieldValue>
+            <valueName>Tempo by Hilton</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Hilton</controllingFieldValue>
+            <valueName>TRU by Hilton</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Hilton</controllingFieldValue>
+            <valueName>Waldorf Astoria</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Sonesta</controllingFieldValue>
+            <valueName>Americas Best Value Inn</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Sonesta</controllingFieldValue>
+            <valueName>ES Suites</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Sonesta</controllingFieldValue>
+            <valueName>Royal Sonesta</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Sonesta</controllingFieldValue>
+            <valueName>Select</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Sonesta</controllingFieldValue>
+            <valueName>Simply Suites</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Sonesta</controllingFieldValue>
+            <valueName>Sonesta Essential</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Sonesta</controllingFieldValue>
+            <valueName>Sonesta Hotels &amp; Resorts</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Virgin</controllingFieldValue>
+            <valueName>Virgin Hotels</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Virgin</controllingFieldValue>
+            <valueName>Virgin Limited Edition</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Hyatt</controllingFieldValue>
+            <controllingFieldValue>IHG</controllingFieldValue>
+            <valueName>Andaz</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Hyatt</controllingFieldValue>
+            <valueName>Breathless Resorts &amp; Spas</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Hyatt</controllingFieldValue>
+            <valueName>Bunkhouse Hotels</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Hyatt</controllingFieldValue>
+            <valueName>Caption by Hyatt</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Hyatt</controllingFieldValue>
+            <valueName>Destination by Hyatt</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Hyatt</controllingFieldValue>
+            <valueName>Dream Hotels</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Hyatt</controllingFieldValue>
+            <valueName>Grand Hyatt</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Hyatt</controllingFieldValue>
+            <valueName>Hyatt</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Hyatt</controllingFieldValue>
+            <valueName>Hyatt Centric</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Hyatt</controllingFieldValue>
+            <valueName>Hyatt House</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Hyatt</controllingFieldValue>
+            <valueName>Hyatt Place</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Hyatt</controllingFieldValue>
+            <valueName>Hyatt Regency</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Hyatt</controllingFieldValue>
+            <valueName>Hyatt Select</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Hyatt</controllingFieldValue>
+            <valueName>Hyatt Studios</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Hyatt</controllingFieldValue>
+            <valueName>Hyatt Vacation Club</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Hyatt</controllingFieldValue>
+            <valueName>JdV by Hyatt</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Hyatt</controllingFieldValue>
+            <valueName>me and all hotels</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Hyatt</controllingFieldValue>
+            <valueName>The Standard</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Hyatt</controllingFieldValue>
+            <valueName>Thompson Hotels</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Hyatt</controllingFieldValue>
+            <valueName>Unscripted by Hyatt</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Hyatt</controllingFieldValue>
+            <valueName>UrCove by Hyatt</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>IHG</controllingFieldValue>
+            <valueName>Atwell Suites</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>IHG</controllingFieldValue>
+            <valueName>Avid Hotels</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>IHG</controllingFieldValue>
+            <valueName>Candlewood Suites</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>IHG</controllingFieldValue>
+            <valueName>Crowne Plaza Hotel</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>IHG</controllingFieldValue>
+            <controllingFieldValue>Marriott</controllingFieldValue>
+            <valueName>Element Hotel</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>IHG</controllingFieldValue>
+            <valueName>Even Hotels</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>IHG</controllingFieldValue>
+            <valueName>Holiday Inn</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>IHG</controllingFieldValue>
+            <valueName>Holiday Inn Express</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>IHG</controllingFieldValue>
+            <valueName>Hotel Indigo</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>IHG</controllingFieldValue>
+            <valueName>Hualuxe</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>IHG</controllingFieldValue>
+            <valueName>Intercontinental</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>IHG</controllingFieldValue>
+            <valueName>Kimpton</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>IHG</controllingFieldValue>
+            <valueName>Other (Sales team can fill in)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>IHG</controllingFieldValue>
+            <valueName>Regent</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>IHG</controllingFieldValue>
+            <valueName>Six Senses</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>IHG</controllingFieldValue>
+            <valueName>Staybridge Suites</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>IHG</controllingFieldValue>
+            <valueName>Vignette Collection</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>IHG</controllingFieldValue>
+            <valueName>Voco</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Marriott</controllingFieldValue>
+            <valueName>AC Hotels by Marriott</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Marriott</controllingFieldValue>
+            <valueName>Aloft Hotels</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Marriott</controllingFieldValue>
+            <valueName>Autograph Hotels</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Marriott</controllingFieldValue>
+            <valueName>City Express</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Marriott</controllingFieldValue>
+            <valueName>Courtyard by Marriott</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Marriott</controllingFieldValue>
+            <valueName>Delta Hotels</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Marriott</controllingFieldValue>
+            <valueName>Fairfield Inn &amp; Suites</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Marriott</controllingFieldValue>
+            <valueName>Fairfield Inn &amp; Towne Place Suites</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Marriott</controllingFieldValue>
+            <valueName>Four Points by Sheraton</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Marriott</controllingFieldValue>
+            <valueName>Gaylord Hotels</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Marriott</controllingFieldValue>
+            <valueName>JW Marriott</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Marriott</controllingFieldValue>
+            <valueName>Le Meridien</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Marriott</controllingFieldValue>
+            <valueName>Marriott Hotels</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Marriott</controllingFieldValue>
+            <valueName>Moxy Hotels</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Marriott</controllingFieldValue>
+            <valueName>Renaissance Hotels</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Marriott</controllingFieldValue>
+            <valueName>Residence Inn by Marriott</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Marriott</controllingFieldValue>
+            <valueName>Ritz Carlton</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Marriott</controllingFieldValue>
+            <valueName>Sheraton</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Marriott</controllingFieldValue>
+            <valueName>Springhill Suites</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Marriott</controllingFieldValue>
+            <valueName>St. Regis</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Marriott</controllingFieldValue>
+            <valueName>StudioRes by Marriott</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Marriott</controllingFieldValue>
+            <valueName>Towne Place Suites</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Marriott</controllingFieldValue>
+            <valueName>Tribute Portfolio</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Marriott</controllingFieldValue>
+            <valueName>Westin Hotels &amp; Resorts</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Best Western</controllingFieldValue>
+            <valueName>@Home</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Best Western</controllingFieldValue>
+            <valueName>Aiden</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Best Western</controllingFieldValue>
+            <valueName>Best Western</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Best Western</controllingFieldValue>
+            <valueName>Best Western Plus</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Best Western</controllingFieldValue>
+            <valueName>Best Western Premier</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Best Western</controllingFieldValue>
+            <valueName>Glo</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Best Western</controllingFieldValue>
+            <valueName>Sadie</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Best Western</controllingFieldValue>
+            <valueName>SureStay Suites</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Best Western</controllingFieldValue>
+            <valueName>Vib</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Best Western</controllingFieldValue>
+            <valueName>World Resorts</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Choice</controllingFieldValue>
+            <valueName>Ascend Hotels</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Choice</controllingFieldValue>
+            <valueName>Cambria Hotels</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Choice</controllingFieldValue>
+            <valueName>Clarion</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Choice</controllingFieldValue>
+            <valueName>Clarion Point</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Choice</controllingFieldValue>
+            <valueName>Comfort</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Choice</controllingFieldValue>
+            <valueName>Country Inn and Suites</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Choice</controllingFieldValue>
+            <valueName>Econolodge</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Choice</controllingFieldValue>
+            <valueName>Everhome Suites</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Choice</controllingFieldValue>
+            <valueName>Main Stay Suites</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Choice</controllingFieldValue>
+            <valueName>Park Inn</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Choice</controllingFieldValue>
+            <valueName>Park Plaza</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Choice</controllingFieldValue>
+            <valueName>Quality Inn</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Choice</controllingFieldValue>
+            <valueName>Radisson</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Choice</controllingFieldValue>
+            <valueName>Radisson Blu</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Choice</controllingFieldValue>
+            <valueName>Radisson Collection</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Choice</controllingFieldValue>
+            <valueName>Radisson Red</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Choice</controllingFieldValue>
+            <valueName>Roadway Inn</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Choice</controllingFieldValue>
+            <valueName>Sleep Inn</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Choice</controllingFieldValue>
+            <valueName>Suburban Studios</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Choice</controllingFieldValue>
+            <valueName>Woodspring Suites</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

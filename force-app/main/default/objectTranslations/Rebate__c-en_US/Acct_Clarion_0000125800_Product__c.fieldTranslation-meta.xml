@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Acct#: Clarion: 00-00-1258-00: Product --></label>
+    <name>Acct_Clarion_0000125800_Product__c</name>
+</CustomFieldTranslation>

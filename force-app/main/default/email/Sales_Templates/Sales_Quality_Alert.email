@@ -1,0 +1,22 @@
+Hello,
+
+A new Quality Alert Case case#{!Case.CaseNumber} for customer account {!Case.Account}, shipped from Plant {!Case.Plant__c} was created by {!Case.CreatedBy}.
+
+Description: {!Case.Description}
+Plant: {!Case.Plant__c}
+Contact: {!Case.Contact__c}
+Jobsite Name: {!Case.Jobsite_Name__c}
+Job Address: {!Case.00NVr0000036hEB}
+Number of defective units: {!Case.Number_of_Defective_units__c}
+Quality Alert Issue: {!Case.Quality_Alert_Issue__c}
+Model Name/ Number 1: {!Case.Model_Name_Number_1__c}
+Serial Number 1 Model 1: {!Case.Serial_Number_1_Model_1__c}
+Serial Number 2 Model 1: {!Case.Serial_Number_2_Model_1__c}
+Serial Number 3 Model 1: {!Case.Serial_Number_3_Model_1__c}
+Serial Number 4 Model 1: {!Case.Serial_Number_4_Model_1__c}
+Serial Number 5 Model 1: {!Case.Serial_Number_5_Model_1__c}
+Corrective Action: {!Case.Corrective_Action__c}
+
+Please click on the following link to be taken to the case {!Case.Link}.
+
+Best regards,

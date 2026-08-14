@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Product_Specified__c</fullName>
+    <label>Product Specified</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Acrylic</fullName>
+                <default>false</default>
+                <label>Acrylic</label>
+            </value>
+            <value>
+                <fullName>Americast</fullName>
+                <default>false</default>
+                <label>Americast</label>
+            </value>
+            <value>
+                <fullName>Aquatic</fullName>
+                <default>false</default>
+                <label>Aquatic</label>
+            </value>
+            <value>
+                <fullName>Best Bath</fullName>
+                <default>false</default>
+                <label>Best Bath</label>
+            </value>
+            <value>
+                <fullName>Bootz - Aloha</fullName>
+                <default>false</default>
+                <label>Bootz - Aloha</label>
+            </value>
+            <value>
+                <fullName>Bootz - Maui</fullName>
+                <default>false</default>
+                <label>Bootz - Maui</label>
+            </value>
+            <value>
+                <fullName>Clarion</fullName>
+                <default>false</default>
+                <label>Clarion</label>
+            </value>
+            <value>
+                <fullName>Cultured marble</fullName>
+                <default>false</default>
+                <label>Cultured marble</label>
+            </value>
+            <value>
+                <fullName>Daltile</fullName>
+                <default>false</default>
+                <label>Daltile</label>
+            </value>
+            <value>
+                <fullName>Solid surface</fullName>
+                <default>false</default>
+                <label>Solid surface</label>
+            </value>
+            <value>
+                <fullName>Sterling</fullName>
+                <default>false</default>
+                <label>Sterling</label>
+            </value>
+            <value>
+                <fullName>Tile</fullName>
+                <default>false</default>
+                <label>Tile</label>
+            </value>
+            <value>
+                <fullName>Vikrell</fullName>
+                <default>false</default>
+                <label>Vikrell</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

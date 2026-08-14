@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Target_Type__c</fullName>
+    <label>Target Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Bootz Stock</fullName>
+                <default>false</default>
+                <label>Bootz Stock</label>
+            </value>
+            <value>
+                <fullName>Aquatic/Bootz</fullName>
+                <default>false</default>
+                <label>Aquatic/Bootz</label>
+            </value>
+            <value>
+                <fullName>Bootz Distro</fullName>
+                <default>false</default>
+                <label>Bootz Distro</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

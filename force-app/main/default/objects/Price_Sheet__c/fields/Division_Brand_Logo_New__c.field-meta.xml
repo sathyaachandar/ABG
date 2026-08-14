@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Division_Brand_Logo_New__c</fullName>
+    <externalId>false</externalId>
+    <formula>IMAGE(&apos;https://c.na4.content.force.com/servlet/servlet.ImageServer?id=&apos; + 
+Case ( Brand__c , 
+&apos;AQUATIC&apos;, &apos;015Vr000004CACc&amp;oid=00D60000000K286&amp;lastMod=1447262758000&apos;, 
+&apos;AMERICAN STANDARD&apos;, &apos;015Vr00000GzApG&amp;oid=00D60000000K286&amp;lastMod=1768559160000&apos;,
+&apos;BOOTZ&apos;, &apos;015Vr000004CACe&amp;oid=00D60000000K286&amp;lastMod=1447262684000&apos;, 
+&apos;PRAXIS&apos;,&apos;015Vr000004CACl&amp;oid=00D60000000K286&amp;lastMod=1447262636000&apos;,
+&apos;CLARION&apos;, &apos;015Vr000004CACf&amp;oid=00D60000000K286&amp;lastMod=1455657199002&apos;,
+&apos;MAAX&apos;,&apos;015Vr000004CACk&amp;oid=00D60000000K286&amp;lastMod=1455657199002&apos;, 
+&apos;SWAN&apos;, &apos;015Vr000004CACo&amp;oid=00D60000000K286&amp;lastMod=1455657199002&apos;, 
+&apos;AQUARIUS&apos;, &apos;015Vr000004CACb&amp;oid=00D60000000K286&amp;lastMod=1573751329000&apos;, 
+&apos;HAMILTON&apos;,&apos;015Vr000004CACi&amp;oid=00D60000000K286&amp;lastMod=1574459658000&apos;,
+&apos;LAUREL MOUNTAIN&apos;,&apos;015f2000001wiUP&amp;oid=00D60000000K286&amp;lastMod=1573751621000&apos;,
+&apos;RBS&apos;, &apos;015Vr000004CACm&amp;oid=00D60000000K286&amp;lastMod=1574459594000&apos;,
+&apos;ELLAS BUBBLES&apos;,&apos;015f2000001wiUj&amp;oid=00D60000000K286&amp;lastMod=1573751760000&apos;,
+&apos;EZABLE&apos;, &apos;015Vr000004CACg&amp;oid=00D60000000K286&amp;lastMod=1573751680000&apos;,
+&apos;FREEDOM&apos;, &apos;015f2000001wiUo&amp;oid=00D60000000K286&amp;lastMod=1573751824000&apos;,
+&apos;SALO&apos;, &apos;015Vr000004CACn&amp;oid=00D60000000K286&amp;lastMod=1610495191000&apos;,
+&apos;MAAX AKER&apos;, &apos;015Vr000004CACj&amp;oid=00D60000000K286&apos;,
+&apos;MAAX PROFESSIONAL&apos;, &apos;015Vr000004CACk&amp;oid=00D60000000K286&amp;lastMod=1455657199002&apos;,
+&apos;FLORESTONE&apos;, &apos;015Vr000004CACh&amp;oid=00D60000000K286&amp;lastMod=1455657199002&apos;,
+&apos;RENOVATIVE BATH&apos;, &apos;015Vr000004CACm&amp;oid=00D60000000K286&amp;lastMod=1574459594000&apos;,
+&apos;&apos; 
+) + &apos;&apos;,TEXT(Brand__c))</formula>
+    <label>Division Brand Logo New</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

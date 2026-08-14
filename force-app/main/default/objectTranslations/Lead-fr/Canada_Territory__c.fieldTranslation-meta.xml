@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Territoire</label>
+    <name>Canada_Territory__c</name>
+    <picklistValues>
+        <masterLabel>Atlantic: PE, NB, NS, NL</masterLabel>
+        <translation>Atlantique: IPE, NB, NÉ, TNL</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Canada National</masterLabel>
+        <translation><!-- Canada National --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ontario</masterLabel>
+        <translation><!-- Ontario --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Quebec</masterLabel>
+        <translation>Québec</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Territories: NU, YT, NT</masterLabel>
+        <translation><!-- Territories: NU, YT, NT --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>West: BC, AB, SK, MB</masterLabel>
+        <translation>Ouest: CB, AB, SK, MB</translation>
+    </picklistValues>
+</CustomFieldTranslation>

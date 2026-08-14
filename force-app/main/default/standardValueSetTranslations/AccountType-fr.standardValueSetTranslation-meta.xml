@@ -1,0 +1,451 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<StandardValueSetTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <valueTranslation>
+        <masterLabel>ANALYST</masterLabel>
+        <translation><!-- ANALYST --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>ARCH &amp; ENG</masterLabel>
+        <translation><!-- ARCH &amp; ENG --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>ARCHITECT</masterLabel>
+        <translation>Architecte</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>ARCHITECT/DESIGNER</masterLabel>
+        <translation><!-- ARCHITECT/DESIGNER --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>ASSET MANAGEMENT</masterLabel>
+        <translation><!-- ASSET MANAGEMENT --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>ASSISTED LIVING</masterLabel>
+        <translation><!-- ASSISTED LIVING --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>ASURA</masterLabel>
+        <translation><!-- ASURA --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>BOAT BUILDER</masterLabel>
+        <translation><!-- BOAT BUILDER --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>BRAND</masterLabel>
+        <translation><!-- BRAND --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>BUILDER</masterLabel>
+        <translation><!-- BUILDER --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>BUILDING MANAGER</masterLabel>
+        <translation>Gestionnaire immobilier</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>BUILDING MATERIALS</masterLabel>
+        <translation><!-- BUILDING MATERIALS --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>BUILDING SPECIALTY</masterLabel>
+        <translation><!-- BUILDING SPECIALTY --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Builder Next 50</masterLabel>
+        <translation><!-- Builder Next 50 --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Builder Top 10</masterLabel>
+        <translation><!-- Builder Top 10 --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>CD REP</masterLabel>
+        <translation><!-- CD REP --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>CDX</masterLabel>
+        <translation><!-- CDX --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>CODE CONSULTANTS</masterLabel>
+        <translation><!-- CODE CONSULTANTS --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>CODE OFFICIALS</masterLabel>
+        <translation><!-- CODE OFFICIALS --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>COMPETITOR</masterLabel>
+        <translation><!-- COMPETITOR --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>CONSTRUCTION MANAGEMENT</masterLabel>
+        <translation><!-- CONSTRUCTION MANAGEMENT --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>CONSULTANT</masterLabel>
+        <translation><!-- CONSULTANT --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>CONTRACTOR</masterLabel>
+        <translation><!-- CONTRACTOR --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>CORPORATE/REGIONAL OFFICE</masterLabel>
+        <translation><!-- CORPORATE/REGIONAL OFFICE --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>CUSTOMER</masterLabel>
+        <translation><!-- CUSTOMER --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>DESIGN/BUILD</masterLabel>
+        <translation><!-- DESIGN/BUILD --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>DESIGNER</masterLabel>
+        <translation>Designer</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>DEVELOPER</masterLabel>
+        <translation>Promoteur immobilier</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>DIGITAL</masterLabel>
+        <translation><!-- DIGITAL --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>DIRECT BUILDER</masterLabel>
+        <translation><!-- DIRECT BUILDER --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>DIRECT PLUMBER</masterLabel>
+        <translation><!-- DIRECT PLUMBER --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>DISTRIBUTION CENTER</masterLabel>
+        <translation><!-- DISTRIBUTION CENTER --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>DME</masterLabel>
+        <translation><!-- DME --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>E-COMMERCE</masterLabel>
+        <translation>E-commerce</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>ELC</masterLabel>
+        <translation><!-- ELC --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>ENGINEER</masterLabel>
+        <translation><!-- ENGINEER --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>ENGINEERING/MECHANICAL FIRMS</masterLabel>
+        <translation><!-- ENGINEERING/MECHANICAL FIRMS --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>EXPORTER</masterLabel>
+        <translation><!-- EXPORTER --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>FABRICATOR</masterLabel>
+        <translation><!-- FABRICATOR --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>FABRICATOR/INSTALLER</masterLabel>
+        <translation><!-- FABRICATOR/INSTALLER --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>FF&amp;E</masterLabel>
+        <translation><!-- FF&amp;E --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>FIXTURE MANUFACTURER</masterLabel>
+        <translation><!-- FIXTURE MANUFACTURER --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>GENERAL ARCHITECT</masterLabel>
+        <translation><!-- GENERAL ARCHITECT --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>GENERAL CONTRACTOR</masterLabel>
+        <translation><!-- GENERAL CONTRACTOR --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>GLASS</masterLabel>
+        <translation><!-- GLASS --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>GLASS CONTRACTORS/INSTALLERS</masterLabel>
+        <translation><!-- GLASS CONTRACTORS/INSTALLERS --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>GLASS WHOLESALE</masterLabel>
+        <translation><!-- GLASS WHOLESALE --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>HOME CENTER</masterLabel>
+        <translation><!-- HOME CENTER --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>HOME MOD</masterLabel>
+        <translation><!-- HOME MOD --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>HOSPITALITY</masterLabel>
+        <translation><!-- HOSPITALITY --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>HOTEL</masterLabel>
+        <translation><!-- HOTEL --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>INTEGRATOR</masterLabel>
+        <translation><!-- INTEGRATOR --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>INTERIOR DESIGNER</masterLabel>
+        <translation><!-- INTERIOR DESIGNER --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>INVESTOR</masterLabel>
+        <translation><!-- INVESTOR --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Interior Design Firm</masterLabel>
+        <translation><!-- Interior Design Firm --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>KITCHEN / BATH SPECIALTY</masterLabel>
+        <translation><!-- KITCHEN / BATH SPECIALTY --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>MANAGEMENT COMPANIES</masterLabel>
+        <translation><!-- MANAGEMENT COMPANIES --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>MANUFACTURED HOUSING DISTRIBUTOR</masterLabel>
+        <translation><!-- MANUFACTURED HOUSING DISTRIBUTOR --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>MANUFACTURED STRUCTURES</masterLabel>
+        <translation><!-- MANUFACTURED STRUCTURES --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>MANUFACTURED STRUCTURES REP</masterLabel>
+        <translation><!-- MANUFACTURED STRUCTURES REP --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>MANUFACTURER</masterLabel>
+        <translation><!-- MANUFACTURER --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>MECHANICAL CONTRACTOR</masterLabel>
+        <translation><!-- MECHANICAL CONTRACTOR --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>MF ARCHITECT</masterLabel>
+        <translation><!-- MF ARCHITECT --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>MH AFTERMARKET</masterLabel>
+        <translation><!-- MH AFTERMARKET --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>MISCELLANEOUS</masterLabel>
+        <translation><!-- MISCELLANEOUS --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>MOBILITY DEALER</masterLabel>
+        <translation><!-- MOBILITY DEALER --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>MODULAR</masterLabel>
+        <translation><!-- MODULAR --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>MRO</masterLabel>
+        <translation>MRO</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>MULTI-FAMILY DEVELOPER</masterLabel>
+        <translation><!-- MULTI-FAMILY DEVELOPER --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>MULTI-FAMILY MECHANICAL/PLUMBER</masterLabel>
+        <translation><!-- MULTI-FAMILY MECHANICAL/PLUMBER --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>MULTI-FAMILY OWNER</masterLabel>
+        <translation><!-- MULTI-FAMILY OWNER --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>OEM</masterLabel>
+        <translation><!-- OEM --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>OEM MANUFACTURER</masterLabel>
+        <translation><!-- OEM MANUFACTURER --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>ONLINE RETAIL</masterLabel>
+        <translation><!-- ONLINE RETAIL --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>OTHER</masterLabel>
+        <translation><!-- OTHER --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>OWNER</masterLabel>
+        <translation>Propriétaire</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>OWNERSHIP</masterLabel>
+        <translation><!-- OWNERSHIP --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>PARTNER</masterLabel>
+        <translation><!-- PARTNER --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>PLUMBER</masterLabel>
+        <translation><!-- PLUMBER --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>PLUMBING</masterLabel>
+        <translation><!-- PLUMBING --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>PLUMBING CONTRACTORS</masterLabel>
+        <translation><!-- PLUMBING CONTRACTORS --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>PLUMBING ENGINEER</masterLabel>
+        <translation>Ingénieur en plomberie</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>POD BUILDER</masterLabel>
+        <translation><!-- POD BUILDER --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>PRESS</masterLabel>
+        <translation><!-- PRESS --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>PRIVATE LABEL</masterLabel>
+        <translation><!-- PRIVATE LABEL --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>PROCUREMENT</masterLabel>
+        <translation><!-- PROCUREMENT --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>PROJECT MANAGEMENT FIRM</masterLabel>
+        <translation><!-- PROJECT MANAGEMENT FIRM --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>PROSPECT</masterLabel>
+        <translation><!-- PROSPECT --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>QUOTE SPECIFIER</masterLabel>
+        <translation><!-- QUOTE SPECIFIER --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>RECREATIONAL VEHICLE</masterLabel>
+        <translation><!-- RECREATIONAL VEHICLE --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>REIT</masterLabel>
+        <translation><!-- REIT --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>REMODELER</masterLabel>
+        <translation><!-- REMODELER --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>REP</masterLabel>
+        <translation><!-- REP --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>REPAIR AGENCY</masterLabel>
+        <translation><!-- REPAIR AGENCY --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>RESELLER</masterLabel>
+        <translation><!-- RESELLER --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>RESIDENTIAL</masterLabel>
+        <translation><!-- RESIDENTIAL --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>RETAIL</masterLabel>
+        <translation>Commerce de détail</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>RETAIL REP</masterLabel>
+        <translation><!-- RETAIL REP --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>SENIOR LIVING</masterLabel>
+        <translation><!-- SENIOR LIVING --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>SF ARCHITECT</masterLabel>
+        <translation><!-- SF ARCHITECT --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>SHOWER DOOR SPECIALTY</masterLabel>
+        <translation><!-- SHOWER DOOR SPECIALTY --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>SHOWROOM (INDEPENDENT)</masterLabel>
+        <translation>Salle de montre indépendante</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>SHOWROOM (K&amp;B)</masterLabel>
+        <translation><!-- SHOWROOM (K&amp;B) --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>SHOWROOM (WHOLESALE)</masterLabel>
+        <translation>Salle de montre grossiste</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>SPEC WRITER</masterLabel>
+        <translation><!-- SPEC WRITER --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>STALL MANUFACTURER</masterLabel>
+        <translation><!-- STALL MANUFACTURER --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>TILE / MARBLE</masterLabel>
+        <translation><!-- TILE / MARBLE --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>UNDEFINED</masterLabel>
+        <translation><!-- UNDEFINED --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>UNIVERSITY</masterLabel>
+        <translation><!-- UNIVERSITY --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>WALK IN TUB DEALER</masterLabel>
+        <translation><!-- WALK IN TUB DEALER --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>WHOLESALER</masterLabel>
+        <translation>Grossiste</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>WINDOW / DOOR COMPANY</masterLabel>
+        <translation><!-- WINDOW / DOOR COMPANY --></translation>
+    </valueTranslation>
+</StandardValueSetTranslation>

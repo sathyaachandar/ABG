@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Market_Type__c</fullName>
+    <label>Market Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>$$ DO NOT QUOTE $$</fullName>
+                <default>false</default>
+                <label>$$ DO NOT QUOTE $$</label>
+            </value>
+            <value>
+                <fullName>3rd Party Management HOSP</fullName>
+                <default>false</default>
+                <label>3rd Party Management HOSP</label>
+            </value>
+            <value>
+                <fullName>Architect/Specifier</fullName>
+                <default>false</default>
+                <label>Architect/Specifier</label>
+            </value>
+            <value>
+                <fullName>Building Supply Company</fullName>
+                <default>false</default>
+                <label>Building Supply Company</label>
+            </value>
+            <value>
+                <fullName>Colleague - Competitor</fullName>
+                <default>false</default>
+                <label>Colleague - Competitor</label>
+            </value>
+            <value>
+                <fullName>Developer</fullName>
+                <default>false</default>
+                <label>Developer</label>
+            </value>
+            <value>
+                <fullName>FF&amp;E</fullName>
+                <default>false</default>
+                <label>FF&amp;E</label>
+            </value>
+            <value>
+                <fullName>GC - Hospitality - New Construction</fullName>
+                <default>false</default>
+                <label>GC - Hospitality - New Construction</label>
+            </value>
+            <value>
+                <fullName>GC - Hospitality - Renovators</fullName>
+                <default>false</default>
+                <label>GC - Hospitality - Renovators</label>
+            </value>
+            <value>
+                <fullName>GC - MultiFamily - New Construction</fullName>
+                <default>false</default>
+                <label>GC - MultiFamily - New Construction</label>
+            </value>
+            <value>
+                <fullName>GC – Multifamily – New Construction</fullName>
+                <default>false</default>
+                <label>GC – Multifamily – New Construction</label>
+            </value>
+            <value>
+                <fullName>GC - MultiFamily - Renovators</fullName>
+                <default>false</default>
+                <label>GC - MultiFamily - Renovators</label>
+            </value>
+            <value>
+                <fullName>GC - Student Housing</fullName>
+                <default>false</default>
+                <label>GC - Student Housing</label>
+            </value>
+            <value>
+                <fullName>Granite Fabricator</fullName>
+                <default>false</default>
+                <label>Granite Fabricator</label>
+            </value>
+            <value>
+                <fullName>Healthcare - Senior Living</fullName>
+                <default>false</default>
+                <label>Healthcare - Senior Living</label>
+            </value>
+            <value>
+                <fullName>Hotel Brand (Corporate)</fullName>
+                <default>false</default>
+                <label>Hotel Brand (Corporate)</label>
+            </value>
+            <value>
+                <fullName>Hotel Owner - Group</fullName>
+                <default>false</default>
+                <label>Hotel Owner - Group</label>
+            </value>
+            <value>
+                <fullName>Hotel Owner - Single</fullName>
+                <default>false</default>
+                <label>Hotel Owner - Single</label>
+            </value>
+            <value>
+                <fullName>Installer</fullName>
+                <default>false</default>
+                <label>Installer</label>
+            </value>
+            <value>
+                <fullName>Insurance Restoration</fullName>
+                <default>false</default>
+                <label>Insurance Restoration</label>
+            </value>
+            <value>
+                <fullName>Int&apos;l. Wholesale Account</fullName>
+                <default>false</default>
+                <label>Int&apos;l. Wholesale Account</label>
+            </value>
+            <value>
+                <fullName>Interior Designer</fullName>
+                <default>false</default>
+                <label>Interior Designer</label>
+            </value>
+            <value>
+                <fullName>Logistics Co</fullName>
+                <default>false</default>
+                <label>Logistics Co</label>
+            </value>
+            <value>
+                <fullName>Mechanical CONTRACTOR</fullName>
+                <default>false</default>
+                <label>Mechanical CONTRACTOR</label>
+            </value>
+            <value>
+                <fullName>Mechanical ENGINEER</fullName>
+                <default>false</default>
+                <label>Mechanical ENGINEER</label>
+            </value>
+            <value>
+                <fullName>MF Developer – New Construction</fullName>
+                <default>false</default>
+                <label>MF Developer – New Construction</label>
+            </value>
+            <value>
+                <fullName>MF Owner/Operator</fullName>
+                <default>false</default>
+                <label>MF Owner/Operator</label>
+            </value>
+            <value>
+                <fullName>MultiFamily Developer</fullName>
+                <default>false</default>
+                <label>MultiFamily Developer</label>
+            </value>
+            <value>
+                <fullName>OOB - Out of Business</fullName>
+                <default>false</default>
+                <label>OOB - Out of Business</label>
+            </value>
+            <value>
+                <fullName>Plumbing Contractor</fullName>
+                <default>false</default>
+                <label>Plumbing Contractor</label>
+            </value>
+            <value>
+                <fullName>Plumbing Supply Co</fullName>
+                <default>false</default>
+                <label>Plumbing Supply Co</label>
+            </value>
+            <value>
+                <fullName>POD Builder - BATHROOM</fullName>
+                <default>false</default>
+                <label>POD Builder - BATHROOM</label>
+            </value>
+            <value>
+                <fullName>POD Builder - Other</fullName>
+                <default>false</default>
+                <label>POD Builder - Other</label>
+            </value>
+            <value>
+                <fullName>Real Estate Investment Trust</fullName>
+                <default>false</default>
+                <label>Real Estate Investment Trust</label>
+            </value>
+            <value>
+                <fullName>Repair Technician</fullName>
+                <default>false</default>
+                <label>Repair Technician</label>
+            </value>
+            <value>
+                <fullName>Resort Operator</fullName>
+                <default>false</default>
+                <label>Resort Operator</label>
+            </value>
+            <value>
+                <fullName>Sales Rep</fullName>
+                <default>false</default>
+                <label>Sales Rep</label>
+            </value>
+            <value>
+                <fullName>Shower Glass INSTALLER</fullName>
+                <default>false</default>
+                <label>Shower Glass INSTALLER</label>
+            </value>
+            <value>
+                <fullName>Shower Glass VENDOR</fullName>
+                <default>false</default>
+                <label>Shower Glass VENDOR</label>
+            </value>
+            <value>
+                <fullName>Single Family Home Builder</fullName>
+                <default>false</default>
+                <label>Single Family Home Builder</label>
+            </value>
+            <value>
+                <fullName>Tile Contractor</fullName>
+                <default>false</default>
+                <label>Tile Contractor</label>
+            </value>
+            <value>
+                <fullName>Vacation Ownership Club</fullName>
+                <default>false</default>
+                <label>Vacation Ownership Club</label>
+            </value>
+            <value>
+                <fullName>Vendor</fullName>
+                <default>false</default>
+                <label>Vendor</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

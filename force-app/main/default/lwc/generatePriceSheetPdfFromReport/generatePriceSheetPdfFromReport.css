@@ -1,0 +1,29 @@
+/* Animation: Fade In + Slide Up */
+.animate-fade-in-up {
+    animation: fadeInUp 0.5s cubic-bezier(0.4, 0.0, 0.2, 1) forwards;
+    opacity: 0; 
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Table Container */
+.table-container {
+    transition: all 0.3s ease-in-out;
+    position: relative; 
+    z-index: 0; /* Ensure this stays below the dropdowns */
+}
+
+/* NEW: Controls Container to fix Dropdown overlap */
+.controls-container {
+    position: relative;
+    z-index: 1000; /* High value ensures dropdowns float OVER the table */
+}

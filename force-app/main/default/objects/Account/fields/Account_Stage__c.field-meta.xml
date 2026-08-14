@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Account_Stage__c</fullName>
+    <description>Select current category</description>
+    <inlineHelpText>Select for the list the category that most applies to this account.  &quot;WSD&quot; means With Sister Division&quot;</inlineHelpText>
+    <label>Account Status</label>
+    <required>false</required>
+    <trackFeedHistory>true</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>ACTIVE</fullName>
+                <default>false</default>
+                <label>ACTIVE</label>
+            </value>
+            <value>
+                <fullName>TARGET</fullName>
+                <default>false</default>
+                <label>TARGET</label>
+            </value>
+            <value>
+                <fullName>PROSPECT</fullName>
+                <default>false</default>
+                <label>PROSPECT</label>
+            </value>
+            <value>
+                <fullName>JOB ONLY</fullName>
+                <default>false</default>
+                <label>JOB ONLY</label>
+            </value>
+            <value>
+                <fullName>ACTIVE-SISTER DIV</fullName>
+                <default>false</default>
+                <label>ACTIVE-SISTER DIV</label>
+            </value>
+            <value>
+                <fullName>COMMITTED</fullName>
+                <default>false</default>
+                <label>COMMITTED</label>
+            </value>
+            <value>
+                <fullName>COMPETITION - Do not put on distribution list</fullName>
+                <default>false</default>
+                <label>COMPETITION - Do not put on distribution list</label>
+            </value>
+            <value>
+                <fullName>DISQUALIFIED</fullName>
+                <default>false</default>
+                <label>DISQUALIFIED</label>
+            </value>
+            <value>
+                <fullName>LOST</fullName>
+                <default>false</default>
+                <label>LOST</label>
+            </value>
+            <value>
+                <fullName>NETWORKING PARTNER</fullName>
+                <default>false</default>
+                <label>NETWORKING PARTNER</label>
+            </value>
+            <value>
+                <fullName>RELOCATION TARGET</fullName>
+                <default>false</default>
+                <label>RELOCATION TARGET</label>
+            </value>
+            <value>
+                <fullName>TERMINATED</fullName>
+                <default>false</default>
+                <label>TERMINATED</label>
+            </value>
+            <value>
+                <fullName>WORKING RELATIONSHIP</fullName>
+                <default>false</default>
+                <label>WORKING RELATIONSHIP</label>
+            </value>
+            <value>
+                <fullName>ACTIVE/STOCKING</fullName>
+                <default>false</default>
+                <label>ACTIVE/STOCKING</label>
+            </value>
+            <value>
+                <fullName>JOB</fullName>
+                <default>false</default>
+                <label>JOB</label>
+            </value>
+            <value>
+                <fullName>MS TARGET(2)</fullName>
+                <default>false</default>
+                <label>MS TARGET(2)</label>
+            </value>
+            <value>
+                <fullName>LOCATION CLOSED</fullName>
+                <default>false</default>
+                <label>LOCATION CLOSED</label>
+            </value>
+            <value>
+                <fullName>INACTIVE</fullName>
+                <default>false</default>
+                <label>INACTIVE</label>
+            </value>
+            <value>
+                <fullName>SPEC WORK</fullName>
+                <default>false</default>
+                <label>SPEC WORK</label>
+            </value>
+            <value>
+                <fullName>TEAM TARGET</fullName>
+                <default>false</default>
+                <label>TEAM TARGET</label>
+            </value>
+            <value>
+                <fullName>INSTALLED SHOWER DOOR TARGET</fullName>
+                <default>false</default>
+                <label>INSTALLED SHOWER DOOR TARGET</label>
+            </value>
+            <value>
+                <fullName>CONSULT</fullName>
+                <default>false</default>
+                <label>CONSULT</label>
+            </value>
+            <value>
+                <fullName>CLOSE</fullName>
+                <default>false</default>
+                <label>CLOSE</label>
+            </value>
+            <value>
+                <fullName>GROW</fullName>
+                <default>false</default>
+                <label>GROW</label>
+            </value>
+            <value>
+                <fullName>OUT OF BUSINESS</fullName>
+                <default>false</default>
+                <label>OUT OF BUSINESS</label>
+            </value>
+            <value>
+                <fullName>SOLD/ACQUIRED</fullName>
+                <default>false</default>
+                <label>SOLD/ACQUIRED</label>
+            </value>
+            <value>
+                <fullName>BIG BUILDER TARGET</fullName>
+                <default>false</default>
+                <label>BIG BUILDER TARGET</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

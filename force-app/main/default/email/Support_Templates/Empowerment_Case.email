@@ -1,0 +1,9 @@
+Dear CCM,
+
+An empowerment case {!Case.CaseNumber} has been created by {!Case.CreatedBy} for account {!Case.Account}.
+
+Brand: {!Case.Division_Brand__c}
+Plant: {!Case.Plant__c}
+Description: {!Case.Description}
+
+Additional Details can be viewed in SF {!Case.Link}.

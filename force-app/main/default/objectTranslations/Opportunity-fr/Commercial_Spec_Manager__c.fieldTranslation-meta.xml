@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Commercial Spec Manager --></label>
+    <name>Commercial_Spec_Manager__c</name>
+    <picklistValues>
+        <masterLabel>Andrew Sharpe</masterLabel>
+        <translation><!-- Andrew Sharpe --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Christina Kirby</masterLabel>
+        <translation><!-- Christina Kirby --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dan Ford</masterLabel>
+        <translation><!-- Dan Ford --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jourdan Merritt</masterLabel>
+        <translation><!-- Jourdan Merritt --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>None</masterLabel>
+        <translation><!-- None --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ray Ferri</masterLabel>
+        <translation><!-- Ray Ferri --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rita Kuhn</masterLabel>
+        <translation><!-- Rita Kuhn --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

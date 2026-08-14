@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Profile_Names__c</fullName>
+    <description>The names of the Profile where the List View will be applicable. Enter them in a comma, separated list, example: Admin, Admin2, Admin3</description>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <inlineHelpText>The names of the Profile where the List View will be applicable. Enter them in a comma, separated list, example: Admin, Admin2, Admin3</inlineHelpText>
+    <label>Profile Names</label>
+    <length>131072</length>
+    <type>LongTextArea</type>
+    <visibleLines>3</visibleLines>
+</CustomField>

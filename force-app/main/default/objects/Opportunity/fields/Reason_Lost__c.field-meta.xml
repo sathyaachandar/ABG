@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Reason_Lost__c</fullName>
+    <label>Reason Lost</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>StageName</controllingField>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Brand Preference</fullName>
+                <default>false</default>
+                <label>Brand Preference</label>
+            </value>
+            <value>
+                <fullName>Budget Cut / Project Canceled</fullName>
+                <default>false</default>
+                <label>Budget Cut / Project Canceled</label>
+            </value>
+            <value>
+                <fullName>GC/Developer Already Had Vendor</fullName>
+                <default>false</default>
+                <label>GC/Developer Already Had Vendor</label>
+            </value>
+            <value>
+                <fullName>Lack of Approved Vendor Status</fullName>
+                <default>false</default>
+                <label>Lack of Approved Vendor Status</label>
+            </value>
+            <value>
+                <fullName>Lost to ABG Direct Team</fullName>
+                <default>false</default>
+                <label>Lost to ABG Direct Team</label>
+            </value>
+            <value>
+                <fullName>Mincey Specified</fullName>
+                <default>false</default>
+                <label>Mincey Specified</label>
+            </value>
+            <value>
+                <fullName>Other Product Specified</fullName>
+                <default>false</default>
+                <label>Other Product Specified</label>
+            </value>
+            <value>
+                <fullName>Pricing - China</fullName>
+                <default>false</default>
+                <label>Pricing - China</label>
+            </value>
+            <value>
+                <fullName>Pricing - Mexico</fullName>
+                <default>false</default>
+                <label>Pricing - Mexico</label>
+            </value>
+            <value>
+                <fullName>Pricing - Mincey</fullName>
+                <default>false</default>
+                <label>Pricing - Mincey</label>
+            </value>
+            <value>
+                <fullName>Pricing - MPL</fullName>
+                <default>false</default>
+                <label>Pricing - MPL</label>
+            </value>
+            <value>
+                <fullName>Pricing - Other competitor</fullName>
+                <default>false</default>
+                <label>Pricing - Other competitor</label>
+            </value>
+            <value>
+                <fullName>Product Lead Time / Availability</fullName>
+                <default>false</default>
+                <label>Product Lead Time / Availability</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Closed Lost</controllingFieldValue>
+            <valueName>Brand Preference</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed Lost</controllingFieldValue>
+            <valueName>Budget Cut / Project Canceled</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed Lost</controllingFieldValue>
+            <valueName>GC/Developer Already Had Vendor</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed Lost</controllingFieldValue>
+            <valueName>Lack of Approved Vendor Status</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed Lost</controllingFieldValue>
+            <valueName>Lost to ABG Direct Team</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed Lost</controllingFieldValue>
+            <valueName>Mincey Specified</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed Lost</controllingFieldValue>
+            <valueName>Other Product Specified</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed Lost</controllingFieldValue>
+            <valueName>Pricing - China</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed Lost</controllingFieldValue>
+            <valueName>Pricing - Mexico</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed Lost</controllingFieldValue>
+            <valueName>Pricing - Mincey</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed Lost</controllingFieldValue>
+            <valueName>Pricing - MPL</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed Lost</controllingFieldValue>
+            <valueName>Pricing - Other competitor</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed Lost</controllingFieldValue>
+            <valueName>Product Lead Time / Availability</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

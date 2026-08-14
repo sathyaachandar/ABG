@@ -1,0 +1,8 @@
+A new quote request has been created by Nick Kline.
+
+Opportunity Name - {!Opportunity.Name}
+Bid Due Date - {!Opportunity.Bid_Due_Date__c}
+
+For more information please click on the following link {!Opportunity.Link}.
+
+Best regards,

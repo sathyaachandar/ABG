@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Pick as many brands as applicable --></help>
+    <label><!-- Target Brand(s) --></label>
+    <name>Target_Brand__c</name>
+    <picklistValues>
+        <masterLabel>AZ SD</masterLabel>
+        <translation><!-- AZ SD --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DL SD</masterLabel>
+        <translation><!-- DL SD --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Maax</masterLabel>
+        <translation><!-- Maax --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Maax SD</masterLabel>
+        <translation><!-- Maax SD --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Maidstone</masterLabel>
+        <translation><!-- Maidstone --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mr. Steam</masterLabel>
+        <translation><!-- Mr. Steam --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Swan</masterLabel>
+        <translation><!-- Swan --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

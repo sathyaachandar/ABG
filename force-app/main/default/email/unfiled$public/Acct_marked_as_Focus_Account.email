@@ -1,0 +1,8 @@
+The following account has been marked as a Focus Account {!Account.Name}
+
+Focus Plant: {!Account.Focus_Plant__c}
+Date Added: {!Account.Date_Added_to_Focus_List__c}
+Reason Added: {!Account.Reason_Added_to_Focus_List__c}
+Regional Director: {!Account.Regional_Director__c}
+
+To view the account details you may click on the following link {!Account.Link}.

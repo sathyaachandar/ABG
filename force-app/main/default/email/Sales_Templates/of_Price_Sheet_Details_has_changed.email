@@ -1,0 +1,5 @@
+This is a notification a Price Sheet Detail has been deleted from {!Price_Sheet__c.Name}.  The number of Price Sheet Details has changed FROM {!Price_Sheet__c.Price_Sheet_Details__c} TO {!Price_Sheet__c.Detail_Trigger__c}.  
+<br>
+<br>
+To see an updated list of Price Sheet Details, please review the Price Sheet at this link: 
+{!Price_Sheet__c.Link}

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Payment_Sent_Via__c</fullName>
+    <label>Payment Sent Via</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Mail Check to ABG Director/Rep</fullName>
+                <default>false</default>
+                <label>Mail Check to ABG Director/Rep</label>
+            </value>
+            <value>
+                <fullName>Pay Via ACH</fullName>
+                <default>false</default>
+                <label>Pay Via ACH</label>
+            </value>
+            <value>
+                <fullName>Mail Directly To Customer</fullName>
+                <default>false</default>
+                <label>Mail Directly To Customer</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

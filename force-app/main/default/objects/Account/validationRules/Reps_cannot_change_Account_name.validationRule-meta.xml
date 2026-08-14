@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Reps_cannot_change_Account_name</fullName>
+    <active>false</active>
+    <description>Do not allow Rep Agencies to change Account names</description>
+    <errorConditionFormula>AND(
+ISCHANGED( Name ),
+CONTAINS( $Profile.Name , &quot;Partner&quot;) 
+)</errorConditionFormula>
+    <errorMessage>Please do not change the Account name</errorMessage>
+</ValidationRule>

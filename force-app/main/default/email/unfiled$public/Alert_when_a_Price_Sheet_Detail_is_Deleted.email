@@ -1,0 +1,5 @@
+This is a notification that a Price Sheet Detail has been deleted. It's values were:
+<p>Brand: {!Price_Sheet_Details__c.Brand__c}
+<p>Price Sheet Product: {!Price_Sheet_Details__c.Name}
+<p>Price Sheet Name: {!Price_Sheet_Details__c.Net_Sheet__c}
+<p>Account: {!Price_Sheet_Details__c.Account__c}

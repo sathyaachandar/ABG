@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- If there&apos;s a date in this box, that means we have received the bid back from the Take-Off team, and the Estimator is prepping the quote. Once the Estimator has completed the quote, switch the Opportunity Stage to &quot;Quote READY.&quot; --></help>
+    <label><!-- Bid RETURN Date --></label>
+    <name>Hosp_Bid_Return_Date__c</name>
+</CustomFieldTranslation>

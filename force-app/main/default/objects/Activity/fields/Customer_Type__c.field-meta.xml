@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Customer_Type__c</fullName>
+    <label>Customer Type</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>A&amp;D</fullName>
+                <default>false</default>
+                <label>A&amp;D</label>
+            </value>
+            <value>
+                <fullName>Showroom</fullName>
+                <default>false</default>
+                <label>Showroom</label>
+            </value>
+            <value>
+                <fullName>Fabricator</fullName>
+                <default>false</default>
+                <label>Fabricator</label>
+            </value>
+            <value>
+                <fullName>Builder/Developer</fullName>
+                <default>false</default>
+                <label>Builder/Developer</label>
+            </value>
+            <value>
+                <fullName>Building Product Distributor</fullName>
+                <default>false</default>
+                <label>Building Product Distributor</label>
+            </value>
+            <value>
+                <fullName>Plumber</fullName>
+                <default>false</default>
+                <label>Plumber</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

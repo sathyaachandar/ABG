@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Dreamline_CAN_Product__c</fullName>
+    <label>Dreamline CAN - Product</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Shower Door</fullName>
+                <default>false</default>
+                <label>Shower Door</label>
+            </value>
+            <value>
+                <fullName>Shower Enclosure</fullName>
+                <default>false</default>
+                <label>Shower Enclosure</label>
+            </value>
+            <value>
+                <fullName>Shower Wall</fullName>
+                <default>false</default>
+                <label>Shower Wall</label>
+            </value>
+            <value>
+                <fullName>Shower Base</fullName>
+                <default>false</default>
+                <label>Shower Base</label>
+            </value>
+            <value>
+                <fullName>Shower Kit</fullName>
+                <default>false</default>
+                <label>Shower Kit</label>
+            </value>
+            <value>
+                <fullName>Shower Faucet</fullName>
+                <default>false</default>
+                <label>Shower Faucet</label>
+            </value>
+            <value>
+                <fullName>Bathtub</fullName>
+                <default>false</default>
+                <label>Bathtub</label>
+            </value>
+            <value>
+                <fullName>Tub Door</fullName>
+                <default>false</default>
+                <label>Tub Door</label>
+            </value>
+            <value>
+                <fullName>Tub Wall</fullName>
+                <default>false</default>
+                <label>Tub Wall</label>
+            </value>
+            <value>
+                <fullName>Tub Kit</fullName>
+                <default>false</default>
+                <label>Tub Kit</label>
+            </value>
+            <value>
+                <fullName>Vanity</fullName>
+                <default>false</default>
+                <label>Vanity</label>
+            </value>
+            <value>
+                <fullName>Sink</fullName>
+                <default>false</default>
+                <label>Sink</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

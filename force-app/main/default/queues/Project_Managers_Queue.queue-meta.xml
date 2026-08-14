@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Queue xmlns="http://soap.sforce.com/2006/04/metadata">
+    <doesIncludeBosses>true</doesIncludeBosses>
+    <doesSendEmailToMembers>false</doesSendEmailToMembers>
+    <email>projectmanagers@americanbathgroup.com</email>
+    <name>Project Managers Queue</name>
+    <queueMembers>
+        <roles>
+            <role>System_Administrator</role>
+        </roles>
+        <users>
+            <user>bplunkett@americanbathgroup.com2</user>
+            <user>kcherry@americanbathgroup.com</user>
+            <user>rkuhn@cdbathware.com</user>
+        </users>
+    </queueMembers>
+    <queueSobject>
+        <sobjectType>Case</sobjectType>
+    </queueSobject>
+</Queue>

@@ -1,0 +1,14 @@
+<html>
+<head>
+	<title></title>
+</head>
+<body style="height: auto; min-height: auto;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="font-size:14px;">Greeting [Name}<br />
+<br />
+Regarding PO# <strong>[Insert PO#]</strong>, it does not currently meet the shipping requirements for a full or half truckload. To assist in reaching the required capacity, you can use our Freight Calculator, linked below:<br />
+<br />
+<a href="https://app-truckloadcalculator-prod-eastus-chaah2csbhf8h5fs.eastus-01.azurewebsites.net/" style="color:#467886; text-decoration:underline">https://app-truckloadcalculator-prod-eastus-chaah2csbhf8h5fs.eastus-01.azurewebsites.net/</a><br />
+<br />
+I appreciate your help with this order, Please don't hesitate to reach out if you have any questions.<br />
+<br />
+Thank you</span></span></body>
+</html>

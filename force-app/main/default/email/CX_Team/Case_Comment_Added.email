@@ -1,0 +1,5 @@
+A case comment has been added to Case# {!Case.CaseNumber} for {!Account.Name}.
+
+Case Comment: {!Case.Last_Case_Comment}
+
+Please refer to the following link for more details: {!Case.Link}

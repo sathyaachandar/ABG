@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AssetServicedById</fullName>
+    <inlineHelpText>This points to Contracting Company which provided service to the asset</inlineHelpText>
+    <trackHistory>true</trackHistory>
+    <type>Lookup</type>
+</CustomField>

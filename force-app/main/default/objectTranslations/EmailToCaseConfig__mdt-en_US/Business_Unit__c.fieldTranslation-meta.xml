@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Business Unit --></label>
+    <name>Business_Unit__c</name>
+    <picklistValues>
+        <masterLabel>AM STAND CAN</masterLabel>
+        <translation><!-- AM STAND CAN --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AM STAND US</masterLabel>
+        <translation><!-- AM STAND US --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AQUATIC</masterLabel>
+        <translation><!-- AQUATIC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BOOTZ</masterLabel>
+        <translation><!-- BOOTZ --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CLARION</masterLabel>
+        <translation><!-- CLARION --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>COASTAL</masterLabel>
+        <translation><!-- COASTAL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DREAMLINE</masterLabel>
+        <translation><!-- DREAMLINE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FLORESTONE</masterLabel>
+        <translation><!-- FLORESTONE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>IMI</masterLabel>
+        <translation><!-- IMI --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MAAX</masterLabel>
+        <translation><!-- MAAX --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MAAX US</masterLabel>
+        <translation><!-- MAAX US --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MR STEAM</masterLabel>
+        <translation><!-- MR STEAM --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NEPTUNE</masterLabel>
+        <translation><!-- NEPTUNE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PRAXIS</masterLabel>
+        <translation><!-- PRAXIS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SWAN</masterLabel>
+        <translation><!-- SWAN --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>VINTAGE</masterLabel>
+        <translation><!-- VINTAGE --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

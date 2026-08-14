@@ -1,0 +1,7 @@
+An order has been assigned to:
+
+Company: {!Orders__c.Account__c}
+
+Order#: {!Orders__c.Name}
+
+The order can be accessible by clicking on the following link {!Orders__c.Link}

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Current Year Final Approved Sales Total - minimum $150K annual sale required to quality for rebate --></help>
+    <label><!-- CY Final Approved Sales Total --></label>
+    <name>CY_Final_Approved_Sales_Total__c</name>
+</CustomFieldTranslation>

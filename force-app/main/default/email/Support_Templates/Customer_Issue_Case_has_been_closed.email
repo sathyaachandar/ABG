@@ -1,0 +1,3 @@
+The following  Case# {!Case.CaseNumber} for {!Account.Name} account has been resolved.
+
+You may view additional case details via the following link {!Case.Link}

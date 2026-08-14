@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Role xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseAccessLevel>None</caseAccessLevel>
+    <contactAccessLevel>None</contactAccessLevel>
+    <description>TECH ACCOUNTS Partner User</description>
+    <mayForecastManagerShare>false</mayForecastManagerShare>
+    <name>TECH ACCOUNTS Partner User</name>
+    <opportunityAccessLevel>None</opportunityAccessLevel>
+    <parentRole>American_Bath_Group_HIerarchy</parentRole>
+</Role>

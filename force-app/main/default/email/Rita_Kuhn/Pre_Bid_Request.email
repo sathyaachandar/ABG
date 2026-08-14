@@ -1,0 +1,8 @@
+Hello
+
+Please see attached Request for Quote for {!Opportunity.Name}. ABG is the basis of design of this project. The bid date is {!Opportunity.Bid_Date__c}. Please use the attached RFQ to request a quote for your commercial wholesalers before the bid date.
+
+If you have any questions please reply to this email.
+
+Thank you,
+{!Opportunity.Commercial_Project_Manager__c}

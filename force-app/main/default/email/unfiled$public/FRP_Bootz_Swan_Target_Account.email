@@ -1,0 +1,9 @@
+Hello,
+
+The most recent logged Activity on the following target Account, {!Account.Name}, is 60 days or older. Please log a new Activity.
+
+You may click on the following link to be directed to the Account: {!Account.Link}
+
+
+Thank you,
+Management

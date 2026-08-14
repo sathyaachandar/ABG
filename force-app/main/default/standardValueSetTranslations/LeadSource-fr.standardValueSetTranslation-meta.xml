@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<StandardValueSetTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <valueTranslation>
+        <masterLabel>AAHOA</masterLabel>
+        <translation><!-- AAHOA --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>ABG Trailer</masterLabel>
+        <translation><!-- ABG Trailer --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>ABGH Website – Contact Us Form</masterLabel>
+        <translation><!-- ABGH Website – Contact Us Form --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>ABGH Website – Get a Quote Form</masterLabel>
+        <translation><!-- ABGH Website – Get a Quote Form --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Advertisement</masterLabel>
+        <translation><!-- Advertisement --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>American Bath Group - Global</masterLabel>
+        <translation><!-- American Bath Group - Global --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Arc Interiors</masterLabel>
+        <translation><!-- Arc Interiors --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Architect</masterLabel>
+        <translation><!-- Architect --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>BDNY</masterLabel>
+        <translation><!-- BDNY --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>BIMobject</masterLabel>
+        <translation><!-- BIMobject --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Balfour Beatty</masterLabel>
+        <translation><!-- Balfour Beatty --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Best Western Annual Convention</masterLabel>
+        <translation><!-- Best Western Annual Convention --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Best Western Pipeline Report</masterLabel>
+        <translation><!-- Best Western Pipeline Report --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Best Western Renovation Spec</masterLabel>
+        <translation><!-- Best Western Renovation Spec --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Bid/Spec/Lead Program</masterLabel>
+        <translation>Appel d&apos;offres/Cahier des charges/Programme de prospection</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>BuildCentral</masterLabel>
+        <translation><!-- BuildCentral --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Building Connected</masterLabel>
+        <translation><!-- Building Connected --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>CADdetails</masterLabel>
+        <translation><!-- CADdetails --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>CPM</masterLabel>
+        <translation><!-- CPM --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Choice Hotel Annual Convention</masterLabel>
+        <translation><!-- Choice Hotel Annual Convention --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Choice Hotels</masterLabel>
+        <translation><!-- Choice Hotels --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Choice Pipeline Report</masterLabel>
+        <translation><!-- Choice Pipeline Report --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Construct Connect</masterLabel>
+        <translation><!-- Construct Connect --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Customer/Influencer</masterLabel>
+        <translation>Client/Influenceur</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Dashboard Pipeline Report</masterLabel>
+        <translation><!-- Dashboard Pipeline Report --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Dodge</masterLabel>
+        <translation><!-- Dodge --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Email</masterLabel>
+        <translation><!-- Email --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Employee Referral</masterLabel>
+        <translation><!-- Employee Referral --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Event/Trade Show</masterLabel>
+        <translation>Événement/Salon professionnel</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Existing Account</masterLabel>
+        <translation><!-- Existing Account --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>HD Expo</masterLabel>
+        <translation><!-- HD Expo --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>HOTEC Design</masterLabel>
+        <translation><!-- HOTEC Design --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Hilton Pipeline Report</masterLabel>
+        <translation><!-- Hilton Pipeline Report --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Hospitality Spec Team</masterLabel>
+        <translation><!-- Hospitality Spec Team --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Hotel Project Leads</masterLabel>
+        <translation><!-- Hotel Project Leads --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>HotelPoint</masterLabel>
+        <translation><!-- HotelPoint --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>HotelSpaces</masterLabel>
+        <translation><!-- HotelSpaces --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Hubspot Campaign</masterLabel>
+        <translation>Campagne HubSpot</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>IMI Quote</masterLabel>
+        <translation><!-- IMI Quote --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>IMI Self Generated</masterLabel>
+        <translation><!-- IMI Self Generated --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>IMI Website - Contact Us Form</masterLabel>
+        <translation><!-- IMI Website - Contact Us Form --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>IMI Website – Get a Quote Form</masterLabel>
+        <translation><!-- IMI Website – Get a Quote Form --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>ITB</masterLabel>
+        <translation><!-- ITB --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Installer</masterLabel>
+        <translation><!-- Installer --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Inter-webs</masterLabel>
+        <translation><!-- Inter-webs --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Internal</masterLabel>
+        <translation><!-- Internal --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Internal ABG Team</masterLabel>
+        <translation><!-- Internal ABG Team --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Internal Team</masterLabel>
+        <translation>Équipe interne</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>LM Advertisement</masterLabel>
+        <translation><!-- LM Advertisement --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>LM Get a quote</masterLabel>
+        <translation><!-- LM Get a quote --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>LM Warm Lead</masterLabel>
+        <translation><!-- LM Warm Lead --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>LM Warm Lead Qualified</masterLabel>
+        <translation><!-- LM Warm Lead Qualified --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>LM Website Contact us</masterLabel>
+        <translation><!-- LM Website Contact us --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>LM Website lead</masterLabel>
+        <translation><!-- LM Website lead --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>LM self gen</masterLabel>
+        <translation><!-- LM self gen --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Louis Generated</masterLabel>
+        <translation><!-- Louis Generated --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>MFPM</masterLabel>
+        <translation><!-- MFPM --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Mailer</masterLabel>
+        <translation><!-- Mailer --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Major Hotel Brands</masterLabel>
+        <translation><!-- Major Hotel Brands --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Manufacturer Rep ABG</masterLabel>
+        <translation><!-- Manufacturer Rep ABG --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Manufacturer Rep IMI</masterLabel>
+        <translation><!-- Manufacturer Rep IMI --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Marriott Pipeline</masterLabel>
+        <translation><!-- Marriott Pipeline --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Marriott Pipeline Report</masterLabel>
+        <translation><!-- Marriott Pipeline Report --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Material Bank</masterLabel>
+        <translation><!-- Material Bank --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Multi Family Exchange</masterLabel>
+        <translation><!-- Multi Family Exchange --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>NEWH</masterLabel>
+        <translation><!-- NEWH --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Other</masterLabel>
+        <translation>Autre</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Phone</masterLabel>
+        <translation><!-- Phone --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Popl</masterLabel>
+        <translation><!-- Popl --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Procore</masterLabel>
+        <translation><!-- Procore --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Publication</masterLabel>
+        <translation><!-- Publication --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Qualified Warm Lead</masterLabel>
+        <translation><!-- Qualified Warm Lead --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Quote</masterLabel>
+        <translation>Devis</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Referral</masterLabel>
+        <translation>Recommandation</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Rep Agency</masterLabel>
+        <translation>Agence de représentants</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Self Generated</masterLabel>
+        <translation><!-- Self Generated --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Top Hospitality A&amp;D Firms</masterLabel>
+        <translation><!-- Top Hospitality A&amp;D Firms --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Top Hospitality GC&apos;s</masterLabel>
+        <translation><!-- Top Hospitality GC&apos;s --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Top Owners</masterLabel>
+        <translation><!-- Top Owners --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Top Purchasing Companies</masterLabel>
+        <translation><!-- Top Purchasing Companies --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Top REITs</masterLabel>
+        <translation><!-- Top REITs --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Trade Association</masterLabel>
+        <translation><!-- Trade Association --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Trade Partner</masterLabel>
+        <translation><!-- Trade Partner --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Tradetapp</masterLabel>
+        <translation><!-- Tradetapp --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Visit</masterLabel>
+        <translation><!-- Visit --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Warm Lead</masterLabel>
+        <translation><!-- Warm Lead --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Website</masterLabel>
+        <translation>Site web</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Word of Mouth</masterLabel>
+        <translation><!-- Word of Mouth --></translation>
+    </valueTranslation>
+</StandardValueSetTranslation>

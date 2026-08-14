@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <description>Use to send out email when a Group Price Sheet is created</description>
+    <encodingKey>ISO-8859-1</encodingKey>
+    <name>Group Price Sheet created</name>
+    <style>none</style>
+    <subject>{!Group_Price_Sheets__c.Brand__c} Group Price Sheet has been created</subject>
+    <type>text</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

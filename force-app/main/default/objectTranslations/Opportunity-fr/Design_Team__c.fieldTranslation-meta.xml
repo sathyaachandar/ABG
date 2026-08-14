@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Design Team --></label>
+    <name>Design_Team__c</name>
+    <picklistValues>
+        <masterLabel>Alex Robinson</masterLabel>
+        <translation><!-- Alex Robinson --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Andrew Sharpe</masterLabel>
+        <translation><!-- Andrew Sharpe --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dan Ford</masterLabel>
+        <translation><!-- Dan Ford --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Joe Grote</masterLabel>
+        <translation><!-- Joe Grote --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>KC Akalaonu</masterLabel>
+        <translation><!-- KC Akalaonu --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MaryAnn Miller</masterLabel>
+        <translation><!-- MaryAnn Miller --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Open</masterLabel>
+        <translation><!-- Open --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Paul Klein</masterLabel>
+        <translation><!-- Paul Klein --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ray Ferri</masterLabel>
+        <translation><!-- Ray Ferri --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Richele Smith</masterLabel>
+        <translation><!-- Richele Smith --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Steve Norris</masterLabel>
+        <translation><!-- Steve Norris --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

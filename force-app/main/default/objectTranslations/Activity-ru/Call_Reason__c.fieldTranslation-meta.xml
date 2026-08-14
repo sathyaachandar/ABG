@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Call Reason --></label>
+    <name>Call_Reason__c</name>
+    <picklistValues>
+        <masterLabel>Billing questions</masterLabel>
+        <translation><!-- Billing questions --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Consumers</masterLabel>
+        <translation><!-- Consumers --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Expedite request</masterLabel>
+        <translation><!-- Expedite request --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Modify an Order</masterLabel>
+        <translation><!-- Modify an Order --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other</masterLabel>
+        <translation><!-- Other --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pricing/Product Info/Price List</masterLabel>
+        <translation><!-- Pricing/Product Info/Price List --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Request for contact info</masterLabel>
+        <translation><!-- Request for contact info --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Returns/Credits</masterLabel>
+        <translation><!-- Returns/Credits --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Status of Order</masterLabel>
+        <translation><!-- Status of Order --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tech support</masterLabel>
+        <translation><!-- Tech support --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Transferred Calls</masterLabel>
+        <translation><!-- Transferred Calls --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

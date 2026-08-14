@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Department__c</fullName>
+    <inlineHelpText>Enter the specific Department or Division associated with this contact.</inlineHelpText>
+    <label>Department</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>ABG EXECUTIVE TEAM</fullName>
+                <default>false</default>
+                <label>ABG EXECUTIVE TEAM</label>
+            </value>
+            <value>
+                <fullName>ACCOUNTING</fullName>
+                <default>false</default>
+                <label>ACCOUNTING</label>
+            </value>
+            <value>
+                <fullName>ARCHITECTURE</fullName>
+                <default>false</default>
+                <label>ARCHITECTURE</label>
+            </value>
+            <value>
+                <fullName>BUSINESS DEVELOPMENT MANAGER</fullName>
+                <default>false</default>
+                <label>BUSINESS DEVELOPMENT MANAGER</label>
+            </value>
+            <value>
+                <fullName>CHANNEL</fullName>
+                <default>false</default>
+                <label>CHANNEL</label>
+            </value>
+            <value>
+                <fullName>COMMERCIAL</fullName>
+                <default>false</default>
+                <label>COMMERCIAL</label>
+            </value>
+            <value>
+                <fullName>CONSTRUCTION</fullName>
+                <default>false</default>
+                <label>CONSTRUCTION</label>
+            </value>
+            <value>
+                <fullName>CONSTRUCTION MANAGER</fullName>
+                <default>false</default>
+                <label>CONSTRUCTION MANAGER</label>
+            </value>
+            <value>
+                <fullName>CORPORATE</fullName>
+                <default>false</default>
+                <label>CORPORATE</label>
+            </value>
+            <value>
+                <fullName>CUSTOMER INTELLIGENCE MANAGEMENT</fullName>
+                <default>false</default>
+                <label>CUSTOMER INTELLIGENCE MANAGEMENT</label>
+            </value>
+            <value>
+                <fullName>CUSTOMER SERVICE</fullName>
+                <default>false</default>
+                <label>CUSTOMER SERVICE</label>
+            </value>
+            <value>
+                <fullName>DESIGN CENTER</fullName>
+                <default>false</default>
+                <label>DESIGN CENTER</label>
+            </value>
+            <value>
+                <fullName>E-COMMERCE</fullName>
+                <default>false</default>
+                <label>E-COMMERCE</label>
+            </value>
+            <value>
+                <fullName>FRANCHISING</fullName>
+                <default>false</default>
+                <label>FRANCHISING</label>
+            </value>
+            <value>
+                <fullName>GENERAL CONTRACTOR</fullName>
+                <default>false</default>
+                <label>GENERAL CONTRACTOR</label>
+            </value>
+            <value>
+                <fullName>INTERIOR DESIGN</fullName>
+                <default>false</default>
+                <label>INTERIOR DESIGN</label>
+            </value>
+            <value>
+                <fullName>LOGISTICS</fullName>
+                <default>false</default>
+                <label>LOGISTICS</label>
+            </value>
+            <value>
+                <fullName>MANAGEMENT</fullName>
+                <default>false</default>
+                <label>MANAGEMENT</label>
+            </value>
+            <value>
+                <fullName>MARKETING</fullName>
+                <default>false</default>
+                <label>MARKETING</label>
+            </value>
+            <value>
+                <fullName>MATERIALS</fullName>
+                <default>false</default>
+                <label>MATERIALS</label>
+            </value>
+            <value>
+                <fullName>MECHANICAL ENGINEER</fullName>
+                <default>false</default>
+                <label>MECHANICAL ENGINEER</label>
+            </value>
+            <value>
+                <fullName>MERCHANDISING</fullName>
+                <default>false</default>
+                <label>MERCHANDISING</label>
+            </value>
+            <value>
+                <fullName>OPERATIONS</fullName>
+                <default>false</default>
+                <label>OPERATIONS</label>
+            </value>
+            <value>
+                <fullName>OTHER</fullName>
+                <default>false</default>
+                <label>OTHER</label>
+            </value>
+            <value>
+                <fullName>PLUMBER</fullName>
+                <default>false</default>
+                <label>PLUMBER</label>
+            </value>
+            <value>
+                <fullName>PURCHASING</fullName>
+                <default>false</default>
+                <label>PURCHASING</label>
+            </value>
+            <value>
+                <fullName>QUOTATIONS</fullName>
+                <default>false</default>
+                <label>QUOTATIONS</label>
+            </value>
+            <value>
+                <fullName>RECEIVING</fullName>
+                <default>false</default>
+                <label>RECEIVING</label>
+            </value>
+            <value>
+                <fullName>RETURNS</fullName>
+                <default>false</default>
+                <label>RETURNS</label>
+            </value>
+            <value>
+                <fullName>SALES</fullName>
+                <default>false</default>
+                <label>SALES</label>
+            </value>
+            <value>
+                <fullName>SHOWROOM</fullName>
+                <default>false</default>
+                <label>SHOWROOM</label>
+            </value>
+            <value>
+                <fullName>WAREHOUSE</fullName>
+                <default>false</default>
+                <label>WAREHOUSE</label>
+            </value>
+            <value>
+                <fullName>WARRANTY</fullName>
+                <default>false</default>
+                <label>WARRANTY</label>
+            </value>
+            <value>
+                <fullName>HOSPITALITY</fullName>
+                <default>false</default>
+                <label>HOSPITALITY</label>
+            </value>
+            <value>
+                <fullName>FINANCE</fullName>
+                <default>false</default>
+                <label>FINANCE</label>
+            </value>
+            <value>
+                <fullName>COGNITIVE STRATEGY</fullName>
+                <default>false</default>
+                <label>COGNITIVE STRATEGY</label>
+            </value>
+            <value>
+                <fullName>QUALITY</fullName>
+                <default>false</default>
+                <label>QUALITY</label>
+            </value>
+            <value>
+                <fullName>BUYER</fullName>
+                <default>false</default>
+                <label>BUYER</label>
+            </value>
+            <value>
+                <fullName>BUILDER TEAM</fullName>
+                <default>false</default>
+                <label>BUILDER TEAM</label>
+            </value>
+            <value>
+                <fullName>PLAN REVIEW</fullName>
+                <default>false</default>
+                <label>PLAN REVIEW</label>
+            </value>
+            <value>
+                <fullName>CUSTOMER EXPERIENCE</fullName>
+                <default>false</default>
+                <label>CUSTOMER EXPERIENCE</label>
+            </value>
+            <value>
+                <fullName>UNKNOWN</fullName>
+                <default>false</default>
+                <label>UNKNOWN</label>
+            </value>
+            <value>
+                <fullName>IT</fullName>
+                <default>false</default>
+                <label>IT</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

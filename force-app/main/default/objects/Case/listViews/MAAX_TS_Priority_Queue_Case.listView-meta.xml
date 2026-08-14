@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MAAX_TS_Priority_Queue_Case</fullName>
+    <booleanFilter>1 AND (2 OR 3 OR 5) AND 4</booleanFilter>
+    <columns>CASES.CASE_NUMBER</columns>
+    <columns>NAME</columns>
+    <columns>CASES.SUBJECT</columns>
+    <columns>CASES.STATUS</columns>
+    <columns>CASES.PRIORITY</columns>
+    <columns>CASES.CREATED_DATE</columns>
+    <columns>OWNER_NAME</columns>
+    <filterScope>Queue</filterScope>
+    <filters>
+        <field>CASES.STATUS</field>
+        <operation>notEqual</operation>
+        <value>Closed</value>
+    </filters>
+    <filters>
+        <field>Email_To_Case_Address__c</field>
+        <operation>contains</operation>
+        <value>sas@maax.com</value>
+    </filters>
+    <filters>
+        <field>Legacy_RT_Name__c</field>
+        <operation>equals</operation>
+        <value>MAAX TS Priority</value>
+    </filters>
+    <filters>
+        <field>CASES.CLOSED</field>
+        <operation>equals</operation>
+        <value>0</value>
+    </filters>
+    <filters>
+        <field>OWNER_NAME</field>
+        <operation>equals</operation>
+        <value>Maax TS Priority Queue</value>
+    </filters>
+    <label>MAAX TS Priority</label>
+    <queue>MAAX_TS_Priority_Queue</queue>
+    <sharedTo>
+        <allInternalUsers></allInternalUsers>
+    </sharedTo>
+</ListView>

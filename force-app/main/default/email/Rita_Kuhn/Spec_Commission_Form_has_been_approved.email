@@ -1,0 +1,10 @@
+Hello,
+
+A Spec Commission Form for {!Spec_Comm_Credit_Form__c.Project_Name__c} has been approved by Rita Kuhn on {!Spec_Comm_Credit_Form__c.Date_approved__c}.
+
+Project Name: {!Spec_Comm_Credit_Form__c.Project_Name__c}
+Project City: {!Spec_Comm_Credit_Form__c.Project_City__c}
+Project State: {!Spec_Comm_Credit_Form__c.Project_State__c}
+Quote Number: {!Spec_Comm_Credit_Form__c.Quote_Number_if_applicable__c}
+
+Please click on the following link to obtain additional information {!Spec_Comm_Credit_Form__c.Link}

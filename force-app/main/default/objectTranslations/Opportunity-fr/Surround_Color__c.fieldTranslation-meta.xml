@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Surround Color --></label>
+    <name>Surround_Color__c</name>
+    <picklistValues>
+        <masterLabel>Cream</masterLabel>
+        <translation><!-- Cream --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ivory</masterLabel>
+        <translation><!-- Ivory --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Putty</masterLabel>
+        <translation><!-- Putty --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>White</masterLabel>
+        <translation><!-- White --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

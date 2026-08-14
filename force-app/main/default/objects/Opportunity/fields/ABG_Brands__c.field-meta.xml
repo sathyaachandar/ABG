@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ABG_Brands__c</fullName>
+    <label>ABG Brands</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>American Standard</fullName>
+                <default>false</default>
+                <label>American Standard</label>
+            </value>
+            <value>
+                <fullName>Aquatic</fullName>
+                <default>false</default>
+                <label>Aquatic</label>
+            </value>
+            <value>
+                <fullName>Bootz</fullName>
+                <default>false</default>
+                <label>Bootz</label>
+            </value>
+            <value>
+                <fullName>Coastal</fullName>
+                <default>false</default>
+                <label>Coastal</label>
+            </value>
+            <value>
+                <fullName>Comfort Designs</fullName>
+                <default>false</default>
+                <label>Comfort Designs</label>
+            </value>
+            <value>
+                <fullName>Dreamline</fullName>
+                <default>false</default>
+                <label>Dreamline</label>
+            </value>
+            <value>
+                <fullName>IMI</fullName>
+                <default>false</default>
+                <label>IMI</label>
+            </value>
+            <value>
+                <fullName>Maax</fullName>
+                <default>false</default>
+                <label>Maax</label>
+            </value>
+            <value>
+                <fullName>MPL</fullName>
+                <default>false</default>
+                <label>MPL</label>
+            </value>
+            <value>
+                <fullName>Mr. Steam</fullName>
+                <default>false</default>
+                <label>Mr. Steam</label>
+            </value>
+            <value>
+                <fullName>Swan</fullName>
+                <default>false</default>
+                <label>Swan</label>
+            </value>
+            <value>
+                <fullName>Vintage Tubs</fullName>
+                <default>false</default>
+                <label>Vintage Tubs</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

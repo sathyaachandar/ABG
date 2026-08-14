@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Installation, Unloading, warranty policy, storage fees, guides sent to --></help>
+    <label><!-- Submittal Package --></label>
+    <name>Submittal_Package__c</name>
+</CustomFieldTranslation>

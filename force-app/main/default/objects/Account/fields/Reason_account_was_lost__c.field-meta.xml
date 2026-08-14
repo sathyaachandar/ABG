@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Reason_account_was_lost__c</fullName>
+    <description>Enter the reason why this account was lost</description>
+    <inlineHelpText>Please choose the reason why this account was lost</inlineHelpText>
+    <label>Reason account was lost</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Account_Stage__c</controllingField>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Lead time</fullName>
+                <default>false</default>
+                <label>Lead time</label>
+            </value>
+            <value>
+                <fullName>No equal spec.</fullName>
+                <default>false</default>
+                <label>No equal spec.</label>
+            </value>
+            <value>
+                <fullName>Non stocking distributor</fullName>
+                <default>false</default>
+                <label>Non stocking distributor</label>
+            </value>
+            <value>
+                <fullName>Past Grievance</fullName>
+                <default>false</default>
+                <label>Past Grievance</label>
+            </value>
+            <value>
+                <fullName>Pricing</fullName>
+                <default>false</default>
+                <label>Pricing</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>JOB ONLY</controllingFieldValue>
+            <controllingFieldValue>ACTIVE-SISTER DIV</controllingFieldValue>
+            <controllingFieldValue>COMPETITION - Do not put on distribution list</controllingFieldValue>
+            <controllingFieldValue>DISQUALIFIED</controllingFieldValue>
+            <controllingFieldValue>LOST</controllingFieldValue>
+            <valueName>Lead time</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>JOB ONLY</controllingFieldValue>
+            <controllingFieldValue>ACTIVE-SISTER DIV</controllingFieldValue>
+            <controllingFieldValue>COMPETITION - Do not put on distribution list</controllingFieldValue>
+            <controllingFieldValue>DISQUALIFIED</controllingFieldValue>
+            <controllingFieldValue>LOST</controllingFieldValue>
+            <valueName>No equal spec.</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>JOB ONLY</controllingFieldValue>
+            <controllingFieldValue>ACTIVE-SISTER DIV</controllingFieldValue>
+            <controllingFieldValue>COMPETITION - Do not put on distribution list</controllingFieldValue>
+            <controllingFieldValue>DISQUALIFIED</controllingFieldValue>
+            <controllingFieldValue>LOST</controllingFieldValue>
+            <valueName>Non stocking distributor</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>JOB ONLY</controllingFieldValue>
+            <controllingFieldValue>ACTIVE-SISTER DIV</controllingFieldValue>
+            <controllingFieldValue>COMPETITION - Do not put on distribution list</controllingFieldValue>
+            <controllingFieldValue>DISQUALIFIED</controllingFieldValue>
+            <controllingFieldValue>LOST</controllingFieldValue>
+            <valueName>Past Grievance</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>JOB ONLY</controllingFieldValue>
+            <controllingFieldValue>ACTIVE-SISTER DIV</controllingFieldValue>
+            <controllingFieldValue>COMPETITION - Do not put on distribution list</controllingFieldValue>
+            <controllingFieldValue>DISQUALIFIED</controllingFieldValue>
+            <controllingFieldValue>LOST</controllingFieldValue>
+            <valueName>Pricing</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

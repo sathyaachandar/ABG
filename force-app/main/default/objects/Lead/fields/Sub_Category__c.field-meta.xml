@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Sub_Category__c</fullName>
+    <label>Sub-Category</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>2E - Hotels and Accommodation</fullName>
+                <default>false</default>
+                <label>2E - Hotels and Accommodation</label>
+            </value>
+            <value>
+                <fullName>2F - Recreation, Sports and Entertainment</fullName>
+                <default>false</default>
+                <label>2F - Recreation, Sports and Entertainment</label>
+            </value>
+            <value>
+                <fullName>2G - Restaurants</fullName>
+                <default>false</default>
+                <label>2G - Restaurants</label>
+            </value>
+            <value>
+                <fullName>3F - Health and Social Services</fullName>
+                <default>false</default>
+                <label>3F - Health and Social Services</label>
+            </value>
+            <value>
+                <fullName>4A - Condominiums</fullName>
+                <default>false</default>
+                <label>4A - Condominiums</label>
+            </value>
+            <value>
+                <fullName>4B - Residential Development</fullName>
+                <default>false</default>
+                <label>4B - Residential Development</label>
+            </value>
+            <value>
+                <fullName>4C - Multi-Unit Dwellings</fullName>
+                <default>false</default>
+                <label>4C - Multi-Unit Dwellings</label>
+            </value>
+            <value>
+                <fullName>4D - Senior and Specialized Residences</fullName>
+                <default>false</default>
+                <label>4D - Senior and Specialized Residences</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

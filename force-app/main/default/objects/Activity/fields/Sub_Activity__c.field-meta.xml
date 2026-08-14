@@ -1,0 +1,741 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Sub_Activity__c</fullName>
+    <label>Sub-Activity</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Activity__c</controllingField>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Investigating</fullName>
+                <default>false</default>
+                <label>Investigating</label>
+            </value>
+            <value>
+                <fullName>Networking</fullName>
+                <default>false</default>
+                <label>Networking</label>
+            </value>
+            <value>
+                <fullName>New Builder</fullName>
+                <default>false</default>
+                <label>New Builder</label>
+            </value>
+            <value>
+                <fullName>New Plumber</fullName>
+                <default>false</default>
+                <label>New Plumber</label>
+            </value>
+            <value>
+                <fullName>New Developer</fullName>
+                <default>false</default>
+                <label>New Developer</label>
+            </value>
+            <value>
+                <fullName>New General Contractor</fullName>
+                <default>false</default>
+                <label>New General Contractor</label>
+            </value>
+            <value>
+                <fullName>Presentation</fullName>
+                <default>false</default>
+                <label>Presentation</label>
+            </value>
+            <value>
+                <fullName>Spec Book Recommendations</fullName>
+                <default>false</default>
+                <label>Spec Book Recommendations</label>
+            </value>
+            <value>
+                <fullName>Sales Call Solo (Trailer Review)</fullName>
+                <default>false</default>
+                <label>Sales Call Solo (Trailer Review)</label>
+            </value>
+            <value>
+                <fullName>Sales Call Solo (Individual Product)</fullName>
+                <default>false</default>
+                <label>Sales Call Solo (Individual Product)</label>
+            </value>
+            <value>
+                <fullName>Sales Call (No Trailer)</fullName>
+                <default>false</default>
+                <label>Sales Call (No Trailer)</label>
+            </value>
+            <value>
+                <fullName>Sales Call (Speed Date Event)</fullName>
+                <default>false</default>
+                <label>Sales Call (Speed Date Event)</label>
+            </value>
+            <value>
+                <fullName>Sales Call w/ Distr. (Trailer Review)</fullName>
+                <default>false</default>
+                <label>Sales Call w/ Distr. (Trailer Review)</label>
+            </value>
+            <value>
+                <fullName>Sales Call w/ Distr. (Individual Product)</fullName>
+                <default>false</default>
+                <label>Sales Call w/ Distr. (Individual Product)</label>
+            </value>
+            <value>
+                <fullName>Post Meeting IOU info</fullName>
+                <default>false</default>
+                <label>Post Meeting IOU info</label>
+            </value>
+            <value>
+                <fullName>Thank You Email</fullName>
+                <default>false</default>
+                <label>Thank You Email</label>
+            </value>
+            <value>
+                <fullName>Thank You Hand Written Note</fullName>
+                <default>false</default>
+                <label>Thank You Hand Written Note</label>
+            </value>
+            <value>
+                <fullName>Trade Referrals</fullName>
+                <default>false</default>
+                <label>Trade Referrals</label>
+            </value>
+            <value>
+                <fullName>None</fullName>
+                <default>false</default>
+                <label>None</label>
+            </value>
+            <value>
+                <fullName>Overcoming Objections</fullName>
+                <default>false</default>
+                <label>Overcoming Objections</label>
+            </value>
+            <value>
+                <fullName>Chasing Pricing</fullName>
+                <default>false</default>
+                <label>Chasing Pricing</label>
+            </value>
+            <value>
+                <fullName>Chasing Sample</fullName>
+                <default>false</default>
+                <label>Chasing Sample</label>
+            </value>
+            <value>
+                <fullName>Additional Meeting</fullName>
+                <default>false</default>
+                <label>Additional Meeting</label>
+            </value>
+            <value>
+                <fullName>Pulling in help - Director/Rep/Distr</fullName>
+                <default>false</default>
+                <label>Pulling in help - Director/Rep/Distr</label>
+            </value>
+            <value>
+                <fullName>Negotiating Details</fullName>
+                <default>false</default>
+                <label>Negotiating Details</label>
+            </value>
+            <value>
+                <fullName>Uploaded to Salesforce</fullName>
+                <default>false</default>
+                <label>Uploaded to Salesforce</label>
+            </value>
+            <value>
+                <fullName>Plumber Confirmed</fullName>
+                <default>false</default>
+                <label>Plumber Confirmed</label>
+            </value>
+            <value>
+                <fullName>Builder Confirmed</fullName>
+                <default>false</default>
+                <label>Builder Confirmed</label>
+            </value>
+            <value>
+                <fullName>Distributor Confirmed</fullName>
+                <default>false</default>
+                <label>Distributor Confirmed</label>
+            </value>
+            <value>
+                <fullName>Captured/Closed Win in SF</fullName>
+                <default>false</default>
+                <label>Captured/Closed Win in SF</label>
+            </value>
+            <value>
+                <fullName>Grow Wallet Share</fullName>
+                <default>false</default>
+                <label>Grow Wallet Share</label>
+            </value>
+            <value>
+                <fullName>Grow New Product</fullName>
+                <default>false</default>
+                <label>Grow New Product</label>
+            </value>
+            <value>
+                <fullName>Sticky Contact</fullName>
+                <default>false</default>
+                <label>Sticky Contact</label>
+            </value>
+            <value>
+                <fullName>Grow Relationship</fullName>
+                <default>false</default>
+                <label>Grow Relationship</label>
+            </value>
+            <value>
+                <fullName>Ask for Appt</fullName>
+                <default>false</default>
+                <label>Ask for Appt</label>
+            </value>
+            <value>
+                <fullName>Ask next Steps</fullName>
+                <default>false</default>
+                <label>Ask next Steps</label>
+            </value>
+            <value>
+                <fullName>Email</fullName>
+                <default>false</default>
+                <label>Email</label>
+            </value>
+            <value>
+                <fullName>Phone Call</fullName>
+                <default>false</default>
+                <label>Phone Call</label>
+            </value>
+            <value>
+                <fullName>Uncovering Obstacles</fullName>
+                <default>false</default>
+                <label>Uncovering Obstacles</label>
+            </value>
+            <value>
+                <fullName>Handwritten Note</fullName>
+                <default>false</default>
+                <label>Handwritten Note</label>
+            </value>
+            <value>
+                <fullName>Finalizing Product Selections</fullName>
+                <default>false</default>
+                <label>Finalizing Product Selections</label>
+            </value>
+            <value>
+                <fullName>Territory/Rep Job Tracking</fullName>
+                <default>false</default>
+                <label>Territory/Rep Job Tracking</label>
+            </value>
+            <value>
+                <fullName>Updates, Scheduling, etc.</fullName>
+                <default>false</default>
+                <label>Updates, Scheduling, etc.</label>
+            </value>
+            <value>
+                <fullName>Service Agent Contact</fullName>
+                <default>false</default>
+                <label>Service Agent Contact</label>
+            </value>
+            <value>
+                <fullName>Team Communications</fullName>
+                <default>false</default>
+                <label>Team Communications</label>
+            </value>
+            <value>
+                <fullName>CX Plant Thank Yous</fullName>
+                <default>false</default>
+                <label>CX Plant Thank Yous</label>
+            </value>
+            <value>
+                <fullName>Warranty Weeds</fullName>
+                <default>false</default>
+                <label>Warranty Weeds</label>
+            </value>
+            <value>
+                <fullName>Wholesaler Weeds</fullName>
+                <default>false</default>
+                <label>Wholesaler Weeds</label>
+            </value>
+            <value>
+                <fullName>Vacation Days</fullName>
+                <default>false</default>
+                <label>Vacation Days</label>
+            </value>
+            <value>
+                <fullName>Shipment/Delivery Weeds</fullName>
+                <default>false</default>
+                <label>Shipment/Delivery Weeds</label>
+            </value>
+            <value>
+                <fullName>New M.S. Manufacturer</fullName>
+                <default>false</default>
+                <label>New M.S. Manufacturer</label>
+            </value>
+            <value>
+                <fullName>Onboarding Training</fullName>
+                <default>false</default>
+                <label>Onboarding Training</label>
+            </value>
+            <value>
+                <fullName>Leadership Training</fullName>
+                <default>false</default>
+                <label>Leadership Training</label>
+            </value>
+            <value>
+                <fullName>Manufacturer Weeds</fullName>
+                <default>false</default>
+                <label>Manufacturer Weeds</label>
+            </value>
+            <value>
+                <fullName>Programs Summitted to ABG</fullName>
+                <default>false</default>
+                <label>Programs Summitted to ABG</label>
+            </value>
+            <value>
+                <fullName>Relationship Management</fullName>
+                <default>false</default>
+                <label>Relationship Management</label>
+            </value>
+            <value>
+                <fullName>Plant Tours</fullName>
+                <default>false</default>
+                <label>Plant Tours</label>
+            </value>
+            <value>
+                <fullName>Existing Builder</fullName>
+                <default>false</default>
+                <label>Existing Builder</label>
+            </value>
+            <value>
+                <fullName>Existing Plumber</fullName>
+                <default>false</default>
+                <label>Existing Plumber</label>
+            </value>
+            <value>
+                <fullName>Existing M.S. Manufacturer</fullName>
+                <default>false</default>
+                <label>Existing M.S. Manufacturer</label>
+            </value>
+            <value>
+                <fullName>Presented Program to Customer</fullName>
+                <default>false</default>
+                <label>Presented Program to Customer</label>
+            </value>
+            <value>
+                <fullName>Written or Verbal</fullName>
+                <default>false</default>
+                <label>Written or Verbal</label>
+            </value>
+            <value>
+                <fullName>M.S. Confirmed</fullName>
+                <default>false</default>
+                <label>M.S. Confirmed</label>
+            </value>
+            <value>
+                <fullName>At Risk Customer</fullName>
+                <default>false</default>
+                <label>At Risk Customer</label>
+            </value>
+            <value>
+                <fullName>Wolfpack Targeting</fullName>
+                <default>false</default>
+                <label>Wolfpack Targeting</label>
+            </value>
+            <value>
+                <fullName>Channel Training</fullName>
+                <default>false</default>
+                <label>Channel Training</label>
+            </value>
+            <value>
+                <fullName>ECO calls, Job Tracking Calls</fullName>
+                <default>false</default>
+                <label>ECO calls, Job Tracking Calls</label>
+            </value>
+            <value>
+                <fullName>Competitor News</fullName>
+                <default>false</default>
+                <label>Competitor News</label>
+            </value>
+            <value>
+                <fullName>General Industry News</fullName>
+                <default>false</default>
+                <label>General Industry News</label>
+            </value>
+            <value>
+                <fullName>Sales Call (Virtual)</fullName>
+                <default>false</default>
+                <label>Sales Call (Virtual)</label>
+            </value>
+            <value>
+                <fullName>Installation Trainings</fullName>
+                <default>false</default>
+                <label>Installation Trainings</label>
+            </value>
+            <value>
+                <fullName>Networking Events</fullName>
+                <default>false</default>
+                <label>Networking Events</label>
+            </value>
+            <value>
+                <fullName>New Product Blasts</fullName>
+                <default>false</default>
+                <label>New Product Blasts</label>
+            </value>
+            <value>
+                <fullName>Customer Blitz</fullName>
+                <default>false</default>
+                <label>Customer Blitz</label>
+            </value>
+            <value>
+                <fullName>Received Commitment</fullName>
+                <default>false</default>
+                <label>Received Commitment</label>
+            </value>
+            <value>
+                <fullName>Adding New Products</fullName>
+                <default>false</default>
+                <label>Adding New Products</label>
+            </value>
+            <value>
+                <fullName>Adding New Brands</fullName>
+                <default>false</default>
+                <label>Adding New Brands</label>
+            </value>
+            <value>
+                <fullName>Rebate Maintenance</fullName>
+                <default>false</default>
+                <label>Rebate Maintenance</label>
+            </value>
+            <value>
+                <fullName>Customer Entertainment</fullName>
+                <default>false</default>
+                <label>Customer Entertainment</label>
+            </value>
+            <value>
+                <fullName>General Customer Touchpoint</fullName>
+                <default>false</default>
+                <label>General Customer Touchpoint</label>
+            </value>
+            <value>
+                <fullName>Not in Weekly Report</fullName>
+                <default>false</default>
+                <label>Not in Weekly Report</label>
+            </value>
+            <value>
+                <fullName>Follow Up (Speed Date Event)</fullName>
+                <default>false</default>
+                <label>Follow Up (Speed Date Event)</label>
+            </value>
+            <value>
+                <fullName>General Customer Follow-up</fullName>
+                <default>false</default>
+                <label>General Customer Follow-up</label>
+            </value>
+            <value>
+                <fullName>Logistics Related</fullName>
+                <default>false</default>
+                <label>Logistics Related</label>
+            </value>
+            <value>
+                <fullName>Customer Care Related</fullName>
+                <default>false</default>
+                <label>Customer Care Related</label>
+            </value>
+            <value>
+                <fullName>Warranty Related Recurring</fullName>
+                <default>false</default>
+                <label>Warranty Related Recurring</label>
+            </value>
+            <value>
+                <fullName>Finance Related</fullName>
+                <default>false</default>
+                <label>Finance Related</label>
+            </value>
+            <value>
+                <fullName>Quality Related</fullName>
+                <default>false</default>
+                <label>Quality Related</label>
+            </value>
+            <value>
+                <fullName>Pre-Planning</fullName>
+                <default>false</default>
+                <label>Pre-Planning</label>
+            </value>
+            <value>
+                <fullName>Plant iAudit</fullName>
+                <default>false</default>
+                <label>Plant iAudit</label>
+            </value>
+            <value>
+                <fullName>New Developer Spec Won</fullName>
+                <default>false</default>
+                <label>New Developer Spec Won</label>
+            </value>
+            <value>
+                <fullName>MF Quarterly Alignment</fullName>
+                <default>false</default>
+                <label>MF Quarterly Alignment</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Team Communications</controllingFieldValue>
+            <valueName>Service Agent Contact</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Team Communications</controllingFieldValue>
+            <valueName>CX Plant Thank Yous</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Team Communications</controllingFieldValue>
+            <valueName>Wolfpack Targeting</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Team Communications</controllingFieldValue>
+            <valueName>ECO calls, Job Tracking Calls</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Team Communications</controllingFieldValue>
+            <valueName>Plant iAudit</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Industry News</controllingFieldValue>
+            <valueName>Competitor News</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Industry News</controllingFieldValue>
+            <valueName>General Industry News</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Office Work</controllingFieldValue>
+            <valueName>Updates, Scheduling, etc.</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Office Work</controllingFieldValue>
+            <valueName>Rebate Maintenance</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Office Work</controllingFieldValue>
+            <valueName>Pre-Planning</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Vacation</controllingFieldValue>
+            <valueName>Vacation Days</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Training</controllingFieldValue>
+            <valueName>Onboarding Training</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Training</controllingFieldValue>
+            <valueName>Leadership Training</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Training</controllingFieldValue>
+            <valueName>Channel Training</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Documentation Only</controllingFieldValue>
+            <valueName>Not in Weekly Report</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Service/Quality/Warranty</controllingFieldValue>
+            <valueName>Logistics Related</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Service/Quality/Warranty</controllingFieldValue>
+            <valueName>Customer Care Related</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Service/Quality/Warranty</controllingFieldValue>
+            <valueName>Warranty Related Recurring</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Service/Quality/Warranty</controllingFieldValue>
+            <valueName>Finance Related</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Service/Quality/Warranty</controllingFieldValue>
+            <valueName>Quality Related</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Research</controllingFieldValue>
+            <valueName>Investigating</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Research</controllingFieldValue>
+            <valueName>Networking</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Make Contact NEW</controllingFieldValue>
+            <valueName>New Builder</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Make Contact NEW</controllingFieldValue>
+            <valueName>New Plumber</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Make Contact NEW</controllingFieldValue>
+            <valueName>New Developer</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Make Contact NEW</controllingFieldValue>
+            <valueName>New General Contractor</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Make Contact NEW</controllingFieldValue>
+            <valueName>New M.S. Manufacturer</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Make Contact NEW</controllingFieldValue>
+            <valueName>Existing Builder</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Make Contact NEW</controllingFieldValue>
+            <valueName>Existing Plumber</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Make Contact NEW</controllingFieldValue>
+            <valueName>Existing M.S. Manufacturer</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Prepare</controllingFieldValue>
+            <valueName>Presentation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Prepare</controllingFieldValue>
+            <valueName>Spec Book Recommendations</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Prepare</controllingFieldValue>
+            <valueName>Plant Tours</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Selling Activities</controllingFieldValue>
+            <valueName>Sales Call Solo (Trailer Review)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Selling Activities</controllingFieldValue>
+            <valueName>Sales Call Solo (Individual Product)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Selling Activities</controllingFieldValue>
+            <valueName>Sales Call (No Trailer)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Selling Activities</controllingFieldValue>
+            <valueName>Sales Call (Speed Date Event)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Selling Activities</controllingFieldValue>
+            <valueName>Sales Call w/ Distr. (Trailer Review)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Selling Activities</controllingFieldValue>
+            <valueName>Sales Call w/ Distr. (Individual Product)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Selling Activities</controllingFieldValue>
+            <valueName>Sales Call (Virtual)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Selling Activities</controllingFieldValue>
+            <valueName>Networking Events</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Selling Activities</controllingFieldValue>
+            <valueName>New Product Blasts</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Selling Activities</controllingFieldValue>
+            <valueName>Customer Blitz</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Selling Activities</controllingFieldValue>
+            <valueName>MF Quarterly Alignment</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Follow Up</controllingFieldValue>
+            <valueName>Post Meeting IOU info</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Follow Up</controllingFieldValue>
+            <valueName>Installation Trainings</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Follow Up</controllingFieldValue>
+            <valueName>Follow Up (Speed Date Event)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Completing the Circle</controllingFieldValue>
+            <valueName>Overcoming Objections</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Completing the Circle</controllingFieldValue>
+            <valueName>Chasing Pricing</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Completing the Circle</controllingFieldValue>
+            <valueName>Pulling in help - Director/Rep/Distr</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Completing the Circle</controllingFieldValue>
+            <valueName>Negotiating Details</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Completing the Circle</controllingFieldValue>
+            <valueName>Finalizing Product Selections</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Completing the Circle</controllingFieldValue>
+            <valueName>Received Commitment</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Job Tracking</controllingFieldValue>
+            <valueName>Territory/Rep Job Tracking</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Confirmed Closed</controllingFieldValue>
+            <valueName>Plumber Confirmed</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Confirmed Closed</controllingFieldValue>
+            <valueName>Builder Confirmed</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Confirmed Closed</controllingFieldValue>
+            <valueName>Distributor Confirmed</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Confirmed Closed</controllingFieldValue>
+            <valueName>Captured/Closed Win in SF</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Confirmed Closed</controllingFieldValue>
+            <valueName>M.S. Confirmed</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Confirmed Closed</controllingFieldValue>
+            <valueName>New Developer Spec Won</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Grow Wallet Share</controllingFieldValue>
+            <valueName>Adding New Products</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Grow Wallet Share</controllingFieldValue>
+            <valueName>Adding New Brands</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Grow Relationships</controllingFieldValue>
+            <valueName>Trade Referrals</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Grow Relationships</controllingFieldValue>
+            <valueName>Sticky Contact</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Grow Relationships</controllingFieldValue>
+            <valueName>Customer Entertainment</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Grow Relationships</controllingFieldValue>
+            <valueName>General Customer Touchpoint</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Grow Relationships</controllingFieldValue>
+            <valueName>General Customer Follow-up</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

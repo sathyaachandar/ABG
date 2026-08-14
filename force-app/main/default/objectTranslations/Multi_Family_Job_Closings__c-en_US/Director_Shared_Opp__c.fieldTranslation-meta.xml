@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Director Shared Opp --></label>
+    <name>Director_Shared_Opp__c</name>
+    <picklistValues>
+        <masterLabel>Bob Baxter</masterLabel>
+        <translation><!-- Bob Baxter --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Brian Reel</masterLabel>
+        <translation><!-- Brian Reel --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Chuck Stoebe</masterLabel>
+        <translation><!-- Chuck Stoebe --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ed McCoy</masterLabel>
+        <translation><!-- Ed McCoy --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jeff Strabala</masterLabel>
+        <translation><!-- Jeff Strabala --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>John Klotz</masterLabel>
+        <translation><!-- John Klotz --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>John Reynolds</masterLabel>
+        <translation><!-- John Reynolds --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kate Emery</masterLabel>
+        <translation><!-- Kate Emery --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kevin Brown</masterLabel>
+        <translation><!-- Kevin Brown --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Matt Hedlund</masterLabel>
+        <translation><!-- Matt Hedlund --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mike Pugh</masterLabel>
+        <translation><!-- Mike Pugh --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

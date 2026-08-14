@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Select the supplier(s) that was previously providing our product type to this customer. --></help>
+    <label><!-- Previous Supplier --></label>
+    <name>Previous_Supplier__c</name>
+    <picklistValues>
+        <masterLabel>AQUAGLASS/MASCO</masterLabel>
+        <translation><!-- AQUAGLASS/MASCO --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AQUATIC</masterLabel>
+        <translation><!-- AQUATIC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BATHCRAFT</masterLabel>
+        <translation><!-- BATHCRAFT --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BAYMONT</masterLabel>
+        <translation><!-- BAYMONT --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BLANCO</masterLabel>
+        <translation><!-- BLANCO --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CHINA/INTERNATIONAL</masterLabel>
+        <translation><!-- CHINA/INTERNATIONAL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CLARION</masterLabel>
+        <translation><!-- CLARION --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DIAMOND</masterLabel>
+        <translation><!-- DIAMOND --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FIAT</masterLabel>
+        <translation><!-- FIAT --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FLORESTONE</masterLabel>
+        <translation><!-- FLORESTONE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FSI</masterLabel>
+        <translation><!-- FSI --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>JACUZZI</masterLabel>
+        <translation><!-- JACUZZI --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>KORAL</masterLabel>
+        <translation><!-- KORAL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MAAX</masterLabel>
+        <translation><!-- MAAX --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MINCEY MARBLE</masterLabel>
+        <translation><!-- MINCEY MARBLE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MUSTEE</masterLabel>
+        <translation><!-- MUSTEE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NATIONAL BATH</masterLabel>
+        <translation><!-- NATIONAL BATH --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NONE</masterLabel>
+        <translation><!-- NONE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>OASIS</masterLabel>
+        <translation><!-- OASIS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>POSEY</masterLabel>
+        <translation><!-- POSEY --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PRAXIS</masterLabel>
+        <translation><!-- PRAXIS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PREMIER</masterLabel>
+        <translation><!-- PREMIER --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ROYAL BATHS</masterLabel>
+        <translation><!-- ROYAL BATHS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SALO</masterLabel>
+        <translation><!-- SALO --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SPURLIN</masterLabel>
+        <translation><!-- SPURLIN --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>STERLING</masterLabel>
+        <translation><!-- STERLING --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SWANSTONE</masterLabel>
+        <translation><!-- SWANSTONE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>UNKNOWN</masterLabel>
+        <translation><!-- UNKNOWN --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>WARM RAIN</masterLabel>
+        <translation><!-- WARM RAIN --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

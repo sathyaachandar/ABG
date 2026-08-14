@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workflow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <alerts>
+        <fullName>At_Risk_Account_Escalation_Case_Comment_Added_for_Ennis</fullName>
+        <ccEmails>jhorn@praxiscompanies.com,jburdette@americanbathgroup.com,tmcdonald@praxiscompanies.com,wwagoner@praxiscompanies.com,jklotz@americanbathgroup.com</ccEmails>
+        <description>At Risk Account Escalation Case Comment Added for Ennis</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>CX_Team/Case_Comment_Added</template>
+    </alerts>
+    <alerts>
+        <fullName>At_Risk_Account_Escalation_Case_Comment_Added_for_Maax_Plymouth</fullName>
+        <ccEmails>bryan.stroth@maax.com,jburdette@americanbathgroup.com,emily.hough@maax.com,postaseskijr@americanbathgroup.com,william.chiodo@maax.com</ccEmails>
+        <description>At Risk Account Escalation Case Comment Added for Maax Plymouth</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>CX_Team/Case_Comment_Added</template>
+    </alerts>
+    <alerts>
+        <fullName>At_Risk_Account_Escalation_Case_Comment_Added_for_Maax_Valdosta</fullName>
+        <ccEmails>john.rowe@maax.com,jburdette@americanbathgroup.com,kbrown@aquaticbath.com,clupo@americanbathgroup.com,ashley.painter@maax.com</ccEmails>
+        <description>At Risk Account Escalation Case Comment Added for Maax Valdosta</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>CX_Team/Case_Comment_Added</template>
+    </alerts>
+    <alerts>
+        <fullName>At_Risk_Account_Escalation_Case_Comment_Added_for_Martinsburg</fullName>
+        <ccEmails>George.Hindsley@maax.com,jburdette@americanbathgroup.com,ashley.painter@maax.com,john.reynolds@maax.com,mariusadrian.matei@maax.com</ccEmails>
+        <description>At Risk Account Escalation Case Comment Added for Martinsburg</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>CX_Team/Case_Comment_Added</template>
+    </alerts>
+    <alerts>
+        <fullName>At_Risk_Account_Escalation_Case_Comment_Added_for_Swan_Centralia</fullName>
+        <ccEmails>jburdette@americanbathgroup.com,adillinger@americanbathgroup.com,rtorres@americanbathgroup.com</ccEmails>
+        <description>At Risk Account Escalation Case Comment Added for Swan Centralia</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>CX_Team/Case_Comment_Added</template>
+    </alerts>
+    <alerts>
+        <fullName>At_Risk_Account_Escalation_Case_Comment_Added_for_Three_Rivers</fullName>
+        <ccEmails>jburdette@americanbathgroup.com,afranks@americanbathgroup.com,jhutson@aquaticbath.com,postaseskijr@americanbathgroup.com,sbanfield@americanbathgroup.com</ccEmails>
+        <description>At Risk Account Escalation Case Comment Added for Three Rivers</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>CX_Team/Case_Comment_Added</template>
+    </alerts>
+    <alerts>
+        <fullName>At_Risk_Account_Escalation_Case_Comment_Added_for_Yelm</fullName>
+        <ccEmails>rprince@aquaticbath.com,jburdette@americanbathgroup.com,lmajors@americanbathgroup.com,mhedlund@americanbathgroup.com,ycontreras@aquaticbath.com</ccEmails>
+        <description>At Risk Account Escalation Case Comment Added for Yelm</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>CX_Team/Case_Comment_Added</template>
+    </alerts>
+    <alerts>
+        <fullName>Notification_to_Case_Creator_when_a_comment_is_added_to_a_Sales_Team_Warranty_Ca</fullName>
+        <description>Notification to Case Creator when a comment is added to a Sales Team Warranty Case</description>
+        <protected>false</protected>
+        <recipients>
+            <type>creator</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Sales_Team_Warranty_Case_Comment_Added</template>
+    </alerts>
+    <alerts>
+        <fullName>Sales_team_warranty_case_comment_added</fullName>
+        <description>Sales team warranty case comment added</description>
+        <protected>false</protected>
+        <recipients>
+            <type>creator</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Sales_Team_Warranty_Case_Comment_Added</template>
+    </alerts>
+    <fieldUpdates>
+        <fullName>Case_Comment_set_to_Public</fullName>
+        <field>IsPublished</field>
+        <literalValue>1</literalValue>
+        <name>Case Comment set to Public</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Case_Comment_set_to_Public_Corona_TEST</fullName>
+        <field>IsPublished</field>
+        <literalValue>1</literalValue>
+        <name>Case Comment set to Public Corona TEST</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Case_Comment_set_to_Public_Ennis</fullName>
+        <field>IsPublished</field>
+        <literalValue>1</literalValue>
+        <name>Case Comment set to Public Ennis</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Case_Comment_set_to_Public_Maax_Valdosta</fullName>
+        <field>IsPublished</field>
+        <literalValue>1</literalValue>
+        <name>Case Comment set to Public Maax Valdosta</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Case_Comment_set_to_Public_Maax_plymouth</fullName>
+        <field>IsPublished</field>
+        <literalValue>1</literalValue>
+        <name>Case Comment set to Public Maax plymouth</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Case_Comment_set_to_Public_Martinsburg</fullName>
+        <field>IsPublished</field>
+        <literalValue>1</literalValue>
+        <name>Case Comment set to Public Martinsburg</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Case_Comment_set_to_Public_Yelm</fullName>
+        <field>IsPublished</field>
+        <literalValue>1</literalValue>
+        <name>Case Comment set to Public Yelm</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Make_case_comment_public_for_RGA_Cases</fullName>
+        <field>IsPublished</field>
+        <literalValue>1</literalValue>
+        <name>Make case comment public for RGA Cases</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Mark_Case_as_Public_if_At_Risk</fullName>
+        <field>IsPublished</field>
+        <literalValue>1</literalValue>
+        <name>Mark Case as Public if At Risk</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <rules>
+        <fullName>Update Case Comment to Public if marked as At Risk</fullName>
+        <actions>
+            <name>Mark_Case_as_Public_if_At_Risk</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>true</active>
+        <criteriaItems>
+            <field>Case.At_Risk__c</field>
+            <operation>equals</operation>
+            <value>True</value>
+        </criteriaItems>
+        <triggerType>onCreateOnly</triggerType>
+    </rules>
+    <rules>
+        <fullName>Update Case Comment to Public on RGA %26 Customer Issue Cases</fullName>
+        <actions>
+            <name>Make_case_comment_public_for_RGA_Cases</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>true</active>
+        <criteriaItems>
+            <field>Case.RecordTypeId</field>
+            <operation>equals</operation>
+            <value>RGA Cases,Customer Issue Case,Sales Team Warranty Case</value>
+        </criteriaItems>
+        <triggerType>onCreateOnly</triggerType>
+    </rules>
+</Workflow>

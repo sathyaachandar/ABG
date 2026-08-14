@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Am Standard CAN - Agence reps</label>
+    <name>American_Standard_CAN_Rep_Agency__c</name>
+    <relationshipLabel><!-- Accounts (American Standard CAN - Rep Agency) --></relationshipLabel>
+</CustomFieldTranslation>

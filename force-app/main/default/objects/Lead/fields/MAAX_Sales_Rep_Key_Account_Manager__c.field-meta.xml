@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MAAX_Sales_Rep_Key_Account_Manager__c</fullName>
+    <label>MAAX - Sales Rep / Key Account Manager</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Ashley Brown</fullName>
+                <default>false</default>
+                <label>Ashley Brown</label>
+            </value>
+            <value>
+                <fullName>Brad Goodridge</fullName>
+                <default>false</default>
+                <label>Brad Goodridge</label>
+            </value>
+            <value>
+                <fullName>Daniel Raschella</fullName>
+                <default>false</default>
+                <label>Daniel Raschella</label>
+            </value>
+            <value>
+                <fullName>Elsa Assouline</fullName>
+                <default>false</default>
+                <label>Elsa Assouline</label>
+            </value>
+            <value>
+                <fullName>Gabriel Pelley</fullName>
+                <default>false</default>
+                <label>Gabriel Pelley</label>
+            </value>
+            <value>
+                <fullName>Geneviève  Bolduc</fullName>
+                <default>false</default>
+                <label>Geneviève  Bolduc</label>
+            </value>
+            <value>
+                <fullName>Jeremy Storrs</fullName>
+                <default>false</default>
+                <label>Jeremy Storrs</label>
+            </value>
+            <value>
+                <fullName>Johanne Normandeau</fullName>
+                <default>false</default>
+                <label>Johanne Normandeau</label>
+            </value>
+            <value>
+                <fullName>Karine Genest</fullName>
+                <default>false</default>
+                <label>Karine Genest</label>
+            </value>
+            <value>
+                <fullName>Kevin Provencher</fullName>
+                <default>false</default>
+                <label>Kevin Provencher</label>
+            </value>
+            <value>
+                <fullName>Lucia Cieza</fullName>
+                <default>false</default>
+                <label>Lucia Cieza</label>
+            </value>
+            <value>
+                <fullName>Marc Saintenoy</fullName>
+                <default>false</default>
+                <label>Marc Saintenoy</label>
+            </value>
+            <value>
+                <fullName>Matt Byron</fullName>
+                <default>false</default>
+                <label>Matt Byron</label>
+            </value>
+            <value>
+                <fullName>Matt Keating</fullName>
+                <default>false</default>
+                <label>Matt Keating</label>
+            </value>
+            <value>
+                <fullName>Natacha Martin</fullName>
+                <default>false</default>
+                <label>Natacha Martin</label>
+            </value>
+            <value>
+                <fullName>Nathan Wurst</fullName>
+                <default>false</default>
+                <label>Nathan Wurst</label>
+            </value>
+            <value>
+                <fullName>Richard Babin</fullName>
+                <default>false</default>
+                <label>Richard Babin</label>
+            </value>
+            <value>
+                <fullName>Robert DeLong</fullName>
+                <default>false</default>
+                <label>Robert DeLong</label>
+            </value>
+            <value>
+                <fullName>Sarah Hargrove</fullName>
+                <default>false</default>
+                <label>Sarah Hargrove</label>
+            </value>
+            <value>
+                <fullName>Stephane Fortin</fullName>
+                <default>false</default>
+                <label>Stephane Fortin</label>
+            </value>
+            <value>
+                <fullName>Susie Pontarini</fullName>
+                <default>false</default>
+                <label>Susie Pontarini</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

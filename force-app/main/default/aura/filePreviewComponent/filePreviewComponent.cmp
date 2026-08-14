@@ -1,0 +1,113 @@
+<aura:component controller="FileController"
+                implements="force:hasRecordId,flexipage:availableForRecordHome,force:lightningQuickAction"
+                access="global">
+    
+    <!-- Attributes -->
+    <aura:attribute name="recordId" type="Id"/>
+    <aura:attribute name="files" type="Object[]"/>
+    <aura:attribute name="error" type="String"/>
+    <aura:attribute name="isFilesVisible" type="Boolean" default="true"/>
+    <aura:attribute name="selectedFileIds" type="List" default="[]"/>
+    <aura:attribute name="selectAll" type="Boolean" default="false"/>
+    
+    <!-- Init -->
+    <aura:handler name="init" value="{!this}" action="{!c.doInit}" />
+    <lightning:overlayLibrary aura:id="overlayLib"/>
+    
+    <!-- Wrapper box -->
+    <div class="slds-box slds-theme_default slds-p-around_none">
+        
+        <!-- Header Bar -->
+        <div class="slds-card__header slds-grid slds-theme_shade slds-p-around_small"
+             style="background-color: #f3f2f2; border: 1px solid #ccc;">
+            <div class="slds-col slds-has-flexi-truncate">
+                <div style="display: inline-flex; align-items: center;">
+                    <lightning:icon iconName="standard:file" size="small" class="slds-m-right_x-small" alternativeText="Files" />
+                    <span class="slds-text-title_bold">
+                        Printable Files {!not(empty(v.files)) ? '(' + v.files.length + ')' : ''}
+                    </span>
+                </div>
+            </div>
+            <div class="slds-col slds-no-flex" style="display: flex; align-items: center;">
+                <lightning:button label="Print"
+                                  variant="brand"
+                                  onclick="{!c.printSelectedFiles}"
+                                  class="slds-m-right_x-small" />
+                <lightning:buttonIcon iconName="{!v.isFilesVisible ? 'utility:chevrondown' : 'utility:chevronright'}"
+                                      variant="bare"
+                                      alternativeText="Toggle Files"
+                                      onclick="{!c.toggleFilesSection}" />
+            </div>
+        </div>
+        
+        <!-- File List -->
+        <aura:if isTrue="{!v.isFilesVisible}">
+            <div class="slds-p-around_small" style="max-height: 260px; overflow-y: auto;">
+                <aura:if isTrue="{!not(empty(v.files))}">
+                    
+                    <!-- Select All -->
+                    <div class="slds-m-bottom_small">
+                        <lightning:input type="checkbox"
+                                         label="Select All"
+                                         name="selectAll"
+                                         checked="{!v.selectAll}"
+                                         class="slds-text-title_bold"
+                                         onchange="{!c.handleSelectAll}" />
+                    </div>
+                    
+                    <ul class="slds-has-dividers_around-space">
+                        <aura:iteration items="{!v.files}" var="file" indexVar="index">
+                            <li class="slds-item">
+                                <div class="slds-grid slds-gutters">
+                                    
+                                    <!-- Checkbox -->
+                                    <div class="slds-col slds-size_1-of-12">
+                                        <lightning:input type="checkbox"
+                                                         name="selectFile"
+                                                         value="{!file.ContentDocumentId}"
+                                                         checked="{!file.selected}"
+                                                         onchange="{!c.handleSelectFile}" />
+                                    </div>
+                                    
+                                    <!-- Thumbnail -->
+                                    <div class="slds-col slds-size_2-of-12" style="min-width: 0;">
+                                        <div style="transform: scale(0.15); transform-origin: top left; max-width: 6px; max-height:6px">
+                                            <lightning:fileCard fileId="{!file.ContentDocumentId}" />
+                                        </div>
+                                    </div>
+                                    
+                                    <!-- File Info -->
+                                    <div class="slds-col slds-size_8-of-12">
+                                        <a href="{!'/' + file.ContentDocumentId}" target="_blank" class="slds-text-link">
+                                            <p class="slds-truncate slds-text-title_bold" title="{!file.Title}">
+                                                {!file.Title}
+                                            </p>
+                                        </a>
+                                        <p class="slds-text-color_weak slds-text-body_small">
+                                            {!file.FileExtension} &nbsp; • &nbsp;
+                                            {!file.ContentSizeKB} KB
+                                        </p>
+                                    </div>
+                                </div>
+                            </li>
+                        </aura:iteration>
+                    </ul>
+                    
+                    <aura:set attribute="else">
+                        <div class="slds-p-around_medium">
+                            <div class="slds-text-align_center slds-p-around_medium">
+                                <lightning:icon iconName="utility:note" 
+                                                size="small" 
+                                                class="slds-m-bottom_xx-small"
+                                                alternativeText="No files"/>
+                                <p class="slds-text-color_weak slds-text-body_regular">
+                                    No printable files found
+                                </p>
+                            </div>
+                        </div>
+                    </aura:set>
+                </aura:if>
+            </div>
+        </aura:if>
+    </div>
+</aura:component>

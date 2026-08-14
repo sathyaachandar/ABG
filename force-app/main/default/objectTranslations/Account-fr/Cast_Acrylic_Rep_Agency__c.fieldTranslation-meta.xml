@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Cast Acrylic Rep Agency --></label>
+    <name>Cast_Acrylic_Rep_Agency__c</name>
+    <relationshipLabel><!-- Accounts (Cast Acrylic Rep Agency) --></relationshipLabel>
+</CustomFieldTranslation>

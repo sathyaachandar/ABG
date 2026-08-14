@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Activity Subject --></label>
+    <name>Activity_Subject__c</name>
+    <picklistValues>
+        <masterLabel>Agency Leadership</masterLabel>
+        <translation><!-- Agency Leadership --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Finance</masterLabel>
+        <translation><!-- Finance --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Icon Showers</masterLabel>
+        <translation><!-- Icon Showers --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Intro Meeting</masterLabel>
+        <translation><!-- Intro Meeting --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Logistics</masterLabel>
+        <translation><!-- Logistics --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Market Expansion</masterLabel>
+        <translation><!-- Market Expansion --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New Account Effort</masterLabel>
+        <translation><!-- New Account Effort --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New Relationship Outreach</masterLabel>
+        <translation><!-- New Relationship Outreach --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Quality</masterLabel>
+        <translation><!-- Quality --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Re-engagement</masterLabel>
+        <translation><!-- Re-engagement --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Relationship Active</masterLabel>
+        <translation><!-- Relationship Active --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Relationship Development</masterLabel>
+        <translation><!-- Relationship Development --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sample Shipment</masterLabel>
+        <translation><!-- Sample Shipment --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Service</masterLabel>
+        <translation><!-- Service --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Service/Quality/Warranty</masterLabel>
+        <translation><!-- Service/Quality/Warranty --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Upcoming Week Pre Planning</masterLabel>
+        <translation><!-- Upcoming Week Pre Planning --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Warranty</masterLabel>
+        <translation><!-- Warranty --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

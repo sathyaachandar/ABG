@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Other_customer_concerns_to_note__c</fullName>
+    <label>Other customer concerns to note</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>A.	Damaged units appeared after unbanding/unnesting</fullName>
+                <default>false</default>
+                <label>A.	Damaged units appeared after unbanding/unnesting</label>
+            </value>
+            <value>
+                <fullName>B.	Awaiting follow-up from Warranty on in-progress repairs</fullName>
+                <default>false</default>
+                <label>B.	Awaiting follow-up from Warranty on in-progress repairs</label>
+            </value>
+            <value>
+                <fullName>C.	Awaiting from Customer Care on previous questions</fullName>
+                <default>false</default>
+                <label>C.	Awaiting from Customer Care on previous questions</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

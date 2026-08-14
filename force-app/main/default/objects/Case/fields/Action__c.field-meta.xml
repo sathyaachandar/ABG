@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Action__c</fullName>
+    <label>Action</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Decision__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Awaiting Recovery</fullName>
+                <default>false</default>
+                <label>Awaiting Recovery</label>
+            </value>
+            <value>
+                <fullName>Contact Customer</fullName>
+                <default>false</default>
+                <label>Contact Customer</label>
+            </value>
+            <value>
+                <fullName>Credits Issued</fullName>
+                <default>false</default>
+                <label>Credits Issued</label>
+            </value>
+            <value>
+                <fullName>Credits Pending</fullName>
+                <default>false</default>
+                <label>Credits Pending</label>
+            </value>
+            <value>
+                <fullName>Process Return</fullName>
+                <default>false</default>
+                <label>Process Return</label>
+            </value>
+            <value>
+                <fullName>Repair Pending</fullName>
+                <default>false</default>
+                <label>Repair Pending</label>
+            </value>
+            <value>
+                <fullName>Closed</fullName>
+                <default>false</default>
+                <label>Closed</label>
+            </value>
+            <value>
+                <fullName>Credits Pending - Reviewed</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Credits Pending - Reviewed</label>
+            </value>
+            <value>
+                <fullName>Key Replacement</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Key Replacement</label>
+            </value>
+            <value>
+                <fullName>Warranty Process Return</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Warranty Process Return</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Approved</controllingFieldValue>
+            <valueName>Awaiting Recovery</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Approved</controllingFieldValue>
+            <valueName>Credits Issued</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Approved</controllingFieldValue>
+            <valueName>Credits Pending</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Approved</controllingFieldValue>
+            <valueName>Process Return</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Approved</controllingFieldValue>
+            <valueName>Repair Pending</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Denied</controllingFieldValue>
+            <valueName>Contact Customer</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

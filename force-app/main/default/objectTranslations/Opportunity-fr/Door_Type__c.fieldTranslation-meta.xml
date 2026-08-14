@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Door Type --></label>
+    <name>Door_Type__c</name>
+    <picklistValues>
+        <masterLabel>ADA SERIES</masterLabel>
+        <translation><!-- ADA SERIES --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ALUM</masterLabel>
+        <translation><!-- ALUM --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ARRIVA</masterLabel>
+        <translation><!-- ARRIVA --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ATHENS</masterLabel>
+        <translation><!-- ATHENS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ATHENS GS</masterLabel>
+        <translation><!-- ATHENS GS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AURO</masterLabel>
+        <translation><!-- AURO --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BALI PRO GS</masterLabel>
+        <translation><!-- BALI PRO GS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CAPELLA</masterLabel>
+        <translation><!-- CAPELLA --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>COASTAL CUSTOM</masterLabel>
+        <translation><!-- COASTAL CUSTOM --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CODE</masterLabel>
+        <translation><!-- CODE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>COSMOPOLITAN</masterLabel>
+        <translation><!-- COSMOPOLITAN --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CRYSTAL</masterLabel>
+        <translation><!-- CRYSTAL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DUET</masterLabel>
+        <translation><!-- DUET --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ENCORE</masterLabel>
+        <translation><!-- ENCORE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ENIGMA</masterLabel>
+        <translation><!-- ENIGMA --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ESSENCE-H</masterLabel>
+        <translation><!-- ESSENCE-H --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FIJI</masterLabel>
+        <translation><!-- FIJI --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FLEX</masterLabel>
+        <translation><!-- FLEX --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>GRANADA</masterLabel>
+        <translation><!-- GRANADA --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>GRIDSCAPE</masterLabel>
+        <translation><!-- GRIDSCAPE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HALO PRO</masterLabel>
+        <translation><!-- HALO PRO --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>IBIZA</masterLabel>
+        <translation><!-- IBIZA --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>IBIZA CURVE</masterLabel>
+        <translation><!-- IBIZA CURVE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>INCOGNITO</masterLabel>
+        <translation><!-- INCOGNITO --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>KAMELEON</masterLabel>
+        <translation><!-- KAMELEON --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>KRISTEN</masterLabel>
+        <translation><!-- KRISTEN --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>LE BRUXELLES</masterLabel>
+        <translation><!-- LE BRUXELLES --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MAAX</masterLabel>
+        <translation><!-- MAAX --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MADRID</masterLabel>
+        <translation><!-- MADRID --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MALTA</masterLabel>
+        <translation><!-- MALTA --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MARLA 54&quot;</masterLabel>
+        <translation><!-- MARLA 54&quot; --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MARLA 60&quot;</masterLabel>
+        <translation><!-- MARLA 60&quot; --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MARLA 72&quot;</masterLabel>
+        <translation><!-- MARLA 72&quot; --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>METER-TRU</masterLabel>
+        <translation><!-- METER-TRU --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>METER-U</masterLabel>
+        <translation><!-- METER-U --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MILANO</masterLabel>
+        <translation><!-- MILANO --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MIRARI</masterLabel>
+        <translation><!-- MIRARI --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>N/A</masterLabel>
+        <translation><!-- N/A --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NEXUS</masterLabel>
+        <translation><!-- NEXUS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PALAWAN</masterLabel>
+        <translation><!-- PALAWAN --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PRESIDENTE</masterLabel>
+        <translation><!-- PRESIDENTE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PRISMA</masterLabel>
+        <translation><!-- PRISMA --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SANTORINI</masterLabel>
+        <translation><!-- SANTORINI --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SEREN</masterLabel>
+        <translation><!-- SEREN --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SEREN PRINT</masterLabel>
+        <translation><!-- SEREN PRINT --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SEREN SWING</masterLabel>
+        <translation><!-- SEREN SWING --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SIMPLE</masterLabel>
+        <translation><!-- SIMPLE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>STRATA</masterLabel>
+        <translation><!-- STRATA --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>STRATA CURVE</masterLabel>
+        <translation><!-- STRATA CURVE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>UNIDOOR</masterLabel>
+        <translation><!-- UNIDOOR --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>VALUELINE</masterLabel>
+        <translation><!-- VALUELINE --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

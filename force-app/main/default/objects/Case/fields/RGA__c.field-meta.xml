@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>RGA__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>please check the box if this is an RGA Case</description>
+    <inlineHelpText>please check the box if this is an RGA Case</inlineHelpText>
+    <label>RGA</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Bootz Product --></label>
+    <name>Bootz_Product__c</name>
+    <picklistValues>
+        <masterLabel>Bases</masterLabel>
+        <translation><!-- Bases --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cast Bath</masterLabel>
+        <translation><!-- Cast Bath --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NexTile</masterLabel>
+        <translation><!-- NexTile --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sinks</masterLabel>
+        <translation><!-- Sinks --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Standard Bath</masterLabel>
+        <translation><!-- Standard Bath --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

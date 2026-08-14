@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value><!-- DPG Display Tracking --></value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value><!-- DPG Display Tracking --></value>
+    </caseValues>
+    <gender><!-- Masculine --></gender>
+    <layouts>
+        <layout>Canada Display Tracking</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>DPG Display Tracking Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+    </layouts>
+    <nameFieldLabel><!-- Display Tracking Name --></nameFieldLabel>
+    <recordTypes>
+        <description><!-- for Canada Sales Team --></description>
+        <label><!-- Canada Display Tracking --></label>
+        <name>Canada_Display_Tracking</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- US Display Tracking --></label>
+        <name>US_Display_Tracking</name>
+    </recordTypes>
+    <startsWith><!-- Consonant --></startsWith>
+</CustomObjectTranslation>

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>MAAX - Repr. ventes / Dir. cpte</label>
+    <name>MAAX_Sales_Rep_Key_Account_Manager__c</name>
+    <picklistValues>
+        <masterLabel>Ashley Brown</masterLabel>
+        <translation><!-- Ashley Brown --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Brad Goodridge</masterLabel>
+        <translation><!-- Brad Goodridge --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Daniel Raschella</masterLabel>
+        <translation><!-- Daniel Raschella --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Elsa Assouline</masterLabel>
+        <translation><!-- Elsa Assouline --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Gabriel Pelley</masterLabel>
+        <translation><!-- Gabriel Pelley --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Geneviève  Bolduc</masterLabel>
+        <translation><!-- Geneviève  Bolduc --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jeremy Storrs</masterLabel>
+        <translation><!-- Jeremy Storrs --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Johanne Normandeau</masterLabel>
+        <translation><!-- Johanne Normandeau --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Karine Genest</masterLabel>
+        <translation><!-- Karine Genest --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kevin Provencher</masterLabel>
+        <translation><!-- Kevin Provencher --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lucia Cieza</masterLabel>
+        <translation><!-- Lucia Cieza --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Marc Saintenoy</masterLabel>
+        <translation><!-- Marc Saintenoy --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Matt Byron</masterLabel>
+        <translation><!-- Matt Byron --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Matt Keating</masterLabel>
+        <translation><!-- Matt Keating --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Natacha Martin</masterLabel>
+        <translation><!-- Natacha Martin --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Nathan Wurst</masterLabel>
+        <translation><!-- Nathan Wurst --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Richard Babin</masterLabel>
+        <translation><!-- Richard Babin --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Robert DeLong</masterLabel>
+        <translation><!-- Robert DeLong --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sarah Hargrove</masterLabel>
+        <translation><!-- Sarah Hargrove --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Stephane Fortin</masterLabel>
+        <translation><!-- Stephane Fortin --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Susie Pontarini</masterLabel>
+        <translation><!-- Susie Pontarini --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

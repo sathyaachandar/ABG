@@ -1,0 +1,1962 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Maax_Spas_TS</fullName>
+    <active>true</active>
+    <businessProcess>ABG Standard Support Process</businessProcess>
+    <compactLayoutAssignment>ABG_Default</compactLayoutAssignment>
+    <description>TS</description>
+    <label>Maax Spas TS</label>
+    <picklistValues>
+        <picklist>Action__c</picklist>
+        <values>
+            <fullName>Awaiting Recovery</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Closed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Credits Pending</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Assigned_Warranty_Agent__c</picklist>
+        <values>
+            <fullName>Ashley Franks</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Barbara Price</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cassie Lupo</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cinna Jacobs</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Emily Franks</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Jennifer Hagemeier</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Kristina Gage</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Meagan Larson</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wendy Wagoner</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Brand_s__c</picklist>
+        <values>
+            <fullName>AQUATIC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BOOTZ</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CLARION</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>FLORESTONE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MAAX</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MANSFIELD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MR STEAM</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PRAXIS</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SALO</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SWAN</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Call_Category__c</picklist>
+        <values>
+            <fullName>Customer Education</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Installation issue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Manufacturing Defect</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Missing tooling</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Call_Sub_Category__c</picklist>
+        <values>
+            <fullName>Black Specks</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cleaning</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Enamel Lumps</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Installation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Light Spray</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Non slip verification</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Press Defect</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Product questions</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rough Spray</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Slip resistant</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Strain line</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Call_Type__c</picklist>
+        <values>
+            <fullName>FAQ</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Follow-up</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Parts Request</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Service Request</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Trouble Shooting</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Carrier__c</picklist>
+        <values>
+            <fullName>ABG Fleet</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Contract Carrier</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Case_Opened_in_Last_12_Months__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Case_Subject__c</picklist>
+        <values>
+            <fullName>Warranty</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Category__c</picklist>
+        <values>
+            <fullName>Credit%2F Invoices</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customer Satisfaction- Replacement Part</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customer Wants to Change%2FCancel</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Freight Damage%2FReturns%2FReplacements</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Freight Quote</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>How to Order%2FOrdering Questions</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Installation%2F How to</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Item%28s%29 Missing from Package</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>List Price%2FMultiplier%2FLead Time%2FFFA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Non-Customer Service Phone Call</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Non-Customer Service Related Issue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Order Tracking</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Part Number Inquiry%2FWhich Products Go Together</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Patch Kit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Phone Call</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Product Availability%2F Do You Make</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Product Care</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Product%2FTechnical Information</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Production%2FLate Calls</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rep</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Samples%2FMarketing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Shipping%2FDiligent Issues</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Warranty Repair</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Warranty Replacement- Installed Product</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Cause_Detail__c</picklist>
+        <values>
+            <fullName>Air Bubbles</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bad Repair</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Black Mark or Speck</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Blisters</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bowed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Broken</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Busted</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Catalyst Spots</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Chipped</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Crackling Sound</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cracks</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cut Incorrectly</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Delamination%2FSeparation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Dent</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Discolored</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Dry Glass</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Dull Finish</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Enamel Lump</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Excessive Fiberglass Build-Up</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Gouge</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Green Spots</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hairline Crack</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Holds Water</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hole</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Imprint</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Incorrect Part</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Incorrect Pin Placement</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Laking</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Leaking</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Light Spray</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Missing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mold Marks</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not Drilled</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not Sanded</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Orange Peel</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Overspray</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pin Hole</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pitting</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Porosity</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pre-Release</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pull Marks</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Requested</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Reverse Impact</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rough Finish</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rough Pull</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rub Marks</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Scratches</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Service Call</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Soft Bottom</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Spider Cracks</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Squeaking Sound</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Staples</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Thin</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Trash</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Uneven</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Unlevel</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Warped</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wax Hole</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Weak</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wet Glass</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wrinkle Press</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wrong Drilling</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wrong Multiplier</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Cause__c</picklist>
+        <values>
+            <fullName>Customer Error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>FTL Freight Damage</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Keying Error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LTL Freight Damage</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Loading%2FUnloading Error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Manufacturing - Field Destroy</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Manufacturing Defect</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Packaging Error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pricing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Training</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wrong Item Ordered</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Claim_Type__c</picklist>
+        <values>
+            <fullName>Installed Unit DBR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Misrouted Credit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Misrouted RGA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Repair</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Stock Unit DBR</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Communication__c</picklist>
+        <values>
+            <fullName>Accuracy of information</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Frequency of status updates</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Unknown</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Completeness_of_Shipping__c</picklist>
+        <values>
+            <fullName>Backorder</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Short %E2%80%93 CC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Short %E2%80%93 Logistics</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Short %E2%80%93 Production</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Short %E2%80%93 Shipping</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Unknown</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Credit_Reason__c</picklist>
+        <values>
+            <fullName>Billing Adjustment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sales Concession</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Shortage on Load</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Decision__c</picklist>
+        <values>
+            <fullName>Approved</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Denied</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Delivery_on_promised_date__c</picklist>
+        <values>
+            <fullName>0</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>1</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>10</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>2</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>3</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>4</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>5</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>6</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>7</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>8</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>9</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Denied_Reason__c</picklist>
+        <values>
+            <fullName>Damaged products must be notated at the time of delivery on the POD signed by the driver and customer%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Modified units requiring special accessories cannot be returned%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other %E2%80%93 see comments</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Product cannot be returned after eight weeks from the ship date%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Special order and non-standard color products cannot be returned for any reason%2E</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Division_Brand__c</picklist>
+        <values>
+            <fullName>AM STAND CAN</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MAAX SPAS</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>MAAX US</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Email_Queue__c</picklist>
+        <values>
+            <fullName>Acrylic %26 Gelcoat Warranty</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Aker Warranty Email</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>All Aker Email</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>All Bellingham Email</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>All Canada Email</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>All Minneapolis Email</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Aquatic Warranty Email</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Barton Email</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Costco CA Email</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lowes Email</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Menards Email</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Minneapolis Display Email</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Priority Email</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RGA Canada Email</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RGA US Email</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Repairman Email</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Repairman Invoices</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sales Coordinator Email</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Warranty Email</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Freight_Claim_Status__c</picklist>
+        <values>
+            <fullName>ABG Filed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Closed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customer Filed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Discarded</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>None</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Functional_Area__c</picklist>
+        <values>
+            <fullName>Customer Service</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Finance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Production</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sales</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Shipping</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Interaction_Type__c</picklist>
+        <values>
+            <fullName>Customer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Jobsite%2Fface to face visit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Operations</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sales</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Issue_Resolution__c</picklist>
+        <values>
+            <fullName>0</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>1</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>10</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>2</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>3</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>4</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>5</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>6</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>7</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>8</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>9</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>JS_Auth_Status__c</picklist>
+        <values>
+            <fullName>Accepted by CXR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Accepted by Internal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Accepted by Plant</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Closed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Denied</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Request</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SP Inspection %26 Repair Approved</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SP Inspection Approved</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SP Repair Approved</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Submitted for SP Inspection %26 Repair Approval</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Submitted for SP Inspection Approval</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Submitted for SP Repair Approval</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Submitted to CXR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Submitted to Internal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Submitted to Plant</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Likelyhood_to_buy_again__c</picklist>
+        <values>
+            <fullName>0</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>1</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>10</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>2</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>3</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>4</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>5</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>6</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>7</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>8</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>9</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Main_Product_Group__c</picklist>
+        <values>
+            <fullName>Florestone</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Swan</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Order_Issue__c</picklist>
+        <values>
+            <fullName>Configuration details missing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Delivery %28drop%2FLTL%29 charges missing or incorrect</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Missing Contact Information</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pricing%E2%80%94Nets</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Quote Issues</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Submittal%2FDrawings Missing or incorrect</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Unable to confirm Jobsite delivery date</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Order_Sent_By__c</picklist>
+        <values>
+            <fullName>Customer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rep</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Origin</picklist>
+        <values>
+            <fullName>Email</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fax</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Phone</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Web</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Overal_Satisfaction__c</picklist>
+        <values>
+            <fullName>0</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>1</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>10</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>2</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>3</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>4</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>5</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>6</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>7</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>8</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>9</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Plant__c</picklist>
+        <values>
+            <fullName>Clifton</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Corona</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Elizabethtown</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ennis</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Grabill</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hamilton</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lancaster</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Martinsburg %28MX%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Moapa</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Okotoks_MX</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Plymouth %28MX%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Savannah</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>South Boston</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Three Rivers</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tring %28MX%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Valdosta %28MX%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yelm</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Praxis_Order_Type__c</picklist>
+        <values>
+            <fullName>Commercial</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mfg Housing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>OEM</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Replacement Order</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Residential</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Priority</picklist>
+        <values>
+            <fullName>High%2FUrgent</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Internal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Standard</fullName>
+            <default>true</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Product_Condition__c</picklist>
+        <values>
+            <fullName>Damage</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Quality</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Unknown</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Production_Location__c</picklist>
+        <values>
+            <fullName>Centralia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Dennison</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Madera</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Proofing__c</picklist>
+        <values>
+            <fullName>Proofed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Waiting To Be Proofed</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Quality_Alert_Issue__c</picklist>
+        <values>
+            <fullName>Apron length</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Doesn%27t meet code standard</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Drain and overflow seal surface</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Drains thickness</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Flange thickness</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Incorrect accessory location</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Incorrect accessory type</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mold marks</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other - comment in description</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Soft aprons</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Soft bottoms</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Soft dams</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Squeaky%2Fsoft%2Fexcess flex in floor%2C popping in floor%2C cracking sound in floor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wrong hand %28left handed%2C right handed%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wrong unit %28doesn%27t correlate with order%29</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Reason</picklist>
+        <values>
+            <fullName>Customer-Related</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Damaged Product</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Denied Claim</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Driver Related</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Extended Repair Timeline</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>High Profile Claim</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Intra-Company Related</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Late Delivery</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Order Entry Error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Product Backordered</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Production Error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Shipping Error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Unit Not On Truck</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Warranty Repair-General</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wrong Product Received</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Recovery_Plant__c</picklist>
+        <values>
+            <fullName>Clifton</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ennis</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hamilton</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Savannah</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Replacement_Type__c</picklist>
+        <values>
+            <fullName>Key replacement at no cost</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Key replacement at original cost</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No Replacement needed</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Return_Reason__c</picklist>
+        <values>
+            <fullName>CUST REQ RETURN</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Shipping_Plant__c</picklist>
+        <values>
+            <fullName>Clifton</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Corona</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Elizabethtown</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ennis</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Grabill</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hamilton</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lancaster</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Moapa</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Castle</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>None</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Savannah</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>South Boston</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Three Rivers</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Valdosta %28BC%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Valdosta %28MX%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yelm</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>State__c</picklist>
+        <values>
+            <fullName>Alabama</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Alaska</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Arizona</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Arkansas</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>California</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Colorado</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Connecticut</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Delaware</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Florida</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Georgia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hawaii</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Idaho</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Illinois</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Indiana</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Iowa</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Kansas</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Kentucky</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Louisiana</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Maine</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Maryland</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Massachusetts</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Michigan</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Minnesota</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mississippi</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Missouri</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Montana</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Nebraska</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Nevada</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Hampshire</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Jersey</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Mexico</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New York</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>North Carolina</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>North Dakota</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ohio</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Oklahoma</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Oregon</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pennsylvania</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rhode Island</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>South Carolina</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>South Dakota</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tennessee</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Texas</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Utah</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Vermont</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Virginia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Washington</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>West Virginia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wisconsin</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wyoming</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Sub_Category__c</picklist>
+        <values>
+            <fullName>Compensation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Damaged Beyond Repair</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Homeowners</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Jobsite</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Manufactured Structures</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Returns</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Warehouse%2FYard</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Team_Lead_or_Supervisor__c</picklist>
+        <values>
+            <fullName>Cinna Jacobs</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Joe Stelwagen</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Timothy Kannenberg</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Termination__c</picklist>
+        <values>
+            <fullName>Donate</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Field destroy</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RGA denied</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Return to Plant</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Territory__c</picklist>
+        <values>
+            <fullName>Aquatic</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Praxis North East</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Praxis South</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Praxis South East</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Praxis West</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Swan</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Type</picklist>
+        <values>
+            <fullName>CD West Quotes</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customer_Care</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>External %28Customer or Rep%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Production%2FProduct Related</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Quotes</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Scheduling</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Shipping Department</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Warranty</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Warranty_Type__c</picklist>
+        <values>
+            <fullName>Escalation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Replacement</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Swan</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

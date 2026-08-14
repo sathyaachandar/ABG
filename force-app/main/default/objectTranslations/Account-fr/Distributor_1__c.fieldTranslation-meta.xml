@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Distributeur 1</label>
+    <name>Distributor_1__c</name>
+    <relationshipLabel><!-- Accounts (Primary Distr. Supplying Product) --></relationshipLabel>
+</CustomFieldTranslation>

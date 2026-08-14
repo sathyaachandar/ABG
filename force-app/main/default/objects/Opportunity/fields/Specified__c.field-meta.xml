@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Specified__c</fullName>
+    <label>Specified</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>ACCESSIBILITY PROFESSIONAL</fullName>
+                <default>false</default>
+                <label>ACCESSIBILITY PROFESSIONAL</label>
+            </value>
+            <value>
+                <fullName>ACRYLINE</fullName>
+                <default>false</default>
+                <label>ACRYLINE</label>
+            </value>
+            <value>
+                <fullName>AQUA BATH</fullName>
+                <default>false</default>
+                <label>AQUA BATH</label>
+            </value>
+            <value>
+                <fullName>AQUA GLASS</fullName>
+                <default>false</default>
+                <label>AQUA GLASS</label>
+            </value>
+            <value>
+                <fullName>AQUARIUS</fullName>
+                <default>false</default>
+                <label>AQUARIUS</label>
+            </value>
+            <value>
+                <fullName>AQUATIC</fullName>
+                <default>false</default>
+                <label>AQUATIC</label>
+            </value>
+            <value>
+                <fullName>BEST BATH</fullName>
+                <default>false</default>
+                <label>BEST BATH</label>
+            </value>
+            <value>
+                <fullName>CDI</fullName>
+                <default>false</default>
+                <label>CDI</label>
+            </value>
+            <value>
+                <fullName>CLARION</fullName>
+                <default>false</default>
+                <label>CLARION</label>
+            </value>
+            <value>
+                <fullName>CRANE-FIAT</fullName>
+                <default>false</default>
+                <label>CRANE-FIAT</label>
+            </value>
+            <value>
+                <fullName>FLORESTONE</fullName>
+                <default>false</default>
+                <label>FLORESTONE</label>
+            </value>
+            <value>
+                <fullName>GENERIC</fullName>
+                <default>false</default>
+                <label>GENERIC</label>
+            </value>
+            <value>
+                <fullName>HAMILTON</fullName>
+                <default>false</default>
+                <label>HAMILTON</label>
+            </value>
+            <value>
+                <fullName>IMI</fullName>
+                <default>false</default>
+                <label>IMI</label>
+            </value>
+            <value>
+                <fullName>KOHLER</fullName>
+                <default>false</default>
+                <label>KOHLER</label>
+            </value>
+            <value>
+                <fullName>LASCO</fullName>
+                <default>false</default>
+                <label>LASCO</label>
+            </value>
+            <value>
+                <fullName>MAAX AKER</fullName>
+                <default>false</default>
+                <label>MAAX AKER</label>
+            </value>
+            <value>
+                <fullName>MINCEY MARBLE</fullName>
+                <default>false</default>
+                <label>MINCEY MARBLE</label>
+            </value>
+            <value>
+                <fullName>OASIS</fullName>
+                <default>false</default>
+                <label>OASIS</label>
+            </value>
+            <value>
+                <fullName>SPURLIN</fullName>
+                <default>false</default>
+                <label>SPURLIN</label>
+            </value>
+            <value>
+                <fullName>STERLING</fullName>
+                <default>false</default>
+                <label>STERLING</label>
+            </value>
+            <value>
+                <fullName>WILLOUGHBY</fullName>
+                <default>false</default>
+                <label>WILLOUGHBY</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

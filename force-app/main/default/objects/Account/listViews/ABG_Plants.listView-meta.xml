@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ABG_Plants</fullName>
+    <columns>ACCOUNT.NAME</columns>
+    <columns>ACCOUNT.TYPE</columns>
+    <columns>Account_Stage__c</columns>
+    <columns>ACCOUNT.ADDRESS2_CITY</columns>
+    <columns>ACCOUNT.ADDRESS2_STATE</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>ACCOUNT.NAME</field>
+        <operation>startsWith</operation>
+        <value>FLORESTONE,AQUATIC -,MAAX,BOOTZ,CLARION,PRAXIS -,SWAN,COASTAL,PRAXIS (</value>
+    </filters>
+    <filters>
+        <field>ACCOUNT.RECORDTYPE</field>
+        <operation>equals</operation>
+        <value>Account.PRAXIS_LOCATION</value>
+    </filters>
+    <label>ABG Plants</label>
+    <sharedTo>
+        <group>Accounting</group>
+        <group>Aquatic_Shipping_Dept</group>
+        <group>Bootz_Shipping_Dept</group>
+        <group>Directors</group>
+        <group>Maax_Shipping_Dept</group>
+        <group>Maax_Spas_Shipping_Dept</group>
+        <group>Plant_Managers</group>
+        <group>Praxis_Shipping_Dept</group>
+        <group>Shipping_Managers</group>
+        <group>Swan_Shipping_Dept</group>
+        <group>System_Administrators</group>
+    </sharedTo>
+</ListView>

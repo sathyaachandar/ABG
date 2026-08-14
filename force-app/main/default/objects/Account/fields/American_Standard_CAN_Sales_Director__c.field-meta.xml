@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>American_Standard_CAN_Sales_Director__c</fullName>
+    <label>American Standard CAN - Sales Director</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Claude Chalifour</fullName>
+                <default>false</default>
+                <label>Claude Chalifour</label>
+            </value>
+            <value>
+                <fullName>Livio Sciulli</fullName>
+                <default>false</default>
+                <label>Livio Sciulli</label>
+            </value>
+            <value>
+                <fullName>Steve Baker</fullName>
+                <default>false</default>
+                <label>Steve Baker</label>
+            </value>
+            <value>
+                <fullName>Robert DeLong</fullName>
+                <default>false</default>
+                <label>Robert DeLong</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

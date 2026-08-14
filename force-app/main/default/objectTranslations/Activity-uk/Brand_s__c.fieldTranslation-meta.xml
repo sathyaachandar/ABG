@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Brand(s) --></label>
+    <name>Brand_s__c</name>
+    <picklistValues>
+        <masterLabel>Aker</masterLabel>
+        <translation><!-- Aker --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>All ABG</masterLabel>
+        <translation><!-- All ABG --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>American Standard</masterLabel>
+        <translation><!-- American Standard --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Aquatic</masterLabel>
+        <translation><!-- Aquatic --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Arizona Doors</masterLabel>
+        <translation><!-- Arizona Doors --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bootz</masterLabel>
+        <translation><!-- Bootz --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>California Faucets</masterLabel>
+        <translation><!-- California Faucets --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Clarion</masterLabel>
+        <translation><!-- Clarion --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Coastal Doors</masterLabel>
+        <translation><!-- Coastal Doors --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Comfort Designs</masterLabel>
+        <translation><!-- Comfort Designs --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dreamline</masterLabel>
+        <translation><!-- Dreamline --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Florestone</masterLabel>
+        <translation><!-- Florestone --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MAAX Doors</masterLabel>
+        <translation><!-- MAAX Doors --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Maax</masterLabel>
+        <translation><!-- Maax --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Maidstone/DXV</masterLabel>
+        <translation><!-- Maidstone/DXV --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mr Steam</masterLabel>
+        <translation><!-- Mr Steam --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Neptune</masterLabel>
+        <translation><!-- Neptune --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Praxis</masterLabel>
+        <translation><!-- Praxis --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Salo</masterLabel>
+        <translation><!-- Salo --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Swan</masterLabel>
+        <translation><!-- Swan --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Veritek Pro</masterLabel>
+        <translation><!-- Veritek Pro --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Vintage</masterLabel>
+        <translation><!-- Vintage --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

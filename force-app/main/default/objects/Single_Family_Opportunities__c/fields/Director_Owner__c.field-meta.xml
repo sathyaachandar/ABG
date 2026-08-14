@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Director_Owner__c</fullName>
+    <label>Director Owner</label>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>true</sorted>
+            <value>
+                <fullName>Adam Becks</fullName>
+                <default>false</default>
+                <label>Adam Becks</label>
+            </value>
+            <value>
+                <fullName>Al Mazzocchi</fullName>
+                <default>false</default>
+                <label>Al Mazzocchi</label>
+            </value>
+            <value>
+                <fullName>Braden Barcellos</fullName>
+                <default>false</default>
+                <label>Braden Barcellos</label>
+            </value>
+            <value>
+                <fullName>Brian Reel</fullName>
+                <default>false</default>
+                <label>Brian Reel</label>
+            </value>
+            <value>
+                <fullName>Chris Davis</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Chris Davis</label>
+            </value>
+            <value>
+                <fullName>Claudia Pop</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Claudia Pop</label>
+            </value>
+            <value>
+                <fullName>Dean Hale</fullName>
+                <default>false</default>
+                <label>Dean Hale</label>
+            </value>
+            <value>
+                <fullName>George Stewart</fullName>
+                <default>false</default>
+                <label>George Stewart</label>
+            </value>
+            <value>
+                <fullName>Heath Archer</fullName>
+                <default>false</default>
+                <label>Heath Archer</label>
+            </value>
+            <value>
+                <fullName>House Account</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>House Account</label>
+            </value>
+            <value>
+                <fullName>James Way</fullName>
+                <default>false</default>
+                <label>James Way</label>
+            </value>
+            <value>
+                <fullName>Jason Nelson</fullName>
+                <default>false</default>
+                <label>Jason Nelson</label>
+            </value>
+            <value>
+                <fullName>Jeff Strabala</fullName>
+                <default>false</default>
+                <label>Jeff Strabala</label>
+            </value>
+            <value>
+                <fullName>Jimmy Profita</fullName>
+                <default>false</default>
+                <label>Jimmy Profita</label>
+            </value>
+            <value>
+                <fullName>Joe Fazio</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Joe Fazio</label>
+            </value>
+            <value>
+                <fullName>John Elkas</fullName>
+                <default>false</default>
+                <label>John Elkas</label>
+            </value>
+            <value>
+                <fullName>John Reynolds</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>John Reynolds</label>
+            </value>
+            <value>
+                <fullName>Kate Emery</fullName>
+                <default>false</default>
+                <label>Kate Emery</label>
+            </value>
+            <value>
+                <fullName>Kevin Brown</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Kevin Brown</label>
+            </value>
+            <value>
+                <fullName>Kyle Rader</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Kyle Rader</label>
+            </value>
+            <value>
+                <fullName>Lenny Davis</fullName>
+                <default>false</default>
+                <label>Lenny Davis</label>
+            </value>
+            <value>
+                <fullName>Martin Joines</fullName>
+                <default>false</default>
+                <label>Martin Joines</label>
+            </value>
+            <value>
+                <fullName>Merv Barcellos</fullName>
+                <default>false</default>
+                <label>Merv Barcellos</label>
+            </value>
+            <value>
+                <fullName>Michael Payne</fullName>
+                <default>false</default>
+                <label>Michael Payne</label>
+            </value>
+            <value>
+                <fullName>Mike Brisky</fullName>
+                <default>false</default>
+                <label>Mike Brisky</label>
+            </value>
+            <value>
+                <fullName>Mike Pugh</fullName>
+                <default>false</default>
+                <label>Mike Pugh</label>
+            </value>
+            <value>
+                <fullName>Millie Scott</fullName>
+                <default>false</default>
+                <label>Millie Scott</label>
+            </value>
+            <value>
+                <fullName>Raeann Krutsinger</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Raeann Krutsinger</label>
+            </value>
+            <value>
+                <fullName>Rob Jones</fullName>
+                <default>false</default>
+                <label>Rob Jones</label>
+            </value>
+            <value>
+                <fullName>Sasha Brosius</fullName>
+                <default>false</default>
+                <label>Sasha Brosius</label>
+            </value>
+            <value>
+                <fullName>Scott Peterson</fullName>
+                <default>false</default>
+                <label>Scott Peterson</label>
+            </value>
+            <value>
+                <fullName>Sean Abney</fullName>
+                <default>false</default>
+                <label>Sean Abney</label>
+            </value>
+            <value>
+                <fullName>Steve Anderson</fullName>
+                <default>false</default>
+                <label>Steve Anderson</label>
+            </value>
+            <value>
+                <fullName>Steve Milosev</fullName>
+                <default>false</default>
+                <label>Steve Milosev</label>
+            </value>
+            <value>
+                <fullName>Steve Simon</fullName>
+                <default>false</default>
+                <label>Steve Simon</label>
+            </value>
+            <value>
+                <fullName>Tara Voss</fullName>
+                <default>false</default>
+                <label>Tara Voss</label>
+            </value>
+            <value>
+                <fullName>Tim McKey</fullName>
+                <default>false</default>
+                <label>Tim McKey</label>
+            </value>
+            <value>
+                <fullName>Tom Schlegel</fullName>
+                <default>false</default>
+                <label>Tom Schlegel</label>
+            </value>
+            <value>
+                <fullName>Tom Smith</fullName>
+                <default>false</default>
+                <label>Tom Smith</label>
+            </value>
+            <value>
+                <fullName>Wendy Toth</fullName>
+                <default>false</default>
+                <label>Wendy Toth</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

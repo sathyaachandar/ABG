@@ -1,0 +1,3 @@
+The RGA status for Case# {!Case.CaseNumber}, related to {!Account.Name} for {!Case.Division_Brand__c} has been set to Warranty.
+
+You may view the full details of this case by clicking on the following link {!Case.Link}.

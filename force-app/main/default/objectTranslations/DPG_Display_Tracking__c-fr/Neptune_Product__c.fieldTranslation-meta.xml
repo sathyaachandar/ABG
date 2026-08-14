@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Neptune - Produit</label>
+    <name>Neptune_Product__c</name>
+    <picklistValues>
+        <masterLabel>Accessible &amp; Code Compliant</masterLabel>
+        <translation><!-- Accessible &amp; Code Compliant --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bathtub</masterLabel>
+        <translation><!-- Bathtub --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shower</masterLabel>
+        <translation><!-- Shower --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shower Base</masterLabel>
+        <translation><!-- Shower Base --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shower Door</masterLabel>
+        <translation><!-- Shower Door --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sink</masterLabel>
+        <translation><!-- Sink --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Toilet</masterLabel>
+        <translation><!-- Toilet --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tub Door</masterLabel>
+        <translation><!-- Tub Door --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tub Shower</masterLabel>
+        <translation><!-- Tub Shower --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Walls</masterLabel>
+        <translation><!-- Walls --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

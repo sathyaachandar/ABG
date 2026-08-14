@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Design Team Shared Opp --></label>
+    <name>Design_Team_Shared_Opp__c</name>
+    <picklistValues>
+        <masterLabel>Andrew Sharpe</masterLabel>
+        <translation><!-- Andrew Sharpe --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dan Ford</masterLabel>
+        <translation><!-- Dan Ford --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Joe Grote</masterLabel>
+        <translation><!-- Joe Grote --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ray Ferri</masterLabel>
+        <translation><!-- Ray Ferri --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Richelle Smith</masterLabel>
+        <translation><!-- Richelle Smith --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

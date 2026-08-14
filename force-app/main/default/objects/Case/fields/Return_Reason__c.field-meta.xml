@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Return_Reason__c</fullName>
+    <label>Return Reason</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>ACCOUNT CONVERSION</fullName>
+                <default>false</default>
+                <label>ACCOUNT CONVERSION</label>
+            </value>
+            <value>
+                <fullName>CUST REQ RETURN</fullName>
+                <default>false</default>
+                <label>CUST REQ RETURN</label>
+            </value>
+            <value>
+                <fullName>DAMAGED/DEFECTIVE UNIT</fullName>
+                <default>false</default>
+                <label>DAMAGED/DEFECTIVE UNIT</label>
+            </value>
+            <value>
+                <fullName>INCORRECT UNIT SENT - PRODUCTION ERROR</fullName>
+                <default>false</default>
+                <label>INCORRECT UNIT SENT - PRODUCTION ERROR</label>
+            </value>
+            <value>
+                <fullName>INCORRECT UNIT SENT - SHIPPING ERROR</fullName>
+                <default>false</default>
+                <label>INCORRECT UNIT SENT - SHIPPING ERROR</label>
+            </value>
+            <value>
+                <fullName>INVENTORY ADJ/SHORTAGE</fullName>
+                <default>false</default>
+                <label>INVENTORY ADJ/SHORTAGE</label>
+            </value>
+            <value>
+                <fullName>JOBSITE REFUSED SHIPMENT</fullName>
+                <default>false</default>
+                <label>JOBSITE REFUSED SHIPMENT</label>
+            </value>
+            <value>
+                <fullName>MISROUTED CREDIT</fullName>
+                <default>false</default>
+                <label>MISROUTED CREDIT</label>
+            </value>
+            <value>
+                <fullName>MISROUTED WARRANTY</fullName>
+                <default>false</default>
+                <label>MISROUTED WARRANTY</label>
+            </value>
+            <value>
+                <fullName>ORDER ENTRY ERROR</fullName>
+                <default>false</default>
+                <label>ORDER ENTRY ERROR</label>
+            </value>
+            <value>
+                <fullName>RETAIL RETURNS</fullName>
+                <default>false</default>
+                <label>RETAIL RETURNS</label>
+            </value>
+            <value>
+                <fullName>RETURN SALES SAMPLE</fullName>
+                <default>false</default>
+                <label>RETURN SALES SAMPLE</label>
+            </value>
+            <value>
+                <fullName>SHIPPED TO WRONG LOCATION</fullName>
+                <default>false</default>
+                <label>SHIPPED TO WRONG LOCATION</label>
+            </value>
+            <value>
+                <fullName>WEATHER/DRIVER ISSUES</fullName>
+                <default>false</default>
+                <label>WEATHER/DRIVER ISSUES</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

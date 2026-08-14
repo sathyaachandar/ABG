@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Competitor Lost To --></label>
+    <name>Competitor_Lost_To__c</name>
+    <picklistValues>
+        <masterLabel>American Standard</masterLabel>
+        <translation><!-- American Standard --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kohler</masterLabel>
+        <translation><!-- Kohler --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Oasis</masterLabel>
+        <translation><!-- Oasis --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ove</masterLabel>
+        <translation><!-- Ove --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

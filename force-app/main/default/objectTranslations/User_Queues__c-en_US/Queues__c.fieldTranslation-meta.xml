@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Queues --></label>
+    <name>Queues__c</name>
+    <picklistValues>
+        <masterLabel>MAAX_CC_Aquatic_Queue</masterLabel>
+        <translation><!-- MAAX_CC_Aquatic_Queue --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MAAX_CC_Barton_Queue</masterLabel>
+        <translation><!-- MAAX_CC_Barton_Queue --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MAAX_CC_Bellingham_Queue</masterLabel>
+        <translation><!-- MAAX_CC_Bellingham_Queue --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MAAX_CC_Costco_CA_Queue</masterLabel>
+        <translation><!-- MAAX_CC_Costco_CA_Queue --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MAAX_CC_Lowes_Queue</masterLabel>
+        <translation><!-- MAAX_CC_Lowes_Queue --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MAAX_CC_Martinsburg_Queue</masterLabel>
+        <translation><!-- MAAX_CC_Martinsburg_Queue --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MAAX_CC_Menards_Queue</masterLabel>
+        <translation><!-- MAAX_CC_Menards_Queue --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MAAX_CC_Minneapolis_Display_Queue</masterLabel>
+        <translation><!-- MAAX_CC_Minneapolis_Display_Queue --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MAAX_CC_Minneapolis_Queue</masterLabel>
+        <translation><!-- MAAX_CC_Minneapolis_Queue --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MAAX_CC_Sainte_Marie_Queue</masterLabel>
+        <translation><!-- MAAX_CC_Sainte_Marie_Queue --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MAAX_CC_Sales_Coordinator_Queue</masterLabel>
+        <translation><!-- MAAX_CC_Sales_Coordinator_Queue --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MAAX_RGA_DA_Aquatic_Queue</masterLabel>
+        <translation><!-- MAAX_RGA_DA_Aquatic_Queue --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MAAX_RGA_DA_Canada_Queue</masterLabel>
+        <translation><!-- MAAX_RGA_DA_Canada_Queue --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MAAX_RGA_DA_USA_Queue</masterLabel>
+        <translation><!-- MAAX_RGA_DA_USA_Queue --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MAAX_TS_Acrylix_CA_Queue</masterLabel>
+        <translation><!-- MAAX_TS_Acrylix_CA_Queue --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MAAX_TS_Aker_Queue</masterLabel>
+        <translation><!-- MAAX_TS_Aker_Queue --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MAAX_TS_Aquatic_Acrylix_CA_Queue</masterLabel>
+        <translation><!-- MAAX_TS_Aquatic_Acrylix_CA_Queue --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MAAX_TS_Aquatic_Door_Queue</masterLabel>
+        <translation><!-- MAAX_TS_Aquatic_Door_Queue --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MAAX_TS_Door_Queue</masterLabel>
+        <translation><!-- MAAX_TS_Door_Queue --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MAAX_TS_Menards_Door_Queue</masterLabel>
+        <translation><!-- MAAX_TS_Menards_Door_Queue --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MAAX_TS_Priority_Queue</masterLabel>
+        <translation><!-- MAAX_TS_Priority_Queue --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MAAX_TS_Service_Partners_Queue</masterLabel>
+        <translation><!-- MAAX_TS_Service_Partners_Queue --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

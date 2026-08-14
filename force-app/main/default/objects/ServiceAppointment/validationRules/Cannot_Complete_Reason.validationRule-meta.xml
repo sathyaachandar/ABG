@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Cannot_Complete_Reason</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND( ISPICKVAL(Status, &apos;Cannot Complete&apos;),ISBLANK(TEXT(Cannot_Complete_Reason__c )) )</errorConditionFormula>
+    <errorDisplayField>Cannot_Complete_Reason__c</errorDisplayField>
+    <errorMessage>Cannot Complete Reason is required when updating the Service Appointment to Cannot Complete</errorMessage>
+</ValidationRule>

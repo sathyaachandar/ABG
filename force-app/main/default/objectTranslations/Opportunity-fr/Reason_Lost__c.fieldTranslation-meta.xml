@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Reason Lost --></label>
+    <name>Reason_Lost__c</name>
+    <picklistValues>
+        <masterLabel>Brand Preference</masterLabel>
+        <translation><!-- Brand Preference --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Budget Cut / Project Canceled</masterLabel>
+        <translation><!-- Budget Cut / Project Canceled --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>GC/Developer Already Had Vendor</masterLabel>
+        <translation><!-- GC/Developer Already Had Vendor --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lack of Approved Vendor Status</masterLabel>
+        <translation><!-- Lack of Approved Vendor Status --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lost to ABG Direct Team</masterLabel>
+        <translation><!-- Lost to ABG Direct Team --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mincey Specified</masterLabel>
+        <translation><!-- Mincey Specified --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other Product Specified</masterLabel>
+        <translation><!-- Other Product Specified --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pricing - China</masterLabel>
+        <translation><!-- Pricing - China --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pricing - MPL</masterLabel>
+        <translation><!-- Pricing - MPL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pricing - Mexico</masterLabel>
+        <translation><!-- Pricing - Mexico --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pricing - Mincey</masterLabel>
+        <translation><!-- Pricing - Mincey --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pricing - Other competitor</masterLabel>
+        <translation><!-- Pricing - Other competitor --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Product Lead Time / Availability</masterLabel>
+        <translation><!-- Product Lead Time / Availability --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

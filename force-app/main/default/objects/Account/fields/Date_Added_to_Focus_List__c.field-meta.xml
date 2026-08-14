@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Date_Added_to_Focus_List__c</fullName>
+    <encryptionScheme>None</encryptionScheme>
+    <inlineHelpText>Date Acct was added to Focus Acct List</inlineHelpText>
+    <label>Date Added to Focus List</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>Date</type>
+</CustomField>

@@ -1,0 +1,7 @@
+Dear {!Case.OwnerFullName},
+This is a reminder that Case {!Case.CaseNumber} has been pending resolution for 12 hours. Please address this case as soon as possible to avoid escalation.
+
+If you need assistance, please contact your Team Lead.
+
+Thank you,  
+Support Team

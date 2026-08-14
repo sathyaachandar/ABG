@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- PO Total less frt &amp; tax --></label>
+    <name>PO_Total_less_frt_tax__c</name>
+</CustomFieldTranslation>

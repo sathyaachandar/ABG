@@ -1,0 +1,46 @@
+<aura:component implements="force:hasRecordId,flexipage:availableForAllPageTypes" controller="CaseListControler">
+    <aura:handler name="init" value="{!this}" action="{!c.doInit}"/>
+    <aura:attribute name="emailId" type="String" default="" />
+    <aura:attribute name="truthy" type="Boolean" default="" />
+    <aura:attribute name="ownedCase" type="Boolean" default="" />
+    <aura:attribute name="haveNotHtmlBody" type="Boolean" default="false" />
+    <aura:attribute name="TextBody" type="String" default="" />
+    <aura:attribute name="caseRecord" type="Object"/>
+    <aura:attribute name="fields" type="String[]" default="['RecordTypeId']" />
+    <aura:if isTrue="{!v.truthy}">
+        <aura:if isTrue="{!v.ownedCase}">
+        	<force:recordView recordId="{!v.emailId}" type="MINI"/>
+        </aura:if>
+        <div id="lastIncomingEmailCase" class="{!'slds-card ' + 'email_' + v.emailId}">
+            <lightning:button label="Refresh" title="Refresh" onclick="{! c.doInit }" class="floatRight"/>
+            <!--lightning:button label="Print" title="Print" class="floatRight"/-->
+           <!-- <a title="Print Email"><lightning:button label="Print Email" title="Print Email" class="floatRight"/></a> -->
+            <force:recordView recordId="{!v.emailId}" type="FULL"/>
+            <aura:if isTrue="{!v.haveNotHtmlBody}">
+                <p style="padding-left: 15px;"><lightning:formattedText value="{!v.TextBody}" /></p>
+            </aura:if>
+        </div>
+        <aura:set attribute="else">
+      	<div id="lastIncomingEmailCase" class="slds-card">
+            No Email to display
+        </div> 
+        </aura:set>
+    </aura:if>
+    
+    <aura:html tag="style">
+        .floatRight{
+        	float:right;
+        }
+        
+        #lastIncomingEmailCase .full.forceRecordView .forcePageBlockSectionRow:last-of-type{
+        	display: none;
+        }
+    </aura:html>
+    <aura:if isTrue="{!not(v.haveNotHtmlBody)}">
+        <aura:html tag="style">        
+            {!'#lastIncomingEmailCase.email_' + v.emailId + ' .emailuiFrame'} {
+                min-height: 400px !important;
+            }
+        </aura:html>
+    </aura:if>
+</aura:component>

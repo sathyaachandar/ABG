@@ -1,0 +1,63 @@
+<apex:page standardController="Case">
+    <apex:includeScript value="../../soap/ajax/20.0/connection.js"/>
+    <apex:includeScript value="/support/console/46.0/integration.js"/>
+    <script>
+        sforce.connection.sessionId='{!GETSESSIONID()}';
+        try{
+            var doPickUp = true;
+            var callCloseTab= function callCloseTab(result) {
+                sforce.console.closeTab(result.id);
+            }
+            
+            var refreshPrimaryTab = function refreshPrimaryTab(result) {
+                sforce.console.refreshPrimaryTabById(result.id, true);
+                sforce.one.navigateToSObject("{!Case.Id}");
+                
+            };
+            
+            if('{!Case.OwnerId}' !== '{!$User.Id}' && '{!Case.OwnerId}'.slice(0,3) === "005"){ //005 User Id
+                var result = sforce.connection.query("SELECT Profile.PermissionsModifyAllData, Name FROM User where Id = '{!$User.Id}'");
+                if(result.records.Profile.PermissionsModifyAllData === "false"){ //Not admin user
+                    sforce.console.getEnclosingTabId(callCloseTab);
+                    sforce.console.getEnclosingPrimaryTabId(refreshPrimaryTab);
+                    sforce.one.showToast({
+                        "title": "Error!",
+                        "message": "Failed to Update: You cannot Pick an owned Case",
+                        "type": "error"
+                    });
+					var doPickUp = false;
+                }
+            }
+            
+            if(doPickUp){
+                var c = new sforce.SObject("Case"); 
+                c.id="{!Case.Id}";
+                c.ownerId ="{!$User.Id}";
+                c.Status = 'In Process';
+                var clist= new Array(); 
+                clist.push(c);
+                var updateResult = sforce.connection.update(clist); 
+                if (updateResult[0].success=="true"){ 
+                    if(typeof sforce !== 'undefined') {
+                        sforce.one.showToast({
+                            "title": "Success!",
+                            "message": "The Case {!Case.CaseNumber} has been updated.",
+                            "type": "success"
+                        });
+                        sforce.console.getEnclosingTabId(callCloseTab);
+                        sforce.console.getEnclosingPrimaryTabId(refreshPrimaryTab);
+                        
+                    } else {
+                        window.location.href = document.referrer;
+                    }
+                }else{
+                    sforce.one.showToast({
+                        "title": "Error!",
+                        "message": "Failed to Update",
+                        "type": "error"
+                    });
+                }
+            }
+        }catch(e){}
+    </script>
+</apex:page>

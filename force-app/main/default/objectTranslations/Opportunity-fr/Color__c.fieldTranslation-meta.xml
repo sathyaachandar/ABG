@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Color --></label>
+    <name>Color__c</name>
+    <picklistValues>
+        <masterLabel>ALMOND</masterLabel>
+        <translation><!-- ALMOND --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BISCUIT</masterLabel>
+        <translation><!-- BISCUIT --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>COLUMBIA GREY</masterLabel>
+        <translation><!-- COLUMBIA GREY --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CREAM</masterLabel>
+        <translation><!-- CREAM --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>IVORY</masterLabel>
+        <translation><!-- IVORY --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>WARM WHITE</masterLabel>
+        <translation><!-- WARM WHITE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>WHITE</masterLabel>
+        <translation><!-- WHITE --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

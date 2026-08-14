@@ -1,0 +1,521 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fieldSets>
+        <label><!-- Emergency Account Fields --></label>
+        <name>FSL__Emergency_Account_Fields</name>
+    </fieldSets>
+    <fieldSets>
+        <label><!-- Gantt Lightbox --></label>
+        <name>FSL__Gantt_Lightbox</name>
+    </fieldSets>
+    <layouts>
+        <layout>Account Layout</layout>
+        <sections>
+            <label><!-- ADDITIONAL CONTACTS --></label>
+            <section>ADDITIONAL CONTACTS</section>
+        </sections>
+        <sections>
+            <label><!-- ALERTS! --></label>
+            <section>ALERTS!</section>
+        </sections>
+        <sections>
+            <label><!-- AQUATIC INFO --></label>
+            <section>AQUATIC INFO</section>
+        </sections>
+        <sections>
+            <label><!-- BOOTZ INFO --></label>
+            <section>BOOTZ INFO</section>
+        </sections>
+        <sections>
+            <label><!-- BUILDER &amp; PLUMBER INFO --></label>
+            <section>BUILDER &amp; PLUMBER INFO</section>
+        </sections>
+        <sections>
+            <label><!-- MAAX INFO --></label>
+            <section>MAAX INFO</section>
+        </sections>
+        <sections>
+            <label><!-- PRAXIS/BC/CL INFO --></label>
+            <section>PRAXIS/BC/CL INFO</section>
+        </sections>
+        <sections>
+            <label><!-- SHOWROOM DETAILS --></label>
+            <section>SHOWROOM DETAILS</section>
+        </sections>
+        <sections>
+            <label><!-- SWAN INFO --></label>
+            <section>SWAN INFO</section>
+        </sections>
+        <sections>
+            <label><!-- WON/LOST INFO --></label>
+            <section>WON/LOST INFO</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>COMM WHOLESALE</layout>
+        <sections>
+            <label><!-- DESIGN TEAM INFO --></label>
+            <section>DESIGN TEAM INFO</section>
+        </sections>
+        <sections>
+            <label><!-- NATIONAL PROGRAM INFO --></label>
+            <section>NATIONAL PROGRAM INFO</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Canada Distribution</layout>
+        <sections>
+            <label><!-- ALERTS! --></label>
+            <section>ALERTS!</section>
+        </sections>
+        <sections>
+            <label><!-- AMERICAN STANDARD CAN INFO --></label>
+            <section>AMERICAN STANDARD CAN INFO</section>
+        </sections>
+        <sections>
+            <label><!-- DREAMLINE CAN INFO --></label>
+            <section>DREAMLINE CAN INFO</section>
+        </sections>
+        <sections>
+            <label><!-- FOCUS ACCOUNT INFO --></label>
+            <section>FOCUS ACCOUNT INFO</section>
+        </sections>
+        <sections>
+            <label><!-- MAAX INFO --></label>
+            <section>MAAX INFO</section>
+        </sections>
+        <sections>
+            <label><!-- NEPTUNE INFO --></label>
+            <section>NEPTUNE INFO</section>
+        </sections>
+        <sections>
+            <label><!-- VINTAGE CAN INFO --></label>
+            <section>VINTAGE CAN INFO</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Canada Trade Accts</layout>
+        <sections>
+            <label><!-- AMERICAN STANDARD CAN INFO --></label>
+            <section>AMERICAN STANDARD CAN INFO</section>
+        </sections>
+        <sections>
+            <label><!-- BUILDER &amp; PLUMBER GENERAL INFO --></label>
+            <section>BUILDER &amp; PLUMBER GENERAL INFO</section>
+        </sections>
+        <sections>
+            <label><!-- DREAMLINE CAN INFO --></label>
+            <section>DREAMLINE CAN INFO</section>
+        </sections>
+        <sections>
+            <label><!-- FOCUS ACCOUNT INFO --></label>
+            <section>FOCUS ACCOUNT INFO</section>
+        </sections>
+        <sections>
+            <label><!-- MAAX INFO --></label>
+            <section>MAAX INFO</section>
+        </sections>
+        <sections>
+            <label><!-- NEPTUNE INFO --></label>
+            <section>NEPTUNE INFO</section>
+        </sections>
+        <sections>
+            <label><!-- VINTAGE CAN INFO --></label>
+            <section>VINTAGE CAN INFO</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Clarion Commercial Accts</layout>
+        <sections>
+            <label><!-- CLARION INFO --></label>
+            <section>CLARION INFO</section>
+        </sections>
+        <sections>
+            <label><!-- COMMERCIAL INFO --></label>
+            <section>COMMERCIAL INFO</section>
+        </sections>
+        <sections>
+            <label><!-- Find Nearby Info --></label>
+            <section>Find Nearby Info</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Dealer Network</layout>
+        <sections>
+            <label><!-- ALERTS --></label>
+            <section>ALERTS</section>
+        </sections>
+        <sections>
+            <label><!-- AQUATIC INFO --></label>
+            <section>AQUATIC INFO</section>
+        </sections>
+        <sections>
+            <label><!-- Additional Contact Information --></label>
+            <section>Additional Contact Information</section>
+        </sections>
+        <sections>
+            <label><!-- BOOTZ INFO --></label>
+            <section>BOOTZ INFO</section>
+        </sections>
+        <sections>
+            <label><!-- FLORESTONE INFO --></label>
+            <section>FLORESTONE INFO</section>
+        </sections>
+        <sections>
+            <label><!-- Find Nearby Info --></label>
+            <section>Find Nearby Info</section>
+        </sections>
+        <sections>
+            <label><!-- MAAX INFO --></label>
+            <section>MAAX INFO</section>
+        </sections>
+        <sections>
+            <label><!-- PRAXIS INFO --></label>
+            <section>PRAXIS INFO</section>
+        </sections>
+        <sections>
+            <label><!-- SWAN INFO --></label>
+            <section>SWAN INFO</section>
+        </sections>
+        <sections>
+            <label><!-- Showroom and Stocking Details --></label>
+            <section>Showroom and Stocking Details</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Distributor Account - NEW</layout>
+        <sections>
+            <label><!-- ADDITIONAL CONTACTS --></label>
+            <section>ADDITIONAL CONTACTS</section>
+        </sections>
+        <sections>
+            <label><!-- ALERTS! --></label>
+            <section>ALERTS!</section>
+        </sections>
+        <sections>
+            <label><!-- AQUATIC INFO --></label>
+            <section>AQUATIC INFO</section>
+        </sections>
+        <sections>
+            <label><!-- BOOTZ &amp; AMERICAN STANDARD INFO --></label>
+            <section>BOOTZ &amp; AMERICAN STANDARD INFO</section>
+        </sections>
+        <sections>
+            <label><!-- CLARION INFO --></label>
+            <section>CLARION INFO</section>
+        </sections>
+        <sections>
+            <label><!-- COASTAL INFO --></label>
+            <section>COASTAL INFO</section>
+        </sections>
+        <sections>
+            <label><!-- FLORESTONE INFO --></label>
+            <section>FLORESTONE INFO</section>
+        </sections>
+        <sections>
+            <label><!-- FOCUS ACCOUNT INFO --></label>
+            <section>FOCUS ACCOUNT INFO</section>
+        </sections>
+        <sections>
+            <label><!-- MAAX INFO --></label>
+            <section>MAAX INFO</section>
+        </sections>
+        <sections>
+            <label><!-- MAIDSTONE INFO --></label>
+            <section>MAIDSTONE INFO</section>
+        </sections>
+        <sections>
+            <label><!-- MR STEAM INFO --></label>
+            <section>MR STEAM INFO</section>
+        </sections>
+        <sections>
+            <label><!-- NEPTUNE INFO --></label>
+            <section>NEPTUNE INFO</section>
+        </sections>
+        <sections>
+            <label><!-- PRAXIS INFO --></label>
+            <section>PRAXIS INFO</section>
+        </sections>
+        <sections>
+            <label><!-- SALO INFO --></label>
+            <section>SALO INFO</section>
+        </sections>
+        <sections>
+            <label><!-- SWAN &amp; FLORESTONE TARGET INFO --></label>
+            <section>SWAN &amp; FLORESTONE TARGET INFO</section>
+        </sections>
+        <sections>
+            <label><!-- SWAN INFO --></label>
+            <section>SWAN INFO</section>
+        </sections>
+        <sections>
+            <label><!-- TARGET INFO --></label>
+            <section>TARGET INFO</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>LM Direct</layout>
+        <sections>
+            <label><!-- NATIONAL PROGRAM INFO --></label>
+            <section>NATIONAL PROGRAM INFO</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Rep Agency</layout>
+        <sections>
+            <label><!-- ALERTS --></label>
+            <section>ALERTS</section>
+        </sections>
+        <sections>
+            <label><!-- Additional Contact Information --></label>
+            <section>Additional Contact Information</section>
+        </sections>
+        <sections>
+            <label><!-- BUY/SELL INFO --></label>
+            <section>BUY/SELL INFO</section>
+        </sections>
+        <sections>
+            <label><!-- Find Nearby Info --></label>
+            <section>Find Nearby Info</section>
+        </sections>
+        <sections>
+            <label><!-- Rep Agency Additional Information --></label>
+            <section>Rep Agency Additional Information</section>
+        </sections>
+        <sections>
+            <label><!-- SWAN &amp; FLORESTONE TARGET INFO --></label>
+            <section>SWAN &amp; FLORESTONE TARGET INFO</section>
+        </sections>
+        <sections>
+            <label><!-- TARGET INFO --></label>
+            <section>TARGET INFO</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Repair Agency</layout>
+        <sections>
+            <label><!-- Find Nearby Info --></label>
+            <section>Find Nearby Info</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Shower Doors</layout>
+        <sections>
+            <label><!-- COASTAL INFO --></label>
+            <section>COASTAL INFO</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Trade Account Layout - NEW</layout>
+        <sections>
+            <label><!-- BUILDER &amp; PLUMBER GENERAL INFO --></label>
+            <section>BUILDER &amp; PLUMBER GENERAL INFO</section>
+        </sections>
+        <sections>
+            <label><!-- MULTI FAMILY BUILDER/DEVELOPER --></label>
+            <section>MULTI FAMILY BUILDER/DEVELOPER</section>
+        </sections>
+        <sections>
+            <label><!-- PLUMBER SPACE DETAIL (MF &amp; SF) --></label>
+            <section>PLUMBER SPACE DETAIL (MF &amp; SF)</section>
+        </sections>
+        <sections>
+            <label><!-- SINGLE FAMILY BUILDER --></label>
+            <section>SINGLE FAMILY BUILDER</section>
+        </sections>
+        <sections>
+            <label><!-- SWAN &amp; FLORESTONE TARGET INFO --></label>
+            <section>SWAN &amp; FLORESTONE TARGET INFO</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Warranty Department</layout>
+        <sections>
+            <label><!-- ALERTS --></label>
+            <section>ALERTS</section>
+        </sections>
+        <sections>
+            <label><!-- AQUATIC INFO --></label>
+            <section>AQUATIC INFO</section>
+        </sections>
+        <sections>
+            <label><!-- Additional Contact Information --></label>
+            <section>Additional Contact Information</section>
+        </sections>
+        <sections>
+            <label><!-- BOOTZ INFO --></label>
+            <section>BOOTZ INFO</section>
+        </sections>
+        <sections>
+            <label><!-- Find Nearby Info --></label>
+            <section>Find Nearby Info</section>
+        </sections>
+        <sections>
+            <label><!-- MAAX INFO --></label>
+            <section>MAAX INFO</section>
+        </sections>
+        <sections>
+            <label><!-- PRAXIS INFO --></label>
+            <section>PRAXIS INFO</section>
+        </sections>
+        <sections>
+            <label><!-- SWAN INFO --></label>
+            <section>SWAN INFO</section>
+        </sections>
+    </layouts>
+    <quickActions>
+        <label><!-- Child Account --></label>
+        <name>Child_Account</name>
+    </quickActions>
+    <recordTypes>
+        <label><!-- ABG HOSPITALITY --></label>
+        <name>ABG_HOSPITALITY</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- Architect, Engineer or Developer --></description>
+        <label><!-- COMM WHOLESALE --></label>
+        <name>Architect_Engineer</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- Buying Groups --></description>
+        <label><!-- BUYING GROUP --></label>
+        <name>Buying_Group</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- Transactional account; Wholesale, Retail, Showroom, E-commerce customers/ Compte transactionnel; Clients grossiste, commerce de détail, salle de montre, e-commerce --></description>
+        <label><!-- CANADA DISTRIBUTION --></label>
+        <name>CANADA_DISTRIBUTION</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- CANADA REP AGENCY --></label>
+        <name>CANADA_REP_AGENCY</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- Influencer account; Plumber, Contractor, Architect, Developer, etc./ Compte d&apos;influence; plombier, entrepreneur, architecte, promoteur, etc. --></description>
+        <label>Canada Professionnel</label>
+        <name>CANADA_TRADE</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- CLARION COMMERCIAL --></label>
+        <name>CLARION_COMMERCIAL</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- Example: Maax, Jacuzzi, etc. --></description>
+        <label><!-- COMPETITOR --></label>
+        <name>Competitor</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- For use with Continuing Jobs that we need to watch closely --></description>
+        <label><!-- CONTINUING JOB --></label>
+        <name>Continuing_Job</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- Home Modification Specialists.  Used only by the Special Markets team. --></description>
+        <label><!-- DEALER NETWORK --></label>
+        <name>Dealer_Network</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- Wholesale, Retail, Building Materials, Manufacturer Structures --></description>
+        <label><!-- DISTRIBUTION --></label>
+        <name>Distribution</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- Pilot Flying, J Kroger, Walmart, Planet Fitness, Fresh Market --></description>
+        <label><!-- HIGH TRAFFIC --></label>
+        <name>HIGH_TRAFFIC</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- HOSPITALITY --></label>
+        <name>HOSPITALITY</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- LM DIRECT --></label>
+        <name>LM_DIRECT</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- Multi-Family Owner, Multi-Family Developer, Multi-Family Mechanical/Plumber --></description>
+        <label><!-- MULTI-FAMILY --></label>
+        <name>MULTI_FAMILY</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- This account is used to allow for Group Net sheet set ups ONLY. --></description>
+        <label><!-- NET SHEET --></label>
+        <name>Net_Sheet</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- For new Purchase Order Management --></description>
+        <label><!-- ORDERS PAGE --></label>
+        <name>Orders_Page</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- ANY ABG LOCATION --></description>
+        <label><!-- AMERICAN BATH LOCATION --></label>
+        <name>PRAXIS_LOCATION</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- Created per Will R&apos;s request --></description>
+        <label><!-- PRE-FAB MODULAR --></label>
+        <name>PRE_FAB_MODULAR</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- Independent Sales Representative Agency --></description>
+        <label>Agence de représentants</label>
+        <name>Rep_Agency</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- For our Service Repair Agencies --></description>
+        <label><!-- REPAIR AGENCY --></label>
+        <name>Repair_Agency</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- Used by Coastal --></description>
+        <label><!-- SHOWER DOORS --></label>
+        <name>SHOWER_DOORS</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- Plumbers and Builders --></description>
+        <label><!-- TRADE --></label>
+        <name>Trade</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- Vendor - a company we purchase from --></description>
+        <label><!-- VENDOR --></label>
+        <name>Vendor</name>
+    </recordTypes>
+    <validationRules>
+        <errorMessage><!-- Please do not change the Account name --></errorMessage>
+        <name>Reps_cannot_change_Account_name</name>
+    </validationRules>
+    <webLinks>
+        <label><!-- AltavistaNews --></label>
+        <name>AltavistaNews</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Clone --></label>
+        <name>Clone</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- GoogleMaps --></label>
+        <name>GoogleMaps</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- GoogleNews --></label>
+        <name>GoogleNews</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- GoogleSearch --></label>
+        <name>GoogleSearch</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- HooversProfile --></label>
+        <name>HooversProfile</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Mass_Delete_Records --></label>
+        <name>Mass_Delete_Records</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- YahooMaps --></label>
+        <name>YahooMaps</name>
+    </webLinks>
+</CustomObjectTranslation>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Acct#: 00-00-1263-00: Dreamline: Amount --></label>
+    <name>Acct_00_00_1263_00_Dreamline_Amount__c</name>
+</CustomFieldTranslation>

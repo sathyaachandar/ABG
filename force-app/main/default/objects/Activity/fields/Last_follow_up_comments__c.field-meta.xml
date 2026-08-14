@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Last_follow_up_comments__c</fullName>
+    <encryptionScheme>None</encryptionScheme>
+    <label>Last follow up comments</label>
+    <required>false</required>
+    <type>TextArea</type>
+</CustomField>

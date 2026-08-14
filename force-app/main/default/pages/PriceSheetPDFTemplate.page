@@ -1,0 +1,196 @@
+<!--**********************************************************************************************************
+* Purpose        : This VF page is the template for each price sheet PDF.
+* Created        : ABGMSA-255 | Rohith Kumar, CPS | 2025-11-05
+***********************************************************************************************************-->
+<apex:page standardController="Price_Sheet__c" extensions="PriceSheetTemplateController" renderAs="pdf" applyBodyTag="false" showHeader="false" sidebar="false">
+	<head>
+		<style type="text/css">
+			@page {
+				size: A4;
+				margin: 0.75in 1in;
+				@bottom-center {
+					content: "Page " counter(page) " of " counter(pages);
+					font-size: 10px;
+					color: #555;
+				}
+			}
+			body {
+				font-family: Arial, sans-serif;
+			}
+			.header-container {
+				width: 100%;
+				margin-bottom: 20px;
+			}
+			.logo {
+				max-width: 100%;
+			}
+			.date-header {
+				float: right;
+				font-size: 10px;
+				padding-top: 3px;
+			}
+			.header-text {
+				clear: both;
+				font-size: 16px;
+				font-weight: bold;
+				margin-bottom: 10px;
+			}
+			.instructions {
+				font-size: 10px;
+				margin-top: 25px;
+				margin-bottom: 20px;
+			}
+			.instructions ul {
+				margin: 0;
+				padding-left: 20px;
+				list-style-type: disc;
+			}
+			.instructions li {
+				margin-bottom: 5px;
+			}
+			.section-title {
+				font-size: 14px;
+				font-weight: bold;
+				margin-top: 20px;
+				margin-bottom: 10px;
+				border-bottom: 2px solid #000;
+				padding-bottom: 5px;
+				text-align: center;
+			}
+			table {
+				width: 100%;
+				border-spacing: 0;
+				font-size: 8px;
+				border-top: 1px solid #ccc;
+				border-left: 1px solid #ccc;
+				border: 0.5px solid black;
+				table-layout: auto;
+			}
+			th,
+			td {
+				border-bottom: 1px solid #ccc;
+				border-right: 1px solid #ccc;
+				padding: 2px;
+				text-align: left;
+				border: 0.5px solid black;
+				word-wrap: break-word;
+			}
+			tbody tr {
+				page-break-inside: avoid;
+			}
+			th {
+				background-color: #E6DBCB;
+			}
+			.paginate-table {
+				-Fs-table-paginate: paginate;
+			}
+		</style>
+	</head>
+	<body>
+		<table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: none;">
+			<tr>
+				<td style="vertical-align: top; font-family: Arial, sans-serif; text-align: left; border: none;">
+					<div style="font-weight: bold; font-size: 18px; line-height: 1.2;">
+						NET SHEET PRICING
+						<br />
+						FOR
+					</div>
+					<div style="border-bottom: 2px solid #000; width: 65%; margin-top: 4px; margin-bottom: 8px;"></div>
+					<div style="font-weight: bold; font-size: 16px; line-height: 1.3;">
+						<apex:outputText value="{!priceSheet.Name}" />
+					</div>
+					<apex:outputPanel rendered="{!priceSheet.Account__c != null}">
+						<div style="font-size: 16px; line-height: 1.3;">
+							<apex:outputText value="{!priceSheet.Account__r.Name}" />
+						</div>
+					</apex:outputPanel>
+				</td>
+				<td style="vertical-align: top; text-align: right; border: none;">
+					<div class="logo">
+						<apex:outputPanel rendered="{!logoUrl != null}">
+							<img src="{!logoUrl}" style="max-width: 200px;" />
+						</apex:outputPanel>
+					</div>
+					<br />
+					<div style="font-size: 10px; padding-top: 3px; text-align: right;">
+						<apex:outputText value="{0, date, MM/dd/yyyy}">
+							<apex:param value="{!priceSheet.Effective_Date__c}" />
+						</apex:outputText>
+					</div>
+				</td>
+			</tr>
+		</table>
+		<apex:outputPanel rendered="{!NOT(ISBLANK(priceSheet.Pricing__c))}">
+			<div class="instructions">
+				<ul>
+					<li>
+						<apex:outputField value="{!priceSheet.Pricing__c}" />
+					</li>
+				</ul>
+			</div>
+		</apex:outputPanel>
+		<apex:outputPanel layout="block" rendered="{!primeModels.size > 0}">
+			<div class="section-title">Prime Models</div>
+			<div style="text-align: center;">
+				<p style="margin-top: 0; font-size: 8px;">Section Reserved for Quick Ship AcrylX Models</p>
+			</div>
+			<table class="paginate-table">
+				<thead>
+					<tr>
+						<apex:repeat value="{!dynamicFields}" var="field">
+							<th>{!field.Column_Label__c}</th>
+						</apex:repeat>
+					</tr>
+				</thead>
+				<tbody>
+					<apex:repeat value="{!primeModels}" var="detail">
+						<tr>
+							<apex:repeat value="{!dynamicFields}" var="field">
+								<td style="text-align: {!field.Alignment__c};">
+									<apex:outputField value="{!detail[field.Field_API_Name__c]}" />
+								</td>
+							</apex:repeat>
+						</tr>
+					</apex:repeat>
+				</tbody>
+			</table>
+		</apex:outputPanel>
+		<apex:outputPanel layout="block" rendered="{!standardModels.size > 0}">
+			<div class="section-title">Standard Stock/ Non-Standard Stock Models</div>
+			<table class="paginate-table">
+				<thead>
+					<tr>
+						<apex:repeat value="{!dynamicFields}" var="field">
+							<th>{!field.Column_Label__c}</th>
+						</apex:repeat>
+					</tr>
+				</thead>
+				<tbody>
+					<apex:repeat value="{!standardModels}" var="detail">
+						<tr>
+							<apex:repeat value="{!dynamicFields}" var="field">
+								<td style="text-align: {!field.Alignment__c};">
+									<apex:outputField value="{!detail[field.Field_API_Name__c]}" />
+								</td>
+							</apex:repeat>
+						</tr>
+					</apex:repeat>
+				</tbody>
+			</table>
+		</apex:outputPanel>
+		<div class="instructions">
+			<ul>
+				<apex:outputPanel rendered="{!NOT(ISBLANK(priceSheet.Freight_Terms__c))}">
+					<li>
+						<apex:outputField value="{!priceSheet.Freight_Terms__c}" />
+					</li>
+				</apex:outputPanel>
+				<apex:outputPanel rendered="{!NOT(ISBLANK(priceSheet.Truck_Load_Info__c))}">
+					<li>
+						<apex:outputField value="{!priceSheet.Truck_Load_Info__c}" />
+					</li>
+				</apex:outputPanel>
+			</ul>
+		</div>
+	</body>
+</apex:page>

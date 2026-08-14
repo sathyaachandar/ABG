@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Retail Sales Director --></label>
+    <name>Retail_Sales_Director__c</name>
+    <picklistValues>
+        <masterLabel>Jamie Hoagland</masterLabel>
+        <translation><!-- Jamie Hoagland --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jeremy Hardy</masterLabel>
+        <translation><!-- Jeremy Hardy --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jim Gallagher</masterLabel>
+        <translation><!-- Jim Gallagher --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jim Nick</masterLabel>
+        <translation><!-- Jim Nick --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rick Millard</masterLabel>
+        <translation><!-- Rick Millard --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Scott McCann</masterLabel>
+        <translation><!-- Scott McCann --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Use this field to add any special pricing comments needed --></help>
+    <label>Alertes de prix</label>
+    <name>Pricing_Comments__c</name>
+</CustomFieldTranslation>

@@ -1,0 +1,5 @@
+A ship date has been assigned to the following order:
+
+Order#: {!Orders__c.Name}
+Company: {!Orders__c.Account__c}
+Ship Date: {!Orders__c.Ship_Date__c}

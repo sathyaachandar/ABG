@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Total__c</fullName>
+    <formula>Acct_Aquatic_0100125000_Amount__c + Acct_Swan_0000125200_Amount__c + Acct_Maax_Spas_0000125300_Amount__c + Acct_Maax_0000125400_Amount__c + Acct_Bootz_0000125500_Amount__c + Acct_Clarion_0000125800_Amount__c + Acct_Praxis_0100242400_Amount__c +  Acct_00_00_1263_00_Dreamline_Amount__c</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Total</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Currency</type>
+</CustomField>

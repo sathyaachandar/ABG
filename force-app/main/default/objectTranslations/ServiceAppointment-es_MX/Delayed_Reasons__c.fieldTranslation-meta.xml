@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Delayed Reasons --></label>
+    <name>Delayed_Reasons__c</name>
+    <picklistValues>
+        <masterLabel>Customer Health Hold</masterLabel>
+        <translation><!-- Customer Health Hold --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Customer Requested</masterLabel>
+        <translation><!-- Customer Requested --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Job Not Ready</masterLabel>
+        <translation><!-- Job Not Ready --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Multi Unit Job</masterLabel>
+        <translation><!-- Multi Unit Job --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Unable to Reach Contact</masterLabel>
+        <translation><!-- Unable to Reach Contact --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Waiting on Parts</masterLabel>
+        <translation><!-- Waiting on Parts --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Weather Delay</masterLabel>
+        <translation><!-- Weather Delay --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

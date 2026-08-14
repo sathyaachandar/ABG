@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Spec Comm Credit Form</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Spec Comm Credit Forms</value>
+    </caseValues>
+    <layouts>
+        <layout>Hospitality Spec Credit Form</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Spec Comm Credit Form Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+    </layouts>
+    <recordTypes>
+        <label><!-- Hospitality Spec Credit Form --></label>
+        <name>Hospitality_Spec_Credit_Form</name>
+    </recordTypes>
+    <startsWith>Consonant</startsWith>
+</CustomObjectTranslation>

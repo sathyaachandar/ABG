@@ -1,0 +1,9 @@
+The following Case {!Case.CaseNumber} for the following account {!Account.Name} has been closed and a final solution has been added.
+
+Final Solution:
+
+{!Case.00NVr000003PeJI}
+
+Case Last Modified by {!Case.LastModifiedBy} on {!Case.LastModifiedDate}
+
+You may access the case here {!Case.Link}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <encodingKey>UTF-8</encodingKey>
+    <name>Case_24Hours_Alert_Supervisor_Manager_Response_Received</name>
+    <style>none</style>
+    <subject>Urgent: SLA Breach for Case {!Case.CaseNumber}</subject>
+    <textOnly>Dear {!Case.OwnerFullName} ,
+Case {!Case.CaseNumber} has exceeded the 24-hour SLA limit without resolution. Immediate attention is required to address this issue and mitigate further impact.
+Thank you,
+support Team</textOnly>
+    <type>custom</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

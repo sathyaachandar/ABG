@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Maax_Category__c</fullName>
+    <label>Maax Category</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Freestanding</fullName>
+                <default>false</default>
+                <label>Freestanding</label>
+            </value>
+            <value>
+                <fullName>Alcove Tub</fullName>
+                <default>false</default>
+                <label>Alcove Tub</label>
+            </value>
+            <value>
+                <fullName>Drop In</fullName>
+                <default>false</default>
+                <label>Drop In</label>
+            </value>
+            <value>
+                <fullName>Shower Unit</fullName>
+                <default>false</default>
+                <label>Shower Unit</label>
+            </value>
+            <value>
+                <fullName>Tub/Shower Unit</fullName>
+                <default>false</default>
+                <label>Tub/Shower Unit</label>
+            </value>
+            <value>
+                <fullName>Base</fullName>
+                <default>false</default>
+                <label>Base</label>
+            </value>
+            <value>
+                <fullName>Door</fullName>
+                <default>false</default>
+                <label>Door</label>
+            </value>
+            <value>
+                <fullName>Utile</fullName>
+                <default>false</default>
+                <label>Utile</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

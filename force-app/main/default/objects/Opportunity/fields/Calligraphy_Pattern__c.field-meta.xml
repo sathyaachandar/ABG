@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Calligraphy_Pattern__c</fullName>
+    <label>Calligraphy Pattern</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Brushstroke</fullName>
+                <default>false</default>
+                <label>Brushstroke</label>
+            </value>
+            <value>
+                <fullName>Chiseled Slate</fullName>
+                <default>false</default>
+                <label>Chiseled Slate</label>
+            </value>
+            <value>
+                <fullName>Duskstone</fullName>
+                <default>false</default>
+                <label>Duskstone</label>
+            </value>
+            <value>
+                <fullName>Golden Quill</fullName>
+                <default>false</default>
+                <label>Golden Quill</label>
+            </value>
+            <value>
+                <fullName>Graystone</fullName>
+                <default>false</default>
+                <label>Graystone</label>
+            </value>
+            <value>
+                <fullName>Inkstone</fullName>
+                <default>false</default>
+                <label>Inkstone</label>
+            </value>
+            <value>
+                <fullName>Ivory Scroll</fullName>
+                <default>false</default>
+                <label>Ivory Scroll</label>
+            </value>
+            <value>
+                <fullName>Marbled Accent</fullName>
+                <default>false</default>
+                <label>Marbled Accent</label>
+            </value>
+            <value>
+                <fullName>Marble Flourish</fullName>
+                <default>false</default>
+                <label>Marble Flourish</label>
+            </value>
+            <value>
+                <fullName>Marbled Feather</fullName>
+                <default>false</default>
+                <label>Marbled Feather</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

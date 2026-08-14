@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Quote_Status__c</fullName>
+    <inlineHelpText>To be used by the Swan Team</inlineHelpText>
+    <label>Quote Status</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Open tracking</fullName>
+                <default>false</default>
+                <label>Open tracking</label>
+            </value>
+            <value>
+                <fullName>Open shipping</fullName>
+                <default>false</default>
+                <label>Open shipping</label>
+            </value>
+            <value>
+                <fullName>Closed won</fullName>
+                <default>false</default>
+                <label>Closed won</label>
+            </value>
+            <value>
+                <fullName>Closed lost</fullName>
+                <default>false</default>
+                <label>Closed lost</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

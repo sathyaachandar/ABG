@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Shows customer type of either Aquatic Select (AS) or Full Line(FL) --></help>
+    <label><!-- Aquatic Account Type (AS/FL) --></label>
+    <name>Aquatic_Account_Type_AQ_FL__c</name>
+    <picklistValues>
+        <masterLabel>AS</masterLabel>
+        <translation><!-- AS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FL</masterLabel>
+        <translation><!-- FL --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

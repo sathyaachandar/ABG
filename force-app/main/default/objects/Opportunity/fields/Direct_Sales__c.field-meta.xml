@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Direct_Sales__c</fullName>
+    <inlineHelpText>Lists the possible options of folks that are responsible for this opportunity from our Direct Sales team.</inlineHelpText>
+    <label>Direct Sales</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>true</sorted>
+            <value>
+                <fullName>CLINT HINES</fullName>
+                <default>false</default>
+                <label>CLINT HINES</label>
+            </value>
+            <value>
+                <fullName>ERYKA TURNER</fullName>
+                <default>false</default>
+                <label>ERYKA TURNER</label>
+            </value>
+            <value>
+                <fullName>GAYLE HARRISON</fullName>
+                <default>false</default>
+                <label>GAYLE HARRISON</label>
+            </value>
+            <value>
+                <fullName>LOUIS COX</fullName>
+                <default>false</default>
+                <label>LOUIS COX</label>
+            </value>
+            <value>
+                <fullName>MEREDITH KIM</fullName>
+                <default>false</default>
+                <label>MEREDITH KIM</label>
+            </value>
+            <value>
+                <fullName>NA</fullName>
+                <default>false</default>
+                <label>NA</label>
+            </value>
+            <value>
+                <fullName>RAIF SULA</fullName>
+                <default>false</default>
+                <label>RAIF SULA</label>
+            </value>
+            <value>
+                <fullName>RYAN SAK</fullName>
+                <default>false</default>
+                <label>RYAN SAK</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Architect__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>This field is designated for the Architect associated with this opportunity</description>
+    <inlineHelpText>Select the Architect associated with this opportunity</inlineHelpText>
+    <label>Architect</label>
+    <referenceTo>Account</referenceTo>
+    <relationshipLabel>Opportunities (Architect)</relationshipLabel>
+    <relationshipName>Opportunities</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Lookup</type>
+</CustomField>

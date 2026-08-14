@@ -1,0 +1,7 @@
+Hello,
+
+A new Aquatic Director Priority case has been created by {!Case.CreatedBy}.
+
+Case Number {!Case.CaseNumber}
+
+You may click on the following link to go directly to the case {!Case.Link}

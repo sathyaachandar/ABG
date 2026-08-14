@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- CXR Activity --></label>
+    <name>CXR_Activity__c</name>
+    <picklistValues>
+        <masterLabel>After sale Communication</masterLabel>
+        <translation><!-- After sale Communication --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Best Practices/Pro-Active Activities</masterLabel>
+        <translation><!-- Best Practices/Pro-Active Activities --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Collaboration with In-House Repair Team</masterLabel>
+        <translation><!-- Collaboration with In-House Repair Team --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Collaboration with Production</masterLabel>
+        <translation><!-- Collaboration with Production --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Collaboration with Quality Team</masterLabel>
+        <translation><!-- Collaboration with Quality Team --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Collaboration with Sales</masterLabel>
+        <translation><!-- Collaboration with Sales --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Collaboration with Warranty</masterLabel>
+        <translation><!-- Collaboration with Warranty --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Commercial Installation Training</masterLabel>
+        <translation><!-- Commercial Installation Training --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Customer Consulting-The Process</masterLabel>
+        <translation><!-- Customer Consulting-The Process --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>External Customer Resolution</masterLabel>
+        <translation><!-- External Customer Resolution --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Focus Account Visits</masterLabel>
+        <translation><!-- Focus Account Visits --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Internal Communication-Wolf packing</masterLabel>
+        <translation><!-- Internal Communication-Wolf packing --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Internal Team Resolution</masterLabel>
+        <translation><!-- Internal Team Resolution --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Investigation Materials</masterLabel>
+        <translation><!-- Investigation Materials --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pre-Plan Activities</masterLabel>
+        <translation><!-- Pre-Plan Activities --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Proactive Jobsite Visit</masterLabel>
+        <translation><!-- Proactive Jobsite Visit --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Quarterly CXR Plant Scorecard</masterLabel>
+        <translation><!-- Quarterly CXR Plant Scorecard --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Reactive Jobsite Visit</masterLabel>
+        <translation><!-- Reactive Jobsite Visit --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Service Agent Touch Point</masterLabel>
+        <translation><!-- Service Agent Touch Point --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Wholesaler (WTY)</masterLabel>
+        <translation><!-- Wholesaler (WTY) --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

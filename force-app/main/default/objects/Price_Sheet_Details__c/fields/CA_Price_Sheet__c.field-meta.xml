@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CA_Price_Sheet__c</fullName>
+    <description>Contractor Advantage Net Sheet if this account uses a Group CA Net  Sheet.</description>
+    <encryptionScheme>None</encryptionScheme>
+    <inlineHelpText>Contractor Advantage Net Sheet if this account uses a Group CA Net  Sheet.</inlineHelpText>
+    <label>Group CA Price Sheet</label>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Url</type>
+</CustomField>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Vintage CAN Product --></label>
+    <name>Vintage_CAN_Product__c</name>
+    <picklistValues>
+        <masterLabel>Bathtub</masterLabel>
+        <translation><!-- Bathtub --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Faucet</masterLabel>
+        <translation><!-- Faucet --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shower</masterLabel>
+        <translation><!-- Shower --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shower Base</masterLabel>
+        <translation><!-- Shower Base --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shower Door</masterLabel>
+        <translation><!-- Shower Door --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shower Kit</masterLabel>
+        <translation><!-- Shower Kit --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shower Wall</masterLabel>
+        <translation><!-- Shower Wall --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sink</masterLabel>
+        <translation><!-- Sink --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tub Door</masterLabel>
+        <translation><!-- Tub Door --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

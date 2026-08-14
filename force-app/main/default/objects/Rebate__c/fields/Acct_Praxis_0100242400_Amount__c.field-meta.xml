@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Acct_Praxis_0100242400_Amount__c</fullName>
+    <formula>Praxis_AcrylX_Extended_RebateD__c + A2_SMC_Praxis_Extended_RebateD__c + ADACommercial_Extended_RebateD__c + Bonus_Praxis_DUnitHome__c</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Acct#: 01-00-2424-00: Praxis: Amount</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Currency</type>
+</CustomField>

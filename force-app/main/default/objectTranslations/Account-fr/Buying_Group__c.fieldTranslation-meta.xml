@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Select the buying group(s) this wholesaler is currently a member. --></help>
+    <label>Groupement d&apos;achat</label>
+    <name>Buying_Group__c</name>
+    <picklistValues>
+        <masterLabel>ABS</masterLabel>
+        <translation><!-- ABS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ACE</masterLabel>
+        <translation><!-- ACE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>AD</masterLabel>
+        <translation><!-- AD --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DO IT BEST</masterLabel>
+        <translation><!-- DO IT BEST --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>EMCO</masterLabel>
+        <translation><!-- EMCO --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ENAP</masterLabel>
+        <translation><!-- ENAP --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>FERGUSON</masterLabel>
+        <translation><!-- FERGUSON --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>GDI (Groupe Deschênes)</masterLabel>
+        <translation><!-- GDI (Groupe Deschênes) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HAJOCA</masterLabel>
+        <translation><!-- HAJOCA --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>IMARK (EQUITY)</masterLabel>
+        <translation><!-- IMARK (EQUITY) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>IMARK (OMNI)</masterLabel>
+        <translation><!-- IMARK (OMNI) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NONE</masterLabel>
+        <translation><!-- NONE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>OCTO</masterLabel>
+        <translation><!-- OCTO --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ORGILL</masterLabel>
+        <translation><!-- ORGILL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>REECE</masterLabel>
+        <translation><!-- REECE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SPANCAN</masterLabel>
+        <translation><!-- SPANCAN --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SWA</masterLabel>
+        <translation><!-- SWA --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>THE COMMONWEALTH GROUP</masterLabel>
+        <translation><!-- THE COMMONWEALTH GROUP --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TRUE VALUE</masterLabel>
+        <translation><!-- TRUE VALUE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>UNKNOWN</masterLabel>
+        <translation><!-- UNKNOWN --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>WINSUPPLY</masterLabel>
+        <translation><!-- WINSUPPLY --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

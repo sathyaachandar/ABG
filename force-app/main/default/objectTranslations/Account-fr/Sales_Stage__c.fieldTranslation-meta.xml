@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help>
+        <!-- Step 1 -Qualify and Identifying Goals and Objectives
+Step 2 - Presented/Presenting
+Step 3 - Program Delivered
+Step 4 - Customer is considering program
+Step 5 - Disqualified -->
+    </help>
+    <label><!-- Current Sales Process Step --></label>
+    <name>Sales_Stage__c</name>
+    <picklistValues>
+        <masterLabel>STEP 1 (QUALIFIYING AND POGO)</masterLabel>
+        <translation><!-- STEP 1 (QUALIFIYING AND POGO) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>STEP 2 (PRESENTED/PRESENTING)</masterLabel>
+        <translation><!-- STEP 2 (PRESENTED/PRESENTING) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>STEP 3 (PROGRAM DELIVERED)</masterLabel>
+        <translation><!-- STEP 3 (PROGRAM DELIVERED) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>STEP 4 (CONSIDERING/OBJECTIVES)</masterLabel>
+        <translation><!-- STEP 4 (CONSIDERING/OBJECTIVES) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>STEP 5 (DISQUALIFIED)</masterLabel>
+        <translation><!-- STEP 5 (DISQUALIFIED) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>STEP 6 (REVISIT AT LATER DATE)</masterLabel>
+        <translation><!-- STEP 6 (REVISIT AT LATER DATE) --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

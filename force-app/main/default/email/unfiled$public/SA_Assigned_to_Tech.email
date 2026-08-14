@@ -1,0 +1,1 @@
+Service Appointment {!ServiceAppointment.AppointmentNumber} is Assigned to {!ServiceResource.Name}

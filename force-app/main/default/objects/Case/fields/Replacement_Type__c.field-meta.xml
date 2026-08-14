@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Replacement_Type__c</fullName>
+    <label>Replacement Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Key replacement at no cost</fullName>
+                <default>false</default>
+                <label>Key replacement at no cost</label>
+            </value>
+            <value>
+                <fullName>Key replacement at original cost</fullName>
+                <default>false</default>
+                <label>Key replacement at original cost</label>
+            </value>
+            <value>
+                <fullName>No Replacement needed</fullName>
+                <default>false</default>
+                <label>No Replacement needed</label>
+            </value>
+            <value>
+                <fullName>Replacement Order Placed</fullName>
+                <default>false</default>
+                <label>Replacement Order Placed</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

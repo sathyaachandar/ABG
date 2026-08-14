@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<StandardValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sorted>false</sorted>
+    <standardValue>
+        <fullName>User didn&apos;t attend training</fullName>
+        <default>false</default>
+        <label>User didn&apos;t attend training</label>
+        <cssExposed>false</cssExposed>
+    </standardValue>
+    <standardValue>
+        <fullName>Complex functionality</fullName>
+        <default>false</default>
+        <label>Complex functionality</label>
+        <cssExposed>false</cssExposed>
+    </standardValue>
+    <standardValue>
+        <fullName>Existing problem</fullName>
+        <default>false</default>
+        <label>Existing problem</label>
+        <cssExposed>false</cssExposed>
+    </standardValue>
+    <standardValue>
+        <fullName>Instructions not clear</fullName>
+        <default>false</default>
+        <label>Instructions not clear</label>
+        <cssExposed>false</cssExposed>
+    </standardValue>
+    <standardValue>
+        <fullName>New problem</fullName>
+        <default>false</default>
+        <label>New problem</label>
+        <cssExposed>false</cssExposed>
+    </standardValue>
+    <standardValue>
+        <fullName>Customer-Related</fullName>
+        <default>false</default>
+        <label>Customer-Related</label>
+        <cssExposed>false</cssExposed>
+    </standardValue>
+    <standardValue>
+        <fullName>Damaged Product</fullName>
+        <default>false</default>
+        <label>Damaged Product</label>
+        <cssExposed>false</cssExposed>
+    </standardValue>
+    <standardValue>
+        <fullName>Denied Claim</fullName>
+        <default>false</default>
+        <label>Denied Claim</label>
+        <cssExposed>false</cssExposed>
+    </standardValue>
+    <standardValue>
+        <fullName>Driver Related</fullName>
+        <default>false</default>
+        <label>Driver Related</label>
+        <cssExposed>false</cssExposed>
+    </standardValue>
+    <standardValue>
+        <fullName>Extended Repair Timeline</fullName>
+        <default>false</default>
+        <label>Extended Repair Timeline</label>
+        <cssExposed>false</cssExposed>
+    </standardValue>
+    <standardValue>
+        <fullName>High Profile Claim</fullName>
+        <default>false</default>
+        <label>High Profile Claim</label>
+        <cssExposed>false</cssExposed>
+    </standardValue>
+    <standardValue>
+        <fullName>Intra-Company Related</fullName>
+        <default>false</default>
+        <label>Intra-Company Related</label>
+        <cssExposed>false</cssExposed>
+    </standardValue>
+    <standardValue>
+        <fullName>Late Delivery</fullName>
+        <default>false</default>
+        <label>Late Delivery</label>
+        <cssExposed>false</cssExposed>
+    </standardValue>
+    <standardValue>
+        <fullName>Order Entry Error</fullName>
+        <default>false</default>
+        <label>Order Entry Error</label>
+        <cssExposed>false</cssExposed>
+    </standardValue>
+    <standardValue>
+        <fullName>Product Backordered</fullName>
+        <default>false</default>
+        <label>Product Backordered</label>
+        <cssExposed>false</cssExposed>
+    </standardValue>
+    <standardValue>
+        <fullName>Production Error</fullName>
+        <default>false</default>
+        <label>Production Error</label>
+        <cssExposed>false</cssExposed>
+    </standardValue>
+    <standardValue>
+        <fullName>Quote Complete</fullName>
+        <default>false</default>
+        <label>Quote Complete</label>
+        <cssExposed>false</cssExposed>
+    </standardValue>
+    <standardValue>
+        <fullName>Shipping Error</fullName>
+        <default>false</default>
+        <label>Shipping Error</label>
+        <cssExposed>false</cssExposed>
+    </standardValue>
+    <standardValue>
+        <fullName>Unit Not On Truck</fullName>
+        <default>false</default>
+        <label>Unit Not On Truck</label>
+        <cssExposed>false</cssExposed>
+    </standardValue>
+    <standardValue>
+        <fullName>Warranty Repair-General</fullName>
+        <default>false</default>
+        <label>Warranty Repair-General</label>
+        <cssExposed>false</cssExposed>
+    </standardValue>
+    <standardValue>
+        <fullName>Wrong Product Received</fullName>
+        <default>false</default>
+        <label>Wrong Product Received</label>
+        <cssExposed>false</cssExposed>
+    </standardValue>
+</StandardValueSet>

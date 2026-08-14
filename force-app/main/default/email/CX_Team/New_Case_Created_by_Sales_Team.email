@@ -1,0 +1,6 @@
+The following Case {!Case.CaseNumber} for Account {!Case.Account} has successfully been created by {!Case.CreatedBy}.
+
+Brand: {!Case.Division_Brand__c}
+Plant: {!Case.Plant__c}
+
+You may access the case here {!Case.Link}

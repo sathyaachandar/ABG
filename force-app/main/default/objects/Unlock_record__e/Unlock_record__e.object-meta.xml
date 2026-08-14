@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <deploymentStatus>Deployed</deploymentStatus>
+    <description>Used in special cases when a Rebate is erroring out due to it being previously locked via an Approval Process.</description>
+    <eventType>HighVolume</eventType>
+    <label>Unlock record</label>
+    <pluralLabel>Unlock record</pluralLabel>
+    <publishBehavior>PublishImmediately</publishBehavior>
+</CustomObject>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- If not Exclusive, why? --></label>
+    <name>If_not_Exclusive_why__c</name>
+    <picklistValues>
+        <masterLabel>Builder requests other Brand</masterLabel>
+        <translation><!-- Builder requests other Brand --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Distributor preferred is not ABG</masterLabel>
+        <translation><!-- Distributor preferred is not ABG --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Fiat Bases</masterLabel>
+        <translation><!-- Fiat Bases --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Fibercare supporter also</masterLabel>
+        <translation><!-- Fibercare supporter also --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Florestone Bases</masterLabel>
+        <translation><!-- Florestone Bases --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>H/O requests other Brand</masterLabel>
+        <translation><!-- H/O requests other Brand --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jacuzzi</masterLabel>
+        <translation><!-- Jacuzzi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jetta</masterLabel>
+        <translation><!-- Jetta --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Job only</masterLabel>
+        <translation><!-- Job only --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kohler/Sterling Contract</masterLabel>
+        <translation><!-- Kohler/Sterling Contract --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MTI</masterLabel>
+        <translation><!-- MTI --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mansfield</masterLabel>
+        <translation><!-- Mansfield --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mustee Bases</masterLabel>
+        <translation><!-- Mustee Bases --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Oasis</masterLabel>
+        <translation><!-- Oasis --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ProFlo</masterLabel>
+        <translation><!-- ProFlo --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Royal Bath</masterLabel>
+        <translation><!-- Royal Bath --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shower Base - Missing Sizes</masterLabel>
+        <translation><!-- Shower Base - Missing Sizes --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shower Base Pricing High</masterLabel>
+        <translation><!-- Shower Base Pricing High --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sterling Specified</masterLabel>
+        <translation><!-- Sterling Specified --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tile</masterLabel>
+        <translation><!-- Tile --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

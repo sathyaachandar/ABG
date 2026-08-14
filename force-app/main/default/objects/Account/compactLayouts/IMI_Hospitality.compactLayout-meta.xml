@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>IMI_Hospitality</fullName>
+    <fields>Name</fields>
+    <fields>Phone</fields>
+    <fields>Website</fields>
+    <fields>Direct_Sales__c</fields>
+    <fields>Hospitality_Sales__c</fields>
+    <fields>ShippingAddress</fields>
+    <fields>Target_Account__c</fields>
+    <fields>Top_Account__c</fields>
+    <label>IMI Hospitality</label>
+</CompactLayout>

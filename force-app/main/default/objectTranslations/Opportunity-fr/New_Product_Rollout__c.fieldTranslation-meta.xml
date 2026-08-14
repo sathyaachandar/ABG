@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- New Product Rollout --></label>
+    <name>New_Product_Rollout__c</name>
+    <picklistValues>
+        <masterLabel>Bootz Trench Drain</masterLabel>
+        <translation><!-- Bootz Trench Drain --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Nextile Pro</masterLabel>
+        <translation><!-- Nextile Pro --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>VeritekPro</masterLabel>
+        <translation><!-- VeritekPro --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

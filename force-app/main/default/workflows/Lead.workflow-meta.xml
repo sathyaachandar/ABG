@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workflow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fieldUpdates>
+        <fullName>BDL_Update_to_Mike_Pugh</fullName>
+        <field>Builder_RSM__c</field>
+        <literalValue>Mike Pugh</literalValue>
+        <name>BDL Update to Mike Pugh</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Set_Lead_Description_Comment_DateTODAY</fullName>
+        <description>Set Lead Description Comment DateTODAY</description>
+        <field>Lead_Description_Comment_Change_Date__c</field>
+        <formula>TODAY ()</formula>
+        <name>Set Lead Description Comment DateTODAY</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <rules>
+        <fullName>Lead Description Comment Changed</fullName>
+        <actions>
+            <name>Set_Lead_Description_Comment_DateTODAY</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>true</active>
+        <description>Lead Description Comment Changed, update the Lead Description Comment Date</description>
+        <formula>AND (NOT (ISNEW()),      ISCHANGED ( Description )     )</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Mike Pugh Update BDL field</fullName>
+        <actions>
+            <name>BDL_Update_to_Mike_Pugh</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>false</active>
+        <criteriaItems>
+            <field>Lead.ProjState__c</field>
+            <operation>equals</operation>
+            <value>CA,NV,AZ,NM</value>
+        </criteriaItems>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+</Workflow>

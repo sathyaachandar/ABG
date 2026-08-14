@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- If Hotel Brand/Flag Name is not available enter information here --></help>
+    <label><!-- Other --></label>
+    <name>Other__c</name>
+</CustomFieldTranslation>

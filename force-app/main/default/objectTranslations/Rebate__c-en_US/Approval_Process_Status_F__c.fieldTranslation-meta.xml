@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Used to display the value of the Approval Process Status field --></help>
+    <label><!-- Approval Process Status --></label>
+    <name>Approval_Process_Status_F__c</name>
+</CustomFieldTranslation>

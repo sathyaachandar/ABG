@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <description>User for December 2015 Price Increase</description>
+    <encodingKey>ISO-8859-1</encodingKey>
+    <letterhead>Praxis_Companies</letterhead>
+    <name>Price Increase Letter</name>
+    <style>freeForm</style>
+    <subject>Price Increase</subject>
+    <textOnly>November 4, 2015
+
+To Our Valued Customers,
+
+During the past several years, we have experienced the same cost challenges many industries have faced. The increasing expenditures in healthcare compliance, regulatory compliance and wage/benefit inflation have impacted our business to a significant extent. It is worth considering that at least 11 major vendors in our industry have exited the market in the recent years because of these pressures.
+
+We have done everything possible to reduce these costs through efficiencies, consolidation, realignment and negotiation with our partners upstream in the supply chain. After careful consideration, the next step we must take in order to offset some of these costs is a price adjustment.
+
+The price change, related to this official notice, will take place for all orders placed on, or after, Monday, December the 7th. The last ship date for old pricing will be December the 18th. We expect that your representatives will have the necessary specific pricing information to you several weeks before that date so that you can update your systems in time.
+
+The increases will generally follow these basic guidelines:
+ All acrylic, solid surface, gelcoat, etc. tub/shower &amp; shower “stand-up” units – Approx. $11/unit
+ All acrylic, solid surface, gelcoat, etc. bases, pans &amp; tubs (including systems) – Approx. $7/unit
+ We will also be adjusting list pricing and/or multipliers during this same time frame
+
+Please be assured that Praxis is doing everything possible to stave off increases in costs of production and distribution. We thank you for your consideration and look forward to continuing to develop strong relationships with you, our most valued partners.
+
+Sincerely,
+
+
+Rene Emerson
+VP Wholesale</textOnly>
+    <type>html</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

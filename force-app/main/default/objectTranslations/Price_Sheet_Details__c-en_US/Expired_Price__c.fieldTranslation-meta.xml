@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Pricing that expired as of December 6, 2015 End of Business --></help>
+    <label><!-- Expired Price --></label>
+    <name>Expired_Price__c</name>
+</CustomFieldTranslation>

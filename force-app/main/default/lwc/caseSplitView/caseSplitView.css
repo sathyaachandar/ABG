@@ -1,0 +1,107 @@
+.utility-container {
+    padding: 1rem;
+    height: 100%;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    background-color: #ffffff;
+}
+
+.header {
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid #dddbda;
+}
+
+.header h2 {
+    color: #080707;
+    font-weight: 600;
+}
+
+.list-view-selector {
+    margin-bottom: 1rem;
+}
+
+.records-container {
+    flex: 1;
+    overflow-y: auto;
+}
+
+.case-row {
+    padding: 0.75rem;
+    margin-bottom: 0.5rem;
+    background-color: #f4f6f9;
+    border: 1px solid #dddbda;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.case-row:hover {
+    background-color: #e5f3ff;
+    border-color: #0176d3;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.case-row.active-record {
+    background-color: #d8edff;
+    border-color: #0176d3;
+    border-left: 4px solid #0176d3;
+    padding-left: calc(0.75rem - 3px);
+    box-shadow: 0 0 0 2px rgba(1, 118, 211, 0.1);
+}
+
+.case-row.unworked-case {
+    background-color: #fef7e5;
+    border-color: #fe9339;
+    border-left: 4px solid #fe9339;
+    padding-left: calc(0.75rem - 3px);
+    box-shadow: 0 0 0 2px rgba(254, 147, 57, 0.1);
+}
+
+.case-row.unworked-case:hover {
+    background-color: #ffefd1;
+    border-color: #fe9339;
+}
+
+.field-item {
+    margin-bottom: 0.375rem;
+    font-size: 0.813rem;
+}
+
+.field-item:last-child {
+    margin-bottom: 0;
+}
+
+.field-label {
+    font-weight: 600;
+    color: #706e6b;
+    margin-right: 0.25rem;
+}
+
+.field-value {
+    color: #080707;
+    word-break: break-word;
+}
+
+/* Scrollbar styling for webkit browsers */
+.records-container::-webkit-scrollbar,
+.utility-container::-webkit-scrollbar {
+    width: 6px;
+}
+
+.records-container::-webkit-scrollbar-track,
+.utility-container::-webkit-scrollbar-track {
+    background: #f3f3f3;
+}
+
+.records-container::-webkit-scrollbar-thumb,
+.utility-container::-webkit-scrollbar-thumb {
+    background: #c9c7c5;
+    border-radius: 3px;
+}
+
+.records-container::-webkit-scrollbar-thumb:hover,
+.utility-container::-webkit-scrollbar-thumb:hover {
+    background: #706e6b;
+}

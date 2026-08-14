@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Type d&apos;activité</label>
+    <name>Type_of_Activity__c</name>
+    <picklistValues>
+        <masterLabel>Call/Video Call</masterLabel>
+        <translation>Appel / Appel vidéo</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Email</masterLabel>
+        <translation>Courriel</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Meeting</masterLabel>
+        <translation>Réunion</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other</masterLabel>
+        <translation>Autre</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SMS</masterLabel>
+        <translation>Message texte</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Social Media Interaction</masterLabel>
+        <translation>Interaction sur les réseaux sociaux</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Visit</masterLabel>
+        <translation>Visite</translation>
+    </picklistValues>
+</CustomFieldTranslation>

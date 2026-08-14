@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Plant Tour Visit(s) --></label>
+    <name>Plant_Tour_Visit_s__c</name>
+    <picklistValues>
+        <masterLabel>Bellingham (MX)</masterLabel>
+        <translation><!-- Bellingham (MX) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bootz</masterLabel>
+        <translation><!-- Bootz --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Centralia</masterLabel>
+        <translation><!-- Centralia --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Clarion</masterLabel>
+        <translation><!-- Clarion --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Clifton</masterLabel>
+        <translation><!-- Clifton --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Coastal Doors</masterLabel>
+        <translation><!-- Coastal Doors --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Corona</masterLabel>
+        <translation><!-- Corona --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>E-Town</masterLabel>
+        <translation><!-- E-Town --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ennis</masterLabel>
+        <translation><!-- Ennis --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Florentino</masterLabel>
+        <translation><!-- Florentino --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hamilton</masterLabel>
+        <translation><!-- Hamilton --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>IMI</masterLabel>
+        <translation><!-- IMI --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lachine (MX)</masterLabel>
+        <translation><!-- Lachine (MX) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lancaster</masterLabel>
+        <translation><!-- Lancaster --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Martinsburg</masterLabel>
+        <translation><!-- Martinsburg --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Moapa</masterLabel>
+        <translation><!-- Moapa --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Plymouth (MX)</masterLabel>
+        <translation><!-- Plymouth (MX) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Saint Marie (MX)</masterLabel>
+        <translation><!-- Saint Marie (MX) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Savannah</masterLabel>
+        <translation><!-- Savannah --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SoBo</masterLabel>
+        <translation><!-- SoBo --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Valdosta</masterLabel>
+        <translation><!-- Valdosta --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Valdosta (MX)</masterLabel>
+        <translation><!-- Valdosta (MX) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Yelm</masterLabel>
+        <translation><!-- Yelm --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

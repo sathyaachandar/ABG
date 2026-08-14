@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Enter in free form, notes or details related to this account.  This is not for Service Alerts or for any Action based items.  This is intended to allow us to better describe this customer and share general account information. --></help>
+    <label>Information générale sur le compte</label>
+    <name>General_Account_Information__c</name>
+</CustomFieldTranslation>

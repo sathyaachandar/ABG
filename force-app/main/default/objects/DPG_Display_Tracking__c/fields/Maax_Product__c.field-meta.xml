@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Maax_Product__c</fullName>
+    <description>For Canada Sales</description>
+    <label>Maax Product</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <controllingField>Brand__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Bathtub</fullName>
+                <default>false</default>
+                <label>Bathtub</label>
+            </value>
+            <value>
+                <fullName>Shower Kit</fullName>
+                <default>false</default>
+                <label>Shower Kit</label>
+            </value>
+            <value>
+                <fullName>Shower</fullName>
+                <default>false</default>
+                <label>Shower</label>
+            </value>
+            <value>
+                <fullName>Shower Door</fullName>
+                <default>false</default>
+                <label>Shower Door</label>
+            </value>
+            <value>
+                <fullName>Tub Door</fullName>
+                <default>false</default>
+                <label>Tub Door</label>
+            </value>
+            <value>
+                <fullName>Shower Base</fullName>
+                <default>false</default>
+                <label>Shower Base</label>
+            </value>
+            <value>
+                <fullName>Tub Shower</fullName>
+                <default>false</default>
+                <label>Tub Shower</label>
+            </value>
+            <value>
+                <fullName>Walls &amp; Surrounds</fullName>
+                <default>false</default>
+                <label>Walls &amp; Surrounds</label>
+            </value>
+            <value>
+                <fullName>Accessible &amp; Code Compliant</fullName>
+                <default>false</default>
+                <label>Accessible &amp; Code Compliant</label>
+            </value>
+            <value>
+                <fullName>Medicine Cabinet</fullName>
+                <default>false</default>
+                <label>Medicine Cabinet</label>
+            </value>
+            <value>
+                <fullName>Sink</fullName>
+                <default>false</default>
+                <label>Sink</label>
+            </value>
+            <value>
+                <fullName>Vanity</fullName>
+                <default>false</default>
+                <label>Vanity</label>
+            </value>
+            <value>
+                <fullName>Utile</fullName>
+                <default>false</default>
+                <label>Utile</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>MAAX</controllingFieldValue>
+            <valueName>Bathtub</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>MAAX</controllingFieldValue>
+            <valueName>Shower Kit</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>MAAX</controllingFieldValue>
+            <valueName>Shower</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>MAAX</controllingFieldValue>
+            <valueName>Shower Door</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>MAAX</controllingFieldValue>
+            <valueName>Tub Door</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>MAAX</controllingFieldValue>
+            <valueName>Shower Base</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>MAAX</controllingFieldValue>
+            <valueName>Tub Shower</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>MAAX</controllingFieldValue>
+            <valueName>Walls &amp; Surrounds</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>MAAX</controllingFieldValue>
+            <valueName>Accessible &amp; Code Compliant</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>MAAX</controllingFieldValue>
+            <valueName>Medicine Cabinet</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>MAAX</controllingFieldValue>
+            <valueName>Sink</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>MAAX</controllingFieldValue>
+            <valueName>Vanity</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>MAAX</controllingFieldValue>
+            <valueName>Utile</valueName>
+        </valueSettings>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

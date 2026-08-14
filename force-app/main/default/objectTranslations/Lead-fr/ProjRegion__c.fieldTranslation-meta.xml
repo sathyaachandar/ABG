@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Région du projet</label>
+    <name>ProjRegion__c</name>
+    <picklistValues>
+        <masterLabel>Bas-St-Laurent</masterLabel>
+        <translation><!-- Bas-St-Laurent --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Centre-du-Quebec</masterLabel>
+        <translation><!-- Centre-du-Quebec --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Chaudiere-Appalaches</masterLabel>
+        <translation><!-- Chaudiere-Appalaches --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cote-Nord</masterLabel>
+        <translation><!-- Cote-Nord --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Estrie</masterLabel>
+        <translation><!-- Estrie --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Gaspesie</masterLabel>
+        <translation><!-- Gaspesie --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lanaudiere</masterLabel>
+        <translation><!-- Lanaudiere --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Laurentides</masterLabel>
+        <translation><!-- Laurentides --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Laval</masterLabel>
+        <translation><!-- Laval --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mauricie</masterLabel>
+        <translation><!-- Mauricie --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Monteregie</masterLabel>
+        <translation><!-- Monteregie --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Montreal</masterLabel>
+        <translation><!-- Montreal --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Nord-du-Quebec</masterLabel>
+        <translation><!-- Nord-du-Quebec --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Outaouais</masterLabel>
+        <translation><!-- Outaouais --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Quebec</masterLabel>
+        <translation><!-- Quebec --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Saguenay/Lac-St-Jean</masterLabel>
+        <translation><!-- Saguenay/Lac-St-Jean --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

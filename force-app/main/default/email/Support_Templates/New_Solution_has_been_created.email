@@ -1,0 +1,6 @@
+A new solution has been created by {!Solution.CreatedBy} on {!Solution.CreatedDate}. 
+
+The solution details are: {!Solution.SolutionName}
+{!Solution.SolutionNote}
+
+You can access the full details via the following link {!Solution.Link}

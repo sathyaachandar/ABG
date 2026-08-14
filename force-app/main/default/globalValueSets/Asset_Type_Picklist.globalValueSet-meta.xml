@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Acrylx Shower</fullName>
+        <default>false</default>
+        <label>Acrylx Shower</label>
+    </customValue>
+    <customValue>
+        <fullName>Acrylx Shower Pan</fullName>
+        <default>false</default>
+        <label>Acrylx Shower Pan</label>
+    </customValue>
+    <customValue>
+        <fullName>Acrylx Tub Only</fullName>
+        <default>false</default>
+        <label>Acrylx Tub Only</label>
+    </customValue>
+    <customValue>
+        <fullName>Acrylx Tub Shower</fullName>
+        <default>false</default>
+        <label>Acrylx Tub Shower</label>
+    </customValue>
+    <customValue>
+        <fullName>Acrylx_Air</fullName>
+        <default>false</default>
+        <label>Acrylx Air</label>
+    </customValue>
+    <customValue>
+        <fullName>Cast Acrylic Shower</fullName>
+        <default>false</default>
+        <label>Cast Acrylic Shower</label>
+    </customValue>
+    <customValue>
+        <fullName>Cast Acrylic Shower Pan</fullName>
+        <default>false</default>
+        <label>Cast Acrylic Shower Pan</label>
+    </customValue>
+    <customValue>
+        <fullName>Cast Acrylic Tub Only</fullName>
+        <default>false</default>
+        <label>Cast Acrylic Tub Only</label>
+    </customValue>
+    <customValue>
+        <fullName>Cast Acrylic Tub Shower</fullName>
+        <default>false</default>
+        <label>Cast Acrylic Tub Shower</label>
+    </customValue>
+    <customValue>
+        <fullName>Acrylx_Whirlpool</fullName>
+        <default>false</default>
+        <label>Acrylx Whirlpool</label>
+    </customValue>
+    <customValue>
+        <fullName>Cast Acrylic Air</fullName>
+        <default>false</default>
+        <label>Cast Acrylic Air</label>
+    </customValue>
+    <customValue>
+        <fullName>Cast Acrylic Whirlpool</fullName>
+        <default>false</default>
+        <label>Cast Acrylic Whirlpool</label>
+    </customValue>
+    <masterLabel>Asset Type Picklist</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

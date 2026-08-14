@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Focus_Opportunity__c</fullName>
+    <label>Focus Opportunity?</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Yes - COM</fullName>
+                <default>false</default>
+                <label>Yes - COM</label>
+            </value>
+            <value>
+                <fullName>No - COM</fullName>
+                <default>false</default>
+                <label>No - COM</label>
+            </value>
+            <value>
+                <fullName>Yes - MF</fullName>
+                <default>false</default>
+                <label>Yes - MF</label>
+            </value>
+            <value>
+                <fullName>No - MF</fullName>
+                <default>false</default>
+                <label>No - MF</label>
+            </value>
+            <value>
+                <fullName>N/A</fullName>
+                <default>false</default>
+                <label>N/A</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

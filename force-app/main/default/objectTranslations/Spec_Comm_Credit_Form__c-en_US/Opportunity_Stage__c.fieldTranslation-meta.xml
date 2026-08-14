@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Opportunity Stage --></label>
+    <name>Opportunity_Stage__c</name>
+    <picklistValues>
+        <masterLabel>Submitted to SC</masterLabel>
+        <translation><!-- Submitted to SC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Won - Closed</masterLabel>
+        <translation><!-- Won - Closed --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

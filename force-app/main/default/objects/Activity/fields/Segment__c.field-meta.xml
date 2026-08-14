@@ -1,0 +1,396 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Segment__c</fullName>
+    <description>used by the Decorative Products Group (DP RSM)</description>
+    <label>Segment</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Big_Rock__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Strategic Planning</fullName>
+                <default>false</default>
+                <label>Strategic Planning</label>
+            </value>
+            <value>
+                <fullName>Training</fullName>
+                <default>false</default>
+                <label>Training</label>
+            </value>
+            <value>
+                <fullName>Close-New Orders</fullName>
+                <default>false</default>
+                <label>Close-New Orders</label>
+            </value>
+            <value>
+                <fullName>Events Attended</fullName>
+                <default>false</default>
+                <label>Events Attended</label>
+            </value>
+            <value>
+                <fullName>Sticky Contact</fullName>
+                <default>false</default>
+                <label>Sticky Contact</label>
+            </value>
+            <value>
+                <fullName>Rep Onboarding</fullName>
+                <default>false</default>
+                <label>Rep Onboarding</label>
+            </value>
+            <value>
+                <fullName>Rep Agency Management</fullName>
+                <default>false</default>
+                <label>Rep Agency Management</label>
+            </value>
+            <value>
+                <fullName>Rep Relationship Development</fullName>
+                <default>false</default>
+                <label>Rep Relationship Development</label>
+            </value>
+            <value>
+                <fullName>Pre-Planning Activities</fullName>
+                <default>false</default>
+                <label>Pre-Planning Activities</label>
+            </value>
+            <value>
+                <fullName>Scheduled Calls</fullName>
+                <default>false</default>
+                <label>Scheduled Calls</label>
+            </value>
+            <value>
+                <fullName>Industry News</fullName>
+                <default>false</default>
+                <label>Industry News</label>
+            </value>
+            <value>
+                <fullName>Office work</fullName>
+                <default>false</default>
+                <label>Office work</label>
+            </value>
+            <value>
+                <fullName>Documentation Only</fullName>
+                <default>false</default>
+                <label>Documentation Only</label>
+            </value>
+            <value>
+                <fullName>Vacation</fullName>
+                <default>false</default>
+                <label>Vacation</label>
+            </value>
+            <value>
+                <fullName>Rep Training</fullName>
+                <default>false</default>
+                <label>Rep Training</label>
+            </value>
+            <value>
+                <fullName>Close/New Orders</fullName>
+                <default>false</default>
+                <label>Close/New Orders</label>
+            </value>
+            <value>
+                <fullName>New Product Training</fullName>
+                <default>false</default>
+                <label>New Product Training</label>
+            </value>
+            <value>
+                <fullName>Top Account Touchpoint</fullName>
+                <default>false</default>
+                <label>Top Account Touchpoint</label>
+            </value>
+            <value>
+                <fullName>New Account</fullName>
+                <default>false</default>
+                <label>New Account</label>
+            </value>
+            <value>
+                <fullName>Territory Wins</fullName>
+                <default>false</default>
+                <label>Territory Wins</label>
+            </value>
+            <value>
+                <fullName>Pioneer One Installation Program</fullName>
+                <default>false</default>
+                <label>Pioneer One Installation Program</label>
+            </value>
+            <value>
+                <fullName>Strategy Planning</fullName>
+                <default>false</default>
+                <label>Strategy Planning</label>
+            </value>
+            <value>
+                <fullName>Brand Field Feedback</fullName>
+                <default>false</default>
+                <label>Brand Field Feedback</label>
+            </value>
+            <value>
+                <fullName>Agency Training/Communication</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Agency Training/Communication</label>
+            </value>
+            <value>
+                <fullName>All</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>All</label>
+            </value>
+            <value>
+                <fullName>Aquatic</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Aquatic</label>
+            </value>
+            <value>
+                <fullName>Architect</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Architect</label>
+            </value>
+            <value>
+                <fullName>Bootz</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Bootz</label>
+            </value>
+            <value>
+                <fullName>Buy Sell Order</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Buy Sell Order</label>
+            </value>
+            <value>
+                <fullName>CDC Order</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>CDC Order</label>
+            </value>
+            <value>
+                <fullName>CEU Training</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>CEU Training</label>
+            </value>
+            <value>
+                <fullName>Camp Feel Good event</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Camp Feel Good event</label>
+            </value>
+            <value>
+                <fullName>Custom Builder</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Custom Builder</label>
+            </value>
+            <value>
+                <fullName>Designer</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Designer</label>
+            </value>
+            <value>
+                <fullName>Existing ABG Showroom</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Existing ABG Showroom</label>
+            </value>
+            <value>
+                <fullName>Industry Event</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Industry Event</label>
+            </value>
+            <value>
+                <fullName>Job Order</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Job Order</label>
+            </value>
+            <value>
+                <fullName>Job Quote</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Job Quote</label>
+            </value>
+            <value>
+                <fullName>K&amp;B Dealer/Secondary Market</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>K&amp;B Dealer/Secondary Market</label>
+            </value>
+            <value>
+                <fullName>MAAX</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>MAAX</label>
+            </value>
+            <value>
+                <fullName>Maidstone</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Maidstone</label>
+            </value>
+            <value>
+                <fullName>Meeting with Dealer/Showroom</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Meeting with Dealer/Showroom</label>
+            </value>
+            <value>
+                <fullName>Mr Steam</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Mr Steam</label>
+            </value>
+            <value>
+                <fullName>New ABG Showroom</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>New ABG Showroom</label>
+            </value>
+            <value>
+                <fullName>None</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>None</label>
+            </value>
+            <value>
+                <fullName>Sales Process Direct and In-direct</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Sales Process Direct and In-direct</label>
+            </value>
+            <value>
+                <fullName>Showroom Consultant Training</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Showroom Consultant Training</label>
+            </value>
+            <value>
+                <fullName>Showroom Display</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Showroom Display</label>
+            </value>
+            <value>
+                <fullName>Stock Order</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Stock Order</label>
+            </value>
+            <value>
+                <fullName>Swan</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Swan</label>
+            </value>
+            <value>
+                <fullName>Win/Opening Order</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Win/Opening Order</label>
+            </value>
+            <value>
+                <fullName>Wolf Pack Opportunity</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Wolf Pack Opportunity</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>ACCOUNT EFFORT</controllingFieldValue>
+            <valueName>Strategic Planning</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ACCOUNT EFFORT</controllingFieldValue>
+            <valueName>Training</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ACCOUNT EFFORT</controllingFieldValue>
+            <valueName>Close-New Orders</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ACCOUNT EFFORT</controllingFieldValue>
+            <valueName>New Account</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ACCOUNT EFFORT</controllingFieldValue>
+            <valueName>Territory Wins</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ACCOUNT EFFORT</controllingFieldValue>
+            <valueName>Pioneer One Installation Program</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>RELATIONSHIP DEVELOPMENT</controllingFieldValue>
+            <valueName>Events Attended</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>RELATIONSHIP DEVELOPMENT</controllingFieldValue>
+            <valueName>Sticky Contact</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>RELATIONSHIP DEVELOPMENT</controllingFieldValue>
+            <valueName>Top Account Touchpoint</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>NEW PRODUCT ROLL OUT</controllingFieldValue>
+            <valueName>Close/New Orders</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>NEW PRODUCT ROLL OUT</controllingFieldValue>
+            <valueName>New Product Training</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>NEW PRODUCT ROLL OUT</controllingFieldValue>
+            <valueName>Strategy Planning</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>AGENCY LEADERSHIP</controllingFieldValue>
+            <valueName>Rep Onboarding</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>AGENCY LEADERSHIP</controllingFieldValue>
+            <valueName>Rep Agency Management</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>AGENCY LEADERSHIP</controllingFieldValue>
+            <valueName>Rep Relationship Development</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>AGENCY LEADERSHIP</controllingFieldValue>
+            <valueName>Rep Training</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>MISCELLANEOUS</controllingFieldValue>
+            <valueName>Pre-Planning Activities</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>MISCELLANEOUS</controllingFieldValue>
+            <valueName>Scheduled Calls</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>MISCELLANEOUS</controllingFieldValue>
+            <valueName>Industry News</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>MISCELLANEOUS</controllingFieldValue>
+            <valueName>Office work</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>MISCELLANEOUS</controllingFieldValue>
+            <valueName>Documentation Only</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>MISCELLANEOUS</controllingFieldValue>
+            <valueName>Vacation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>MISCELLANEOUS</controllingFieldValue>
+            <valueName>Brand Field Feedback</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

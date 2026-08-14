@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <applicationVisibilities>
+        <application>ABG_Service</application>
+        <visible>true</visible>
+    </applicationVisibilities>
+    <description>Access to the ABG Service App that was originally built for field service.</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>ABG Service App Access</label>
+</PermissionSet>

@@ -1,0 +1,7 @@
+The following comment has been added to the following case  {!Case.CaseNumber} for the following account {!Account.Name}.
+
+Comment:
+
+{!Case.In_Process_notes__c}
+
+Case Last Modified by {!Case.LastModifiedBy} on {!Case.LastModifiedDate}

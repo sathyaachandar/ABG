@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Neptune - Directeur des ventes</label>
+    <name>Neptune_Sales_Director__c</name>
+    <picklistValues>
+        <masterLabel>Frank Magliocca</masterLabel>
+        <translation><!-- Frank Magliocca --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

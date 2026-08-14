@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Channel Focus --></label>
+    <name>Channel_Focus__c</name>
+    <picklistValues>
+        <masterLabel>AFFORDABLE HOUSING</masterLabel>
+        <translation><!-- AFFORDABLE HOUSING --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HEALTHCARE</masterLabel>
+        <translation><!-- HEALTHCARE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HIGH TRAFFIC</masterLabel>
+        <translation><!-- HIGH TRAFFIC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HOSPITALITY</masterLabel>
+        <translation><!-- HOSPITALITY --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MILITARY HOUSING</masterLabel>
+        <translation><!-- MILITARY HOUSING --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MODULAR</masterLabel>
+        <translation><!-- MODULAR --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MULTI-FAMILY HOUSING</masterLabel>
+        <translation><!-- MULTI-FAMILY HOUSING --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>OTHER</masterLabel>
+        <translation><!-- OTHER --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SENIOR LIVING</masterLabel>
+        <translation><!-- SENIOR LIVING --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SINGLE RESIDENTIAL</masterLabel>
+        <translation><!-- SINGLE RESIDENTIAL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>STUDENT HOUSING</masterLabel>
+        <translation><!-- STUDENT HOUSING --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

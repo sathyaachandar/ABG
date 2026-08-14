@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Hotel_Brands__c</fullName>
+    <label>Hotel Brands</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>4 Seasons</fullName>
+                <default>false</default>
+                <label>4 Seasons</label>
+            </value>
+            <value>
+                <fullName>ALF</fullName>
+                <default>false</default>
+                <label>ALF</label>
+            </value>
+            <value>
+                <fullName>Apartment</fullName>
+                <default>false</default>
+                <label>Apartment</label>
+            </value>
+            <value>
+                <fullName>Best Western</fullName>
+                <default>false</default>
+                <label>Best Western</label>
+            </value>
+            <value>
+                <fullName>Bluegreen Vacations</fullName>
+                <default>false</default>
+                <label>Bluegreen Vacations</label>
+            </value>
+            <value>
+                <fullName>Carlson</fullName>
+                <default>false</default>
+                <label>Carlson</label>
+            </value>
+            <value>
+                <fullName>Choice</fullName>
+                <default>false</default>
+                <label>Choice</label>
+            </value>
+            <value>
+                <fullName>Disney Resorts</fullName>
+                <default>false</default>
+                <label>Disney Resorts</label>
+            </value>
+            <value>
+                <fullName>Disney Vacation Club</fullName>
+                <default>false</default>
+                <label>Disney Vacation Club</label>
+            </value>
+            <value>
+                <fullName>Extended Stay America</fullName>
+                <default>false</default>
+                <label>Extended Stay America</label>
+            </value>
+            <value>
+                <fullName>Healthcare</fullName>
+                <default>false</default>
+                <label>Healthcare</label>
+            </value>
+            <value>
+                <fullName>Hilton</fullName>
+                <default>false</default>
+                <label>Hilton</label>
+            </value>
+            <value>
+                <fullName>Hilton Grand Vacations</fullName>
+                <default>false</default>
+                <label>Hilton Grand Vacations</label>
+            </value>
+            <value>
+                <fullName>Holiday Inn Vacation Club</fullName>
+                <default>false</default>
+                <label>Holiday Inn Vacation Club</label>
+            </value>
+            <value>
+                <fullName>Hyatt</fullName>
+                <default>false</default>
+                <label>Hyatt</label>
+            </value>
+            <value>
+                <fullName>Hyatt Vacation Club</fullName>
+                <default>false</default>
+                <label>Hyatt Vacation Club</label>
+            </value>
+            <value>
+                <fullName>IHG</fullName>
+                <default>false</default>
+                <label>IHG</label>
+            </value>
+            <value>
+                <fullName>ILF</fullName>
+                <default>false</default>
+                <label>ILF</label>
+            </value>
+            <value>
+                <fullName>Independent</fullName>
+                <default>false</default>
+                <label>Independent</label>
+            </value>
+            <value>
+                <fullName>Marriott</fullName>
+                <default>false</default>
+                <label>Marriott</label>
+            </value>
+            <value>
+                <fullName>Marriott Vacation Club</fullName>
+                <default>false</default>
+                <label>Marriott Vacation Club</label>
+            </value>
+            <value>
+                <fullName>MGM Hotels &amp; Resorts</fullName>
+                <default>false</default>
+                <label>MGM Hotels &amp; Resorts</label>
+            </value>
+            <value>
+                <fullName>Multi family</fullName>
+                <default>false</default>
+                <label>Multi family</label>
+            </value>
+            <value>
+                <fullName>Omni Hotels &amp; Resorts</fullName>
+                <default>false</default>
+                <label>Omni Hotels &amp; Resorts</label>
+            </value>
+            <value>
+                <fullName>Senior living</fullName>
+                <default>false</default>
+                <label>Senior living</label>
+            </value>
+            <value>
+                <fullName>SLF</fullName>
+                <default>false</default>
+                <label>SLF</label>
+            </value>
+            <value>
+                <fullName>Sonesta</fullName>
+                <default>false</default>
+                <label>Sonesta</label>
+            </value>
+            <value>
+                <fullName>Student housing</fullName>
+                <default>false</default>
+                <label>Student housing</label>
+            </value>
+            <value>
+                <fullName>Universal-Loews</fullName>
+                <default>false</default>
+                <label>Universal-Loews</label>
+            </value>
+            <value>
+                <fullName>Wyndham Hotels &amp; Resorts</fullName>
+                <default>false</default>
+                <label>Wyndham Hotels &amp; Resorts</label>
+            </value>
+            <value>
+                <fullName>Wyndham Travel &amp; Leisure</fullName>
+                <default>false</default>
+                <label>Wyndham Travel &amp; Leisure</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

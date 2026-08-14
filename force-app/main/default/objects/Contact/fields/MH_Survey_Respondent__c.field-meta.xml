@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MH_Survey_Respondent__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>created per Kenny Brooks request</description>
+    <label>MH Survey Respondent</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- MF BDM --></label>
+    <name>MF_BDM__c</name>
+    <picklistValues>
+        <masterLabel>Caroline Johnson</masterLabel>
+        <translation><!-- Caroline Johnson --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kelly Jandrucko</masterLabel>
+        <translation><!-- Kelly Jandrucko --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rich Ogle</masterLabel>
+        <translation><!-- Rich Ogle --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Taylor Carey-Hatch</masterLabel>
+        <translation><!-- Taylor Carey-Hatch --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

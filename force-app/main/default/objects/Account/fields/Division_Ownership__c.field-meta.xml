@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Division_Ownership__c</fullName>
+    <description>Select the ABG division that owns the account</description>
+    <inlineHelpText>Division Ownership means this Account is either Won or a Target for this division.  To assign Division Ownership, please contact the System Administrator.</inlineHelpText>
+    <label>Division Ownership</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>ABG BUILDER GROUP</fullName>
+                <default>false</default>
+                <label>ABG BUILDER GROUP</label>
+            </value>
+            <value>
+                <fullName>ABG HOSPITALITY</fullName>
+                <default>false</default>
+                <label>ABG HOSPITALITY</label>
+            </value>
+            <value>
+                <fullName>ABG MERGED</fullName>
+                <default>false</default>
+                <label>ABG MERGED</label>
+            </value>
+            <value>
+                <fullName>ABG UNMERGED</fullName>
+                <default>false</default>
+                <label>ABG UNMERGED</label>
+            </value>
+            <value>
+                <fullName>AQUATIC</fullName>
+                <default>false</default>
+                <label>AQUATIC</label>
+            </value>
+            <value>
+                <fullName>BATHCRAFT</fullName>
+                <default>false</default>
+                <label>BATHCRAFT</label>
+            </value>
+            <value>
+                <fullName>BOOTZ</fullName>
+                <default>false</default>
+                <label>BOOTZ</label>
+            </value>
+            <value>
+                <fullName>CLARION</fullName>
+                <default>false</default>
+                <label>CLARION</label>
+            </value>
+            <value>
+                <fullName>MAAX</fullName>
+                <default>false</default>
+                <label>MAAX</label>
+            </value>
+            <value>
+                <fullName>OPEN</fullName>
+                <default>true</default>
+                <label>OPEN</label>
+            </value>
+            <value>
+                <fullName>PRAXIS</fullName>
+                <default>false</default>
+                <label>PRAXIS</label>
+            </value>
+            <value>
+                <fullName>SWAN</fullName>
+                <default>false</default>
+                <label>SWAN</label>
+            </value>
+            <value>
+                <fullName>SALO</fullName>
+                <default>false</default>
+                <label>SALO</label>
+            </value>
+            <value>
+                <fullName>IMI</fullName>
+                <default>false</default>
+                <label>IMI</label>
+            </value>
+            <value>
+                <fullName>FLORESTONE</fullName>
+                <default>false</default>
+                <label>FLORESTONE</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

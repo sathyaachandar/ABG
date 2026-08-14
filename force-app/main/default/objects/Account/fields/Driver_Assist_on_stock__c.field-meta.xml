@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Driver_Assist_on_stock__c</fullName>
+    <description>Does this customer require driver assist on deliveries to their dock?</description>
+    <inlineHelpText>Does this customer require driver assist on deliveries to their dock?</inlineHelpText>
+    <label>Driver Assist on stock?</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>YES</fullName>
+                <default>false</default>
+                <label>YES</label>
+            </value>
+            <value>
+                <fullName>NO ASSIST</fullName>
+                <default>false</default>
+                <label>NO ASSIST</label>
+            </value>
+            <value>
+                <fullName>NO ASSIST-WITH CREDIT</fullName>
+                <default>false</default>
+                <label>NO ASSIST-WITH CREDIT</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

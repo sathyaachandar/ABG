@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>If_not_Exclusive_why__c</fullName>
+    <label>If not Exclusive, why?</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Builder requests other Brand</fullName>
+                <default>false</default>
+                <label>Builder requests other Brand</label>
+            </value>
+            <value>
+                <fullName>Distributor preferred is not ABG</fullName>
+                <default>false</default>
+                <label>Distributor preferred is not ABG</label>
+            </value>
+            <value>
+                <fullName>Fiat Bases</fullName>
+                <default>false</default>
+                <label>Fiat Bases</label>
+            </value>
+            <value>
+                <fullName>Fibercare supporter also</fullName>
+                <default>false</default>
+                <label>Fibercare supporter also</label>
+            </value>
+            <value>
+                <fullName>Florestone Bases</fullName>
+                <default>false</default>
+                <label>Florestone Bases</label>
+            </value>
+            <value>
+                <fullName>H/O requests other Brand</fullName>
+                <default>false</default>
+                <label>H/O requests other Brand</label>
+            </value>
+            <value>
+                <fullName>Jacuzzi</fullName>
+                <default>false</default>
+                <label>Jacuzzi</label>
+            </value>
+            <value>
+                <fullName>Jetta</fullName>
+                <default>false</default>
+                <label>Jetta</label>
+            </value>
+            <value>
+                <fullName>Job only</fullName>
+                <default>false</default>
+                <label>Job only</label>
+            </value>
+            <value>
+                <fullName>Kohler/Sterling Contract</fullName>
+                <default>false</default>
+                <label>Kohler/Sterling Contract</label>
+            </value>
+            <value>
+                <fullName>Mansfield</fullName>
+                <default>false</default>
+                <label>Mansfield</label>
+            </value>
+            <value>
+                <fullName>MTI</fullName>
+                <default>false</default>
+                <label>MTI</label>
+            </value>
+            <value>
+                <fullName>Mustee Bases</fullName>
+                <default>false</default>
+                <label>Mustee Bases</label>
+            </value>
+            <value>
+                <fullName>Oasis</fullName>
+                <default>false</default>
+                <label>Oasis</label>
+            </value>
+            <value>
+                <fullName>ProFlo</fullName>
+                <default>false</default>
+                <label>ProFlo</label>
+            </value>
+            <value>
+                <fullName>Royal Bath</fullName>
+                <default>false</default>
+                <label>Royal Bath</label>
+            </value>
+            <value>
+                <fullName>Shower Base - Missing Sizes</fullName>
+                <default>false</default>
+                <label>Shower Base - Missing Sizes</label>
+            </value>
+            <value>
+                <fullName>Shower Base Pricing High</fullName>
+                <default>false</default>
+                <label>Shower Base Pricing High</label>
+            </value>
+            <value>
+                <fullName>Sterling Specified</fullName>
+                <default>false</default>
+                <label>Sterling Specified</label>
+            </value>
+            <value>
+                <fullName>Tile</fullName>
+                <default>false</default>
+                <label>Tile</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>3</visibleLines>
+</CustomField>

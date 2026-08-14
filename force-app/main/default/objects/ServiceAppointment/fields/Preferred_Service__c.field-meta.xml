@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Preferred_Service__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>This flag is set to true of the SA is assigned to preferred resource</description>
+    <label>Preferred Service</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

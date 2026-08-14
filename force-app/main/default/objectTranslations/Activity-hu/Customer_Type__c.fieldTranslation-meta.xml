@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Customer Type --></label>
+    <name>Customer_Type__c</name>
+    <picklistValues>
+        <masterLabel>A&amp;D</masterLabel>
+        <translation><!-- A&amp;D --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Builder/Developer</masterLabel>
+        <translation><!-- Builder/Developer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Building Product Distributor</masterLabel>
+        <translation><!-- Building Product Distributor --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Fabricator</masterLabel>
+        <translation><!-- Fabricator --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Plumber</masterLabel>
+        <translation><!-- Plumber --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Showroom</masterLabel>
+        <translation><!-- Showroom --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

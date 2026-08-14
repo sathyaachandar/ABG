@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Manufactured_Structures__c</fullName>
+    <defaultValue>false</defaultValue>
+    <inlineHelpText>Place a check mark beside the brand(s) that this account SHOULD be receiving email communications from</inlineHelpText>
+    <label>Manufactured Structures</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

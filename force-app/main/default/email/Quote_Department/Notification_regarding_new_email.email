@@ -1,0 +1,5 @@
+Case# {!Case.CaseNumber}
+Related to {!Case.Account}
+Subject: {!Case.Subject}
+
+Case details can be found here {!Case.Link}

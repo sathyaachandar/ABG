@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Work Order Asset</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Work Order Assets</value>
+    </caseValues>
+    <layouts>
+        <layout>WO Asset Tech page layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Work Order Asset Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+    </layouts>
+    <quickActions>
+        <label><!-- Take Notes --></label>
+        <name>Take_Notes</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Update --></label>
+        <name>Update</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Update WOA --></label>
+        <name>Update_WOA</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Upload Images --></label>
+        <name>Upload_Images</name>
+    </quickActions>
+    <startsWith>Consonant</startsWith>
+    <webLinks>
+        <label><!-- New_WorkOrder_Asset --></label>
+        <name>New_WorkOrder_Asset</name>
+    </webLinks>
+</CustomObjectTranslation>

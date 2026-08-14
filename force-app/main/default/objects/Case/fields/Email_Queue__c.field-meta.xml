@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Email_Queue__c</fullName>
+    <label>Email Queue</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Acrylic &amp; Gelcoat Warranty</fullName>
+                <default>false</default>
+                <label>Acrylic &amp; Gelcoat Warranty</label>
+            </value>
+            <value>
+                <fullName>Aker Warranty Email</fullName>
+                <default>false</default>
+                <label>Aker Warranty Email</label>
+            </value>
+            <value>
+                <fullName>All Aker Email</fullName>
+                <default>false</default>
+                <label>All Aker Email</label>
+            </value>
+            <value>
+                <fullName>All Bellingham Email</fullName>
+                <default>false</default>
+                <label>All Bellingham Email</label>
+            </value>
+            <value>
+                <fullName>All Canada Email</fullName>
+                <default>false</default>
+                <label>All Canada Email</label>
+            </value>
+            <value>
+                <fullName>All Minneapolis Email</fullName>
+                <default>false</default>
+                <label>All Minneapolis Email</label>
+            </value>
+            <value>
+                <fullName>Aquatic Door MTS</fullName>
+                <default>false</default>
+                <label>Aquatic Door MTS</label>
+            </value>
+            <value>
+                <fullName>Aquatic MCC</fullName>
+                <default>false</default>
+                <label>Aquatic MCC</label>
+            </value>
+            <value>
+                <fullName>Aquatic MRT</fullName>
+                <default>false</default>
+                <label>Aquatic MRT</label>
+            </value>
+            <value>
+                <fullName>Aquatic MTS</fullName>
+                <default>false</default>
+                <label>Aquatic MTS</label>
+            </value>
+            <value>
+                <fullName>Aquatic Warranty Email</fullName>
+                <default>false</default>
+                <label>Aquatic Warranty Email</label>
+            </value>
+            <value>
+                <fullName>Barton Email</fullName>
+                <default>false</default>
+                <label>Barton Email</label>
+            </value>
+            <value>
+                <fullName>Costco CA Email</fullName>
+                <default>false</default>
+                <label>Costco CA Email</label>
+            </value>
+            <value>
+                <fullName>Lowes Email</fullName>
+                <default>false</default>
+                <label>Lowes Email</label>
+            </value>
+            <value>
+                <fullName>Menards Email</fullName>
+                <default>false</default>
+                <label>Menards Email</label>
+            </value>
+            <value>
+                <fullName>Menards Warranty Email</fullName>
+                <default>false</default>
+                <label>Menards Warranty Email</label>
+            </value>
+            <value>
+                <fullName>Minneapolis Display Email</fullName>
+                <default>false</default>
+                <label>Minneapolis Display Email</label>
+            </value>
+            <value>
+                <fullName>Priority Email</fullName>
+                <default>false</default>
+                <label>Priority Email</label>
+            </value>
+            <value>
+                <fullName>Repairman Email</fullName>
+                <default>false</default>
+                <label>Repairman Email</label>
+            </value>
+            <value>
+                <fullName>Repairman Invoices</fullName>
+                <default>false</default>
+                <label>Repairman Invoices</label>
+            </value>
+            <value>
+                <fullName>RGA Canada Email</fullName>
+                <default>false</default>
+                <label>RGA Canada Email</label>
+            </value>
+            <value>
+                <fullName>RGA US Email</fullName>
+                <default>false</default>
+                <label>RGA US Email</label>
+            </value>
+            <value>
+                <fullName>Sales Coordinator Email</fullName>
+                <default>false</default>
+                <label>Sales Coordinator Email</label>
+            </value>
+            <value>
+                <fullName>Warranty Email</fullName>
+                <default>false</default>
+                <label>Warranty Email</label>
+            </value>
+            <value>
+                <fullName>Assisted Living</fullName>
+                <default>false</default>
+                <label>Assisted Living</label>
+            </value>
+            <value>
+                <fullName>Residential</fullName>
+                <default>false</default>
+                <label>Residential</label>
+            </value>
+            <value>
+                <fullName>Warranty</fullName>
+                <default>false</default>
+                <label>Warranty</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

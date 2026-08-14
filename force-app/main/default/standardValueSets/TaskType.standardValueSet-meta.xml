@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<StandardValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sorted>false</sorted>
+    <standardValue>
+        <fullName>Call</fullName>
+        <default>false</default>
+        <label>Call</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Meeting</fullName>
+        <default>false</default>
+        <label>Meeting</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Other</fullName>
+        <default>false</default>
+        <label>Other</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Architect Presentation</fullName>
+        <default>false</default>
+        <label>Architect Presentation</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Conference Call</fullName>
+        <default>false</default>
+        <label>Conference Call</label>
+    </standardValue>
+    <standardValue>
+        <fullName>CX Plant Communication</fullName>
+        <default>false</default>
+        <label>CX Plant Communication</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Developer Presentation</fullName>
+        <default>false</default>
+        <label>Developer Presentation</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Digital Business</fullName>
+        <default>false</default>
+        <label>Digital Business</label>
+    </standardValue>
+    <standardValue>
+        <fullName>DOCUMENTATION ONLY</fullName>
+        <default>false</default>
+        <label>DOCUMENTATION ONLY</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Email</fullName>
+        <default>false</default>
+        <label>Email</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Engineer Presentation</fullName>
+        <default>false</default>
+        <label>Engineer Presentation</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Follow up</fullName>
+        <default>false</default>
+        <label>Follow up</label>
+    </standardValue>
+    <standardValue>
+        <fullName>General Meeting</fullName>
+        <default>false</default>
+        <label>General Meeting</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Gift Basket</fullName>
+        <default>false</default>
+        <label>Gift Basket</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Health Care</fullName>
+        <default>false</default>
+        <label>Health Care</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Job Tracking</fullName>
+        <default>false</default>
+        <label>Job Tracking</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Lunch &amp; Learn</fullName>
+        <default>false</default>
+        <label>Lunch &amp; Learn</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Lunch &amp; Learn and Trailer Review</fullName>
+        <default>false</default>
+        <label>Lunch &amp; Learn and Trailer Review</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Mega Healthcare</fullName>
+        <default>false</default>
+        <label>Mega Healthcare</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Multi-Family</fullName>
+        <default>false</default>
+        <label>Multi-Family</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Office Work</fullName>
+        <default>false</default>
+        <label>Office Work</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Phone Call</fullName>
+        <default>false</default>
+        <label>Phone Call</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Plant Tour</fullName>
+        <default>false</default>
+        <label>Plant Tour</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Preparation</fullName>
+        <default>false</default>
+        <label>Preparation</label>
+    </standardValue>
+    <standardValue>
+        <fullName>RSM Builder/Plumber Weeds</fullName>
+        <default>false</default>
+        <label>RSM Builder/Plumber Weeds</label>
+    </standardValue>
+    <standardValue>
+        <fullName>RSM Networking Event</fullName>
+        <default>false</default>
+        <label>RSM Networking Event</label>
+    </standardValue>
+    <standardValue>
+        <fullName>RSM Wholesale Weeds</fullName>
+        <default>false</default>
+        <label>RSM Wholesale Weeds</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Sales Call</fullName>
+        <default>false</default>
+        <label>Sales Call</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Senior Care</fullName>
+        <default>false</default>
+        <label>Senior Care</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Senior Care Developer</fullName>
+        <default>false</default>
+        <label>Senior Care Developer</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Service Agent Contact</fullName>
+        <default>false</default>
+        <label>Service Agent Contact</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Social Media</fullName>
+        <default>false</default>
+        <label>Social Media</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Status Update</fullName>
+        <default>false</default>
+        <label>Status Update</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Stickiness Activity</fullName>
+        <default>false</default>
+        <label>Stickiness Activity</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Target</fullName>
+        <default>false</default>
+        <label>Target</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Task</fullName>
+        <default>false</default>
+        <label>Task</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Team Communications</fullName>
+        <default>false</default>
+        <label>Team Communications</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Trailer Review</fullName>
+        <default>false</default>
+        <label>Trailer Review</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Training</fullName>
+        <default>false</default>
+        <label>Training</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Warranty Review</fullName>
+        <default>false</default>
+        <label>Warranty Review</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Why ABG Presentation</fullName>
+        <default>false</default>
+        <label>Why ABG Presentation</label>
+    </standardValue>
+    <standardValue>
+        <fullName>LinkedIn outreach</fullName>
+        <default>false</default>
+        <label>LinkedIn outreach</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Meeting – In Person</fullName>
+        <default>false</default>
+        <label>Meeting – In Person</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Meeting – Virtual</fullName>
+        <default>false</default>
+        <label>Meeting – Virtual</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Jobsite visit</fullName>
+        <default>false</default>
+        <label>Jobsite visit</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Conference / Event</fullName>
+        <default>false</default>
+        <label>Conference / Event</label>
+    </standardValue>
+</StandardValueSet>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- List all that apply in a column format --></help>
+    <label><!-- Plumber(s) --></label>
+    <name>Plumber_s__c</name>
+</CustomFieldTranslation>

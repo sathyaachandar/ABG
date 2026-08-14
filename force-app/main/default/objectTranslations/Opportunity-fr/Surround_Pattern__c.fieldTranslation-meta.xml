@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Surround Pattern --></label>
+    <name>Surround_Pattern__c</name>
+    <picklistValues>
+        <masterLabel>10X20 VERTICAL CONTEMPORARY WS-CS-VC10X20</masterLabel>
+        <translation><!-- 10X20 VERTICAL CONTEMPORARY WS-CS-VC10X20 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>12X24 TEXTURED WALL SURROUND WS-TX-TT12x24</masterLabel>
+        <translation><!-- 12X24 TEXTURED WALL SURROUND WS-TX-TT12x24 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>12x24 HORIZONTAL TILE WS-ST-HT12X24</masterLabel>
+        <translation><!-- 12x24 HORIZONTAL TILE WS-ST-HT12X24 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>36 INCH sidewall SET – 3x6 SUBWAY BN WS-CS-VC-3x6 SUBWAY TRIM</masterLabel>
+        <translation><!-- 36 INCH sidewall SET – 3x6 SUBWAY BN WS-CS-VC-3x6 SUBWAY TRIM --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>3X12 CHEVRON WS-CS-CH3X8</masterLabel>
+        <translation><!-- 3X12 CHEVRON WS-CS-CH3X8 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>3X6 SUBWAY CONT WS-ST-SU-3x6C</masterLabel>
+        <translation><!-- 3X6 SUBWAY CONT WS-ST-SU-3x6C --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>3x12 HERRINGBONE WS-ST-SU-HB3X12</masterLabel>
+        <translation><!-- 3x12 HERRINGBONE WS-ST-SU-HB3X12 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>3x12 HERRINGBONE WS-ST-SU-HBL3X12</masterLabel>
+        <translation><!-- 3x12 HERRINGBONE WS-ST-SU-HBL3X12 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>3x6 SUBWAY BN 48in–WS-CS-VC-3x6 SUBWAY TRIM</masterLabel>
+        <translation><!-- 3x6 SUBWAY BN 48in–WS-CS-VC-3x6 SUBWAY TRIM --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>3x6 SUBWAY BN 62in–WS-CS-VC-3x6 SUBWAY TRIM</masterLabel>
+        <translation><!-- 3x6 SUBWAY BN 62in–WS-CS-VC-3x6 SUBWAY TRIM --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>3x6 SUBWAY BN 72in–WS-ST-SU-C-IBNT3x6</masterLabel>
+        <translation><!-- 3x6 SUBWAY BN 72in–WS-ST-SU-C-IBNT3x6 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>3x6 SUBWAY BN WS-CS-VC-3x6 SUBWAY TRIM – 32 INCH sidewall SET</masterLabel>
+        <translation><!-- 3x6 SUBWAY BN WS-CS-VC-3x6 SUBWAY TRIM – 32 INCH sidewall SET --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>3x6 VISION PANEL SYSTEM WS-TV3x6</masterLabel>
+        <translation><!-- 3x6 VISION PANEL SYSTEM WS-TV3x6 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>4 X 15 CONFETTI WALL SURROUND – WS-CS-CQ4x15</masterLabel>
+        <translation><!-- 4 X 15 CONFETTI WALL SURROUND – WS-CS-CQ4x15 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>4X12 VERTICAL CONTEMPORARY WS-CS-VC-4X12</masterLabel>
+        <translation><!-- 4X12 VERTICAL CONTEMPORARY WS-CS-VC-4X12 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>4X15 CHEVRON WS-CS-CH4X15</masterLabel>
+        <translation><!-- 4X15 CHEVRON WS-CS-CH4X15 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>4X15 STACKED TILE WS-CS-ST4X15</masterLabel>
+        <translation><!-- 4X15 STACKED TILE WS-CS-ST4X15 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>6X12 TEXTURED VISION WS-TV6x12</masterLabel>
+        <translation><!-- 6X12 TEXTURED VISION WS-TV6x12 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>6x24 CONTEMPORARY WS-CS-HC6X24</masterLabel>
+        <translation><!-- 6x24 CONTEMPORARY WS-CS-HC6X24 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>6x24 HORIZONTAL TILE WS-ST-HT6x24</masterLabel>
+        <translation><!-- 6x24 HORIZONTAL TILE WS-ST-HT6x24 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>6x24 TEXTURED LINEAR LISTELLO WS-TX-LL6x24</masterLabel>
+        <translation><!-- 6x24 TEXTURED LINEAR LISTELLO WS-TX-LL6x24 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>6x24 TEXTURED STACKED LISTELLO WS-TX-TSL6X24</masterLabel>
+        <translation><!-- 6x24 TEXTURED STACKED LISTELLO WS-TX-TSL6X24 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>6x24 TEXTURED STACKED LISTELLO WS-TX-TSL6X24SW</masterLabel>
+        <translation><!-- 6x24 TEXTURED STACKED LISTELLO WS-TX-TSL6X24SW --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>6x24 TEXTURED WS-TX-TT6X24</masterLabel>
+        <translation><!-- 6x24 TEXTURED WS-TX-TT6X24 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>INTERVAL CONTEMPORARY WS-CS-IC</masterLabel>
+        <translation><!-- INTERVAL CONTEMPORARY WS-CS-IC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>OTHER</masterLabel>
+        <translation><!-- OTHER --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SERENITY STACKED TILE WS-CS-ST</masterLabel>
+        <translation><!-- SERENITY STACKED TILE WS-CS-ST --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>THEOREM MULTI-DIMENSIONAL WALL SURROUND - WS-TX-TH</masterLabel>
+        <translation><!-- THEOREM MULTI-DIMENSIONAL WALL SURROUND - WS-TX-TH --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>VERTICAL INTERVAL CONTEMPORARY WS-CS-VIC</masterLabel>
+        <translation><!-- VERTICAL INTERVAL CONTEMPORARY WS-CS-VIC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>VERTICAL TEXTURED W VERTICAL LISTELLO WALL SURROUND – WS-TX-VTVL</masterLabel>
+        <translation><!-- VERTICAL TEXTURED W VERTICAL LISTELLO WALL SURROUND – WS-TX-VTVL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>VERTICAL TEXTURED WS-TX-VT</masterLabel>
+        <translation><!-- VERTICAL TEXTURED WS-TX-VT --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

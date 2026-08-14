@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Am Std CAN - Gest. canaux distr.</label>
+    <name>American_Standard_CAN_Channel_Manager__c</name>
+    <picklistValues>
+        <masterLabel>Aude Simard</masterLabel>
+        <translation><!-- Aude Simard --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lina Napoli</masterLabel>
+        <translation><!-- Lina Napoli --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Olivia Mengoudis</masterLabel>
+        <translation><!-- Olivia Mengoudis --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

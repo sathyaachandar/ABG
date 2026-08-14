@@ -1,0 +1,374 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MS_Sub_Activity__c</fullName>
+    <label>MS Sub-Activity</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>MS_Activity__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Association Members</fullName>
+                <default>false</default>
+                <label>Association Members</label>
+            </value>
+            <value>
+                <fullName>Industry</fullName>
+                <default>false</default>
+                <label>Industry</label>
+            </value>
+            <value>
+                <fullName>Phone Contact</fullName>
+                <default>false</default>
+                <label>Phone Contact</label>
+            </value>
+            <value>
+                <fullName>Email</fullName>
+                <default>false</default>
+                <label>Email</label>
+            </value>
+            <value>
+                <fullName>Networking Event (Trade show, Industry association, etc)</fullName>
+                <default>false</default>
+                <label>Networking Event (Trade show, Industry association, etc)</label>
+            </value>
+            <value>
+                <fullName>Social Media</fullName>
+                <default>false</default>
+                <label>Social Media</label>
+            </value>
+            <value>
+                <fullName>Plant Tour (customer or ABG)</fullName>
+                <default>false</default>
+                <label>Plant Tour (customer or ABG)</label>
+            </value>
+            <value>
+                <fullName>Spec Recommendation</fullName>
+                <default>false</default>
+                <label>Spec Recommendation</label>
+            </value>
+            <value>
+                <fullName>Sample Submittal</fullName>
+                <default>false</default>
+                <label>Sample Submittal</label>
+            </value>
+            <value>
+                <fullName>Site Sales Call</fullName>
+                <default>false</default>
+                <label>Site Sales Call</label>
+            </value>
+            <value>
+                <fullName>Virtual Meeting</fullName>
+                <default>false</default>
+                <label>Virtual Meeting</label>
+            </value>
+            <value>
+                <fullName>Customer Blitz (email/phone)</fullName>
+                <default>false</default>
+                <label>Customer Blitz (email/phone)</label>
+            </value>
+            <value>
+                <fullName>Quotation</fullName>
+                <default>false</default>
+                <label>Quotation</label>
+            </value>
+            <value>
+                <fullName>Post Mtg Info Supplied</fullName>
+                <default>false</default>
+                <label>Post Mtg Info Supplied</label>
+            </value>
+            <value>
+                <fullName>Sample Feedback</fullName>
+                <default>false</default>
+                <label>Sample Feedback</label>
+            </value>
+            <value>
+                <fullName>Pricing Accepted</fullName>
+                <default>false</default>
+                <label>Pricing Accepted</label>
+            </value>
+            <value>
+                <fullName>First PO Received</fullName>
+                <default>false</default>
+                <label>First PO Received</label>
+            </value>
+            <value>
+                <fullName>Contract Initiation</fullName>
+                <default>false</default>
+                <label>Contract Initiation</label>
+            </value>
+            <value>
+                <fullName>Onboarding Mtg Held</fullName>
+                <default>false</default>
+                <label>Onboarding Mtg Held</label>
+            </value>
+            <value>
+                <fullName>New Product/Brand</fullName>
+                <default>false</default>
+                <label>New Product/Brand</label>
+            </value>
+            <value>
+                <fullName>New Project</fullName>
+                <default>false</default>
+                <label>New Project</label>
+            </value>
+            <value>
+                <fullName>Supplier Agreement/Contract</fullName>
+                <default>false</default>
+                <label>Supplier Agreement/Contract</label>
+            </value>
+            <value>
+                <fullName>Sticky Contact</fullName>
+                <default>false</default>
+                <label>Sticky Contact</label>
+            </value>
+            <value>
+                <fullName>Customer Entertainment</fullName>
+                <default>false</default>
+                <label>Customer Entertainment</label>
+            </value>
+            <value>
+                <fullName>General Customer Touchpoint</fullName>
+                <default>false</default>
+                <label>General Customer Touchpoint</label>
+            </value>
+            <value>
+                <fullName>ABG Plant/Process Visit</fullName>
+                <default>false</default>
+                <label>ABG Plant/Process Visit</label>
+            </value>
+            <value>
+                <fullName>Trade Shows</fullName>
+                <default>false</default>
+                <label>Trade Shows</label>
+            </value>
+            <value>
+                <fullName>Email Blasts</fullName>
+                <default>false</default>
+                <label>Email Blasts</label>
+            </value>
+            <value>
+                <fullName>Sales/Marketing Material</fullName>
+                <default>false</default>
+                <label>Sales/Marketing Material</label>
+            </value>
+            <value>
+                <fullName>Competitor News/Pricing</fullName>
+                <default>false</default>
+                <label>Competitor News/Pricing</label>
+            </value>
+            <value>
+                <fullName>General Industry or Association</fullName>
+                <default>false</default>
+                <label>General Industry or Association</label>
+            </value>
+            <value>
+                <fullName>Updates/Reporting</fullName>
+                <default>false</default>
+                <label>Updates/Reporting</label>
+            </value>
+            <value>
+                <fullName>Net Sheet Additions</fullName>
+                <default>false</default>
+                <label>Net Sheet Additions</label>
+            </value>
+            <value>
+                <fullName>Planning</fullName>
+                <default>false</default>
+                <label>Planning</label>
+            </value>
+            <value>
+                <fullName>Vacation Days</fullName>
+                <default>false</default>
+                <label>Vacation Days</label>
+            </value>
+            <value>
+                <fullName>Onboarding</fullName>
+                <default>false</default>
+                <label>Onboarding</label>
+            </value>
+            <value>
+                <fullName>Leadership</fullName>
+                <default>false</default>
+                <label>Leadership</label>
+            </value>
+            <value>
+                <fullName>Channel</fullName>
+                <default>false</default>
+                <label>Channel</label>
+            </value>
+            <value>
+                <fullName>Process Related</fullName>
+                <default>false</default>
+                <label>Process Related</label>
+            </value>
+            <value>
+                <fullName>Product Related</fullName>
+                <default>false</default>
+                <label>Product Related</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Industry/Competitor New</controllingFieldValue>
+            <valueName>Competitor News/Pricing</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Industry/Competitor New</controllingFieldValue>
+            <valueName>General Industry or Association</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Office Work</controllingFieldValue>
+            <valueName>Updates/Reporting</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Office Work</controllingFieldValue>
+            <valueName>Net Sheet Additions</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Office Work</controllingFieldValue>
+            <valueName>Planning</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Vacation</controllingFieldValue>
+            <valueName>Vacation Days</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Training</controllingFieldValue>
+            <valueName>Onboarding</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Training</controllingFieldValue>
+            <valueName>Leadership</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Training</controllingFieldValue>
+            <valueName>Channel</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Service/Quality/Warranty</controllingFieldValue>
+            <valueName>Process Related</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Service/Quality/Warranty</controllingFieldValue>
+            <valueName>Product Related</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Research &amp; Investigate</controllingFieldValue>
+            <valueName>Association Members</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Research &amp; Investigate</controllingFieldValue>
+            <valueName>Industry</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Make Contact</controllingFieldValue>
+            <valueName>Phone Contact</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Make Contact</controllingFieldValue>
+            <valueName>Email</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Make Contact</controllingFieldValue>
+            <valueName>Networking Event (Trade show, Industry association, etc)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Make Contact</controllingFieldValue>
+            <valueName>Social Media</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Prepare</controllingFieldValue>
+            <valueName>Plant Tour (customer or ABG)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Prepare</controllingFieldValue>
+            <valueName>Spec Recommendation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Prepare</controllingFieldValue>
+            <valueName>Sample Submittal</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Selling Activities</controllingFieldValue>
+            <valueName>Site Sales Call</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Selling Activities</controllingFieldValue>
+            <valueName>Virtual Meeting</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Selling Activities</controllingFieldValue>
+            <valueName>Customer Blitz (email/phone)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Selling Activities</controllingFieldValue>
+            <valueName>Quotation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Follow Up</controllingFieldValue>
+            <valueName>Post Mtg Info Supplied</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Follow Up</controllingFieldValue>
+            <valueName>Sample Feedback</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer Commitment</controllingFieldValue>
+            <valueName>Pricing Accepted</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer Commitment</controllingFieldValue>
+            <valueName>First PO Received</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer Commitment</controllingFieldValue>
+            <valueName>Contract Initiation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer Onboarding Training</controllingFieldValue>
+            <valueName>Onboarding Mtg Held</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Grow Wallet Share</controllingFieldValue>
+            <valueName>New Product/Brand</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Grow Wallet Share</controllingFieldValue>
+            <valueName>New Project</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Grow Wallet Share</controllingFieldValue>
+            <valueName>Supplier Agreement/Contract</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Grow Relationships</controllingFieldValue>
+            <valueName>Sticky Contact</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Grow Relationships</controllingFieldValue>
+            <valueName>Customer Entertainment</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Grow Relationships</controllingFieldValue>
+            <valueName>General Customer Touchpoint</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Grow Relationships</controllingFieldValue>
+            <valueName>ABG Plant/Process Visit</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Grow Awareness</controllingFieldValue>
+            <valueName>Trade Shows</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Grow Awareness</controllingFieldValue>
+            <valueName>Email Blasts</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Grow Awareness</controllingFieldValue>
+            <valueName>Sales/Marketing Material</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

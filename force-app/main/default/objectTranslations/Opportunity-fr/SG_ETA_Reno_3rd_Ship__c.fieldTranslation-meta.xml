@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- SG ETA (Reno: 3rd Ship) --></label>
+    <name>SG_ETA_Reno_3rd_Ship__c</name>
+</CustomFieldTranslation>

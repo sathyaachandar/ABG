@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Order_Issue__c</fullName>
+    <label>Order Issue</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Status</controllingField>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Configuration details missing</fullName>
+                <default>false</default>
+                <label>Configuration details missing</label>
+            </value>
+            <value>
+                <fullName>Delivery (drop/LTL) charges missing or incorrect</fullName>
+                <default>false</default>
+                <label>Delivery (drop/LTL) charges missing or incorrect</label>
+            </value>
+            <value>
+                <fullName>Missing Contact Information</fullName>
+                <default>false</default>
+                <label>Missing Contact Information</label>
+            </value>
+            <value>
+                <fullName>Pricing—Combo</fullName>
+                <default>false</default>
+                <label>Pricing—Combo</label>
+            </value>
+            <value>
+                <fullName>Pricing—Multipliers</fullName>
+                <default>false</default>
+                <label>Pricing—Multipliers</label>
+            </value>
+            <value>
+                <fullName>Pricing—Nets</fullName>
+                <default>false</default>
+                <label>Pricing—Nets</label>
+            </value>
+            <value>
+                <fullName>Pricing—No Quote Note</fullName>
+                <default>false</default>
+                <label>Pricing—No Quote Note</label>
+            </value>
+            <value>
+                <fullName>Quote Issues</fullName>
+                <default>false</default>
+                <label>Quote Issues</label>
+            </value>
+            <value>
+                <fullName>Submittal/Drawings Missing or incorrect</fullName>
+                <default>false</default>
+                <label>Submittal/Drawings Missing or incorrect</label>
+            </value>
+            <value>
+                <fullName>Unable to confirm Jobsite delivery date</fullName>
+                <default>false</default>
+                <label>Unable to confirm Jobsite delivery date</label>
+            </value>
+            <value>
+                <fullName>Waiting on internal response</fullName>
+                <default>false</default>
+                <label>Waiting on internal response</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Target Business Unit Class --></label>
+    <name>Target_Business_Unit_Class__c</name>
+    <picklistValues>
+        <masterLabel>AcrylX/Cast Acrylic</masterLabel>
+        <translation><!-- AcrylX/Cast Acrylic --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>All ABG</masterLabel>
+        <translation><!-- All ABG --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bootz/Am Standard</masterLabel>
+        <translation><!-- Bootz/Am Standard --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Swan/Florestone</masterLabel>
+        <translation><!-- Swan/Florestone --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <description>ABGLLC-804  SA Assigned to Tech</description>
+    <encodingKey>UTF-8</encodingKey>
+    <name>SA Assigned to Tech</name>
+    <style>none</style>
+    <subject>Service Appointment is Assigned.</subject>
+    <textOnly>Service Appointment {!ServiceAppointment.AppointmentNumber} is Assigned to {!ServiceResource.Name}</textOnly>
+    <type>custom</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

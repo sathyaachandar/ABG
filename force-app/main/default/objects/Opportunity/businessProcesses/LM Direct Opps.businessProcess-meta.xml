@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BusinessProcess xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>LM Direct Opps</fullName>
+    <isActive>true</isActive>
+    <values>
+        <fullName>BID SUBMITTED 1%28GC Bidding Phase%29</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>BID SUBMITTED 2 %28GC Awarded Phase%29</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>BID SUBMITTED 3 %28Revisions%2FVE Phase%29</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Bid Into IMI Estimator</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>DELAYED</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Duplicate</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Job Cancelled</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Lost</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>NOT OUR SCOPE</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>ORDER IN PRODUCTION</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Open</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Quick Ship Open</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Quick Ship Won</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Quote READY</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Quote in Process</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Ready for Review</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Specified</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>WON %28PO %26 Deposit Received%29</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>WON VERBAL %28Awaiting Deposit%29</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>WON-SHIPPED</fullName>
+        <default>false</default>
+    </values>
+</BusinessProcess>

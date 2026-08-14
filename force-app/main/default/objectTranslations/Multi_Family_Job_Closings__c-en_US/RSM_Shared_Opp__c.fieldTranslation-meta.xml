@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- RSM Shared Opp --></label>
+    <name>RSM_Shared_Opp__c</name>
+    <picklistValues>
+        <masterLabel>Adam Guerra</masterLabel>
+        <translation><!-- Adam Guerra --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Austin Adams</masterLabel>
+        <translation><!-- Austin Adams --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bryce Boyd</masterLabel>
+        <translation><!-- Bryce Boyd --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>George Stewart</masterLabel>
+        <translation><!-- George Stewart --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>James Way</masterLabel>
+        <translation><!-- James Way --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jimmy Profita</masterLabel>
+        <translation><!-- Jimmy Profita --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lenny Davis</masterLabel>
+        <translation><!-- Lenny Davis --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Merv Barcellos</masterLabel>
+        <translation><!-- Merv Barcellos --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Michael Payne</masterLabel>
+        <translation><!-- Michael Payne --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mike Brisky</masterLabel>
+        <translation><!-- Mike Brisky --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mike Pugh</masterLabel>
+        <translation><!-- Mike Pugh --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pete Ostaseski</masterLabel>
+        <translation><!-- Pete Ostaseski --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rob Jones</masterLabel>
+        <translation><!-- Rob Jones --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sam Eppler</masterLabel>
+        <translation><!-- Sam Eppler --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sonya Shoemaker</masterLabel>
+        <translation><!-- Sonya Shoemaker --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Steve Simon</masterLabel>
+        <translation><!-- Steve Simon --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Steve Sliwka</masterLabel>
+        <translation><!-- Steve Sliwka --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Terri Killion</masterLabel>
+        <translation><!-- Terri Killion --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Todd Keesee</masterLabel>
+        <translation><!-- Todd Keesee --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

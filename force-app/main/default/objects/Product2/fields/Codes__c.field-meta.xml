@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Codes__c</fullName>
+    <label>Codes</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>ADA</fullName>
+                <default>false</default>
+                <label>ADA</label>
+            </value>
+            <value>
+                <fullName>Ansi 124.1</fullName>
+                <default>false</default>
+                <label>Ansi 124.1</label>
+            </value>
+            <value>
+                <fullName>ANSI 124.2</fullName>
+                <default>false</default>
+                <label>ANSI 124.2</label>
+            </value>
+            <value>
+                <fullName>CSA</fullName>
+                <default>false</default>
+                <label>CSA</label>
+            </value>
+            <value>
+                <fullName>MAS</fullName>
+                <default>false</default>
+                <label>MAS</label>
+            </value>
+            <value>
+                <fullName>NAHB</fullName>
+                <default>false</default>
+                <label>NAHB</label>
+            </value>
+            <value>
+                <fullName>TAS</fullName>
+                <default>false</default>
+                <label>TAS</label>
+            </value>
+            <value>
+                <fullName>UPC</fullName>
+                <default>false</default>
+                <label>UPC</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>3</visibleLines>
+</CustomField>

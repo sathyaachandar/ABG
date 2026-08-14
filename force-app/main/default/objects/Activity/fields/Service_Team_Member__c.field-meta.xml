@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Service_Team_Member__c</fullName>
+    <label>Service Team Member</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Bash Mehmeti</fullName>
+                <default>false</default>
+                <label>Bash Mehmeti</label>
+            </value>
+            <value>
+                <fullName>Justin Lawrence</fullName>
+                <default>false</default>
+                <label>Justin Lawrence</label>
+            </value>
+            <value>
+                <fullName>Leydon Young</fullName>
+                <default>false</default>
+                <label>Leydon Young</label>
+            </value>
+            <value>
+                <fullName>Mathew Kelly</fullName>
+                <default>false</default>
+                <label>Mathew Kelly</label>
+            </value>
+            <value>
+                <fullName>Ralph Mancero</fullName>
+                <default>false</default>
+                <label>Ralph Mancero</label>
+            </value>
+            <value>
+                <fullName>Scott McCann</fullName>
+                <default>false</default>
+                <label>Scott McCann</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

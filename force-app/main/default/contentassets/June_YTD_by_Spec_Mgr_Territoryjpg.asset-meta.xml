@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ContentAsset xmlns="http://soap.sforce.com/2006/04/metadata">
+    <isVisibleByExternalUsers>false</isVisibleByExternalUsers>
+    <language>en_US</language>
+    <masterLabel>June_YTD_by_Spec_Mgr_Territoryjpg</masterLabel>
+    <versions>
+        <version>
+            <number>1</number>
+            <pathOnClient>June YTD by Spec Mgr Territory.jpg</pathOnClient>
+        </version>
+    </versions>
+</ContentAsset>

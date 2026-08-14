@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- To be used by the Swan Team --></help>
+    <label>Status du devis</label>
+    <name>Quote_Status__c</name>
+    <picklistValues>
+        <masterLabel>Closed lost</masterLabel>
+        <translation><!-- Closed lost --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Closed won</masterLabel>
+        <translation><!-- Closed won --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Open shipping</masterLabel>
+        <translation><!-- Open shipping --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Open tracking</masterLabel>
+        <translation><!-- Open tracking --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

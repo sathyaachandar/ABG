@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Select for the list the category that most applies to this account.  &quot;WSD&quot; means With Sister Division&quot; --></help>
+    <label>Statut du compte</label>
+    <name>Account_Stage__c</name>
+    <picklistValues>
+        <masterLabel>ACTIVE</masterLabel>
+        <translation>Actif</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ACTIVE-SISTER DIV</masterLabel>
+        <translation><!-- ACTIVE-SISTER DIV --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ACTIVE/STOCKING</masterLabel>
+        <translation>Actif/En stock</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BIG BUILDER TARGET</masterLabel>
+        <translation><!-- BIG BUILDER TARGET --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CLOSE</masterLabel>
+        <translation><!-- CLOSE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>COMMITTED</masterLabel>
+        <translation><!-- COMMITTED --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>COMPETITION - Do not put on distribution list</masterLabel>
+        <translation><!-- COMPETITION - Do not put on distribution list --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CONSULT</masterLabel>
+        <translation><!-- CONSULT --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>DISQUALIFIED</masterLabel>
+        <translation><!-- DISQUALIFIED --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>GROW</masterLabel>
+        <translation><!-- GROW --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>INACTIVE</masterLabel>
+        <translation>Inactif</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>INSTALLED SHOWER DOOR TARGET</masterLabel>
+        <translation><!-- INSTALLED SHOWER DOOR TARGET --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>JOB</masterLabel>
+        <translation><!-- JOB --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>JOB ONLY</masterLabel>
+        <translation><!-- JOB ONLY --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>LOCATION CLOSED</masterLabel>
+        <translation>Point de vente fermé</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>LOST</masterLabel>
+        <translation>Perdu</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MS TARGET(2)</masterLabel>
+        <translation><!-- MS TARGET(2) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NETWORKING PARTNER</masterLabel>
+        <translation><!-- NETWORKING PARTNER --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>OUT OF BUSINESS</masterLabel>
+        <translation>Entreprise fermée</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PROSPECT</masterLabel>
+        <translation>Prospect</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RELOCATION TARGET</masterLabel>
+        <translation><!-- RELOCATION TARGET --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SOLD/ACQUIRED</masterLabel>
+        <translation>Vendu/racheté</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SPEC WORK</masterLabel>
+        <translation><!-- SPEC WORK --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TARGET</masterLabel>
+        <translation>Cible</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TEAM TARGET</masterLabel>
+        <translation><!-- TEAM TARGET --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>TERMINATED</masterLabel>
+        <translation><!-- TERMINATED --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>WORKING RELATIONSHIP</masterLabel>
+        <translation><!-- WORKING RELATIONSHIP --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

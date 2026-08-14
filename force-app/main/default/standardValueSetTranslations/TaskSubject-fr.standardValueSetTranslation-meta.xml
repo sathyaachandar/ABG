@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<StandardValueSetTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <valueTranslation>
+        <masterLabel>COOP Marketing</masterLabel>
+        <translation>Marketing COOP</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Call</masterLabel>
+        <translation><!-- Call --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Contract/Renewal Negotiation</masterLabel>
+        <translation>Négociation de contrat /  renouvellement</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Corporate Programs</masterLabel>
+        <translation>Programmes corporatifs</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Email</masterLabel>
+        <translation><!-- Email --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Event</masterLabel>
+        <translation>Événement</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Follow Up</masterLabel>
+        <translation><!-- Follow Up --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Follow-up / Status Update</masterLabel>
+        <translation>Suivi / Mise à jour de statut</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Introductory Call/Meeting</masterLabel>
+        <translation>Prochaine action à entreprendre</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Negative</masterLabel>
+        <translation><!-- Negative --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Neutral</masterLabel>
+        <translation><!-- Neutral --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Onboarding Support</masterLabel>
+        <translation>Soutien à l&apos;intégration</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Other</masterLabel>
+        <translation>Autres</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Positive</masterLabel>
+        <translation><!-- Positive --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Pre Planning</masterLabel>
+        <translation><!-- Pre Planning --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Pricing Discussion / Upsell Cross-Sell</masterLabel>
+        <translation>Discussion sur les prix / Vente incitative et vente croisée</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Proactive Visit</masterLabel>
+        <translation><!-- Proactive Visit --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Product Demo / Training Session</masterLabel>
+        <translation>Démonstration de produit / Séance de formation</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Reactive Visit</masterLabel>
+        <translation><!-- Reactive Visit --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Relationship Check-In</masterLabel>
+        <translation>Suivi relationnel</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Service/Quality Issue</masterLabel>
+        <translation><!-- Service/Quality Issue --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Site Visit</masterLabel>
+        <translation><!-- Site Visit --></translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Technical/Service/Quality Issue Resolution</masterLabel>
+        <translation>Résolution de problème technique / de service / de qualité</translation>
+    </valueTranslation>
+</StandardValueSetTranslation>

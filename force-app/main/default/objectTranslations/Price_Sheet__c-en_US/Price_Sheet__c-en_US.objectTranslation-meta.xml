@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Price Sheet</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Price Sheets</value>
+    </caseValues>
+    <layouts>
+        <layout>Net Sheet Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Temp Net Sheet Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+    </layouts>
+    <quickActions>
+        <label><!-- Download PDF --></label>
+        <name>Download_PDF</name>
+    </quickActions>
+    <startsWith>Consonant</startsWith>
+    <webLinks>
+        <label><!-- Clone_with_Items --></label>
+        <name>Clone_with_Items</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Generate_Price_Sheet_PDFs --></label>
+        <name>Generate_Price_Sheet_PDFs</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Mass_Run_DocGen_List_View --></label>
+        <name>Mass_Run_DocGen_List_View</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Mass_Run_DocGen_Report --></label>
+        <name>Mass_Run_DocGen_Report</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Run_DDP --></label>
+        <name>Run_DDP</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Run_DocGen_Package --></label>
+        <name>Run_DocGen_Package</name>
+    </webLinks>
+</CustomObjectTranslation>

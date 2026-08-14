@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Active Status --></label>
+    <name>Active_Status__c</name>
+    <picklistValues>
+        <masterLabel>Active and Exclusive</masterLabel>
+        <translation><!-- Active and Exclusive --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Active and Non-Exclusive</masterLabel>
+        <translation><!-- Active and Non-Exclusive --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

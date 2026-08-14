@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ArmorShield_Builder__c</fullName>
+    <label>ArmorShield Builder</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Yes A/S – Bootz</fullName>
+                <default>false</default>
+                <label>Yes A/S – Bootz</label>
+            </value>
+            <value>
+                <fullName>Yes A/S – AcrylX</fullName>
+                <default>false</default>
+                <label>Yes A/S – AcrylX</label>
+            </value>
+            <value>
+                <fullName>No</fullName>
+                <default>false</default>
+                <label>No</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

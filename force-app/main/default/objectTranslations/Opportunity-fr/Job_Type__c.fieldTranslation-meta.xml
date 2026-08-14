@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Select which job type or category applies to this opportunity --></help>
+    <label>Type de projet</label>
+    <name>Job_Type__c</name>
+    <picklistValues>
+        <masterLabel>EDUCATION</masterLabel>
+        <translation><!-- EDUCATION --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>EMPLOYEE HOUSING</masterLabel>
+        <translation>Logements pour le personnel</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>GAS STATION/TRUCK STOP</masterLabel>
+        <translation><!-- GAS STATION/TRUCK STOP --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HEALTHCARE</masterLabel>
+        <translation>Établissements de santé</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HIGH TRAFFIC</masterLabel>
+        <translation><!-- HIGH TRAFFIC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HOSPITALITY</masterLabel>
+        <translation>Hôtellerie</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MANUFACTURED STRUCTURES</masterLabel>
+        <translation>Structures préfabriquées</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MEGA HEALTHCARE</masterLabel>
+        <translation><!-- MEGA HEALTHCARE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MILITARY HOUSING</masterLabel>
+        <translation><!-- MILITARY HOUSING --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MULTI-FAMILY</masterLabel>
+        <translation>Immeubles collectifs</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MULTIFAMILY - 4 FLOORS</masterLabel>
+        <translation>Immeubles collectifs - 4 étages</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MULTIFAMILY - LESS THAN 10 UNITS</masterLabel>
+        <translation>Immeubles collectifs - Moins de 10 logements</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MUNICIPAL</masterLabel>
+        <translation><!-- MUNICIPAL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>QUICK SERVE</masterLabel>
+        <translation><!-- QUICK SERVE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RESTAURANT</masterLabel>
+        <translation><!-- RESTAURANT --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SENIOR CARE</masterLabel>
+        <translation>Logements pour seniors</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SINGLE-FAMILY</masterLabel>
+        <translation>Maisons individuelles</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>STUDENT HOUSING</masterLabel>
+        <translation>Logements étudiants</translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Developer_Tier__c</fullName>
+    <label>Developer Tier</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Top Tier</fullName>
+                <default>false</default>
+                <label>Top Tier</label>
+            </value>
+            <value>
+                <fullName>Second Tier</fullName>
+                <default>false</default>
+                <label>Second Tier</label>
+            </value>
+            <value>
+                <fullName>Third Tier</fullName>
+                <default>false</default>
+                <label>Third Tier</label>
+            </value>
+            <value>
+                <fullName>None</fullName>
+                <default>false</default>
+                <label>None</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

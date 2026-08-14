@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Partnership_Category__c</fullName>
+    <description>&quot;Yes&quot; if this account has an active Price Sheet, also called a Stocking Account.  &quot;No&quot; if this is a customer without an on going distribution agreement or Active Net Sheet. They may have a net sheet, but it may no longer be valid or active.</description>
+    <inlineHelpText>&quot;Yes&quot; if this account has an active Price Sheet, also called a Stocking Account.  &quot;No&quot; if this is a customer without an on going distribution agreement or Active Price Sheet. They may have a net sheet, but it may no longer be valid or active.</inlineHelpText>
+    <label>Do they have an Active Price Sheet?</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>YES</fullName>
+                <default>false</default>
+                <label>YES</label>
+            </value>
+            <value>
+                <fullName>NO</fullName>
+                <default>true</default>
+                <label>NO</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

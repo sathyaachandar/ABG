@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Project Type --></label>
+    <name>Project_Type__c</name>
+    <picklistValues>
+        <masterLabel>Conversion</masterLabel>
+        <translation><!-- Conversion --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Enlargement</masterLabel>
+        <translation><!-- Enlargement --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mock Up</masterLabel>
+        <translation><!-- Mock Up --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New Build</masterLabel>
+        <translation><!-- New Build --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New Construction</masterLabel>
+        <translation><!-- New Construction --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Renovation</masterLabel>
+        <translation><!-- Renovation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Replacements</masterLabel>
+        <translation><!-- Replacements --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Big Rocks --></label>
+    <name>Big_Rocks__c</name>
+    <picklistValues>
+        <masterLabel>CLOSE</masterLabel>
+        <translation><!-- CLOSE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CONSULT</masterLabel>
+        <translation><!-- CONSULT --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>GROW</masterLabel>
+        <translation><!-- GROW --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MISCELLANEOUS</masterLabel>
+        <translation><!-- MISCELLANEOUS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PROSPECT</masterLabel>
+        <translation><!-- PROSPECT --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Canada_Rep_Agencies</fullName>
+    <columns>ACCOUNT.NAME</columns>
+    <columns>ACCOUNT.TYPE</columns>
+    <columns>ACCOUNT.ADDRESS2_CITY</columns>
+    <columns>ACCOUNT.ADDRESS2_STATE</columns>
+    <columns>Branding__c</columns>
+    <columns>ACCOUNT.PHONE1</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>ACCOUNT.RECORDTYPE</field>
+        <operation>equals</operation>
+        <value>Account.CANADA_REP_AGENCY</value>
+    </filters>
+    <filters>
+        <field>Account_Stage__c</field>
+        <operation>equals</operation>
+        <value>ACTIVE/STOCKING,ACTIVE</value>
+    </filters>
+    <label>Canada Rep Agencies</label>
+    <language>en_US</language>
+    <sharedTo>
+        <group>Lyne_Morrow</group>
+        <role>Canada_Sales</role>
+        <role>Canada_Sales_Leadership</role>
+        <role>Maax_Technical_Service</role>
+        <role>System_Administrator</role>
+    </sharedTo>
+</ListView>

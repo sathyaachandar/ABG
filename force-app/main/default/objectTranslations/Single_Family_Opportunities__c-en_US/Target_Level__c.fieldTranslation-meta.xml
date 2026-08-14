@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help>
+        <!-- A Target – High probability of success in the near term.
+B Target – Moderate probability; requires more development.
+C Target – Longer-term opportunity.
+Exploratory Target - Needs research/unsure of readiness to win -->
+    </help>
+    <label><!-- Target Level --></label>
+    <name>Target_Level__c</name>
+    <picklistValues>
+        <masterLabel>A Target</masterLabel>
+        <translation><!-- A Target --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>B Target</masterLabel>
+        <translation><!-- B Target --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>C Target</masterLabel>
+        <translation><!-- C Target --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Exploratory Target</masterLabel>
+        <translation><!-- Exploratory Target --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

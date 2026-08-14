@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>CUST_CREATED_DATE</field>
+    </columns>
+    <columns>
+        <field>DPG_Display_Tracking__c.Account__c</field>
+    </columns>
+    <columns>
+        <field>DPG_Display_Tracking__c.Product_Category__c</field>
+    </columns>
+    <columns>
+        <field>DPG_Display_Tracking__c.Confirmed_Install__c</field>
+    </columns>
+    <filter>
+        <booleanFilter>(1 and 2) or (3 and 4) or (5 and 6) or (7 and 8)</booleanFilter>
+        <criteriaItems>
+            <column>DPG_Display_Tracking__c.Brand__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value>MAAX</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>DPG_Display_Tracking__c.Product_Category__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value>Manhattan Wall Tiles,Door,Utile,Alcove Tub,Freestanding</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>DPG_Display_Tracking__c.Brand__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value>Maidstone/DXV</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>DPG_Display_Tracking__c.Product_Category__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value>Shower Door,Cast Acrylic Shower Base,Vanity,Vanity Top,FS Tub,Kitchen Faucet,Lav Faucet,Shower Faucet,Freestanding Tub,Shower Base</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>DPG_Display_Tracking__c.Brand__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value>Mr. Steam</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>DPG_Display_Tracking__c.Product_Category__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value>Controller,Generator,Steam Package,Kiosk</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>DPG_Display_Tracking__c.Brand__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value>Swan</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>DPG_Display_Tracking__c.Product_Category__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value>Accessories,Walls,Vanity Top</value>
+        </criteriaItems>
+        <language>en_US</language>
+    </filter>
+    <format>Summary</format>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>DPG_Display_Tracking__c.Rep_Agency__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>CUST_CREATED_NAME</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>DPG_Display_Tracking__c.Brand__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>DPG Displays by Brand Previous Month</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>CustomEntity$DPG_Display_Tracking__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>CUST_CREATED_DATE</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

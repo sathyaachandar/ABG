@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Coastal Sales Manager --></label>
+    <name>Coastal_Sales_Manager__c</name>
+    <picklistValues>
+        <masterLabel>Coastal House Acct</masterLabel>
+        <translation><!-- Coastal House Acct --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kiley Buchanan</masterLabel>
+        <translation><!-- Kiley Buchanan --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Natalie Musso</masterLabel>
+        <translation><!-- Natalie Musso --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Patrick Cobb</masterLabel>
+        <translation><!-- Patrick Cobb --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Phillip Woods</masterLabel>
+        <translation><!-- Phillip Woods --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Robbie Dedrick</masterLabel>
+        <translation><!-- Robbie Dedrick --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ryan Cheek</masterLabel>
+        <translation><!-- Ryan Cheek --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tom Memory</masterLabel>
+        <translation><!-- Tom Memory --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

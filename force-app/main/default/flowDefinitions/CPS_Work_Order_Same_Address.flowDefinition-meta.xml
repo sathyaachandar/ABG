@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FlowDefinition xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>ABGLLC-775 - It will show the same address work order records
+Removed the CPS before the name because this is a screen flow, name will come on the screen.</description>
+    <masterLabel>Work Order with Same Address</masterLabel>
+</FlowDefinition>

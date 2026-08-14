@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Type de construction</label>
+    <name>Build_Type__c</name>
+    <picklistValues>
+        <masterLabel>Conversion</masterLabel>
+        <translation>Conversion</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Enlargement</masterLabel>
+        <translation>Agtandissement</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mock Up</masterLabel>
+        <translation>Maquette</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New Build</masterLabel>
+        <translation><!-- New Build --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New Construction</masterLabel>
+        <translation>Nouvelle construction</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Renovation</masterLabel>
+        <translation>Rénovation</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Replacements</masterLabel>
+        <translation>Remplacements</translation>
+    </picklistValues>
+</CustomFieldTranslation>

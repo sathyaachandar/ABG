@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Product Type --></label>
+    <name>Product_Type__c</name>
+    <picklistValues>
+        <masterLabel>AcrylX</masterLabel>
+        <translation><!-- AcrylX --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cast Acrylic</masterLabel>
+        <translation><!-- Cast Acrylic --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Molded Products</masterLabel>
+        <translation><!-- Molded Products --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Porcelain</masterLabel>
+        <translation><!-- Porcelain --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shower Doors</masterLabel>
+        <translation><!-- Shower Doors --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Swan</masterLabel>
+        <translation><!-- Swan --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Veritek Pro</masterLabel>
+        <translation><!-- Veritek Pro --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

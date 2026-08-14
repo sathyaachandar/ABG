@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Completeness_of_Shipping__c</fullName>
+    <label>Completeness of Shipping</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Backorder</fullName>
+                <default>false</default>
+                <label>Backorder</label>
+            </value>
+            <value>
+                <fullName>Short – CC</fullName>
+                <default>false</default>
+                <label>Short – CC</label>
+            </value>
+            <value>
+                <fullName>Short – Logistics</fullName>
+                <default>false</default>
+                <label>Short – Logistics</label>
+            </value>
+            <value>
+                <fullName>Short – Shipping</fullName>
+                <default>false</default>
+                <label>Short – Shipping</label>
+            </value>
+            <value>
+                <fullName>Short – Production</fullName>
+                <default>false</default>
+                <label>Short – Production</label>
+            </value>
+            <value>
+                <fullName>Unknown</fullName>
+                <default>false</default>
+                <label>Unknown</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

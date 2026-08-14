@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Group_CA_Price_Sheet_Lookup__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <inlineHelpText>Looks up to Group Price Sheet.  Contractor Advantage Price Sheet if this account uses a Group CA Net Sheet.</inlineHelpText>
+    <label>Group CA Price Sheet Lookup</label>
+    <referenceTo>Group_Price_Sheets__c</referenceTo>
+    <relationshipLabel>Price Sheet Details (Group CA Price Sheet)</relationshipLabel>
+    <relationshipName>Price_Sheet_Details1</relationshipName>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

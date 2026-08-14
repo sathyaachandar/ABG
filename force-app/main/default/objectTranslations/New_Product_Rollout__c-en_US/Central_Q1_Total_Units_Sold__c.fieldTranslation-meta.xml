@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Central Q1 Total Units Sold --></label>
+    <name>Central_Q1_Total_Units_Sold__c</name>
+</CustomFieldTranslation>

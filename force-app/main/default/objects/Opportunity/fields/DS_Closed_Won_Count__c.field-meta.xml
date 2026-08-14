@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>DS_Closed_Won_Count__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF(
+    $RecordType.Name = &apos;Drop Ship Opportunity&apos; &amp;&amp;
+    ISPICKVAL(StageName, &apos;Quick Start&apos;),
+    1,
+    IF(
+        $RecordType.Name = &apos;Drop Ship Opportunity&apos; &amp;&amp;
+        ISPICKVAL(StageName, &apos;Submitted to SC&apos;),
+        2,
+        IF(
+            $RecordType.Name = &apos;Drop Ship Opportunity&apos; &amp;&amp;
+            ISPICKVAL(StageName, &apos;Shipped&apos;),
+            3,
+            0
+        )
+    )
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>DS Closed Won Count</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackHistory>false</trackHistory>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

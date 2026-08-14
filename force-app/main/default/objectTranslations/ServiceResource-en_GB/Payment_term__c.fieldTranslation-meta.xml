@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Payment term --></label>
+    <name>Payment_term__c</name>
+    <picklistValues>
+        <masterLabel>Check</masterLabel>
+        <translation><!-- Check --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Direct Deposit</masterLabel>
+        <translation><!-- Direct Deposit --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

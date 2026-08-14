@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>ACCOUNT.NAME</field>
+    </columns>
+    <columns>
+        <field>Account.Bootz_Target__c</field>
+    </columns>
+    <columns>
+        <field>Account.Bootz_Target_Status__c</field>
+    </columns>
+    <columns>
+        <field>Account.Bootz_Product__c</field>
+    </columns>
+    <columns>
+        <field>Account.Bootz_Estimated_Value__c</field>
+    </columns>
+    <columns>
+        <field>Account.Buying_Group__c</field>
+    </columns>
+    <columns>
+        <field>Account.Regional_Director__c</field>
+    </columns>
+    <filter>
+        <criteriaItems>
+            <column>Account.Bootz_Target_Status__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value>Won,Share Won-Partial</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>Account.Bootz_Target_Director__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>contains</operator>
+            <value>Andy Grabowski,Brian Reel,Heath Archer,James Way,Jeff Strabala,Jimmy Profita,Joe Fazio,John Reynolds,Kevin Brown,Mike Pugh,Tara Voss,Scott Peterson</value>
+        </criteriaItems>
+        <language>en_US</language>
+    </filter>
+    <format>Summary</format>
+    <groupingsDown>
+        <dateGranularity>Month</dateGranularity>
+        <field>Account.Bootz_Closed_Date__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>Account.Bootz_Target_Director__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>Bootz Won Targets by Month</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>AccountList</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>Account.Bootz_Closed_Date__c</dateColumn>
+        <interval>INTERVAL_CURY</interval>
+    </timeFrameFilter>
+</Report>

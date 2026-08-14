@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Target_Business_Unit_Class__c</fullName>
+    <description>ABGMSA-247</description>
+    <label>Target Business Unit Class</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>All ABG</fullName>
+                <default>false</default>
+                <label>All ABG</label>
+            </value>
+            <value>
+                <fullName>AcrylX/Cast Acrylic</fullName>
+                <default>false</default>
+                <label>AcrylX/Cast Acrylic</label>
+            </value>
+            <value>
+                <fullName>Bootz/Am Standard</fullName>
+                <default>false</default>
+                <label>Bootz/Am Standard</label>
+            </value>
+            <value>
+                <fullName>Swan/Florestone</fullName>
+                <default>false</default>
+                <label>Swan/Florestone</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

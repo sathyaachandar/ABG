@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- AcrylX Regional Director --></label>
+    <name>Regional_Director__c</name>
+    <picklistValues>
+        <masterLabel>Braden Barcellos</masterLabel>
+        <translation><!-- Braden Barcellos --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Brian Reel</masterLabel>
+        <translation><!-- Brian Reel --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dean Hale</masterLabel>
+        <translation><!-- Dean Hale --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>George Stewart</masterLabel>
+        <translation><!-- George Stewart --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Heath Archer</masterLabel>
+        <translation><!-- Heath Archer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>James Way</masterLabel>
+        <translation><!-- James Way --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jeff Strabala</masterLabel>
+        <translation><!-- Jeff Strabala --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jimmy Profita</masterLabel>
+        <translation><!-- Jimmy Profita --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kevin Brown</masterLabel>
+        <translation><!-- Kevin Brown --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kyle Rader</masterLabel>
+        <translation><!-- Kyle Rader --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lenny Davis</masterLabel>
+        <translation><!-- Lenny Davis --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mike Pugh</masterLabel>
+        <translation><!-- Mike Pugh --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>None</masterLabel>
+        <translation><!-- None --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rob Jones</masterLabel>
+        <translation><!-- Rob Jones --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sasha Brosius</masterLabel>
+        <translation><!-- Sasha Brosius --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Scott Peterson</masterLabel>
+        <translation><!-- Scott Peterson --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Steve Simon</masterLabel>
+        <translation><!-- Steve Simon --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tara Voss</masterLabel>
+        <translation><!-- Tara Voss --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tim McKey</masterLabel>
+        <translation><!-- Tim McKey --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Wendy Toth</masterLabel>
+        <translation><!-- Wendy Toth --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

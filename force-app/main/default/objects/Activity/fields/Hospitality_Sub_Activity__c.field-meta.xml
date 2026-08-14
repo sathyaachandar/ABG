@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Hospitality_Sub_Activity__c</fullName>
+    <label>Hospitality Sub-Activity</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Adding New Brands</fullName>
+                <default>false</default>
+                <label>Adding New Brands</label>
+            </value>
+            <value>
+                <fullName>Adding New Product</fullName>
+                <default>false</default>
+                <label>Adding New Product</label>
+            </value>
+            <value>
+                <fullName>Additional Meeting</fullName>
+                <default>false</default>
+                <label>Additional Meeting</label>
+            </value>
+            <value>
+                <fullName>Build our brand</fullName>
+                <default>false</default>
+                <label>Build our brand</label>
+            </value>
+            <value>
+                <fullName>Capture Close/Win in SF</fullName>
+                <default>false</default>
+                <label>Capture Close/Win in SF</label>
+            </value>
+            <value>
+                <fullName>Chasing Pricing</fullName>
+                <default>false</default>
+                <label>Chasing Pricing</label>
+            </value>
+            <value>
+                <fullName>Chasing Sample</fullName>
+                <default>false</default>
+                <label>Chasing Sample</label>
+            </value>
+            <value>
+                <fullName>Competitor News</fullName>
+                <default>false</default>
+                <label>Competitor News</label>
+            </value>
+            <value>
+                <fullName>Confirm Installs</fullName>
+                <default>false</default>
+                <label>Confirm Installs</label>
+            </value>
+            <value>
+                <fullName>Customer Entertainment</fullName>
+                <default>false</default>
+                <label>Customer Entertainment</label>
+            </value>
+            <value>
+                <fullName>Customer Plant Thank Yous</fullName>
+                <default>false</default>
+                <label>Customer Plant Thank Yous</label>
+            </value>
+            <value>
+                <fullName>Developer Confirmed</fullName>
+                <default>false</default>
+                <label>Developer Confirmed</label>
+            </value>
+            <value>
+                <fullName>ECO Calls, Job Tracking Calls</fullName>
+                <default>false</default>
+                <label>ECO Calls, Job Tracking Calls</label>
+            </value>
+            <value>
+                <fullName>Existing GC</fullName>
+                <default>false</default>
+                <label>Existing GC</label>
+            </value>
+            <value>
+                <fullName>Existing Owner</fullName>
+                <default>false</default>
+                <label>Existing Owner</label>
+            </value>
+            <value>
+                <fullName>Finalizing Product Selections</fullName>
+                <default>false</default>
+                <label>Finalizing Product Selections</label>
+            </value>
+            <value>
+                <fullName>GC Confirmed</fullName>
+                <default>false</default>
+                <label>GC Confirmed</label>
+            </value>
+            <value>
+                <fullName>General Customer Touchpoint</fullName>
+                <default>false</default>
+                <label>General Customer Touchpoint</label>
+            </value>
+            <value>
+                <fullName>General Industry News</fullName>
+                <default>false</default>
+                <label>General Industry News</label>
+            </value>
+            <value>
+                <fullName>Installation Trainings</fullName>
+                <default>false</default>
+                <label>Installation Trainings</label>
+            </value>
+            <value>
+                <fullName>Make New contact</fullName>
+                <default>false</default>
+                <label>Make New contact</label>
+            </value>
+            <value>
+                <fullName>Metro Study in your territory</fullName>
+                <default>false</default>
+                <label>Metro Study in your territory</label>
+            </value>
+            <value>
+                <fullName>Negotiating Details</fullName>
+                <default>false</default>
+                <label>Negotiating Details</label>
+            </value>
+            <value>
+                <fullName>Networking Event</fullName>
+                <default>false</default>
+                <label>Networking Event</label>
+            </value>
+            <value>
+                <fullName>Networking Events</fullName>
+                <default>false</default>
+                <label>Networking Events</label>
+            </value>
+            <value>
+                <fullName>New Opportunity</fullName>
+                <default>false</default>
+                <label>New Opportunity</label>
+            </value>
+            <value>
+                <fullName>New Product Blasts (your customers)</fullName>
+                <default>false</default>
+                <label>New Product Blasts (your customers)</label>
+            </value>
+            <value>
+                <fullName>Overcoming Objections</fullName>
+                <default>false</default>
+                <label>Overcoming Objections</label>
+            </value>
+            <value>
+                <fullName>Owner Confirmed</fullName>
+                <default>false</default>
+                <label>Owner Confirmed</label>
+            </value>
+            <value>
+                <fullName>Plant Tour</fullName>
+                <default>false</default>
+                <label>Plant Tour</label>
+            </value>
+            <value>
+                <fullName>Post Meeting IOU info</fullName>
+                <default>false</default>
+                <label>Post Meeting IOU info</label>
+            </value>
+            <value>
+                <fullName>Post Meeting - What&apos;s next</fullName>
+                <default>false</default>
+                <label>Post Meeting - What&apos;s next</label>
+            </value>
+            <value>
+                <fullName>Presentation</fullName>
+                <default>false</default>
+                <label>Presentation</label>
+            </value>
+            <value>
+                <fullName>Pulling in help - VP/Door prod spec/etc</fullName>
+                <default>false</default>
+                <label>Pulling in help - VP/Door prod spec/etc</label>
+            </value>
+            <value>
+                <fullName>Receiving Commitment</fullName>
+                <default>false</default>
+                <label>Receiving Commitment</label>
+            </value>
+            <value>
+                <fullName>Research</fullName>
+                <default>false</default>
+                <label>Research</label>
+            </value>
+            <value>
+                <fullName>Sales Call (Individual Product)</fullName>
+                <default>false</default>
+                <label>Sales Call (Individual Product)</label>
+            </value>
+            <value>
+                <fullName>Sales Call (Trailer Review)</fullName>
+                <default>false</default>
+                <label>Sales Call (Trailer Review)</label>
+            </value>
+            <value>
+                <fullName>Search Internet or Publications</fullName>
+                <default>false</default>
+                <label>Search Internet or Publications</label>
+            </value>
+            <value>
+                <fullName>Solution Development</fullName>
+                <default>false</default>
+                <label>Solution Development</label>
+            </value>
+            <value>
+                <fullName>Sticky Contact</fullName>
+                <default>false</default>
+                <label>Sticky Contact</label>
+            </value>
+            <value>
+                <fullName>Target contact</fullName>
+                <default>false</default>
+                <label>Target contact</label>
+            </value>
+            <value>
+                <fullName>Target spec</fullName>
+                <default>false</default>
+                <label>Target spec</label>
+            </value>
+            <value>
+                <fullName>Territory Job Tracking</fullName>
+                <default>false</default>
+                <label>Territory Job Tracking</label>
+            </value>
+            <value>
+                <fullName>Trade Referrals</fullName>
+                <default>false</default>
+                <label>Trade Referrals</label>
+            </value>
+            <value>
+                <fullName>Updates, Scheduling, etc</fullName>
+                <default>false</default>
+                <label>Updates, Scheduling, etc</label>
+            </value>
+            <value>
+                <fullName>Wolf Pack Targeting</fullName>
+                <default>false</default>
+                <label>Wolf Pack Targeting</label>
+            </value>
+            <value>
+                <fullName>Why ABG H</fullName>
+                <default>false</default>
+                <label>Why ABG H</label>
+            </value>
+            <value>
+                <fullName>Hosp CEU</fullName>
+                <default>false</default>
+                <label>Hosp CEU</label>
+            </value>
+            <value>
+                <fullName>Codes</fullName>
+                <default>false</default>
+                <label>Codes</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+            <value>
+                <fullName>Design Intent</fullName>
+                <default>false</default>
+                <label>Design Intent</label>
+            </value>
+            <value>
+                <fullName>Job Update</fullName>
+                <default>false</default>
+                <label>Job Update</label>
+            </value>
+            <value>
+                <fullName>Pricing Review</fullName>
+                <default>false</default>
+                <label>Pricing Review</label>
+            </value>
+            <value>
+                <fullName>Sample / Model Room Tracking</fullName>
+                <default>false</default>
+                <label>Sample / Model Room Tracking</label>
+            </value>
+            <value>
+                <fullName>Completing the Circle</fullName>
+                <default>false</default>
+                <label>Completing the Circle</label>
+            </value>
+            <value>
+                <fullName>Grow Wallet Share</fullName>
+                <default>false</default>
+                <label>Grow Wallet Share</label>
+            </value>
+            <value>
+                <fullName>General</fullName>
+                <default>false</default>
+                <label>General</label>
+            </value>
+            <value>
+                <fullName>Vacation</fullName>
+                <default>false</default>
+                <label>Vacation</label>
+            </value>
+            <value>
+                <fullName>Issue Resolution</fullName>
+                <default>false</default>
+                <label>Issue Resolution</label>
+            </value>
+            <value>
+                <fullName>Brand</fullName>
+                <default>false</default>
+                <label>Brand</label>
+            </value>
+            <value>
+                <fullName>A&amp;D</fullName>
+                <default>false</default>
+                <label>A&amp;D</label>
+            </value>
+            <value>
+                <fullName>Ownership</fullName>
+                <default>false</default>
+                <label>Ownership</label>
+            </value>
+            <value>
+                <fullName>Tradeshow Follow-ups</fullName>
+                <default>false</default>
+                <label>Tradeshow Follow-ups</label>
+            </value>
+            <value>
+                <fullName>LnL</fullName>
+                <default>false</default>
+                <label>LnL</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

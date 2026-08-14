@@ -1,0 +1,13 @@
+Hi {!Account.Regional_Director__c},
+
+One of your Tasks for a Target Account, {!Account.Name}, is 60 days or older. Please refer to the dates below and log a new Activity.
+
+Most Recent Task Bootz Date: {!Account.MostRecentTaskBootzDate__c}
+Most Recent Task FRP Date: {!Account.MostRecentTaskFRPDate__c}
+Most Recent Task Swan Date: {!Account.MostRecentTaskSWFLDate__c}
+
+You may click the following link to be directed to the Account: {!Account.Link}
+
+
+Thank you,
+Management

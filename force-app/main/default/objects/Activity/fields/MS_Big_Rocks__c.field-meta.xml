@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MS_Big_Rocks__c</fullName>
+    <description>for Kenny and his team</description>
+    <label>MS Big Rocks</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>PROSPECT</fullName>
+                <default>false</default>
+                <label>PROSPECT</label>
+            </value>
+            <value>
+                <fullName>CONSULT</fullName>
+                <default>false</default>
+                <label>CONSULT</label>
+            </value>
+            <value>
+                <fullName>CLOSE</fullName>
+                <default>false</default>
+                <label>CLOSE</label>
+            </value>
+            <value>
+                <fullName>GROW</fullName>
+                <default>false</default>
+                <label>GROW</label>
+            </value>
+            <value>
+                <fullName>MISCELLANEOUS</fullName>
+                <default>false</default>
+                <label>MISCELLANEOUS</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

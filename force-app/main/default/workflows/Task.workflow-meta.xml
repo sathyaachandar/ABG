@@ -1,0 +1,381 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workflow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <alerts>
+        <fullName>Activity_Assignment_Notification</fullName>
+        <description>Activity Assignment Notification</description>
+        <protected>false</protected>
+        <recipients>
+            <field>Activity_Assigned_To_Email_Send_Notifica__c</field>
+            <type>email</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Task_Assignment_Notification</template>
+    </alerts>
+    <alerts>
+        <fullName>Internal_PAR_Report_notification_Aquatic_Valdosta</fullName>
+        <ccEmails>tconnell@bathcraft.com</ccEmails>
+        <description>Internal PAR Report notification Aquatic Valdosta</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Shipping_Department/Internal_PAR</template>
+    </alerts>
+    <alerts>
+        <fullName>Internal_PAR_Report_notification_Bootz</fullName>
+        <ccEmails>bbootz@bootz.com,karun@americanbathgroup.com,scrane@bootz.com</ccEmails>
+        <description>Internal PAR Report notification Bootz</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Shipping_Department/Internal_PAR</template>
+    </alerts>
+    <alerts>
+        <fullName>Internal_PAR_Report_notification_Clarion</fullName>
+        <ccEmails>shipping@clarionbathware.com,DGroner@clarionbathware.com</ccEmails>
+        <description>Internal PAR Report notification Clarion</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Shipping_Department/Internal_PAR</template>
+    </alerts>
+    <alerts>
+        <fullName>Internal_PAR_Report_notification_Clifton</fullName>
+        <ccEmails>karun@americanbathgroup.com,sconquest@praxiscompanies.com</ccEmails>
+        <description>Internal PAR Report notification Clifton</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Shipping_Department/Internal_PAR</template>
+    </alerts>
+    <alerts>
+        <fullName>Internal_PAR_Report_notification_Corona</fullName>
+        <ccEmails>jperales@aquaticbath.com,jdelacruz@aquaticbath.com</ccEmails>
+        <description>Internal PAR Report notification Corona</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Shipping_Department/Internal_PAR</template>
+    </alerts>
+    <alerts>
+        <fullName>Internal_PAR_Report_notification_E_Town</fullName>
+        <ccEmails>lcrater@aquaticbath.com,kpowell@aquaticbath.com,karun@americanbathgroup.com,lschlegel@aquaticbath.com,mbowles@aquaticbath.com</ccEmails>
+        <description>Internal PAR Report notification E-Town</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Shipping_Department/Internal_PAR</template>
+    </alerts>
+    <alerts>
+        <fullName>Internal_PAR_Report_notification_Ennis</fullName>
+        <ccEmails>fmorales@praxiscompanies.com,melsayed@americanbathgroup.com,karun@americanbathgroup.com,aedwards@praxiscompanies.com,dwells@praxiscompanies.com</ccEmails>
+        <description>Internal PAR Report notification Ennis</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Shipping_Department/Internal_PAR</template>
+    </alerts>
+    <alerts>
+        <fullName>Internal_PAR_Report_notification_Hamilton</fullName>
+        <ccEmails>sparra@praxiscompanies.com,lfikes@praxiscompanies.com,nramesh@americanbathgroup.com,karun@americanbathgroup.com,scorkren@praxiscompanies.com</ccEmails>
+        <description>Internal PAR Report notification Hamilton</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Shipping_Department/Internal_PAR</template>
+    </alerts>
+    <alerts>
+        <fullName>Internal_PAR_Report_notification_Lancaster</fullName>
+        <ccEmails>tscannell@aquaticbath.com,tdonoho@aquaticbath.com,gwaters@aquaticbath.com,melsayed@americanbathgroup.com</ccEmails>
+        <description>Internal PAR Report notification Lancaster</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Shipping_Department/Internal_PAR</template>
+    </alerts>
+    <alerts>
+        <fullName>Internal_PAR_Report_notification_Maax_Valdosta</fullName>
+        <ccEmails>Michael.Handy@maax.com,karun@americanbathgroup.com,rhonda.marlin@maax.com</ccEmails>
+        <description>Internal PAR Report notification Maax Valdosta</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Shipping_Department/Internal_PAR</template>
+    </alerts>
+    <alerts>
+        <fullName>Internal_PAR_Report_notification_Martinsburg</fullName>
+        <ccEmails>jgreen@swanstone.com,George.Hindsley@maax.com,nramesh@americanbathgroup.com</ccEmails>
+        <description>Internal PAR Report notification Martinsburg</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Shipping_Department/Internal_PAR</template>
+    </alerts>
+    <alerts>
+        <fullName>Internal_PAR_Report_notification_Moapa</fullName>
+        <ccEmails>amendoza@aquaticbath.com,jgomez@aquaticbath.com,melsayed@americanbathgroup.com,karun@americanbathgroup.com,dreed@aquaticbath.com</ccEmails>
+        <description>Internal PAR Report notification Moapa</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Shipping_Department/Internal_PAR</template>
+    </alerts>
+    <alerts>
+        <fullName>Internal_PAR_Report_notification_Plymouth</fullName>
+        <ccEmails>nramesh@americanbathgroup.com,karun@americanbathgroup.com,william.milam@maax.com</ccEmails>
+        <description>Internal PAR Report notification Plymouth</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Shipping_Department/Internal_PAR</template>
+    </alerts>
+    <alerts>
+        <fullName>Internal_PAR_Report_notification_Savannah</fullName>
+        <ccEmails>sbearden@praxiscompanies.com,nramesh@americanbathgroup.com,karun@americanbathgroup.com,sconquest@praxiscompanies.com,dcart@praxiscompanies.com</ccEmails>
+        <description>Internal PAR Report notification Savannah</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Shipping_Department/Internal_PAR</template>
+    </alerts>
+    <alerts>
+        <fullName>Internal_PAR_Report_notification_South_Boston</fullName>
+        <ccEmails>jshort@aquaticbath.com,jgieseler@aquaticbath.com,karun@americanbathgroup.com,jpartain@americanbathgroup.com</ccEmails>
+        <description>Internal PAR Report notification South Boston</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Shipping_Department/Internal_PAR</template>
+    </alerts>
+    <alerts>
+        <fullName>Internal_PAR_Report_notification_Swan</fullName>
+        <ccEmails>dtwork@swanstone.com,efagan@swanstone.com,jfarmer@swanstone.com,jparker@swanstone.com,karun@americanbathgroup.com</ccEmails>
+        <description>Internal PAR Report notification Swan</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Shipping_Department/Internal_PAR</template>
+    </alerts>
+    <alerts>
+        <fullName>Internal_PAR_Report_notification_Three_Rivers</fullName>
+        <ccEmails>dtimm@aquaticbath.com,nramesh@americanbathgroup.com,karun@americanbathgroup.com,jhutson@aquaticbath.com,jmancilla@aquaticbath.com</ccEmails>
+        <description>Internal PAR Report notification Three Rivers</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Shipping_Department/Internal_PAR</template>
+    </alerts>
+    <alerts>
+        <fullName>Internal_PAR_Report_notification_Yelm</fullName>
+        <ccEmails>rprince@aquaticbath.com,pkimble@aquaticbath.com,phigley@aquaticbath.com,melsayed@americanbathgroup.com,karun@americanbathgroup.com</ccEmails>
+        <description>Internal PAR Report notification Yelm</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>cpop@americanbathgroup.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Shipping_Department/Internal_PAR</template>
+    </alerts>
+    <fieldUpdates>
+        <fullName>Make_Activity_Public</fullName>
+        <description>Make activities public so Community users can see them</description>
+        <field>IsVisibleInSelfService</field>
+        <literalValue>1</literalValue>
+        <name>Make Activity Public</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Remove_Stars</fullName>
+        <description>Removed the stars from the comments field</description>
+        <field>Description</field>
+        <formula>SUBSTITUTE( 
+Description ,
+&quot;**************************************************&quot;,
+ &quot; &quot;)</formula>
+        <name>Remove Stars</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>true</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Sent_Reminder</fullName>
+        <field>Sent_Reminder__c</field>
+        <literalValue>1</literalValue>
+        <name>Sent Reminder</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Activity_Assigned_To_Email</fullName>
+        <field>Activity_Assigned_To_Email_Send_Notifica__c</field>
+        <formula>Owner:User.Email</formula>
+        <name>Update Activity Assigned To Email</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>true</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Activity_to_In_Progress</fullName>
+        <field>Status</field>
+        <literalValue>In Progress</literalValue>
+        <name>Update Activity to In Progress</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Task_Last_12_Months_No</fullName>
+        <field>Activity_in_Last_12_Months__c</field>
+        <literalValue>No</literalValue>
+        <name>Update Task Last 12 Months - No</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>true</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Task_Last_12_Months_Yes</fullName>
+        <field>Activity_in_Last_12_Months__c</field>
+        <literalValue>Yes</literalValue>
+        <name>Update Task Last 12 Months - Yes</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>true</reevaluateOnChange>
+    </fieldUpdates>
+    <rules>
+        <fullName>Activity Assignment Notification</fullName>
+        <actions>
+            <name>Activity_Assignment_Notification</name>
+            <type>Alert</type>
+        </actions>
+        <active>true</active>
+        <description>When Activity Assigned To Email - Send Notifi is populated.</description>
+        <formula>OR( AND( ISNEW(), NOT(ISNULL(Activity_Assigned_To_Email_Send_Notifica__c)) ), AND(  NOT(ISNULL(Activity_Assigned_To_Email_Send_Notifica__c)),  ISCHANGED( Activity_Assigned_To_Email_Send_Notifica__c) ) )</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Populate Activity Assigned to Email - Send Notification</fullName>
+        <actions>
+            <name>Update_Activity_Assigned_To_Email</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>true</active>
+        <formula>OR( AND( ISNEW(),  CreatedById &lt;&gt; OwnerId), AND( ISCHANGED( OwnerId),  CreatedById &lt;&gt; OwnerId) )</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Remove stars from Comments</fullName>
+        <actions>
+            <name>Remove_Stars</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>true</active>
+        <criteriaItems>
+            <field>Task.Description</field>
+            <operation>contains</operation>
+            <value>*</value>
+        </criteriaItems>
+        <description>Remove the stars from the Comments field of the tasks</description>
+        <failedMigrationToolVersion>238.10.2</failedMigrationToolVersion>
+        <triggerType>onCreateOrTriggeringUpdate</triggerType>
+    </rules>
+    <rules>
+        <fullName>Update Task Last 12 Months - No</fullName>
+        <actions>
+            <name>Update_Task_Last_12_Months_No</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>true</active>
+        <formula>OR(  NOT(ISPICKVAL(Status, &apos;Completed&apos;)), TODAY()-ActivityDate &gt;365 )</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Update Task Last 12 Months - No TIME TRIGGER</fullName>
+        <active>false</active>
+        <criteriaItems>
+            <field>Task.Activity_in_Last_12_Months__c</field>
+            <operation>equals</operation>
+            <value>Yes</value>
+        </criteriaItems>
+        <triggerType>onCreateOrTriggeringUpdate</triggerType>
+        <workflowTimeTriggers>
+            <actions>
+                <name>Update_Task_Last_12_Months_No</name>
+                <type>FieldUpdate</type>
+            </actions>
+            <offsetFromField>Task.ActivityDate</offsetFromField>
+            <timeLength>365</timeLength>
+            <workflowTimeTriggerUnit>Days</workflowTimeTriggerUnit>
+        </workflowTimeTriggers>
+    </rules>
+    <rules>
+        <fullName>Update Task Last 12 Months - Yes</fullName>
+        <actions>
+            <name>Update_Task_Last_12_Months_Yes</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>true</active>
+        <formula>AND(  ISPICKVAL(Status, &apos;Completed&apos;), TODAY()-ActivityDate &lt;365 )</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+</Workflow>

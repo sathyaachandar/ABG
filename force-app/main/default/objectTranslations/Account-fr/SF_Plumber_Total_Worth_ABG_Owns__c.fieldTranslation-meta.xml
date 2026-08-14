@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- The Total amount of this plumber’s worth ABG owns - including NEW this quarter worth below --></help>
+    <label><!-- SF Plumber Total Worth ABG Owns --></label>
+    <name>SF_Plumber_Total_Worth_ABG_Owns__c</name>
+</CustomFieldTranslation>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- This URL has the Portal Prefix so Portal Users will be able to access. --></help>
+    <label><!-- Group CA Price Sheet (Portal User) --></label>
+    <name>Group_CA_Price_Sheet_Portal_User__c</name>
+</CustomFieldTranslation>

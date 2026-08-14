@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- MP Regional Director --></label>
+    <name>MP_Regional_Director__c</name>
+    <picklistValues>
+        <masterLabel>Nick Kline</masterLabel>
+        <translation><!-- Nick Kline --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Randy Bezon</masterLabel>
+        <translation><!-- Randy Bezon --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Steve Milosev</masterLabel>
+        <translation><!-- Steve Milosev --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tom Smith</masterLabel>
+        <translation><!-- Tom Smith --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workflow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fieldUpdates>
+        <fullName>ABG_Quotes_New_Email</fullName>
+        <description>updates field to True if the email has quotes@americanbathgroup.com in the TO or CC Field and is not a quote request record type</description>
+        <field>ABG_Quote__c</field>
+        <literalValue>1</literalValue>
+        <name>ABG Quotes New Email</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+        <targetObject>ParentId</targetObject>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>ABQA_New_Emails</fullName>
+        <field>Quotes__c</field>
+        <literalValue>1</literalValue>
+        <name>ABQA New Emails</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+        <targetObject>ParentId</targetObject>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Close_Maax_Cases_coming_from_Fuze</fullName>
+        <description>Fax received from &quot;6086908000&quot;,Fax received from &quot;6086908001&quot;,Fax received from &quot;6088070645&quot;,Fax received from &quot;6088070646&quot;,Fax received from &quot;6088070648&quot;,Fax received from &quot;6088197658&quot;</description>
+        <field>Status</field>
+        <literalValue>Closed</literalValue>
+        <name>Close Maax Cases coming from Fuze</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+        <targetObject>ParentId</targetObject>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Incoming_Commerce_Emails_send_to_Max_RGA</fullName>
+        <description>Purchase Order(s) in CommerceHub require your action</description>
+        <field>RecordTypeId</field>
+        <lookupValue>RGA</lookupValue>
+        <lookupValueType>RecordType</lookupValueType>
+        <name>Incoming Commerce Emails send to Max RGA</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>LookupValue</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+        <targetObject>ParentId</targetObject>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Incoming_Email_scheduling_sabrereside</fullName>
+        <description>send incoming email from scheduling@sabreresidential.com to timothy to jobsite queue</description>
+        <field>RecordTypeId</field>
+        <lookupValue>Customer_Service</lookupValue>
+        <lookupValueType>RecordType</lookupValueType>
+        <name>Incoming Email scheduling@sabrereside</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>LookupValue</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+        <targetObject>ParentId</targetObject>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Incoming_Emails_send_to_Maax_CC_Ecom</fullName>
+        <description>noreply@commercehub.com AND no-reply@commercehub.com AND  Ecom_VendorPrograms@homedepot.com; Fax received from “7704338211</description>
+        <field>RecordTypeId</field>
+        <lookupValue>Customer_Service</lookupValue>
+        <lookupValueType>RecordType</lookupValueType>
+        <name>Incoming Emails send to Maax CC Ecom</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>LookupValue</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+        <targetObject>ParentId</targetObject>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Priority_to_Invoice_for_ABG_Servi</fullName>
+        <field>Priority</field>
+        <literalValue>Invoice</literalValue>
+        <name>Update Priority to Invoice for ABG Servi</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+        <targetObject>ParentId</targetObject>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_case_brand_to_Florestone</fullName>
+        <field>Division_Brand__c</field>
+        <literalValue>FLORESTONE</literalValue>
+        <name>Update case brand to Florestone</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+        <targetObject>ParentId</targetObject>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_case_record_type_Praxis_jobsites</fullName>
+        <field>RecordTypeId</field>
+        <lookupValue>Customer_Service</lookupValue>
+        <lookupValueType>RecordType</lookupValueType>
+        <name>Update case record type - Praxis jobsite</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>LookupValue</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+        <targetObject>ParentId</targetObject>
+    </fieldUpdates>
+    <rules>
+        <fullName>ABG Quotes New Emails</fullName>
+        <actions>
+            <name>ABG_Quotes_New_Email</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>true</active>
+        <booleanFilter>(1 and 3) or (2 and 3)</booleanFilter>
+        <criteriaItems>
+            <field>EmailMessage.CcAddress</field>
+            <operation>contains</operation>
+            <value>quotes@americanbathgroup.com</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>EmailMessage.ToAddress</field>
+            <operation>contains</operation>
+            <value>quotes@americanbathgroup.com</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.RecordTypeId</field>
+            <operation>notEqual</operation>
+            <value>Quote Request</value>
+        </criteriaItems>
+        <description>New emails where quotes@americanbathgroup.com is included in the TO or CC field and is not an original quote request case.</description>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>ABQA Quotes New Emails</fullName>
+        <actions>
+            <name>ABQA_New_Emails</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>true</active>
+        <booleanFilter>(1 and 3) or (2 and 3)</booleanFilter>
+        <criteriaItems>
+            <field>EmailMessage.CcAddress</field>
+            <operation>contains</operation>
+            <value>abqa@aquaticbath.com</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>EmailMessage.ToAddress</field>
+            <operation>contains</operation>
+            <value>abqa@aquaticbath.com</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.RecordTypeId</field>
+            <operation>notEqual</operation>
+            <value>Aquatic Quote Request</value>
+        </criteriaItems>
+        <description>New emails where abqa@aquaticbath.com is included in the TO or CC field and is not an original quote request case.</description>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Automatically Close Maax Cases that come from FUZE</fullName>
+        <actions>
+            <name>Close_Maax_Cases_coming_from_Fuze</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>true</active>
+        <booleanFilter>(1 and 4) or (2 and 4) or (3 and 4)</booleanFilter>
+        <criteriaItems>
+            <field>EmailMessage.Subject</field>
+            <operation>contains</operation>
+            <value>Fax received from &quot;6086908000&quot;,Fax received from &quot;6086908001&quot;,Fax received from &quot;6088070645&quot;,Fax received from &quot;6088070646&quot;,Fax received from &quot;6088070648&quot;,Fax received from &quot;6088197658&quot;,Fax received from &quot;6086908003&quot;,Fax received from &quot;6086908004&quot;</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>EmailMessage.Subject</field>
+            <operation>contains</operation>
+            <value>Fax received from &quot;6086908002&quot;;Fax received from &quot;6084104610&quot;,Fax received from &quot;6084106413&quot;,Fax received from &quot;6084104614&quot;,Fax received from &quot;6086908002&quot;;Fax received from &quot;6084104612&quot;,Fax received from &quot;6086908002&quot;</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>EmailMessage.Subject</field>
+            <operation>contains</operation>
+            <value>Fax received from &quot;6084104613&quot;,Fax received from &quot;6084104611&quot;,Fax received from &quot;6084104610&quot;,Fax received from &quot;6084104612&quot;</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>EmailMessage.FromAddress</field>
+            <operation>equals</operation>
+            <value>fax@fuze.com</value>
+        </criteriaItems>
+        <description>Fax received from &quot;6086908000&quot;,Fax received from &quot;6086908001&quot;,Fax received from &quot;6088070645&quot;,Fax received from &quot;6088070646&quot;,Fax received from &quot;6088070648&quot;,Fax received from &quot;6088197658&quot;</description>
+        <triggerType>onCreateOnly</triggerType>
+    </rules>
+    <rules>
+        <fullName>Incoming Aqua Bath emails for Praxis</fullName>
+        <actions>
+            <name>Update_case_record_type_Praxis_jobsites</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>false</active>
+        <criteriaItems>
+            <field>EmailMessage.FromAddress</field>
+            <operation>contains</operation>
+            <value>l.dement@aquabath.com</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>EmailMessage.ToAddress</field>
+            <operation>contains</operation>
+            <value>orders@praxiscompanies.com</value>
+        </criteriaItems>
+        <description>forward all incoming emails for Praxis from Aqua Bath to the Praxis CC Jobsite queue</description>
+        <triggerType>onCreateOnly</triggerType>
+    </rules>
+    <rules>
+        <fullName>Incoming Commerce Emails send to Maax RGA</fullName>
+        <actions>
+            <name>Incoming_Commerce_Emails_send_to_Max_RGA</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>true</active>
+        <criteriaItems>
+            <field>EmailMessage.Subject</field>
+            <operation>contains</operation>
+            <value>Purchase Order(s) in CommerceHub require your action</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>EmailMessage.ToAddress</field>
+            <operation>contains</operation>
+            <value>saccanada@maax.com,ecomcc@maax.com</value>
+        </criteriaItems>
+        <description>Maax RGA-DA Canada</description>
+        <triggerType>onCreateOnly</triggerType>
+    </rules>
+    <rules>
+        <fullName>Incoming Emails send to Maax CC Ecom queue</fullName>
+        <actions>
+            <name>Incoming_Emails_send_to_Maax_CC_Ecom</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>true</active>
+        <booleanFilter>(1 and 2) or (2 and 3 and 4) or (1 and 5) or (3 and 4 and 5) or (2 and 4 and 6) or (2 and 4 and 5) or (2 and 4 and 6)</booleanFilter>
+        <criteriaItems>
+            <field>EmailMessage.FromAddress</field>
+            <operation>contains</operation>
+            <value>noreply@commercehub.com,no-reply@commercehub.com,Ecom_VendorPrograms@homedepot.com</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>EmailMessage.ToAddress</field>
+            <operation>contains</operation>
+            <value>saccanada@maax.com</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>EmailMessage.Subject</field>
+            <operation>contains</operation>
+            <value>Fax received from &quot;6086908001&quot;,Fax received from &quot;6086908000&quot;,Fax received from &quot;6088197658&quot;,Fax received from &quot;6088070648&quot;,Fax received from &quot;6088070645&quot;,Fax received from “7704338211&quot;,Fax received from &quot;6088070646&quot;,Fax received from &quot;6086908003&quot;</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>EmailMessage.FromAddress</field>
+            <operation>contains</operation>
+            <value>fax@fuze.com</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>EmailMessage.CcAddress</field>
+            <operation>contains</operation>
+            <value>saccanada@maax.com</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>EmailMessage.Subject</field>
+            <operation>contains</operation>
+            <value>Fax received from &quot;8195370696&quot;,Fax received from &quot;6086908004&quot;,Fax received from &quot;90025432284&quot;,Fax received from &quot;9054752417&quot;,Fax received from “6086908002”</value>
+        </criteriaItems>
+        <description>noreply@commercehub.com AND no-reply@commercehub.com AND Ecom_VendorPrograms@homedepot.com; Fax received from “7704338211</description>
+        <triggerType>onCreateOnly</triggerType>
+    </rules>
+    <rules>
+        <fullName>Update Priority to Invoice for ABG Service Partnerts Queue</fullName>
+        <actions>
+            <name>Update_Priority_to_Invoice_for_ABG_Servi</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>true</active>
+        <criteriaItems>
+            <field>EmailMessage.Subject</field>
+            <operation>contains</operation>
+            <value>Invoice,invoice</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>EmailMessage.ToAddress</field>
+            <operation>contains</operation>
+            <value>repairman@americanbathgroup.com</value>
+        </criteriaItems>
+        <description>rule that whenever an email is sent to repairman@americanbathgroup.com with the word « Invoice » in the subject, the priority is automatically set to “Invoice&quot;</description>
+        <triggerType>onCreateOnly</triggerType>
+    </rules>
+    <rules>
+        <fullName>Update brand to Florestone</fullName>
+        <actions>
+            <name>Update_case_brand_to_Florestone</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>false</active>
+        <criteriaItems>
+            <field>EmailMessage.ToAddress</field>
+            <operation>contains</operation>
+            <value>warranty@florestone.com</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Case.RecordTypeId</field>
+            <operation>equals</operation>
+            <value>ABG TS</value>
+        </criteriaItems>
+        <triggerType>onCreateOnly</triggerType>
+    </rules>
+</Workflow>

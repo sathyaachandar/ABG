@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MAAX_Sales_Vice_President__c</fullName>
+    <label>MAAX - Sales Vice-President</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>André Deland</fullName>
+                <default>false</default>
+                <label>André Deland</label>
+            </value>
+            <value>
+                <fullName>Claude Chalifour</fullName>
+                <default>false</default>
+                <label>Claude Chalifour</label>
+            </value>
+            <value>
+                <fullName>Steve Baker</fullName>
+                <default>false</default>
+                <label>Steve Baker</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

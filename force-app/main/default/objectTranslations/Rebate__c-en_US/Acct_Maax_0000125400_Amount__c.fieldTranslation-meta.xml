@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Acct#: 00-00-1254-00: Maax: Amount --></label>
+    <name>Acct_Maax_0000125400_Amount__c</name>
+</CustomFieldTranslation>

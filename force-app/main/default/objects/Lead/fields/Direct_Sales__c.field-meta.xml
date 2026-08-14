@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Direct_Sales__c</fullName>
+    <label>Direct Sales</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>true</sorted>
+            <value>
+                <fullName>Clint Hines</fullName>
+                <default>false</default>
+                <label>Clint Hines</label>
+            </value>
+            <value>
+                <fullName>Eryka Turner</fullName>
+                <default>false</default>
+                <label>Eryka Turner</label>
+            </value>
+            <value>
+                <fullName>Gayle Harrison</fullName>
+                <default>false</default>
+                <label>Gayle Harrison</label>
+            </value>
+            <value>
+                <fullName>Meredith Kim</fullName>
+                <default>false</default>
+                <label>Meredith Kim</label>
+            </value>
+            <value>
+                <fullName>Raif Sula</fullName>
+                <default>false</default>
+                <label>Raif Sula</label>
+            </value>
+            <value>
+                <fullName>Ryan Sak</fullName>
+                <default>false</default>
+                <label>Ryan Sak</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

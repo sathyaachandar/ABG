@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- If not Exclusive, what? --></label>
+    <name>If_not_Exclusive_what__c</name>
+    <picklistValues>
+        <masterLabel>Master Bath</masterLabel>
+        <translation><!-- Master Bath --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Master Shower</masterLabel>
+        <translation><!-- Master Shower --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Secondary Bath</masterLabel>
+        <translation><!-- Secondary Bath --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shower Bases</masterLabel>
+        <translation><!-- Shower Bases --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

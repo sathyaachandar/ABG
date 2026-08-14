@@ -1,0 +1,11 @@
+The Price Sheet for {!Price_Sheet__c.Account__c} has changed.  The updated details are as follows: 
+
+Price Sheet Name: {!Price_Sheet__c.Name}
+Account: {!Price_Sheet__c.Account__c}
+Pricing: {!Price_Sheet__c.Pricing__c}
+Effective Date: {!Price_Sheet__c.Effective_Date__c}
+Division Ownership: {!Price_Sheet__c.Division_Owner__c}
+
+The change was made by {!Price_Sheet__c.LastModifiedBy}. You can access the record here:
+
+{!Price_Sheet__c.Link}

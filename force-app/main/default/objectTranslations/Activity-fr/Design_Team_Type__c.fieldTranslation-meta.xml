@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Design Team Type --></label>
+    <name>Design_Team_Type__c</name>
+    <picklistValues>
+        <masterLabel>Account Development</masterLabel>
+        <translation><!-- Account Development --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Calligraphy Opportunity</masterLabel>
+        <translation><!-- Calligraphy Opportunity --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cold Call</masterLabel>
+        <translation><!-- Cold Call --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Confirmed Appt.</masterLabel>
+        <translation><!-- Confirmed Appt. --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Customer Quote Review</masterLabel>
+        <translation><!-- Customer Quote Review --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Entertainment</masterLabel>
+        <translation><!-- Entertainment --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Gift / Gift Basket</masterLabel>
+        <translation><!-- Gift / Gift Basket --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Industry Event</masterLabel>
+        <translation><!-- Industry Event --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Job/Spec Tracking</masterLabel>
+        <translation><!-- Job/Spec Tracking --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Material Bank Lead</masterLabel>
+        <translation><!-- Material Bank Lead --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Meeting/Preso/CEU/Trailer Review</masterLabel>
+        <translation><!-- Meeting/Preso/CEU/Trailer Review --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>National Sales Support</masterLabel>
+        <translation><!-- National Sales Support --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Negotiation/Selling Activity</masterLabel>
+        <translation><!-- Negotiation/Selling Activity --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Networking/Trade Shows/Events</masterLabel>
+        <translation><!-- Networking/Trade Shows/Events --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New Account</masterLabel>
+        <translation><!-- New Account --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New Product Launch Training</masterLabel>
+        <translation><!-- New Product Launch Training --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New Product Specification</masterLabel>
+        <translation><!-- New Product Specification --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Office Work</masterLabel>
+        <translation><!-- Office Work --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Order in House/Deposit Received</masterLabel>
+        <translation><!-- Order in House/Deposit Received --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Quarterly Follow Up</masterLabel>
+        <translation><!-- Quarterly Follow Up --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Referrals/Warm Calls</masterLabel>
+        <translation><!-- Referrals/Warm Calls --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rep Quote Tracking Calls</masterLabel>
+        <translation><!-- Rep Quote Tracking Calls --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rep Training</masterLabel>
+        <translation><!-- Rep Training --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Research</masterLabel>
+        <translation><!-- Research --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Specification Consultation</masterLabel>
+        <translation><!-- Specification Consultation --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Specification Won</masterLabel>
+        <translation><!-- Specification Won --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Touch Point</masterLabel>
+        <translation><!-- Touch Point --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tradeshow Pre-Selling</masterLabel>
+        <translation><!-- Tradeshow Pre-Selling --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AcrylX_Product__c</fullName>
+    <label>AcrylX Product</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>ADA Conversion</fullName>
+                <default>false</default>
+                <label>ADA Conversion</label>
+            </value>
+            <value>
+                <fullName>Ansi_B Series</fullName>
+                <default>false</default>
+                <label>Ansi_B Series</label>
+            </value>
+            <value>
+                <fullName>FHA Smooth Wall Series</fullName>
+                <default>false</default>
+                <label>FHA Smooth Wall Series</label>
+            </value>
+            <value>
+                <fullName>Icon Bases</fullName>
+                <default>false</default>
+                <label>Icon Bases</label>
+            </value>
+            <value>
+                <fullName>Smin/Dmin</fullName>
+                <default>false</default>
+                <label>Smin/Dmin</label>
+            </value>
+            <value>
+                <fullName>Subway Tile Series</fullName>
+                <default>false</default>
+                <label>Subway Tile Series</label>
+            </value>
+            <value>
+                <fullName>Two Piece Freestanding</fullName>
+                <default>false</default>
+                <label>Two Piece Freestanding</label>
+            </value>
+            <value>
+                <fullName>AcrylX-Any</fullName>
+                <default>false</default>
+                <label>AcrylX-Any</label>
+            </value>
+            <value>
+                <fullName>Competitive Conversion</fullName>
+                <default>false</default>
+                <label>Competitive Conversion</label>
+            </value>
+            <value>
+                <fullName>Full AcrylX Line (Not currently buying ABG)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Full AcrylX Line (Not currently buying ABG)</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

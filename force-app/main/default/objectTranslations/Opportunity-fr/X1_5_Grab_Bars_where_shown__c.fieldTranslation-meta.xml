@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- 1.5” Grab Bars where shown --></label>
+    <name>X1_5_Grab_Bars_where_shown__c</name>
+</CustomFieldTranslation>

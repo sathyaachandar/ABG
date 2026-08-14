@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Build_Type__c</fullName>
+    <description>ABGLLC-710</description>
+    <label>Build Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>New Build</fullName>
+                <default>false</default>
+                <label>New Build</label>
+            </value>
+            <value>
+                <fullName>Conversion</fullName>
+                <default>false</default>
+                <label>Conversion</label>
+            </value>
+            <value>
+                <fullName>Renovation</fullName>
+                <default>false</default>
+                <label>Renovation</label>
+            </value>
+            <value>
+                <fullName>Replacements</fullName>
+                <default>false</default>
+                <label>Replacements</label>
+            </value>
+            <value>
+                <fullName>Mock Up</fullName>
+                <default>false</default>
+                <label>Mock Up</label>
+            </value>
+            <value>
+                <fullName>Enlargement</fullName>
+                <default>false</default>
+                <label>Enlargement</label>
+            </value>
+            <value>
+                <fullName>New Construction</fullName>
+                <default>false</default>
+                <label>New Construction</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

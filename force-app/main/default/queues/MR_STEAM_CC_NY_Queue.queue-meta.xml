@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Queue xmlns="http://soap.sforce.com/2006/04/metadata">
+    <doesIncludeBosses>true</doesIncludeBosses>
+    <doesSendEmailToMembers>false</doesSendEmailToMembers>
+    <email>customerserviceny@mrsteam.com</email>
+    <name>MR STEAM CC NY Queue</name>
+    <queueMembers>
+        <roles>
+            <role>Mr_Steam_Customer_Care</role>
+            <role>Mr_Steam_Hierarchy</role>
+            <role>Mr_Steam_Technical_Service</role>
+            <role>System_Administrator</role>
+        </roles>
+        <users>
+            <user>sarah.bernard@maax.com2</user>
+        </users>
+    </queueMembers>
+    <queueSobject>
+        <sobjectType>Case</sobjectType>
+    </queueSobject>
+</Queue>

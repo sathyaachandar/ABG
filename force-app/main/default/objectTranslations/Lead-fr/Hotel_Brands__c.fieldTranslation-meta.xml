@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Hotel Brands --></label>
+    <name>Hotel_Brands__c</name>
+    <picklistValues>
+        <masterLabel>4 Seasons</masterLabel>
+        <translation><!-- 4 Seasons --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ALF</masterLabel>
+        <translation><!-- ALF --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Apartment</masterLabel>
+        <translation><!-- Apartment --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Best Western</masterLabel>
+        <translation><!-- Best Western --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bluegreen Vacations</masterLabel>
+        <translation><!-- Bluegreen Vacations --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Carlson</masterLabel>
+        <translation><!-- Carlson --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Choice</masterLabel>
+        <translation><!-- Choice --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Disney Resorts</masterLabel>
+        <translation><!-- Disney Resorts --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Disney Vacation Club</masterLabel>
+        <translation><!-- Disney Vacation Club --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Extended Stay America</masterLabel>
+        <translation><!-- Extended Stay America --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Healthcare</masterLabel>
+        <translation><!-- Healthcare --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hilton</masterLabel>
+        <translation><!-- Hilton --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hilton Grand Vacations</masterLabel>
+        <translation><!-- Hilton Grand Vacations --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Holiday Inn Vacation Club</masterLabel>
+        <translation><!-- Holiday Inn Vacation Club --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hyatt</masterLabel>
+        <translation><!-- Hyatt --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hyatt Vacation Club</masterLabel>
+        <translation><!-- Hyatt Vacation Club --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>IHG</masterLabel>
+        <translation><!-- IHG --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>ILF</masterLabel>
+        <translation><!-- ILF --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Independent</masterLabel>
+        <translation><!-- Independent --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MGM Hotels &amp; Resorts</masterLabel>
+        <translation><!-- MGM Hotels &amp; Resorts --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Marriott</masterLabel>
+        <translation><!-- Marriott --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Marriott Vacation Club</masterLabel>
+        <translation><!-- Marriott Vacation Club --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Multi family</masterLabel>
+        <translation><!-- Multi family --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Omni Hotels &amp; Resorts</masterLabel>
+        <translation><!-- Omni Hotels &amp; Resorts --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other</masterLabel>
+        <translation><!-- Other --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SLF</masterLabel>
+        <translation><!-- SLF --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Senior living</masterLabel>
+        <translation><!-- Senior living --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sonesta</masterLabel>
+        <translation><!-- Sonesta --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Student housing</masterLabel>
+        <translation><!-- Student housing --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Universal-Loews</masterLabel>
+        <translation><!-- Universal-Loews --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Wyndham Hotels &amp; Resorts</masterLabel>
+        <translation><!-- Wyndham Hotels &amp; Resorts --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Wyndham Travel &amp; Leisure</masterLabel>
+        <translation><!-- Wyndham Travel &amp; Leisure --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Neptune Sales Rep --></label>
+    <name>Neptune_Sales_Rep__c</name>
+    <picklistValues>
+        <masterLabel>Alain Cormier</masterLabel>
+        <translation><!-- Alain Cormier --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Antoinette Ippolito</masterLabel>
+        <translation><!-- Antoinette Ippolito --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cynthia Lefebvre</masterLabel>
+        <translation><!-- Cynthia Lefebvre --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Frank Magliocca</masterLabel>
+        <translation><!-- Frank Magliocca --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lucy Pasqualino</masterLabel>
+        <translation><!-- Lucy Pasqualino --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Phil Agostino</masterLabel>
+        <translation><!-- Phil Agostino --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Steven O’Connor</masterLabel>
+        <translation><!-- Steven O’Connor --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

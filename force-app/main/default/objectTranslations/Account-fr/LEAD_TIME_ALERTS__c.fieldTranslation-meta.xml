@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Enter all non-STANDARD lead time information related to this account --></help>
+    <label>Alertes de délais de livraison</label>
+    <name>LEAD_TIME_ALERTS__c</name>
+</CustomFieldTranslation>

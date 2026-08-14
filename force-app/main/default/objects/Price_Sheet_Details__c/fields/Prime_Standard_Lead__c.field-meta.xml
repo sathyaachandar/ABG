@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Prime_Standard_Lead__c</fullName>
+    <label>Lead Time</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>As Published</fullName>
+                <default>false</default>
+                <label>As Published</label>
+            </value>
+            <value>
+                <fullName>Discontinue</fullName>
+                <default>false</default>
+                <label>Discontinue</label>
+            </value>
+            <value>
+                <fullName>PRIME</fullName>
+                <default>false</default>
+                <label>PRIME</label>
+            </value>
+            <value>
+                <fullName>Non-Standard Stock</fullName>
+                <default>false</default>
+                <label>Non-Standard Stock</label>
+            </value>
+            <value>
+                <fullName>Standard Stock</fullName>
+                <default>false</default>
+                <label>Standard Stock</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

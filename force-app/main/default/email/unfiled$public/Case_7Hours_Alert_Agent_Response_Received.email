@@ -1,0 +1,1 @@
+Hello {!Case.OwnerFullName}, The case {!Case.CaseNumber} has been unassigned for 7 hours. Please take immediate action to ensure the milestone target is met. Thank you, Support Team

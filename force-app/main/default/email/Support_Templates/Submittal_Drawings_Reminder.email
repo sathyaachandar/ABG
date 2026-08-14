@@ -1,0 +1,24 @@
+<table height="400" width="550" cellpadding="5" border="0" cellspacing="5" >
+<tr height="400" valign="top" >
+<td style=" color:#000000; font-size:12pt; background-color:#FFFFFF; font-family:arial; bLabel:main; bEditID:r3st1;" tEditID="c1r1" locked="0" aEditID="c1r1" >
+<![CDATA[<p class="MsoNormal" style="color: rgb(0, 0, 0); font-family: arial; font-size: 12pt;"><span style="font-size:14.0pt;font-family:&quot;Garamond&quot;,&quot;serif&quot;">This
+is a courtesy reminder that the submittal drawings for your purchase order have
+not yet been received by us.&nbsp; We cannot begin producing your units until
+the signed drawings have been returned to us.&nbsp; <o:p></o:p></span></p>
+
+<p class="MsoNormal" style="color: rgb(0, 0, 0); font-family: arial; font-size: 12pt;"><span style="font-size:14.0pt;font-family:&quot;Garamond&quot;,&quot;serif&quot;">&nbsp;</span></p>
+
+<p class="MsoNormal" style="color: rgb(0, 0, 0); font-family: arial; font-size: 12pt;"><span style="font-size:14.0pt;font-family:&quot;Garamond&quot;,&quot;serif&quot;">If
+you have any questions or need the drawings resent to you, please give your
+customer account manager a call at 800-443-7269.<o:p></o:p></span></p>
+
+<p class="MsoNormal" style="color: rgb(0, 0, 0); font-family: arial; font-size: 12pt;"><span style="font-size:14.0pt;font-family:&quot;Garamond&quot;,&quot;serif&quot;">&nbsp;</span></p>
+
+<p class="MsoNormal" style="color: rgb(0, 0, 0); font-family: arial; font-size: 12pt;"><span style="font-size:14.0pt;font-family:&quot;Garamond&quot;,&quot;serif&quot;">Thank
+you,<o:p></o:p></span></p><p class="MsoNormal" style="color: rgb(0, 0, 0); font-family: arial; font-size: 12pt;"><span style="font-size:14.0pt;font-family:&quot;Garamond&quot;,&quot;serif&quot;"><br></span></p><p class="MsoNormal"><font face="Garamond, serif"><span style="font-size: 19px;">{!Contact.OwnerFullName}</span></font></p>
+
+<p class="MsoNormal" style="color: rgb(0, 0, 0); font-family: arial; font-size: 12pt;"><span style="font-size:14.0pt;font-family:&quot;Garamond&quot;,&quot;serif&quot;">&nbsp;</span></p>
+
+<p class="MsoNormal" style="color: rgb(0, 0, 0); font-family: arial; font-size: 12pt;"><br></p>]]></td>
+</tr>
+</table>

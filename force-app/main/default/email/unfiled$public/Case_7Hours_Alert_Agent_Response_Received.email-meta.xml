@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <encodingKey>UTF-8</encodingKey>
+    <name>Case_7Hours_Alert_Agent_Response_Received</name>
+    <style>none</style>
+    <subject>Action Needed: Case Unassigned for {!Case.CaseNumber}</subject>
+    <textOnly>Hello {!Case.OwnerFullName},
+The case {!Case.CaseNumber} has been unassigned for 7 hours. Please take immediate action to ensure the milestone target is met.
+
+Thank you,
+
+Support Team</textOnly>
+    <type>custom</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

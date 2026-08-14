@@ -1,0 +1,162 @@
+<template>
+    <lightning-card title="Generate Price Sheet Zip from Report" icon-name="doctype:pdf">
+        <div class="slds-p-around_medium">
+            
+            <template if:true={isLoading}>
+                <lightning-spinner alternative-text="Loading" size="medium"></lightning-spinner>
+            </template>
+
+            <template if:false={isProcessing}>
+                
+                <div class="slds-grid slds-gutters slds-m-bottom_medium animate-fade-in-up controls-container">
+                    <div class="slds-col">
+                        <lightning-combobox
+                            label="Report Folder"
+                            value={selectedFolderId}
+                            placeholder="Select Folder"
+                            options={folderOptions}
+                            onchange={handleFolderChange}>
+                        </lightning-combobox>
+                    </div>
+                    <div class="slds-col">
+                        <lightning-combobox
+                            label="Report"
+                            value={selectedReportId}
+                            placeholder="Select Tabular Report"
+                            options={reportOptions}
+                            onchange={handleReportChange}
+                            disabled={isReportDisabled}>
+                        </lightning-combobox>
+                    </div>
+                    <div class="slds-col slds-align-bottom">
+                        <lightning-button
+                            label="Fetch Records"
+                            variant="brand"
+                            onclick={handleFetchClick}
+                            disabled={isFetchDisabled}>
+                        </lightning-button>
+                    </div>
+                </div>
+
+                <template if:true={error}>
+                    <div class="slds-notify slds-notify_alert slds-alert_error slds-m-bottom_medium animate-fade-in-up" role="alert">
+                        <h2>{error}</h2>
+                    </div>
+                </template>
+
+                <template if:true={totalData.length}>
+                    <div class="animate-fade-in-up">
+                        <div class="slds-m-bottom_small">
+                            <strong>Showing {visibleData.length} of {totalData.length} Records</strong>
+                            <span class="slds-m-horizontal_small">|</span>
+                            <strong>Selected: {selectedRows.length}</strong>
+                            
+                            <template if:false={allDataLoaded}>
+                                <span class="slds-text-body_small slds-text-color_weak slds-m-left_small">
+                                    (Scroll down in table to load more)
+                                </span>
+                            </template>
+                        </div>
+                        
+                        <div style="height: 400px;" class="table-container">
+                            <lightning-datatable
+                                key-field="Id"
+                                data={visibleData}
+                                columns={columns}
+                                onrowselection={handleRowSelection}
+                                selected-rows={selectedRows} 
+                                enable-infinite-loading
+                                onloadmore={loadMoreData}>
+                            </lightning-datatable>
+                        </div>
+
+                        <div class="slds-m-top_medium slds-align_absolute-center">
+                            <lightning-button
+                                label="Generate Zip (Selected Pricesheets)"
+                                variant="brand"
+                                onclick={handleGenerateClick}
+                                disabled={isGenerateDisabled}
+                                class="slds-m-right_medium">
+                            </lightning-button>
+
+                            <lightning-button
+                                label="Generate Zip for All Pricesheets"
+                                variant="neutral"
+                                onclick={handleGenerateAllClick}
+                                disabled={isGenerateAllDisabled}>
+                            </lightning-button>
+                        </div>
+                    </div>
+                </template>
+            </template>
+
+            <template if:true={isProcessing}>
+                
+                <div class="slds-m-bottom_large animate-fade-in-up">
+                    <lightning-button 
+                        label="Back" 
+                        icon-name="utility:back" 
+                        onclick={resetUI}
+                        disabled={isDownloading}>
+                    </lightning-button>
+                </div>
+
+                <div class="slds-align_absolute-center animate-fade-in-up">
+                    
+                    <template if:false={jobComplete}>
+                        <div class="slds-text-align_center">
+                            <div style="height: 6rem; position: relative;" class="slds-m-bottom_medium">
+                                <lightning-spinner alternative-text="Processing" variant="brand" size="medium"></lightning-spinner>
+                            </div>
+                            
+                            <h2 class="slds-text-heading_large slds-m-bottom_small">Processing...</h2>
+                            
+                            <p class="slds-text-heading_small slds-m-bottom_medium">
+                                We are generating your Price Sheets.
+                            </p>
+                            
+                            <p class="slds-text-body_regular slds-text-color_weak">
+                                Feel free to stay on this page, go back or close the tab.<br/>
+                                You will receive an email with the download link once it is complete.
+                            </p>
+                        </div>
+                    </template>
+
+                    <template if:true={jobComplete}>
+                        
+                        <template if:true={jobSuccess}>
+                            <div class="slds-text-align_center animate-fade-in-up">
+                                <div class="slds-m-bottom_medium">
+                                    <lightning-icon icon-name="action:approval" alternative-text="Success" size="large"></lightning-icon>
+                                </div>
+                                <h2 class="slds-text-heading_medium slds-m-bottom_small">Success!</h2>
+                                <p class="slds-m-bottom_medium">Your Zip file is ready.</p>
+                                <lightning-button 
+                                    label={downloadButtonLabel} 
+                                    variant="brand" 
+                                    onclick={downloadFile}
+                                    disabled={isDownloading}>
+                                </lightning-button>
+                            </div>
+                        </template>
+                        
+                        <template if:false={jobSuccess}>
+                            <div class="slds-text-align_center animate-fade-in-up">
+                                <div class="slds-m-bottom_medium">
+                                    <lightning-icon icon-name="action:reject" alternative-text="Error" size="large"></lightning-icon>
+                                </div>
+                                <h2 class="slds-text-heading_medium slds-m-bottom_small">Failed</h2>
+                                <p class="slds-text-color_error slds-m-bottom_medium" style="max-width: 400px; word-wrap: break-word;">
+                                    {jobErrorMessage}
+                                </p>
+                                <lightning-button label="Try Again" onclick={resetUI}></lightning-button>
+                            </div>
+                        </template>
+
+                    </template>
+                </div>
+            </template>
+
+        </div>
+    </lightning-card>
+</template>

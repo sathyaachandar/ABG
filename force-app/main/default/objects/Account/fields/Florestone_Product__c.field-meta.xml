@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Florestone_Product__c</fullName>
+    <label>Florestone Product</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>AcrylX</fullName>
+                <default>false</default>
+                <label>AcrylX</label>
+            </value>
+            <value>
+                <fullName>ADA AcrylX</fullName>
+                <default>false</default>
+                <label>ADA AcrylX</label>
+            </value>
+            <value>
+                <fullName>Bases – RTM</fullName>
+                <default>false</default>
+                <label>Bases – RTM</label>
+            </value>
+            <value>
+                <fullName>Bases – Saflor</fullName>
+                <default>false</default>
+                <label>Bases – Saflor</label>
+            </value>
+            <value>
+                <fullName>Terrazzo</fullName>
+                <default>false</default>
+                <label>Terrazzo</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

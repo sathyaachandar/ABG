@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Queue xmlns="http://soap.sforce.com/2006/04/metadata">
+    <doesIncludeBosses>true</doesIncludeBosses>
+    <doesSendEmailToMembers>false</doesSendEmailToMembers>
+    <email>accountsreceivable@florestone.com</email>
+    <name>FLORESTONE ACCTG Credit Request Queue</name>
+    <queueMembers>
+        <roles>
+            <role>American_Bath_Group_HIerarchy</role>
+            <role>Aquatic_Hierarchy</role>
+            <role>Florestone_Customer_Care</role>
+            <role>Florestone_Hierachy</role>
+            <role>Maax_Hierarchy</role>
+            <role>Praxis_Technical_Service</role>
+            <role>Swan_Hierarchy</role>
+            <role>System_Administrator</role>
+        </roles>
+    </queueMembers>
+    <queueSobject>
+        <sobjectType>Case</sobjectType>
+    </queueSobject>
+</Queue>

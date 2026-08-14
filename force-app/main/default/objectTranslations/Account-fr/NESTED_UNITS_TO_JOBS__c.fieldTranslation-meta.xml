@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- DOES THIS CUSTOMER GET NESTED UNITS ON JOBS?  IF THEY DO SELECT &quot;YES&quot;, IF THEY DO NOT SELECT &quot;NO&quot;. --></help>
+    <label>Unités emboîtées pour les projets?</label>
+    <name>NESTED_UNITS_TO_JOBS__c</name>
+    <picklistValues>
+        <masterLabel>NO</masterLabel>
+        <translation><!-- NO --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>YES</masterLabel>
+        <translation><!-- YES --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

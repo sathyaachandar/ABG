@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Buy/Sell Target Categories --></label>
+    <name>Buy_Sell_Target_Categories__c</name>
+    <picklistValues>
+        <masterLabel>ADA/FHA AcrylX Offering</masterLabel>
+        <translation><!-- ADA/FHA AcrylX Offering --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bases</masterLabel>
+        <translation><!-- Bases --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Freestanding</masterLabel>
+        <translation><!-- Freestanding --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Laundry Tubs</masterLabel>
+        <translation><!-- Laundry Tubs --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Walls</masterLabel>
+        <translation><!-- Walls --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

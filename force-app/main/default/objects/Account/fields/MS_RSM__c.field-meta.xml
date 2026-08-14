@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MS_RSM__c</fullName>
+    <inlineHelpText>Manufactured Structures RSM</inlineHelpText>
+    <label>MS RSM</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>true</sorted>
+            <value>
+                <fullName>Callan Weakly</fullName>
+                <default>false</default>
+                <label>Callan Weakly</label>
+            </value>
+            <value>
+                <fullName>James Levins</fullName>
+                <default>false</default>
+                <label>James Levins</label>
+            </value>
+            <value>
+                <fullName>Jordan Schroeder</fullName>
+                <default>false</default>
+                <label>Jordan Schroeder</label>
+            </value>
+            <value>
+                <fullName>Kenny Brooks</fullName>
+                <default>false</default>
+                <label>Kenny Brooks</label>
+            </value>
+            <value>
+                <fullName>Kyle Rader</fullName>
+                <default>false</default>
+                <label>Kyle Rader</label>
+            </value>
+            <value>
+                <fullName>Shane Chastain</fullName>
+                <default>false</default>
+                <label>Shane Chastain</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

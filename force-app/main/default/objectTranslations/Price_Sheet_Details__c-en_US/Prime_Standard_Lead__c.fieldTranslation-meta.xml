@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Lead Time --></label>
+    <name>Prime_Standard_Lead__c</name>
+    <picklistValues>
+        <masterLabel>As Published</masterLabel>
+        <translation><!-- As Published --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Discontinue</masterLabel>
+        <translation><!-- Discontinue --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Non-Standard Stock</masterLabel>
+        <translation><!-- Non-Standard Stock --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>PRIME</masterLabel>
+        <translation><!-- PRIME --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Standard Stock</masterLabel>
+        <translation><!-- Standard Stock --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

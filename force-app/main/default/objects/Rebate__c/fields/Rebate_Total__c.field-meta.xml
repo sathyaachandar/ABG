@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Rebate_Total__c</fullName>
+    <formula>US_AcrylX_Cast_FS_Dollar_Total__c  +  Bootz_AmStd_Total_Amount__c +  Molded_Products_Total_Amount__c +  US_Acrylx_Cast_FS_Bonus_Total__c +  Bootz_Am_Std_Bonus_Total__c +  Molded_Products_Bonus_Total__c +  Nat_l_Bus_Dev_Bonus_Total__c</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Rebate Total</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Currency</type>
+</CustomField>

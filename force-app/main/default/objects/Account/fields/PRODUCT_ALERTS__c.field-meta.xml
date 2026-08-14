@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PRODUCT_ALERTS__c</fullName>
+    <description>Add any product alerts or specific information related to product for this account.  An example might be a preferred pump location on Contractor Advantage.</description>
+    <encryptionScheme>None</encryptionScheme>
+    <inlineHelpText>Add any product alerts or specific information related to product for this account.  An example might be a preferred pump location on Contractor Advantage.</inlineHelpText>
+    <label>Product Alerts!</label>
+    <length>32768</length>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Html</type>
+    <visibleLines>25</visibleLines>
+</CustomField>

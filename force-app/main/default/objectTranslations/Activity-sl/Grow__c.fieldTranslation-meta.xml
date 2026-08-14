@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Grow --></label>
+    <name>Grow__c</name>
+    <picklistValues>
+        <masterLabel>CX – Growing Trust</masterLabel>
+        <translation><!-- CX – Growing Trust --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CX – Relationship Building</masterLabel>
+        <translation><!-- CX – Relationship Building --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Corrective Communication and Actions</masterLabel>
+        <translation><!-- Corrective Communication and Actions --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Internal Teamwork</masterLabel>
+        <translation><!-- Internal Teamwork --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Prevent Installation Errors</masterLabel>
+        <translation><!-- Prevent Installation Errors --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Project Management</masterLabel>
+        <translation><!-- Project Management --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Resolving Issues</masterLabel>
+        <translation><!-- Resolving Issues --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sales Support</masterLabel>
+        <translation><!-- Sales Support --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Wolf Pack Consulting</masterLabel>
+        <translation><!-- Wolf Pack Consulting --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Wolf Pack Relationship</masterLabel>
+        <translation><!-- Wolf Pack Relationship --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

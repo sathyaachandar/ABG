@@ -1,0 +1,8 @@
+Dear {!Case.OwnerFullName},
+
+Case  {!Case.CaseNumber} has been pending resolution for 18 hours and requires immediate attention.
+
+Please review and provide guidance to the assigned agent.
+
+Thank you,  
+Support Team

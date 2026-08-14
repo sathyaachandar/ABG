@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Case_Subject__c</fullName>
+    <label>Case Issue</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Backorder Notification</fullName>
+                <default>false</default>
+                <label>Backorder Notification</label>
+            </value>
+            <value>
+                <fullName>Communication related</fullName>
+                <default>false</default>
+                <label>Communication related</label>
+            </value>
+            <value>
+                <fullName>Consumer Transaction</fullName>
+                <default>false</default>
+                <label>Consumer Transaction</label>
+            </value>
+            <value>
+                <fullName>Damaged Product / Product Quality</fullName>
+                <default>false</default>
+                <label>Damaged Product / Product Quality</label>
+            </value>
+            <value>
+                <fullName>Ease of doing business</fullName>
+                <default>false</default>
+                <label>Ease of doing business</label>
+            </value>
+            <value>
+                <fullName>Empowerment</fullName>
+                <default>false</default>
+                <label>Empowerment</label>
+            </value>
+            <value>
+                <fullName>Internal Response Time</fullName>
+                <default>false</default>
+                <label>Internal Response Time</label>
+            </value>
+            <value>
+                <fullName>Late ETA</fullName>
+                <default>false</default>
+                <label>Late ETA</label>
+            </value>
+            <value>
+                <fullName>Missing Accessories</fullName>
+                <default>false</default>
+                <label>Missing Accessories</label>
+            </value>
+            <value>
+                <fullName>Missing Unit</fullName>
+                <default>false</default>
+                <label>Missing Unit</label>
+            </value>
+            <value>
+                <fullName>Order Error</fullName>
+                <default>false</default>
+                <label>Order Error</label>
+            </value>
+            <value>
+                <fullName>Pricing or quote related</fullName>
+                <default>false</default>
+                <label>Pricing or quote related</label>
+            </value>
+            <value>
+                <fullName>Warranty</fullName>
+                <default>false</default>
+                <label>Warranty</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

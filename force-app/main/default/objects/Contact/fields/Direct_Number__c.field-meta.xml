@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Direct_Number__c</fullName>
+    <description>This field is designated for contacts that have a direct office number.</description>
+    <encryptionScheme>None</encryptionScheme>
+    <inlineHelpText>Enter this contacts direct office number if available. Please use the following format to enter the phone number (555) 555-5555. You can enter the number without any spaces, dashes or parenthesis and the format will automatically be like this.</inlineHelpText>
+    <label>Direct Number</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Phone</type>
+</CustomField>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Division_Logo__c</fullName>
+    <externalId>false</externalId>
+    <formula>IMAGE(
+    CASE(
+        Brand__c,
+
+        &quot;AQUATIC&quot;, &quot;/resource/Aquatic_Logo&quot;,
+        &quot;AMERICAN STANDARD&quot;, &quot;/resource/American_Standard_Logo&quot;,
+        &quot;BOOTZ&quot;, &quot;/resource/Bootz_Logo&quot;,
+        &quot;PRAXIS&quot;, &quot;/resource/Praxis_Logo&quot;,
+        &quot;CLARION&quot;, &quot;/resource/Clarion_Logo&quot;,
+        &quot;MAAX&quot;, &quot;/resource/Maax_Logo&quot;,
+        &quot;SWAN&quot;, &quot;/resource/Swan_Logo&quot;,
+        &quot;AQUARIUS&quot;, &quot;/resource/Aquarius_Logo&quot;,
+        &quot;HAMILTON&quot;, &quot;/resource/Hamilton_Logo&quot;,
+        &quot;LAUREL MOUNTAIN&quot;, &quot;/resource/Laurel_Mountain_Logo&quot;,
+        &quot;RBS&quot;, &quot;/resource/Renovative_Bath_Logo&quot;,
+        &quot;ELLAS BUBBLES&quot;, &quot;/resource/Ellas_Bubbles_Logo&quot;,
+        &quot;EZABLE&quot;, &quot;/resource/EZAble_Logo&quot;,
+        &quot;FREEDOM&quot;, &quot;/resource/Freedom_Logo&quot;,
+        &quot;SALO&quot;, &quot;/resource/Salo_Logo&quot;,
+        &quot;MAAX AKER&quot;, &quot;/resource/Maax_Aker_Logo&quot;,
+        &quot;MAAX PROFESSIONAL&quot;, &quot;/resource/Maax_Logo&quot;,
+        &quot;FLORESTONE&quot;, &quot;/resource/Florestone_Logo&quot;,
+        &quot;RENOVATIVE BATH&quot;, &quot;/resource/Renovative_Bath_Logo&quot;,
+
+        NULL
+    ),
+    TEXT(Brand__c),
+    40,
+    120
+)</formula>
+    <label>Division Logo</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

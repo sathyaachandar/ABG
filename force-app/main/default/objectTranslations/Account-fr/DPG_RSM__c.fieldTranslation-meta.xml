@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- DPG RSM --></label>
+    <name>DPG_RSM__c</name>
+    <picklistValues>
+        <masterLabel>Abby Bundy</masterLabel>
+        <translation><!-- Abby Bundy --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Brian Haena</masterLabel>
+        <translation><!-- Brian Haena --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Casi Adamson</masterLabel>
+        <translation><!-- Casi Adamson --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Chris Ventura</masterLabel>
+        <translation><!-- Chris Ventura --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jess Thomsen</masterLabel>
+        <translation><!-- Jess Thomsen --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Joe Bisignano</masterLabel>
+        <translation><!-- Joe Bisignano --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Katie Pomroy</masterLabel>
+        <translation><!-- Katie Pomroy --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Robbie Del Castillo</masterLabel>
+        <translation><!-- Robbie Del Castillo --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sally Kirkland</masterLabel>
+        <translation><!-- Sally Kirkland --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Whitney Larson</masterLabel>
+        <translation><!-- Whitney Larson --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

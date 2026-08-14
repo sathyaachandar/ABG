@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Hospitality Sales --></label>
+    <name>Hospitality_Sales__c</name>
+    <picklistValues>
+        <masterLabel>Louis Cox</masterLabel>
+        <translation><!-- Louis Cox --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>N/A</masterLabel>
+        <translation><!-- N/A --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sean Jacobs</masterLabel>
+        <translation><!-- Sean Jacobs --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Stacie Rogers</masterLabel>
+        <translation><!-- Stacie Rogers --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- LM Direct Sales --></label>
+    <name>LM_Direct_Sales__c</name>
+    <picklistValues>
+        <masterLabel>Andrew Sharpe</masterLabel>
+        <translation><!-- Andrew Sharpe --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Andy Linaman</masterLabel>
+        <translation><!-- Andy Linaman --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Josh Smith</masterLabel>
+        <translation><!-- Josh Smith --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Karen Tasman</masterLabel>
+        <translation><!-- Karen Tasman --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

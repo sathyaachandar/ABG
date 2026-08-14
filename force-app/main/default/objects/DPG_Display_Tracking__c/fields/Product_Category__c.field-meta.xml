@@ -1,0 +1,650 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Product_Category__c</fullName>
+    <label>Product Category</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <controllingField>Brand__c</controllingField>
+        <valueSetDefinition>
+            <sorted>true</sorted>
+            <value>
+                <fullName>12’ Premium Bath Wall</fullName>
+                <default>false</default>
+                <label>12’ Premium Bath Wall</label>
+            </value>
+            <value>
+                <fullName>12’ Standard Bath Wall</fullName>
+                <default>false</default>
+                <label>12’ Standard Bath Wall</label>
+            </value>
+            <value>
+                <fullName>4’ Kitchen Tower</fullName>
+                <default>false</default>
+                <label>4’ Kitchen Tower</label>
+            </value>
+            <value>
+                <fullName>4’ Premium Bath Wall</fullName>
+                <default>false</default>
+                <label>4’ Premium Bath Wall</label>
+            </value>
+            <value>
+                <fullName>4’ Standard Bath Wall</fullName>
+                <default>false</default>
+                <label>4’ Standard Bath Wall</label>
+            </value>
+            <value>
+                <fullName>8’ Premium Bath Wall</fullName>
+                <default>false</default>
+                <label>8’ Premium Bath Wall</label>
+            </value>
+            <value>
+                <fullName>8’ Standard Bath Wall</fullName>
+                <default>false</default>
+                <label>8’ Standard Bath Wall</label>
+            </value>
+            <value>
+                <fullName>Accessories</fullName>
+                <default>false</default>
+                <label>Accessories</label>
+            </value>
+            <value>
+                <fullName>Alcove Tub</fullName>
+                <default>false</default>
+                <label>Alcove Tub</label>
+            </value>
+            <value>
+                <fullName>Bar Sink</fullName>
+                <default>false</default>
+                <label>Bar Sink</label>
+            </value>
+            <value>
+                <fullName>Base</fullName>
+                <default>false</default>
+                <label>Base</label>
+            </value>
+            <value>
+                <fullName>Bases</fullName>
+                <default>false</default>
+                <label>Bases</label>
+            </value>
+            <value>
+                <fullName>Body Spray</fullName>
+                <default>false</default>
+                <label>Body Spray</label>
+            </value>
+            <value>
+                <fullName>Cast Acrylic Shower Base</fullName>
+                <default>false</default>
+                <label>Cast Acrylic Shower Base</label>
+            </value>
+            <value>
+                <fullName>Console Sink</fullName>
+                <default>false</default>
+                <label>Console Sink</label>
+            </value>
+            <value>
+                <fullName>Controller</fullName>
+                <default>false</default>
+                <label>Controller</label>
+            </value>
+            <value>
+                <fullName>Deck or Wall Mount Roman Tub Filler</fullName>
+                <default>false</default>
+                <label>Deck or Wall Mount Roman Tub Filler</label>
+            </value>
+            <value>
+                <fullName>Door</fullName>
+                <default>false</default>
+                <label>Door</label>
+            </value>
+            <value>
+                <fullName>Drop In</fullName>
+                <default>false</default>
+                <label>Drop In</label>
+            </value>
+            <value>
+                <fullName>Filter / Hot Water Faucet</fullName>
+                <default>false</default>
+                <label>Filter / Hot Water Faucet</label>
+            </value>
+            <value>
+                <fullName>Freestanding</fullName>
+                <default>false</default>
+                <label>Freestanding</label>
+            </value>
+            <value>
+                <fullName>Freestanding Tub</fullName>
+                <default>false</default>
+                <label>Freestanding Tub</label>
+            </value>
+            <value>
+                <fullName>Freestanding Tub Filler</fullName>
+                <default>false</default>
+                <label>Freestanding Tub Filler</label>
+            </value>
+            <value>
+                <fullName>FS Tub</fullName>
+                <default>false</default>
+                <label>FS Tub</label>
+            </value>
+            <value>
+                <fullName>Generator</fullName>
+                <default>false</default>
+                <label>Generator</label>
+            </value>
+            <value>
+                <fullName>Hand Shower</fullName>
+                <default>false</default>
+                <label>Hand Shower</label>
+            </value>
+            <value>
+                <fullName>Hardware</fullName>
+                <default>false</default>
+                <label>Hardware</label>
+            </value>
+            <value>
+                <fullName>In House Foam / Custom Paint</fullName>
+                <default>false</default>
+                <label>In House Foam / Custom Paint</label>
+            </value>
+            <value>
+                <fullName>Kiosk</fullName>
+                <default>false</default>
+                <label>Kiosk</label>
+            </value>
+            <value>
+                <fullName>Kitchen Accessories</fullName>
+                <default>false</default>
+                <label>Kitchen Accessories</label>
+            </value>
+            <value>
+                <fullName>Kitchen Faucet</fullName>
+                <default>false</default>
+                <label>Kitchen Faucet</label>
+            </value>
+            <value>
+                <fullName>Kitchen Sink</fullName>
+                <default>false</default>
+                <label>Kitchen Sink</label>
+            </value>
+            <value>
+                <fullName>Laundry Sink</fullName>
+                <default>false</default>
+                <label>Laundry Sink</label>
+            </value>
+            <value>
+                <fullName>Lavatory Faucet</fullName>
+                <default>false</default>
+                <label>Lavatory Faucet</label>
+            </value>
+            <value>
+                <fullName>Lav Faucet</fullName>
+                <default>false</default>
+                <label>Lav Faucet</label>
+            </value>
+            <value>
+                <fullName>Lighting</fullName>
+                <default>false</default>
+                <label>Lighting</label>
+            </value>
+            <value>
+                <fullName>Maidstone | DXV Freestanding Tub</fullName>
+                <default>false</default>
+                <label>Maidstone | DXV Freestanding Tub</label>
+            </value>
+            <value>
+                <fullName>Maidstone | DXV Shower Base</fullName>
+                <default>false</default>
+                <label>Maidstone | DXV Shower Base</label>
+            </value>
+            <value>
+                <fullName>Manhattan Wall Tiles</fullName>
+                <default>false</default>
+                <label>Manhattan Wall Tiles</label>
+            </value>
+            <value>
+                <fullName>Medicine Cabinet</fullName>
+                <default>false</default>
+                <label>Medicine Cabinet</label>
+            </value>
+            <value>
+                <fullName>Mirror</fullName>
+                <default>false</default>
+                <label>Mirror</label>
+            </value>
+            <value>
+                <fullName>Package</fullName>
+                <default>false</default>
+                <label>Package</label>
+            </value>
+            <value>
+                <fullName>Pedestal Sinks</fullName>
+                <default>false</default>
+                <label>Pedestal Sinks</label>
+            </value>
+            <value>
+                <fullName>Polar Plunge</fullName>
+                <default>false</default>
+                <label>Polar Plunge</label>
+            </value>
+            <value>
+                <fullName>Sauna</fullName>
+                <default>false</default>
+                <label>Sauna</label>
+            </value>
+            <value>
+                <fullName>Shower Accessories</fullName>
+                <default>false</default>
+                <label>Shower Accessories</label>
+            </value>
+            <value>
+                <fullName>Shower Base</fullName>
+                <default>false</default>
+                <label>Shower Base</label>
+            </value>
+            <value>
+                <fullName>Shower Door</fullName>
+                <default>false</default>
+                <label>Shower Door</label>
+            </value>
+            <value>
+                <fullName>Shower Drain</fullName>
+                <default>false</default>
+                <label>Shower Drain</label>
+            </value>
+            <value>
+                <fullName>Shower Faucet</fullName>
+                <default>false</default>
+                <label>Shower Faucet</label>
+            </value>
+            <value>
+                <fullName>Shower Head</fullName>
+                <default>false</default>
+                <label>Shower Head</label>
+            </value>
+            <value>
+                <fullName>Shower Panel</fullName>
+                <default>false</default>
+                <label>Shower Panel</label>
+            </value>
+            <value>
+                <fullName>Shower Unit</fullName>
+                <default>false</default>
+                <label>Shower Unit</label>
+            </value>
+            <value>
+                <fullName>Sinks</fullName>
+                <default>false</default>
+                <label>Sinks</label>
+            </value>
+            <value>
+                <fullName>Skirted</fullName>
+                <default>false</default>
+                <label>Skirted</label>
+            </value>
+            <value>
+                <fullName>Solid Surface Shower Base</fullName>
+                <default>false</default>
+                <label>Solid Surface Shower Base</label>
+            </value>
+            <value>
+                <fullName>Steam A La Cart Items</fullName>
+                <default>false</default>
+                <label>Steam A La Cart Items</label>
+            </value>
+            <value>
+                <fullName>Steam Package</fullName>
+                <default>false</default>
+                <label>Steam Package</label>
+            </value>
+            <value>
+                <fullName>Steam Pod</fullName>
+                <default>false</default>
+                <label>Steam Pod</label>
+            </value>
+            <value>
+                <fullName>T/S Faucet</fullName>
+                <default>false</default>
+                <label>T/S Faucet</label>
+            </value>
+            <value>
+                <fullName>Toilets</fullName>
+                <default>false</default>
+                <label>Toilets</label>
+            </value>
+            <value>
+                <fullName>Tub/Shower Unit</fullName>
+                <default>false</default>
+                <label>Tub/Shower Unit</label>
+            </value>
+            <value>
+                <fullName>Tub Faucet/Filler</fullName>
+                <default>false</default>
+                <label>Tub Faucet/Filler</label>
+            </value>
+            <value>
+                <fullName>Utile</fullName>
+                <default>false</default>
+                <label>Utile</label>
+            </value>
+            <value>
+                <fullName>Valves</fullName>
+                <default>false</default>
+                <label>Valves</label>
+            </value>
+            <value>
+                <fullName>Vanity</fullName>
+                <default>false</default>
+                <label>Vanity</label>
+            </value>
+            <value>
+                <fullName>Vanity Top</fullName>
+                <default>false</default>
+                <label>Vanity Top</label>
+            </value>
+            <value>
+                <fullName>Vessel Sink</fullName>
+                <default>false</default>
+                <label>Vessel Sink</label>
+            </value>
+            <value>
+                <fullName>Walls</fullName>
+                <default>false</default>
+                <label>Walls</label>
+            </value>
+            <value>
+                <fullName>Working Shower</fullName>
+                <default>false</default>
+                <label>Working Shower</label>
+            </value>
+            <value>
+                <fullName>Zero Drain / Luxury Drain</fullName>
+                <default>false</default>
+                <label>Zero Drain / Luxury Drain</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>MAAX</controllingFieldValue>
+            <controllingFieldValue>Maidstone/DXV</controllingFieldValue>
+            <controllingFieldValue>Swan</controllingFieldValue>
+            <controllingFieldValue>Mr. Steam</controllingFieldValue>
+            <controllingFieldValue>California Faucets</controllingFieldValue>
+            <valueName>Accessories</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>MAAX</controllingFieldValue>
+            <controllingFieldValue>Maidstone/DXV</controllingFieldValue>
+            <valueName>Alcove Tub</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>MAAX</controllingFieldValue>
+            <valueName>Base</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>MAAX</controllingFieldValue>
+            <valueName>Door</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>MAAX</controllingFieldValue>
+            <valueName>Drop In</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>MAAX</controllingFieldValue>
+            <valueName>Freestanding</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>MAAX</controllingFieldValue>
+            <valueName>Manhattan Wall Tiles</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>MAAX</controllingFieldValue>
+            <valueName>Shower Unit</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>MAAX</controllingFieldValue>
+            <valueName>Tub/Shower Unit</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>MAAX</controllingFieldValue>
+            <valueName>Utile</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Maidstone/DXV</controllingFieldValue>
+            <valueName>Bar Sink</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Maidstone/DXV</controllingFieldValue>
+            <valueName>Cast Acrylic Shower Base</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Maidstone/DXV</controllingFieldValue>
+            <valueName>Console Sink</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Maidstone/DXV</controllingFieldValue>
+            <valueName>Freestanding Tub</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Maidstone/DXV</controllingFieldValue>
+            <valueName>In House Foam / Custom Paint</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Maidstone/DXV</controllingFieldValue>
+            <controllingFieldValue>California Faucets</controllingFieldValue>
+            <valueName>Kitchen Faucet</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Maidstone/DXV</controllingFieldValue>
+            <valueName>Kitchen Sink</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Maidstone/DXV</controllingFieldValue>
+            <valueName>Laundry Sink</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Maidstone/DXV</controllingFieldValue>
+            <valueName>Lav Faucet</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Maidstone/DXV</controllingFieldValue>
+            <valueName>Lighting</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Maidstone/DXV</controllingFieldValue>
+            <valueName>Maidstone | DXV Freestanding Tub</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Maidstone/DXV</controllingFieldValue>
+            <valueName>Maidstone | DXV Shower Base</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Maidstone/DXV</controllingFieldValue>
+            <valueName>Medicine Cabinet</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Maidstone/DXV</controllingFieldValue>
+            <valueName>Mirror</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Maidstone/DXV</controllingFieldValue>
+            <valueName>Pedestal Sinks</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Maidstone/DXV</controllingFieldValue>
+            <valueName>Polar Plunge</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Maidstone/DXV</controllingFieldValue>
+            <valueName>Shower Base</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Maidstone/DXV</controllingFieldValue>
+            <valueName>Shower Door</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Maidstone/DXV</controllingFieldValue>
+            <valueName>Shower Drain</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Maidstone/DXV</controllingFieldValue>
+            <valueName>Shower Faucet</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Maidstone/DXV</controllingFieldValue>
+            <valueName>Solid Surface Shower Base</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Maidstone/DXV</controllingFieldValue>
+            <valueName>T/S Faucet</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Maidstone/DXV</controllingFieldValue>
+            <valueName>Toilets</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Maidstone/DXV</controllingFieldValue>
+            <valueName>Tub Faucet/Filler</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Maidstone/DXV</controllingFieldValue>
+            <valueName>Vanity</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Maidstone/DXV</controllingFieldValue>
+            <controllingFieldValue>Swan</controllingFieldValue>
+            <valueName>Vanity Top</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Maidstone/DXV</controllingFieldValue>
+            <valueName>Vessel Sink</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Swan</controllingFieldValue>
+            <valueName>Bases</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Swan</controllingFieldValue>
+            <valueName>Sinks</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Swan</controllingFieldValue>
+            <valueName>Walls</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Mr. Steam</controllingFieldValue>
+            <valueName>Controller</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Mr. Steam</controllingFieldValue>
+            <valueName>Generator</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Mr. Steam</controllingFieldValue>
+            <valueName>Kiosk</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Mr. Steam</controllingFieldValue>
+            <valueName>Sauna</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Mr. Steam</controllingFieldValue>
+            <valueName>Steam A La Cart Items</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Mr. Steam</controllingFieldValue>
+            <valueName>Steam Package</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Mr. Steam</controllingFieldValue>
+            <valueName>Steam Pod</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>California Faucets</controllingFieldValue>
+            <valueName>12’ Premium Bath Wall</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>California Faucets</controllingFieldValue>
+            <valueName>12’ Standard Bath Wall</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>California Faucets</controllingFieldValue>
+            <valueName>4’ Kitchen Tower</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>California Faucets</controllingFieldValue>
+            <valueName>4’ Premium Bath Wall</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>California Faucets</controllingFieldValue>
+            <valueName>4’ Standard Bath Wall</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>California Faucets</controllingFieldValue>
+            <valueName>8’ Premium Bath Wall</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>California Faucets</controllingFieldValue>
+            <valueName>8’ Standard Bath Wall</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>California Faucets</controllingFieldValue>
+            <valueName>Body Spray</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>California Faucets</controllingFieldValue>
+            <valueName>Deck or Wall Mount Roman Tub Filler</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>California Faucets</controllingFieldValue>
+            <valueName>Filter / Hot Water Faucet</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>California Faucets</controllingFieldValue>
+            <valueName>Freestanding Tub Filler</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>California Faucets</controllingFieldValue>
+            <valueName>Hand Shower</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>California Faucets</controllingFieldValue>
+            <valueName>Hardware</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>California Faucets</controllingFieldValue>
+            <valueName>Kitchen Accessories</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>California Faucets</controllingFieldValue>
+            <valueName>Lavatory Faucet</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>California Faucets</controllingFieldValue>
+            <valueName>Shower Accessories</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>California Faucets</controllingFieldValue>
+            <valueName>Shower Head</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>California Faucets</controllingFieldValue>
+            <valueName>Shower Panel</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>California Faucets</controllingFieldValue>
+            <valueName>Valves</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>California Faucets</controllingFieldValue>
+            <valueName>Working Shower</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>California Faucets</controllingFieldValue>
+            <valueName>Zero Drain / Luxury Drain</valueName>
+        </valueSettings>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

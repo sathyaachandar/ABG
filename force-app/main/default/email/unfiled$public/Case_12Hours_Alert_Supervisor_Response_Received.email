@@ -1,0 +1,1 @@
+Hello {!Case.OwnerFullName}, The case {!Case.CaseNumber} is nearing its SLA milestone target and requires your attention. Please review the case to ensure compliance. Thank you, Support Team

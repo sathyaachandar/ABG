@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Builder RSM --></label>
+    <name>Builder_RSM__c</name>
+    <picklistValues>
+        <masterLabel>Dean Hale</masterLabel>
+        <translation><!-- Dean Hale --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>George Stewart</masterLabel>
+        <translation><!-- George Stewart --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>James Way</masterLabel>
+        <translation><!-- James Way --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jimmy Profita</masterLabel>
+        <translation><!-- Jimmy Profita --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Juli Waterman</masterLabel>
+        <translation><!-- Juli Waterman --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lenny Davis</masterLabel>
+        <translation><!-- Lenny Davis --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Merv Barcellos</masterLabel>
+        <translation><!-- Merv Barcellos --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Michael Payne</masterLabel>
+        <translation><!-- Michael Payne --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mike Brisky</masterLabel>
+        <translation><!-- Mike Brisky --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mike Pugh</masterLabel>
+        <translation><!-- Mike Pugh --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>N/A</masterLabel>
+        <translation><!-- N/A --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rob Jones</masterLabel>
+        <translation><!-- Rob Jones --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Steve Simon</masterLabel>
+        <translation><!-- Steve Simon --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

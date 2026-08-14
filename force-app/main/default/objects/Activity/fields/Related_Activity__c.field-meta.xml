@@ -1,0 +1,749 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Related_Activity__c</fullName>
+    <label>Related Activity</label>
+    <required>false</required>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <controllingField>Segment__c</controllingField>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Stocking Opportunity</fullName>
+                <default>false</default>
+                <label>Stocking Opportunity</label>
+            </value>
+            <value>
+                <fullName>Promo Opportunity</fullName>
+                <default>false</default>
+                <label>Promo Opportunity</label>
+            </value>
+            <value>
+                <fullName>Spiff Opportunity</fullName>
+                <default>false</default>
+                <label>Spiff Opportunity</label>
+            </value>
+            <value>
+                <fullName>Display Opportunity</fullName>
+                <default>false</default>
+                <label>Display Opportunity</label>
+            </value>
+            <value>
+                <fullName>Co-Op Opportunity</fullName>
+                <default>false</default>
+                <label>Co-Op Opportunity</label>
+            </value>
+            <value>
+                <fullName>Rebate Program</fullName>
+                <default>false</default>
+                <label>Rebate Program</label>
+            </value>
+            <value>
+                <fullName>Rewards Program</fullName>
+                <default>false</default>
+                <label>Rewards Program</label>
+            </value>
+            <value>
+                <fullName>&quot;Why&quot; Presentation</fullName>
+                <default>false</default>
+                <label>&quot;Why&quot; Presentation</label>
+            </value>
+            <value>
+                <fullName>New Display Placement</fullName>
+                <default>false</default>
+                <label>New Display Placement</label>
+            </value>
+            <value>
+                <fullName>New Stocking Order</fullName>
+                <default>false</default>
+                <label>New Stocking Order</label>
+            </value>
+            <value>
+                <fullName>New Opening Order</fullName>
+                <default>false</default>
+                <label>New Opening Order</label>
+            </value>
+            <value>
+                <fullName>New Promo Order</fullName>
+                <default>false</default>
+                <label>New Promo Order</label>
+            </value>
+            <value>
+                <fullName>New Buy-Sell Rep</fullName>
+                <default>false</default>
+                <label>New Buy-Sell Rep</label>
+            </value>
+            <value>
+                <fullName>New Rebate Program</fullName>
+                <default>false</default>
+                <label>New Rebate Program</label>
+            </value>
+            <value>
+                <fullName>New Job Order</fullName>
+                <default>false</default>
+                <label>New Job Order</label>
+            </value>
+            <value>
+                <fullName>Camp Feel Good</fullName>
+                <default>false</default>
+                <label>Camp Feel Good</label>
+            </value>
+            <value>
+                <fullName>CEU</fullName>
+                <default>false</default>
+                <label>CEU</label>
+            </value>
+            <value>
+                <fullName>Lunch &amp; Learn</fullName>
+                <default>false</default>
+                <label>Lunch &amp; Learn</label>
+            </value>
+            <value>
+                <fullName>Trade Show</fullName>
+                <default>false</default>
+                <label>Trade Show</label>
+            </value>
+            <value>
+                <fullName>Industry Event</fullName>
+                <default>false</default>
+                <label>Industry Event</label>
+            </value>
+            <value>
+                <fullName>After Hours/Social</fullName>
+                <default>false</default>
+                <label>After Hours/Social</label>
+            </value>
+            <value>
+                <fullName>Gift Basket</fullName>
+                <default>false</default>
+                <label>Gift Basket</label>
+            </value>
+            <value>
+                <fullName>Thank You Note</fullName>
+                <default>false</default>
+                <label>Thank You Note</label>
+            </value>
+            <value>
+                <fullName>Phone/Email/Text</fullName>
+                <default>false</default>
+                <label>Phone/Email/Text</label>
+            </value>
+            <value>
+                <fullName>New Rep Onboarding</fullName>
+                <default>false</default>
+                <label>New Rep Onboarding</label>
+            </value>
+            <value>
+                <fullName>New Products</fullName>
+                <default>false</default>
+                <label>New Products</label>
+            </value>
+            <value>
+                <fullName>Features &amp; Benefits</fullName>
+                <default>false</default>
+                <label>Features &amp; Benefits</label>
+            </value>
+            <value>
+                <fullName>ABG Configurator</fullName>
+                <default>false</default>
+                <label>ABG Configurator</label>
+            </value>
+            <value>
+                <fullName>Partner Portal</fullName>
+                <default>false</default>
+                <label>Partner Portal</label>
+            </value>
+            <value>
+                <fullName>Installation</fullName>
+                <default>false</default>
+                <label>Installation</label>
+            </value>
+            <value>
+                <fullName>Rep Strategic Planning</fullName>
+                <default>false</default>
+                <label>Rep Strategic Planning</label>
+            </value>
+            <value>
+                <fullName>Goals/Objectives/Sales Reviews</fullName>
+                <default>false</default>
+                <label>Goals/Objectives/Sales Reviews</label>
+            </value>
+            <value>
+                <fullName>Communication</fullName>
+                <default>false</default>
+                <label>Communication</label>
+            </value>
+            <value>
+                <fullName>Sticky Contact</fullName>
+                <default>false</default>
+                <label>Sticky Contact</label>
+            </value>
+            <value>
+                <fullName>Plant Tour</fullName>
+                <default>false</default>
+                <label>Plant Tour</label>
+            </value>
+            <value>
+                <fullName>Agency Event</fullName>
+                <default>false</default>
+                <label>Agency Event</label>
+            </value>
+            <value>
+                <fullName>Bi-weekly</fullName>
+                <default>false</default>
+                <label>Bi-weekly</label>
+            </value>
+            <value>
+                <fullName>Monthly Financials</fullName>
+                <default>false</default>
+                <label>Monthly Financials</label>
+            </value>
+            <value>
+                <fullName>Leadership Modules</fullName>
+                <default>false</default>
+                <label>Leadership Modules</label>
+            </value>
+            <value>
+                <fullName>Wolf Pack</fullName>
+                <default>false</default>
+                <label>Wolf Pack</label>
+            </value>
+            <value>
+                <fullName>Eco</fullName>
+                <default>false</default>
+                <label>Eco</label>
+            </value>
+            <value>
+                <fullName>Job Tracking</fullName>
+                <default>false</default>
+                <label>Job Tracking</label>
+            </value>
+            <value>
+                <fullName>Competitor News</fullName>
+                <default>false</default>
+                <label>Competitor News</label>
+            </value>
+            <value>
+                <fullName>General Industry News</fullName>
+                <default>false</default>
+                <label>General Industry News</label>
+            </value>
+            <value>
+                <fullName>Scheduling Travel</fullName>
+                <default>false</default>
+                <label>Scheduling Travel</label>
+            </value>
+            <value>
+                <fullName>Organizing Camp Feel Good</fullName>
+                <default>false</default>
+                <label>Organizing Camp Feel Good</label>
+            </value>
+            <value>
+                <fullName>Follow-up Emails / Phone Calls/ Planning</fullName>
+                <default>false</default>
+                <label>Follow-up Emails / Phone Calls/ Planning</label>
+            </value>
+            <value>
+                <fullName>Not reflected on weekly report</fullName>
+                <default>false</default>
+                <label>Not reflected on weekly report</label>
+            </value>
+            <value>
+                <fullName>Wolf Pack Opportunity</fullName>
+                <default>false</default>
+                <label>Wolf Pack Opportunity</label>
+            </value>
+            <value>
+                <fullName>Job Quote Opportunity</fullName>
+                <default>false</default>
+                <label>Job Quote Opportunity</label>
+            </value>
+            <value>
+                <fullName>New Product Rollout</fullName>
+                <default>false</default>
+                <label>New Product Rollout</label>
+            </value>
+            <value>
+                <fullName>Buying Group Show</fullName>
+                <default>false</default>
+                <label>Buying Group Show</label>
+            </value>
+            <value>
+                <fullName>Brand Pipeline Discussion</fullName>
+                <default>false</default>
+                <label>Brand Pipeline Discussion</label>
+            </value>
+            <value>
+                <fullName>General ABG Consultation</fullName>
+                <default>false</default>
+                <label>General ABG Consultation</label>
+            </value>
+            <value>
+                <fullName>Existing Products / Features &amp; Benefits</fullName>
+                <default>false</default>
+                <label>Existing Products / Features &amp; Benefits</label>
+            </value>
+            <value>
+                <fullName>Rep Agency New Product R.O Training</fullName>
+                <default>false</default>
+                <label>Rep Agency New Product R.O Training</label>
+            </value>
+            <value>
+                <fullName>Rep/RSM to Customer New Product R.O. Training</fullName>
+                <default>false</default>
+                <label>Rep/RSM to Customer New Product R.O. Training</label>
+            </value>
+            <value>
+                <fullName>New Product R.O. Forecasting</fullName>
+                <default>false</default>
+                <label>New Product R.O. Forecasting</label>
+            </value>
+            <value>
+                <fullName>New Product R.O. Tracking</fullName>
+                <default>false</default>
+                <label>New Product R.O. Tracking</label>
+            </value>
+            <value>
+                <fullName>New Product R.O. Display</fullName>
+                <default>false</default>
+                <label>New Product R.O. Display</label>
+            </value>
+            <value>
+                <fullName>New Product R.O. Stocking Order</fullName>
+                <default>false</default>
+                <label>New Product R.O. Stocking Order</label>
+            </value>
+            <value>
+                <fullName>Prior Week</fullName>
+                <default>false</default>
+                <label>Prior Week</label>
+            </value>
+            <value>
+                <fullName>Roundtable</fullName>
+                <default>false</default>
+                <label>Roundtable</label>
+            </value>
+            <value>
+                <fullName>Warranty</fullName>
+                <default>false</default>
+                <label>Warranty</label>
+            </value>
+            <value>
+                <fullName>Growing Relationship</fullName>
+                <default>false</default>
+                <label>Growing Relationship</label>
+            </value>
+            <value>
+                <fullName>Organizing CEU</fullName>
+                <default>false</default>
+                <label>Organizing CEU</label>
+            </value>
+            <value>
+                <fullName>New Product Trend</fullName>
+                <default>false</default>
+                <label>New Product Trend</label>
+            </value>
+            <value>
+                <fullName>Opened New Account</fullName>
+                <default>false</default>
+                <label>Opened New Account</label>
+            </value>
+            <value>
+                <fullName>Existing Account / Opened with New Brand</fullName>
+                <default>false</default>
+                <label>Existing Account / Opened with New Brand</label>
+            </value>
+            <value>
+                <fullName>Stock Replenishment</fullName>
+                <default>false</default>
+                <label>Stock Replenishment</label>
+            </value>
+            <value>
+                <fullName>Competitor Displacement</fullName>
+                <default>false</default>
+                <label>Competitor Displacement</label>
+            </value>
+            <value>
+                <fullName>Miscellaneous</fullName>
+                <default>false</default>
+                <label>Miscellaneous</label>
+            </value>
+            <value>
+                <fullName>Updates</fullName>
+                <default>false</default>
+                <label>Updates</label>
+            </value>
+            <value>
+                <fullName>Display / Training / Stocking Opportunity</fullName>
+                <default>false</default>
+                <label>Display / Training / Stocking Opportunity</label>
+            </value>
+            <value>
+                <fullName>Swan Xpress</fullName>
+                <default>false</default>
+                <label>Swan Xpress</label>
+            </value>
+            <value>
+                <fullName>Maax Xpress</fullName>
+                <default>false</default>
+                <label>Maax Xpress</label>
+            </value>
+            <value>
+                <fullName>Maidstone OPP FS Tubs</fullName>
+                <default>false</default>
+                <label>Maidstone OPP FS Tubs</label>
+            </value>
+            <value>
+                <fullName>Swan Premier Showroom Program</fullName>
+                <default>false</default>
+                <label>Swan Premier Showroom Program</label>
+            </value>
+            <value>
+                <fullName>Maax OPP FS Tubs</fullName>
+                <default>false</default>
+                <label>Maax OPP FS Tubs</label>
+            </value>
+            <value>
+                <fullName>Current Week</fullName>
+                <default>false</default>
+                <label>Current Week</label>
+            </value>
+            <value>
+                <fullName>National Sales Meeting</fullName>
+                <default>false</default>
+                <label>National Sales Meeting</label>
+            </value>
+            <value>
+                <fullName>New Product R.O. Job Order</fullName>
+                <default>false</default>
+                <label>New Product R.O. Job Order</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Industry News</controllingFieldValue>
+            <valueName>Competitor News</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Industry News</controllingFieldValue>
+            <valueName>General Industry News</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Industry News</controllingFieldValue>
+            <valueName>New Product Trend</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Strategy Planning</controllingFieldValue>
+            <valueName>New Product R.O. Forecasting</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Strategy Planning</controllingFieldValue>
+            <valueName>New Product R.O. Tracking</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Strategy Planning</controllingFieldValue>
+            <valueName>Display / Training / Stocking Opportunity</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Office work</controllingFieldValue>
+            <valueName>Scheduling Travel</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Office work</controllingFieldValue>
+            <valueName>Follow-up Emails / Phone Calls/ Planning</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Office work</controllingFieldValue>
+            <valueName>Warranty</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Documentation Only</controllingFieldValue>
+            <valueName>Not reflected on weekly report</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rep Training</controllingFieldValue>
+            <controllingFieldValue>Training</controllingFieldValue>
+            <valueName>Rebate Program</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rep Training</controllingFieldValue>
+            <controllingFieldValue>Training</controllingFieldValue>
+            <valueName>Rewards Program</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rep Training</controllingFieldValue>
+            <controllingFieldValue>Training</controllingFieldValue>
+            <valueName>&quot;Why&quot; Presentation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rep Training</controllingFieldValue>
+            <controllingFieldValue>Training</controllingFieldValue>
+            <valueName>ABG Configurator</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rep Training</controllingFieldValue>
+            <controllingFieldValue>Training</controllingFieldValue>
+            <valueName>Partner Portal</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rep Training</controllingFieldValue>
+            <controllingFieldValue>Training</controllingFieldValue>
+            <valueName>Installation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rep Training</controllingFieldValue>
+            <controllingFieldValue>Training</controllingFieldValue>
+            <valueName>Existing Products / Features &amp; Benefits</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rep Training</controllingFieldValue>
+            <controllingFieldValue>Training</controllingFieldValue>
+            <valueName>Swan Xpress</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rep Training</controllingFieldValue>
+            <controllingFieldValue>Training</controllingFieldValue>
+            <valueName>Maax Xpress</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rep Training</controllingFieldValue>
+            <controllingFieldValue>Training</controllingFieldValue>
+            <valueName>Maidstone OPP FS Tubs</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rep Training</controllingFieldValue>
+            <controllingFieldValue>Training</controllingFieldValue>
+            <valueName>Swan Premier Showroom Program</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rep Training</controllingFieldValue>
+            <controllingFieldValue>Training</controllingFieldValue>
+            <valueName>Maax OPP FS Tubs</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Close/New Orders</controllingFieldValue>
+            <valueName>New Product R.O. Display</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Close/New Orders</controllingFieldValue>
+            <valueName>New Product R.O. Stocking Order</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>New Product Training</controllingFieldValue>
+            <valueName>Rep Agency New Product R.O Training</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>New Product Training</controllingFieldValue>
+            <valueName>Rep/RSM to Customer New Product R.O. Training</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Top Account Touchpoint</controllingFieldValue>
+            <valueName>Growing Relationship</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>New Account</controllingFieldValue>
+            <valueName>Opened New Account</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>New Account</controllingFieldValue>
+            <valueName>Existing Account / Opened with New Brand</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Strategic Planning</controllingFieldValue>
+            <valueName>Stocking Opportunity</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Strategic Planning</controllingFieldValue>
+            <valueName>Promo Opportunity</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Strategic Planning</controllingFieldValue>
+            <valueName>Spiff Opportunity</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Strategic Planning</controllingFieldValue>
+            <valueName>Display Opportunity</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Strategic Planning</controllingFieldValue>
+            <valueName>Co-Op Opportunity</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Strategic Planning</controllingFieldValue>
+            <valueName>Wolf Pack Opportunity</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Strategic Planning</controllingFieldValue>
+            <valueName>Job Quote Opportunity</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Strategic Planning</controllingFieldValue>
+            <valueName>Brand Pipeline Discussion</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Strategic Planning</controllingFieldValue>
+            <valueName>General ABG Consultation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Close-New Orders</controllingFieldValue>
+            <valueName>New Display Placement</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Close-New Orders</controllingFieldValue>
+            <valueName>New Stocking Order</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Close-New Orders</controllingFieldValue>
+            <valueName>New Opening Order</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Close-New Orders</controllingFieldValue>
+            <valueName>New Promo Order</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Close-New Orders</controllingFieldValue>
+            <valueName>New Buy-Sell Rep</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Close-New Orders</controllingFieldValue>
+            <valueName>New Rebate Program</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Close-New Orders</controllingFieldValue>
+            <valueName>New Job Order</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Close-New Orders</controllingFieldValue>
+            <valueName>New Product R.O. Job Order</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Events Attended</controllingFieldValue>
+            <valueName>Camp Feel Good</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Events Attended</controllingFieldValue>
+            <valueName>CEU</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Events Attended</controllingFieldValue>
+            <valueName>Lunch &amp; Learn</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Events Attended</controllingFieldValue>
+            <valueName>Trade Show</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Events Attended</controllingFieldValue>
+            <valueName>Industry Event</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Events Attended</controllingFieldValue>
+            <valueName>After Hours/Social</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Events Attended</controllingFieldValue>
+            <controllingFieldValue>Rep Relationship Development</controllingFieldValue>
+            <valueName>Plant Tour</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Events Attended</controllingFieldValue>
+            <valueName>Buying Group Show</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Sticky Contact</controllingFieldValue>
+            <valueName>Gift Basket</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Sticky Contact</controllingFieldValue>
+            <valueName>Thank You Note</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Sticky Contact</controllingFieldValue>
+            <valueName>Phone/Email/Text</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rep Onboarding</controllingFieldValue>
+            <valueName>New Rep Onboarding</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rep Agency Management</controllingFieldValue>
+            <valueName>Rep Strategic Planning</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rep Agency Management</controllingFieldValue>
+            <valueName>Goals/Objectives/Sales Reviews</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rep Agency Management</controllingFieldValue>
+            <valueName>Communication</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rep Relationship Development</controllingFieldValue>
+            <valueName>Sticky Contact</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rep Relationship Development</controllingFieldValue>
+            <valueName>Agency Event</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rep Relationship Development</controllingFieldValue>
+            <valueName>National Sales Meeting</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Pre-Planning Activities</controllingFieldValue>
+            <valueName>Organizing Camp Feel Good</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Pre-Planning Activities</controllingFieldValue>
+            <valueName>Prior Week</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Pre-Planning Activities</controllingFieldValue>
+            <valueName>Organizing CEU</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Pre-Planning Activities</controllingFieldValue>
+            <valueName>Current Week</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Territory Wins</controllingFieldValue>
+            <valueName>Stock Replenishment</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Territory Wins</controllingFieldValue>
+            <valueName>Miscellaneous</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Scheduled Calls</controllingFieldValue>
+            <valueName>Bi-weekly</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Scheduled Calls</controllingFieldValue>
+            <valueName>Monthly Financials</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Scheduled Calls</controllingFieldValue>
+            <valueName>Leadership Modules</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Scheduled Calls</controllingFieldValue>
+            <valueName>Wolf Pack</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Scheduled Calls</controllingFieldValue>
+            <valueName>Eco</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Scheduled Calls</controllingFieldValue>
+            <valueName>Job Tracking</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Scheduled Calls</controllingFieldValue>
+            <valueName>Roundtable</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Pioneer One Installation Program</controllingFieldValue>
+            <valueName>Updates</valueName>
+        </valueSettings>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

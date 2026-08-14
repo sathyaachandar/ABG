@@ -1,0 +1,16 @@
+A Salesforce Activity has been assigned to you.  
+<br>
+<br>
+Subject: {!Task.Subject}
+<br>
+<br>
+Date: {!Task.ActivityDate}
+<br>
+<br>
+Comments: {!Task.Description}
+<br>
+<br>
+For more details, please visit the link below:
+<br>
+<br>
+{!Task.Link}

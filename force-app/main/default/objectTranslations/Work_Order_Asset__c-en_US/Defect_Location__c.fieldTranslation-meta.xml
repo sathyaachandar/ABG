@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Defect Location --></label>
+    <name>Defect_Location__c</name>
+    <picklistValues>
+        <masterLabel>Accessory</masterLabel>
+        <translation><!-- Accessory --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Apron</masterLabel>
+        <translation><!-- Apron --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Backwall</masterLabel>
+        <translation><!-- Backwall --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bowl</masterLabel>
+        <translation><!-- Bowl --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ceiling</masterLabel>
+        <translation><!-- Ceiling --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dam</masterLabel>
+        <translation><!-- Dam --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Flange</masterLabel>
+        <translation><!-- Flange --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Floor</masterLabel>
+        <translation><!-- Floor --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Manufactured Soap Dish</masterLabel>
+        <translation><!-- Manufactured Soap Dish --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Overflow</masterLabel>
+        <translation><!-- Overflow --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Requested</masterLabel>
+        <translation><!-- Requested --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Side Wall</masterLabel>
+        <translation><!-- Side Wall --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Support</masterLabel>
+        <translation><!-- Support --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

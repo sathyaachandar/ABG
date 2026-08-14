@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Cubed_Activity__c</fullName>
+    <label>Cubed Activity</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Top SF Builder</fullName>
+                <default>false</default>
+                <label>Top SF Builder</label>
+            </value>
+            <value>
+                <fullName>Top MF Builder</fullName>
+                <default>false</default>
+                <label>Top MF Builder</label>
+            </value>
+            <value>
+                <fullName>Strategic Planning - BI</fullName>
+                <default>false</default>
+                <label>Strategic Planning - BI</label>
+            </value>
+            <value>
+                <fullName>Strategic - Planning  Target Tracking</fullName>
+                <default>false</default>
+                <label>Strategic - Planning  Target Tracking</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

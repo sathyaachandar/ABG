@@ -1,0 +1,113 @@
+<template>
+    <div class="utility-container">
+        <!-- Access Denied Message -->
+        <template if:false={hasAccess}>
+            <div class="slds-m-around_medium">
+                <div class="slds-notify slds-notify_alert slds-alert_warning" role="alert">
+                    <span class="slds-assistive-text">warning</span>
+                    <h2>{accessDeniedMessage}</h2>
+                </div>
+            </div>
+        </template>
+
+        <!-- Main Component Content -->
+        <template if:true={hasAccess}>
+            <!-- Header -->
+            <div class="header">
+                <h2 class="slds-text-heading_small">Case List Views</h2>
+            </div>
+
+            <!-- Loading Spinner (combined for initializing and loading) -->
+            <template if:true={showSpinner}>
+                <div class="slds-is-relative slds-m-around_medium">
+                    <lightning-spinner 
+                        alternative-text="Loading" 
+                        size="medium">
+                    </lightning-spinner>
+                    <template if:true={isInitializing}>
+                        <div class="slds-text-align_center slds-text-color_weak slds-m-top_small">
+                            Loading configuration...
+                        </div>
+                    </template>
+                </div>
+            </template>
+
+            <!-- List View Selector -->
+            <template if:false={isInitializing}>
+                <div class="list-view-selector">
+                    <lightning-combobox
+                        name="listView"
+                        label="Select List View"
+                        value={selectedListViewId}
+                        placeholder="Choose a list view"
+                        options={listViewOptions}
+                        onchange={handleListViewChange}>
+                    </lightning-combobox>
+                </div>
+                
+                <!-- Search Bar -->
+                <template if:true={displaySearchBar}>
+                    <div class="search-container slds-m-horizontal_small slds-m-bottom_small">
+                        <lightning-input
+                            type="search"
+                            label="Search Cases"
+                            value={searchTerm}
+                            onchange={handleSearchChange}
+                            placeholder="Search across all fields...">
+                        </lightning-input>
+                    </div>
+                </template>
+            </template>
+
+            <!-- Error Message -->
+        <template if:true={error}>
+            <div class="slds-m-around_small">
+                <div class="slds-notify slds-notify_alert slds-alert_error" role="alert">
+                    <span class="slds-assistive-text">error</span>
+                    <h2>
+                        <lightning-icon icon-name="utility:error" size="x-small" variant="inverse"></lightning-icon>
+                        Error loading records
+                    </h2>
+                </div>
+            </div>
+        </template>
+
+        <!-- Records List -->
+        <template if:true={hasRecords}>
+            <div class="records-container" onscroll={handleScroll}>
+                <template for:each={enrichedCaseRecords} for:item="caseItem">
+                    <div 
+                        key={caseItem.id}
+                        data-record-id={caseItem.id}
+                        onclick={handleRecordClick}
+                        class={caseItem.rowClass}>
+                        
+                        <template for:each={caseItem.displayFields} for:item="field">
+                            <div key={field.key} class="field-item">
+                                <span class="field-label">{field.label}:</span>
+                                <span class="field-value">{field.value}</span>
+                            </div>
+                        </template>
+                    </div>
+                </template>
+            </div>
+        </template>
+
+        <!-- No Records Message -->
+        <template if:false={hasRecords}>
+            <template if:false={isLoading}>
+                <template if:true={selectedListViewId}>
+                    <div class="slds-text-align_center slds-m-around_medium slds-text-color_weak">
+                        No cases found in this list view
+                    </div>
+                </template>
+                <template if:false={selectedListViewId}>
+                    <div class="slds-text-align_center slds-m-around_medium slds-text-color_weak">
+                        Please select a list view to display cases
+                    </div>
+                </template>
+            </template>
+        </template>
+        </template>
+    </div>
+</template>

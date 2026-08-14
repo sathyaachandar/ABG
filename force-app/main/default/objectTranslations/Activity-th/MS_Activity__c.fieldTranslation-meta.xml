@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- MS Activity --></label>
+    <name>MS_Activity__c</name>
+    <picklistValues>
+        <masterLabel>Customer Commitment</masterLabel>
+        <translation><!-- Customer Commitment --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Customer Onboarding Training</masterLabel>
+        <translation><!-- Customer Onboarding Training --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Follow Up</masterLabel>
+        <translation><!-- Follow Up --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Grow Awareness</masterLabel>
+        <translation><!-- Grow Awareness --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Grow Relationships</masterLabel>
+        <translation><!-- Grow Relationships --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Grow Wallet Share</masterLabel>
+        <translation><!-- Grow Wallet Share --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Industry/Competitor New</masterLabel>
+        <translation><!-- Industry/Competitor New --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Make Contact</masterLabel>
+        <translation><!-- Make Contact --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Office Work</masterLabel>
+        <translation><!-- Office Work --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Prepare</masterLabel>
+        <translation><!-- Prepare --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Research &amp; Investigate</masterLabel>
+        <translation><!-- Research &amp; Investigate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Selling Activities</masterLabel>
+        <translation><!-- Selling Activities --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Service/Quality/Warranty</masterLabel>
+        <translation><!-- Service/Quality/Warranty --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Training</masterLabel>
+        <translation><!-- Training --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Vacation</masterLabel>
+        <translation><!-- Vacation --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>If_not_Exclusive_what__c</fullName>
+    <label>If not Exclusive, what?</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Master Bath</fullName>
+                <default>false</default>
+                <label>Master Bath</label>
+            </value>
+            <value>
+                <fullName>Master Shower</fullName>
+                <default>false</default>
+                <label>Master Shower</label>
+            </value>
+            <value>
+                <fullName>Secondary Bath</fullName>
+                <default>false</default>
+                <label>Secondary Bath</label>
+            </value>
+            <value>
+                <fullName>Shower Bases</fullName>
+                <default>false</default>
+                <label>Shower Bases</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

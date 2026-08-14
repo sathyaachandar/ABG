@@ -1,0 +1,9 @@
+The Group Price Sheet for {!Group_Price_Sheets__c.Account__c} has changed.  
+
+Brand: {!Group_Price_Sheets__c.Brand__c}
+
+The change was made by  {!Group_Price_Sheets__c.LastModifiedBy} on {!Group_Price_Sheets__c.LastModifiedDate}.  You can access the record here:
+
+{!Group_Price_Sheets__c.Link}
+
+You have received this email as part of a Salesforce automated workflow.  Please contact Jay Wilson or Michael D'Orio with any questions.

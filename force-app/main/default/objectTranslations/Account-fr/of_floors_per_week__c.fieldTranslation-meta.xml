@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- to be used by Kenny B. --></help>
+    <label><!-- # of floors per week --></label>
+    <name>of_floors_per_week__c</name>
+</CustomFieldTranslation>

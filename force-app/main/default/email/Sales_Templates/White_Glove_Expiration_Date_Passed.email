@@ -1,0 +1,5 @@
+Please note the White Glove Expiration Date for {!Account.Name} has passed.
+
+White Glove Expiration Date: {!Account.00Nf2000002cDlQ}
+
+You may refer to the following link for more details: {!Account.Link}

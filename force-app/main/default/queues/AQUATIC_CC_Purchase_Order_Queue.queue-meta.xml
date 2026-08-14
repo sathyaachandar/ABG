@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Queue xmlns="http://soap.sforce.com/2006/04/metadata">
+    <doesIncludeBosses>true</doesIncludeBosses>
+    <doesSendEmailToMembers>false</doesSendEmailToMembers>
+    <email>orders@aquaticbath.com</email>
+    <name>AQUATIC CC Purchase Order Queue</name>
+    <queueMembers>
+        <roles>
+            <role>Aquatic_Customer_Care</role>
+            <role>Maax_Customer_Care</role>
+        </roles>
+        <users>
+            <user>azielinski@americanbathgroup.com2</user>
+            <user>cdavis@americanstandard‑bootz.com</user>
+            <user>dpruitt@americanbathgroup.com2</user>
+            <user>lcox@abghospitality.com</user>
+            <user>mbullman@americanbathgroup.com2</user>
+        </users>
+    </queueMembers>
+    <queueSobject>
+        <sobjectType>Case</sobjectType>
+    </queueSobject>
+</Queue>

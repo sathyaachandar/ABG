@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Business_Unit__c</fullName>
+    <label>Business Unit</label>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>ABG BUILDER GROUP</fullName>
+                <default>false</default>
+                <label>ABG BUILDER GROUP</label>
+            </value>
+            <value>
+                <fullName>National_Business_Development</fullName>
+                <default>false</default>
+                <label>National Business Development</label>
+            </value>
+            <value>
+                <fullName>US_AcrylX</fullName>
+                <default>false</default>
+                <label>US AcrylX</label>
+            </value>
+            <value>
+                <fullName>AKER</fullName>
+                <default>false</default>
+                <label>AKER</label>
+            </value>
+            <value>
+                <fullName>AQUARIUS</fullName>
+                <default>false</default>
+                <label>AQUARIUS</label>
+            </value>
+            <value>
+                <fullName>AQUATIC</fullName>
+                <default>false</default>
+                <label>AQUATIC</label>
+            </value>
+            <value>
+                <fullName>AWP ONLY</fullName>
+                <default>false</default>
+                <label>AWP ONLY</label>
+            </value>
+            <value>
+                <fullName>BATHCRAFT</fullName>
+                <default>false</default>
+                <label>BATHCRAFT</label>
+            </value>
+            <value>
+                <fullName>BOOTZ</fullName>
+                <default>false</default>
+                <label>BOOTZ</label>
+            </value>
+            <value>
+                <fullName>Bootz/Am Std Porcelain</fullName>
+                <default>false</default>
+                <label>Bootz/Am Std Porcelain</label>
+            </value>
+            <value>
+                <fullName>CLARION</fullName>
+                <default>false</default>
+                <label>CLARION</label>
+            </value>
+            <value>
+                <fullName>COMFORT DESIGNS</fullName>
+                <default>false</default>
+                <label>COMFORT DESIGNS</label>
+            </value>
+            <value>
+                <fullName>HAMILTON</fullName>
+                <default>false</default>
+                <label>HAMILTON</label>
+            </value>
+            <value>
+                <fullName>KORAL</fullName>
+                <default>false</default>
+                <label>KORAL</label>
+            </value>
+            <value>
+                <fullName>MAAX</fullName>
+                <default>false</default>
+                <label>MAAX</label>
+            </value>
+            <value>
+                <fullName>Molded Products</fullName>
+                <default>false</default>
+                <label>Molded Products</label>
+            </value>
+            <value>
+                <fullName>N/A</fullName>
+                <default>false</default>
+                <label>N/A</label>
+            </value>
+            <value>
+                <fullName>PRAXIS</fullName>
+                <default>false</default>
+                <label>PRAXIS</label>
+            </value>
+            <value>
+                <fullName>PRIVATE LABEL</fullName>
+                <default>false</default>
+                <label>PRIVATE LABEL</label>
+            </value>
+            <value>
+                <fullName>RBS</fullName>
+                <default>false</default>
+                <label>RBS</label>
+            </value>
+            <value>
+                <fullName>SWAN</fullName>
+                <default>false</default>
+                <label>SWAN</label>
+            </value>
+            <value>
+                <fullName>WARM RAIN</fullName>
+                <default>false</default>
+                <label>WARM RAIN</label>
+            </value>
+            <value>
+                <fullName>AcrylX Clarion</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>AcrylX Clarion</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>10</visibleLines>
+</CustomField>

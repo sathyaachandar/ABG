@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Resolution_Phase__c</fullName>
+    <label>Resolution Phase</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>CXR_Activity__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Complete</fullName>
+                <default>false</default>
+                <label>Complete</label>
+            </value>
+            <value>
+                <fullName>Negotiation</fullName>
+                <default>false</default>
+                <label>Negotiation</label>
+            </value>
+            <value>
+                <fullName>Stall</fullName>
+                <default>false</default>
+                <label>Stall</label>
+            </value>
+            <value>
+                <fullName>In Process</fullName>
+                <default>false</default>
+                <label>In Process</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>External Customer Resolution</controllingFieldValue>
+            <controllingFieldValue>Internal Team Resolution</controllingFieldValue>
+            <controllingFieldValue>After sale Communication</controllingFieldValue>
+            <valueName>Complete</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>External Customer Resolution</controllingFieldValue>
+            <controllingFieldValue>Internal Team Resolution</controllingFieldValue>
+            <controllingFieldValue>After sale Communication</controllingFieldValue>
+            <valueName>Negotiation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>External Customer Resolution</controllingFieldValue>
+            <controllingFieldValue>Internal Team Resolution</controllingFieldValue>
+            <controllingFieldValue>After sale Communication</controllingFieldValue>
+            <valueName>Stall</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>External Customer Resolution</controllingFieldValue>
+            <controllingFieldValue>Internal Team Resolution</controllingFieldValue>
+            <controllingFieldValue>After sale Communication</controllingFieldValue>
+            <valueName>In Process</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

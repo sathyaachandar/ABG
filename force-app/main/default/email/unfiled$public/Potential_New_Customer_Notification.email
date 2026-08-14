@@ -1,0 +1,33 @@
+A Single Family Opportunity with Stage: {!Single_Family_Opportunities__c.Stage__c} has just been created for: 
+Account {!Single_Family_Opportunities__c.Account__c}
+
+Estimated First PO Date: {!Single_Family_Opportunities__c.Estimated_First_PO_Date__c}
+
+Model Product 1: {!Single_Family_Opportunities__c.Model_Product_1__c}
+Qty Product 1: {!Single_Family_Opportunities__c.Yr_Qty_Prod_1__c}
+
+Model Product 2: {!Single_Family_Opportunities__c.Model_Product_2__c}
+Qty Product 2: {!Single_Family_Opportunities__c.Yr_Qty_Prod_2__c}
+
+Model Product 3: {!Single_Family_Opportunities__c.Model_Product_3__c}
+Qty Product 3: {!Single_Family_Opportunities__c.Yr_Qty_Prod_3__c}
+
+Model Product 4: {!Single_Family_Opportunities__c.Model_Product_4__c}
+Qty Product 4: {!Single_Family_Opportunities__c.Yr_Qty_Prod_4__c}
+
+Model Product 5: {!Single_Family_Opportunities__c.Model_Product_5__c}
+Qty Product 5: {!Single_Family_Opportunities__c.Yr_Qty_Prod_5__c}
+
+Model Product 6: {!Single_Family_Opportunities__c.Model_Product_6__c}
+Qty Product 6: {!Single_Family_Opportunities__c.Yr_Qty_Prod_6__c}
+
+Total # Units Annually: {!Single_Family_Opportunities__c.Total_Units_Annually__c}
+
+Distributor 1: {!Single_Family_Opportunities__c.Distributor_1__c}
+
+Distributor 2: {!Single_Family_Opportunities__c.Distributor_2__c}
+
+Distributor 3: {!Single_Family_Opportunities__c.Distributor_3__c}
+
+For additional information you may click on the following link
+{!Single_Family_Opportunities__c.Link}

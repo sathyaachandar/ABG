@@ -1,0 +1,4 @@
+Dear {!Case.OwnerFullName} ,
+Case {!Case.CaseNumber} has exceeded the 24-hour SLA limit without resolution. Immediate attention is required to address this issue and mitigate further impact.
+Thank you,
+support Team
